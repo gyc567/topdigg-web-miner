@@ -1,7 +1,7 @@
 ---
 title: "Một trình tải video mới mở mã nguồn ba ngày, giá trị thật nằm ở chỗ nó biến video thành tài sản công ty có thể tìm kiếm"
 date: "2026-11-29"
-description: "Captae là một trình tải video mã nguồn mở chạy cục bộ theo AGPL-3.0, vượt 600 sao chỉ trong ba ngày, nhưng giá trị thật của nó không nằm ở việc tải, mà ở việc gom nội dung rải rác trên YouTube, Bilibili, Douyin thành một thư viện tư liệu cục bộ có thể tìm kiếm toàn văn, rồi để trợ lý AI gọi trực tiếp qua MCP. Bài viết này đưa ra số liệu đo thực tế từ repo (617 sao, 59 commit, 12 công cụ MCP, 15 mã lỗi, 251 unit test), ba quyết định kiến trúc đáng chép (SQLite + FTS5 trigram cho tìm kiếm toàn văn tiếng Trung, ưu tiên cục bộ + giao diện MCP có kiểm soát, quy trách nhiệm thất bại về từng nguyên nhân cụ thể), cùng bốn cái bẫy bắt buộc phải biết: tỷ lệ thành công lần đầu 77% chưa đạt ngưỡng nghiệm thu 95% do chính tác giả đặt, rủi ro điểm lỗi đơn vì một tác giả, dùng thương mại AGPL cần qua pháp chế, trách nhiệm bản quyền thuộc về người dùng."
+description: "Captae là một trình tải video mã nguồn mở chạy cục bộ theo AGPL-3.0, vượt 600 sao chỉ trong ba ngày, nhưng giá trị thật của nó không nằm ở việc tải, mà ở việc gom nội dung rải rác trên YouTube, Bilibili, Douyin thành một thư viện tư liệu cục bộ có thể tìm kiếm toàn văn, rồi để trợ lý AI gọi trực tiếp qua MCP. Bài viết này đưa ra số liệu đo thực tế từ repo (617 sao, 59 commit, 12 công cụ MCP, 15 mã lỗi, 285 hàm unit test), ba quyết định kiến trúc đáng chép (SQLite + FTS5 trigram cho tìm kiếm toàn văn tiếng Trung, ưu tiên cục bộ + giao diện MCP có kiểm soát, quy trách nhiệm thất bại về từng nguyên nhân cụ thể), cùng bốn cái bẫy bắt buộc phải biết: tỷ lệ thành công lần đầu 77% chưa đạt ngưỡng nghiệm thu 95% do chính tác giả đặt, rủi ro điểm lỗi đơn vì một tác giả, dùng thương mại AGPL cần qua pháp chế, trách nhiệm bản quyền thuộc về người dùng."
 author: "瑞哥观势"
 tags:
   - Phân tích dự án mã nguồn mở
@@ -58,7 +58,7 @@ Ghim sự thật trước đã. Những con số dưới đây tôi tự đo t�
 | Nền tảng | macOS (Apple Silicon), Windows x64, Linux (deb / AppImage) |
 | Công cụ MCP | 12 (tải, tìm kiếm, chuyển lời nói thành chữ, phụ đề, chuyển mã, cắt, ghép, gắn thẻ, phân loại, preset) |
 | Mã lỗi | 15, mỗi mã kèm một câu "vì sao thất bại" và một nút "bước tiếp theo" |
-| Unit test | `captae-core` 251 cái đều pass |
+| Unit test | `captae-core` có 285 hàm unit test (tác giả ghi 251 trong tài liệu bàn giao v0.3.0, mã nguồn nay đã lên 285) |
 
 Về mặt kỹ thuật đó là thư viện lõi Rust + desktop Tauri 2 + frontend React 19, cộng thêm một plugin trình duyệt họ Chrome. Ba engine tải: yt-dlp phục vụ hàng nghìn website, aria2 phục vụ link trực tiếp đa luồng, còn engine HLS/M3U8 tự viết.
 

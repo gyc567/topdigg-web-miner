@@ -1,7 +1,7 @@
 ---
 title: "A Downloader That Is Three Days Old, Whose Real Value Is Turning Video Into Searchable Company Assets"
 date: "2026-11-29"
-description: "Captae is an AGPL-3.0 open source local downloader that crossed 600 stars in three days, but its real value is not downloading. It takes content scattered across YouTube, Bilibili and Douyin and turns it into a fully searchable local media library, then lets AI assistants call that library directly through MCP. This piece gives measured repository data (617 stars, 59 commits, 12 MCP tools, 15 error codes, 251 unit tests), three architecture decisions worth copying (SQLite + FTS5 trigram Chinese full-text indexing, local first plus a controlled MCP interface, and failures attributed to specific causes), plus four traps you must know: a 77% first-pass success rate that missed its own 95% acceptance bar, a single author single point of failure, AGPL needing legal review for commercial use, and copyright liability sitting with the user."
+description: "Captae is an AGPL-3.0 open source local downloader that crossed 600 stars in three days, but its real value is not downloading. It takes content scattered across YouTube, Bilibili and Douyin and turns it into a fully searchable local media library, then lets AI assistants call that library directly through MCP. This piece gives measured repository data (617 stars, 59 commits, 12 MCP tools, 15 error codes, 285 unit test functions), three architecture decisions worth copying (SQLite + FTS5 trigram Chinese full-text indexing, local first plus a controlled MCP interface, and failures attributed to specific causes), plus four traps you must know: a 77% first-pass success rate that missed its own 95% acceptance bar, a single author single point of failure, AGPL needing legal review for commercial use, and copyright liability sitting with the user."
 author: "瑞哥观势"
 tags:
   - open-source-project-analysis
@@ -58,7 +58,7 @@ First, nail down the facts. These numbers I measured directly from the repositor
 | Platforms | macOS (Apple Silicon), Windows x64, Linux (deb / AppImage) |
 | MCP tools | 12 (download, search, transcribe, subtitles, transcode, trim, concat, tag, classify, presets) |
 | Error codes | 15, each carrying a "why it failed" line and a "next step" button |
-| Unit tests | `captae-core` 251, all passing |
+| Unit tests | `captae-core` has 285 unit test functions (the author wrote 251 in the v0.3.0 handoff doc; the code has since grown to 285) |
 
 Technically it is a Rust core library plus a Tauri 2 desktop app plus a React 19 frontend, plus a Chrome-family browser extension. Three download engines: yt-dlp handles thousands of sites, aria2 handles direct links with multithreading, and the HLS/M3U8 engine is written by hand.
 
