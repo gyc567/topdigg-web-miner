@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-11-29-captae-media-library",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "open-source-project-analysis",
+        "ai-tools",
+        "local-first",
+        "content-production",
+        "mcp",
+        "cost-efficiency"
+      ],
+      "categories": [
+        "AI Tools"
+      ],
+      "title": "Một trình tải video mới mở mã nguồn ba ngày, giá trị thật nằm ở chỗ nó biến video thành tài sản công ty có thể tìm kiếm",
+      "description": "Captae là một trình tải video mã nguồn mở chạy cục bộ theo AGPL-3.0, vượt 600 sao chỉ trong ba ngày, nhưng giá trị thật của nó không nằm ở việc tải, mà ở việc gom nội dung rải rác trên YouTube, Bilibili, Douyin thành một thư viện tư liệu cục bộ có thể tìm kiếm toàn văn, rồi để trợ lý AI gọi trực tiếp qua MCP. Bài viết này đưa ra số liệu đo thực tế từ repo (617 sao, 59 commit, 12 công cụ MCP, 15 mã lỗi, 251 unit test), ba quyết định kiến trúc đáng chép (SQLite + FTS5 trigram cho tìm kiếm toàn văn tiếng Trung, ưu tiên cục bộ + giao diện MCP có kiểm soát, quy trách nhiệm thất bại về từng nguyên nhân cụ thể), cùng bốn cái bẫy bắt buộc phải biết: tỷ lệ thành công lần đầu 77% chưa đạt ngưỡng nghiệm thu 95% do chính tác giả đặt, rủi ro điểm lỗi đơn vì một tác giả, dùng thương mại AGPL cần qua pháp chế, trách nhiệm bản quyền thuộc về người dùng."
+    },
+    {
       "slug": "2026-11-29-chaojifeng-video-skill",
       "date": "2026-11-29",
       "author": "瑞哥观势",
@@ -13,7 +31,7 @@
         "cost-optimization"
       ],
       "categories": [
-        "AI应用"
+        "AI Tools"
       ],
       "title": "Biến video lời dẫn thành dây chuyền: ba triết lý thiết kế đắt giá nhất ẩn trong Skill mã nguồn mở này",
       "description": "Dự án mã nguồn mở mileson/chaojifeng-video-content-creator (MIT, 111 sao) trông như một công cụ làm video AI, nhưng thực ra nó bàn giao một hệ thống cổng kiểm soát giai đoạn cho quy trình sản xuất video: 9 giai đoạn, 26 tệp bắt buộc và hàng chục bước kiểm tra bằng máy. Với một ông chủ, điều này đáng giá hơn 148 hiệu ứng chuyển động, vì hiệu ứng thì lỗi thời còn tiêu chuẩn bàn giao thì có thể sao chép. Bài viết bóc lớp ba triết lý thiết kế, sáu bài học chuyển giao được và một hướng dẫn chạy được từ đầu."
@@ -31,7 +49,7 @@
         "interactive-demo"
       ],
       "categories": [
-        "AI应用"
+        "AI Tools"
       ],
       "title": "Một dự án mã nguồn mở 572 sao biến việc \"giải thích một cỗ máy\" thành mã có thể sao chép",
       "description": "inkworks-skill là một dự án mã nguồn mở 572 sao theo giấy phép MIT, trông bề ngoài giống một công cụ dựng 3D nhưng thực ra nó bàn giao một cơ chế kiểm chứng độ tin cậy cho sản xuất nội dung. Sản phẩm của nó không phải mô hình 3D, cũng không phải video, mà là một bản giải thích có thể được máy kiểm tra. Bài viết bóc lớp ba triết lý thiết kế (một biến dẫn động duy nhất, pha phải trung thực, vẽ chứ không phải render), đi qua từng bước dựng một cơ cấu hoàn chỉnh, rồi trình bày kết quả tự kiểm thử thực tế của tác giả: ba cơ cấu đều all checks passed, CI chính thức xanh, và hai lỗi nhỏ có thật. Thông điệp cho ông chủ: điều đáng chép không phải là 3D, mà là việc biến quy tắc thành thứ máy kiểm tra được."
