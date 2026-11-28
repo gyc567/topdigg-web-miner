@@ -11,7 +11,7 @@ tags:
   - 品質管理
   - 業務効率化
 categories:
-  - AI应用
+  - AIツール
 keywords:
   - "chaojifeng-video-content-creator"
   - "ステージゲート"

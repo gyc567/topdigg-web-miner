@@ -11,7 +11,7 @@ tags:
   - tự động hóa nội dung
   - sản xuất nội dung
 categories:
-  - AI应用
+  - Công cụ AI
 keywords:
   - "chaojifeng-video-content-creator"
   - "dự án mã nguồn mở"

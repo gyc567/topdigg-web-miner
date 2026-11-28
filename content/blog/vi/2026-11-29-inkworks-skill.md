@@ -11,7 +11,7 @@ tags:
   - kiểm thử tự động
   - sản xuất nội dung
 categories:
-  - AI应用
+  - Công cụ AI
 keywords:
   - "inkworks-skill"
   - "three.js"

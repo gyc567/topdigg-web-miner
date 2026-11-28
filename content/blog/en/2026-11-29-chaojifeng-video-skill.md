@@ -11,7 +11,7 @@ tags:
   - quality-control
   - cost-optimization
 categories:
-  - AI应用
+  - AI Tools
 keywords:
   - "chaojifeng-video-content-creator"
   - "open source project"

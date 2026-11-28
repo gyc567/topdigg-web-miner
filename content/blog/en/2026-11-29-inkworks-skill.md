@@ -11,7 +11,7 @@ tags:
   - content-production
   - interactive-demo
 categories:
-  - AI应用
+  - AI Tools
 keywords:
   - "inkworks-skill"
   - "open source project"
