@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-11-29-chaojifeng-video-skill",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "open-source-project-analysis",
+        "ai-tools",
+        "video-production",
+        "content-production",
+        "quality-control",
+        "cost-optimization"
+      ],
+      "categories": [
+        "AI应用"
+      ],
+      "title": "Biến video lời dẫn thành dây chuyền: ba triết lý thiết kế đắt giá nhất ẩn trong Skill mã nguồn mở này",
+      "description": "Dự án mã nguồn mở mileson/chaojifeng-video-content-creator (MIT, 111 sao) trông như một công cụ làm video AI, nhưng thực ra nó bàn giao một hệ thống cổng kiểm soát giai đoạn cho quy trình sản xuất video: 9 giai đoạn, 26 tệp bắt buộc và hàng chục bước kiểm tra bằng máy. Với một ông chủ, điều này đáng giá hơn 148 hiệu ứng chuyển động, vì hiệu ứng thì lỗi thời còn tiêu chuẩn bàn giao thì có thể sao chép. Bài viết bóc lớp ba triết lý thiết kế, sáu bài học chuyển giao được và một hướng dẫn chạy được từ đầu."
+    },
+    {
       "slug": "2026-11-24-ai-agent-2027-shifts",
       "date": "2026-11-24",
       "author": "瑞哥观势",

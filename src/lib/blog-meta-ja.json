@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-11-29-chaojifeng-video-skill",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "open-source-project-analysis",
+        "ai-tools",
+        "video-production",
+        "content-production",
+        "quality-control",
+        "cost-optimization"
+      ],
+      "categories": [
+        "AI应用"
+      ],
+      "title": "口出し動画をパイプラインにする：このオープンソースSkillが隠す3つの最も価値ある設計思想",
+      "description": "mileson/chaojifeng-video-content-creator（MIT、111スター）は「AI動画制作ツール」に見えますが、実質的に納品しているのは動画生産のゲート制度です。9ステージ・26個の必須成果物・10数本の機械検査に分解し、「1本の口出し動画を納品できるか」を判定可能な状態にします。148個のエフェクトより価値があるのは、納品したと言い切れる根拠を仕組みに落とし込んだ点です。ASR・RMS・Hyperframes・GSAPなどの実装手順と、そのまま再現できるチュートリアルも公開しています。"
+    },
+    {
       "slug": "2026-11-24-ai-agent-2027-shifts",
       "date": "2026-11-24",
       "author": "瑞哥观势",

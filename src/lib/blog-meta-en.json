@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-11-29-chaojifeng-video-skill",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "open-source-project-analysis",
+        "ai-tools",
+        "video-production",
+        "content-production",
+        "quality-control",
+        "cost-optimization"
+      ],
+      "categories": [
+        "AI应用"
+      ],
+      "title": "Turning Talking-Head Videos into a Pipeline: Three Design Philosophies Hidden in This Open Source Skill",
+      "description": "chaojifeng-video-content-creator is a 111-star open source Skill that turns talking-head video production into a gated pipeline: 9 stages, 26 files that must exist, and a dozen machine checks. It generates no video and no cover, but it delivers a gate system for video production. For a boss, that is worth more than 148 motion effects, because effects go out of date while a delivery standard can be copied. Includes the full tutorial, six transferable viewpoints, and what to copy versus what not to."
+    },
+    {
       "slug": "2026-11-24-ai-agent-2027-shifts",
       "date": "2026-11-24",
       "author": "瑞哥观势",

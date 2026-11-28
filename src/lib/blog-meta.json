@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "2026-11-29-chaojifeng-video-skill",
+      "title": {
+        "en": "Turning Talking-Head Videos into a Pipeline: Three Design Philosophies Hidden in This Open Source Skill",
+        "ja": "口出し動画をパイプラインにする：このオープンソースSkillが隠す3つの最も価値ある設計思想",
+        "vi": "Biến video lời dẫn thành dây chuyền: ba triết lý thiết kế đắt giá nhất ẩn trong Skill mã nguồn mở này",
+        "zh-Hans": "把口播视频做成流水线：这个开源 Skill 藏了三个最值钱的设计哲学",
+        "zh-Hant": "把口播影片做成流水線：這個開源 Skill 藏了三個最值錢的設計哲學"
+      },
+      "description": {
+        "en": "chaojifeng-video-content-creator is a 111-star open source Skill that turns talking-head video production into a gated pipeline: 9 stages, 26 files that must exist, and a dozen machine checks. It generates no video and no cover, but it delivers a gate system for video production. For a boss, that is worth more than 148 motion effects, because effects go out of date while a delivery standard can be copied. Includes the full tutorial, six transferable viewpoints, and what to copy versus what not to.",
+        "ja": "mileson/chaojifeng-video-content-creator（MIT、111スター）は「AI動画制作ツール」に見えますが、実質的に納品しているのは動画生産のゲート制度です。9ステージ・26個の必須成果物・10数本の機械検査に分解し、「1本の口出し動画を納品できるか」を判定可能な状態にします。148個のエフェクトより価値があるのは、納品したと言い切れる根拠を仕組みに落とし込んだ点です。ASR・RMS・Hyperframes・GSAPなどの実装手順と、そのまま再現できるチュートリアルも公開しています。",
+        "vi": "Dự án mã nguồn mở mileson/chaojifeng-video-content-creator (MIT, 111 sao) trông như một công cụ làm video AI, nhưng thực ra nó bàn giao một hệ thống cổng kiểm soát giai đoạn cho quy trình sản xuất video: 9 giai đoạn, 26 tệp bắt buộc và hàng chục bước kiểm tra bằng máy. Với một ông chủ, điều này đáng giá hơn 148 hiệu ứng chuyển động, vì hiệu ứng thì lỗi thời còn tiêu chuẩn bàn giao thì có thể sao chép. Bài viết bóc lớp ba triết lý thiết kế, sáu bài học chuyển giao được và một hướng dẫn chạy được từ đầu.",
+        "zh-Hans": "chaojifeng-video-content-creator 是一个 111 星的 MIT 开源 Skill，把中文口播视频从选题一直做到发布包。它不生成视频、不生成封面、不负责发布，真正交付的是一套门禁制度：9 个阶段、26 份必须存在的门禁产物、十几道机器检查。这一篇拆出它的三个设计哲学（阶段门禁产物、真实时间戳优先、机器判定交付）、六条可直接抄走的经验（ASR 三不信、结巴必须局部复核、清洗规则分三级、正向清洗加反向审计、作者关联与读者价值双关卡、镜头语言不是排版语言），并给出从安装到发布的完整教程，最后明确哪些值得抄、哪些别抄。",
+        "zh-Hant": "chaojifeng-video-content-creator 是一個 111 星的 MIT 開源 Skill，把中文口播影片從選題一路做到發布包。它不生成影片、不生成封面、不負責發布，真正交付的是一套門禁制度：9 個階段、26 份必須存在的門禁產物、十幾道機器檢查。這一篇拆出它的三個設計哲學（階段門禁產物、真實時間戳優先、機器判定交付）、六條可以直接抄走的經驗（ASR 三不信、結巴必須局部複核、清洗規則分三級、正向清洗加反向審計、作者關聯與讀者價值雙關卡、鏡頭語言不是排版語言），並給出從安裝到發布的完整教程，最後明確哪些值得抄、哪些別抄。"
+      },
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "open-source-project-analysis",
+        "ai-tools",
+        "video-production",
+        "content-production",
+        "quality-control",
+        "cost-optimization"
+      ],
+      "categories": [
+        "AI应用"
+      ]
+    },
+    {
       "slug": "2026-11-24-ai-agent-2027-shifts",
       "title": {
         "en": "Stop Using AI to Do Stupid Things Faster: An AI Company CEO Breaks Down the 5 Shifts for 2027",
