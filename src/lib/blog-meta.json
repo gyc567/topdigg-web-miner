@@ -31,6 +31,36 @@
       ]
     },
     {
+      "slug": "2026-11-29-inkworks-skill",
+      "title": {
+        "en": "A 572-Star Open Source Project That Turned \"Explaining a Machine\" Into Reproducible Code",
+        "ja": "572スターのオープンソースプロジェクトが「1台の機械の解説」を再現可能なコードに変えた",
+        "vi": "Một dự án mã nguồn mở 572 sao biến việc \"giải thích một cỗ máy\" thành mã có thể sao chép",
+        "zh-Hans": "把「讲清楚一台机器」写成可以复制的代码：572 星开源 Skill 拆解",
+        "zh-Hant": "把「講清楚一台機器」寫成可以複製的程式碼：572 星開源 Skill 拆解"
+      },
+      "description": {
+        "en": "inkworks-skill is a 572-star MIT-licensed open source project that looks like a 3D modeling tool but actually delivers a credibility mechanism for content production. Its output is not a model or a video but a machine-checkable explanation: one driver angle controls everything, every phase states what it is doing, every part carries a numbered balloon, the gauge values update live as you scrub, and a 1/60 speed slow motion lets you watch the piston move. Tools that generate video are everywhere, tools that guarantee the explanation is correct are almost nonexistent. Here is a full breakdown, a path you can run yourself, and the real test results I measured.",
+        "ja": "572スターのオープンソースプロジェクト inkworks-skill は、3Dツールに見えて中身はコンテンツ生成の信頼性を担保する仕組みです。単一の駆動角度、関数として計算されるフェーズ境界、状態変化を断言するテスト、失敗談9件の記録。派手な表面ではなく「正解を機械で検査できる仕組み」を押さえるのが要点です。6つの観点と経営者の視点での評価、そして私が自分で動かして確かめた真偽と2つの欠点まで、実測結果を日本語でレポートします。",
+        "vi": "inkworks-skill là một dự án mã nguồn mở 572 sao theo giấy phép MIT, trông bề ngoài giống một công cụ dựng 3D nhưng thực ra nó bàn giao một cơ chế kiểm chứng độ tin cậy cho sản xuất nội dung. Sản phẩm của nó không phải mô hình 3D, cũng không phải video, mà là một bản giải thích có thể được máy kiểm tra. Bài viết bóc lớp ba triết lý thiết kế (một biến dẫn động duy nhất, pha phải trung thực, vẽ chứ không phải render), đi qua từng bước dựng một cơ cấu hoàn chỉnh, rồi trình bày kết quả tự kiểm thử thực tế của tác giả: ba cơ cấu đều all checks passed, CI chính thức xanh, và hai lỗi nhỏ có thật. Thông điệp cho ông chủ: điều đáng chép không phải là 3D, mà là việc biến quy tắc thành thứ máy kiểm tra được.",
+        "zh-Hans": "inkworks-skill 是一个 572 星的 MIT 开源 Skill，把「解释一台机器怎么工作」做成可以暂停、逐步、拖拽、环绕的 3D 工程图页。它不生成模型文件、不生成视频，全部是代码：一个驱动角度控制所有运动，相位边界是实时算出来的函数而非写死的常数。本篇拆解它的三条设计哲学（一个驱动变量、相位必须诚实、它是图不是渲染）、六条可以搬走的做法，并附上我自己的实测结果：三个机构烟测全过、截图逐张核对、短片录制零报错。",
+        "zh-Hant": "inkworks-skill 是一個 572 星的 MIT 開源 Skill，把「解釋一台機器怎麼工作」做成可以暫停、逐步、拖曳、環繞的 3D 工程圖頁。它不生成模型檔、不生成影片，全部是程式碼：一個驅動角度控制所有運動，相位邊界是即時算出來的函數而非寫死的常數。本篇拆解它的三條設計哲學（一個驅動變數、相位必須誠實、它是圖不是渲染）、六條可以搬走的做法，並附上我自己的實測結果：三個機構煙測全過、截圖逐張核對、短片錄製零報錯。"
+      },
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "open-source-project-analysis",
+        "ai-tools",
+        "3d-visualization",
+        "technical-explanation",
+        "content-production",
+        "interactive-demo"
+      ],
+      "categories": [
+        "AI应用"
+      ]
+    },
+    {
       "slug": "2026-11-24-ai-agent-2027-shifts",
       "title": {
         "en": "Stop Using AI to Do Stupid Things Faster: An AI Company CEO Breaks Down the 5 Shifts for 2027",

@@ -19,6 +19,24 @@
       "description": "chaojifeng-video-content-creator is a 111-star open source Skill that turns talking-head video production into a gated pipeline: 9 stages, 26 files that must exist, and a dozen machine checks. It generates no video and no cover, but it delivers a gate system for video production. For a boss, that is worth more than 148 motion effects, because effects go out of date while a delivery standard can be copied. Includes the full tutorial, six transferable viewpoints, and what to copy versus what not to."
     },
     {
+      "slug": "2026-11-29-inkworks-skill",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "open-source-project-analysis",
+        "ai-tools",
+        "3d-visualization",
+        "technical-explanation",
+        "content-production",
+        "interactive-demo"
+      ],
+      "categories": [
+        "AI应用"
+      ],
+      "title": "A 572-Star Open Source Project That Turned \"Explaining a Machine\" Into Reproducible Code",
+      "description": "inkworks-skill is a 572-star MIT-licensed open source project that looks like a 3D modeling tool but actually delivers a credibility mechanism for content production. Its output is not a model or a video but a machine-checkable explanation: one driver angle controls everything, every phase states what it is doing, every part carries a numbered balloon, the gauge values update live as you scrub, and a 1/60 speed slow motion lets you watch the piston move. Tools that generate video are everywhere, tools that guarantee the explanation is correct are almost nonexistent. Here is a full breakdown, a path you can run yourself, and the real test results I measured."
+    },
+    {
       "slug": "2026-11-24-ai-agent-2027-shifts",
       "date": "2026-11-24",
       "author": "瑞哥观势",
