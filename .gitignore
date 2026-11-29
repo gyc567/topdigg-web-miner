@@ -53,3 +53,8 @@ api/_gated/
 # 生产环境变量（含密钥，勿提交）
 vercel-env-production.txt
 .alma-snapshots
+
+# 备份文件（可能含被清理前的密钥明文，规则 58）
+*.bak
+*.bak-*
+*.orig
