@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-11-29-ai-daily",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "MiniMax tự đánh giá năng lực phân tích ngược của mô hình nội bộ: 2 triệu dòng Rust mô phỏng phần mềm phân tích nhị phân nổi tiếng",
+      "description": "MiniMax công bố đánh giá nội bộ về khả năng phân tích ngược của mô hình thông minh nhất, cho biết mô hình có thể tự điều phối nhiều agent để tái tạo end-to-end phần mềm mã nguồn đóng và vượt qua cơ chế làm rối mã cùng bảo vệ ảo hóa. Chuyên gia bảo mật Malspark phát hiện 5 mô hình GGUF chứa mã độc trên Hugging Face với 2428 lượt tải.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-28-ai-daily",
       "date": "2026-11-28",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Mistral Large 4 (Le Chonk) đến với Hugging Face: mô hình MoE đa phương thức 1T tham số với trọng số mở",
       "description": "Hugging Face công bố bài blog ra mắt của Mistral Large 4 (Le Chonk), mô hình MoE đa phương thức đa ngôn ngữ với khoảng 1T tổng tham số, 49B tham số kích hoạt và cửa sổ ngữ cảnh 1M token. Trọng số mở, quy mô nghìn tỷ tham số và ngữ cảnh triệu token cùng xuất hiện trên một mô hình.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-29-ai-daily",
-      "date": "2026-10-29",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
-      "description": "Google DeepMind 发布 Gemini 4 Carbon，定位为最强前沿模型，主打网络安全与长程智能体能力，在 SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0% 取得领先，并以 59 分登顶 Artificial Analysis Intelligence Index v5.0。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

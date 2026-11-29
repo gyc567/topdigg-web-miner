@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-11-29-ai-daily",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "MiniMax が自社モデルの解析能力を評価：200 万行の Rust でバイナリ解析ソフトを再現",
+      "description": "MiniMax は自社で最も高性能なモデルの解析能力を内部評価し、複数のエージェントを自律的に組み合わせて閉源代码のソフトウェアをエンドツーエンドで再現し、難読化と仮想化の保護を回避できると報告した。セキュリティ研究者の Malspark は Hugging Face 上の悪意ある GGUF モデル 5 件と累計 2428 回のダウンロードを確認した。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-28-ai-daily",
       "date": "2026-11-28",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Mistral Large 4（Le Chonk）、Hugging Face に登陆：1TパラメータのMoEマルチモーダル・オープンウェイトモデル",
       "description": "Hugging Face は Mistral Large 4（Le Chonk）のリリースブログを公開した。マルチモーダル・多言語MoEアーキテクチャで、総パラメータ約1T、アクティブ49B、コンテキストウィンドウ1Mトークン。オープンウェイト、1T規模、100万トークンのコンテキストが1つのモデルに同居した。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-29-ai-daily",
-      "date": "2026-10-29",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
-      "description": "Google DeepMind 发布 Gemini 4 Carbon，定位为最强前沿模型，主打网络安全与长程智能体能力，在 SEC-bench Pro 88.2%、ExploitGym 54.8%、CWE-bench 71.0% 取得领先，并以 59 分登顶 Artificial Analysis Intelligence Index v5.0。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

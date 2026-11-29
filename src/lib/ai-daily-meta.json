@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-11-29-ai-daily",
+      "title": {
+        "en": "MiniMax's Internal Report on Its Model's Reverse Engineering Ability: 2 Million Lines of Rust Cloning a Well-Known Binary Analysis Tool",
+        "ja": "MiniMax が自社モデルの解析能力を評価：200 万行の Rust でバイナリ解析ソフトを再現",
+        "vi": "MiniMax tự đánh giá năng lực phân tích ngược của mô hình nội bộ: 2 triệu dòng Rust mô phỏng phần mềm phân tích nhị phân nổi tiếng",
+        "zh-Hans": "MiniMax 自测内部模型逆向能力：200 万行 Rust 复刻了知名二进制分析软件",
+        "zh-Hant": "MiniMax 自測內部模型逆向能力：200 萬行 Rust 複製了知名二進位分析軟體"
+      },
+      "description": {
+        "en": "MiniMax published an internal evaluation of its most intelligent model's reverse engineering capability, claiming it can orchestrate multiple agents to replicate closed-source software end to end and bypass code obfuscation and virtualization protection. Security researcher Malspark found 5 malicious GGUF models on Hugging Face with 2,428 downloads.",
+        "ja": "MiniMax は自社で最も高性能なモデルの解析能力を内部評価し、複数のエージェントを自律的に組み合わせて閉源代码のソフトウェアをエンドツーエンドで再現し、難読化と仮想化の保護を回避できると報告した。セキュリティ研究者の Malspark は Hugging Face 上の悪意ある GGUF モデル 5 件と累計 2428 回のダウンロードを確認した。",
+        "vi": "MiniMax công bố đánh giá nội bộ về khả năng phân tích ngược của mô hình thông minh nhất, cho biết mô hình có thể tự điều phối nhiều agent để tái tạo end-to-end phần mềm mã nguồn đóng và vượt qua cơ chế làm rối mã cùng bảo vệ ảo hóa. Chuyên gia bảo mật Malspark phát hiện 5 mô hình GGUF chứa mã độc trên Hugging Face với 2428 lượt tải.",
+        "zh-Hans": "MiniMax 发布内部模型逆向能力评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。安全研究方 Malspark 扫描发现 Hugging Face 上 5 个含恶意 GGUF 模型，累计下载 2428 次。",
+        "zh-Hant": "MiniMax 發布內部模型逆向能力評估報告，稱模型可自主編排多智能體對閉源軟體做端到端功能複製，並繞過程式碼混淆與虛擬化保護。安全研究方 Malspark 掃描發現 Hugging Face 上 5 個含惡意 GGUF 模型，累計下載 2428 次。"
+      },
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-11-28-ai-daily",
       "title": {
         "en": "Alipay SkillPay Hands-On: How to Put Your Skill Up for Sale",
