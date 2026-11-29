@@ -61,6 +61,35 @@
       ]
     },
     {
+      "slug": "2026-11-29-egm-fresh-review",
+      "title": {
+        "en": "Google Open-Sourced Its Internal AI Review Method: Put an AI That Never Heard Your Explanation to Work Tearing Your Plan Apart",
+        "ja": "Google が社内で使っていた AI レビュー手法を公開した：「一度も説明を受けていない」AI に自分の案を叩いてもらう",
+        "vi": "Google đã mở nguồn phương pháp review AI dùng nội bộ: đổi sang một AI \"chưa nghe bạn giải thích\" để tìm lỗi cho bạn",
+        "zh-Hans": "Google 把内部用的 AI 评审方法开源了：换一个\"没听过你解释\"的 AI 来挑你的毛病",
+        "zh-Hant": "Google 把內部用的 AI 評審方法開源了：換一個\"沒聽過你解釋\"的 AI 來挑你的毛病"
+      },
+      "description": {
+        "en": "Google open-sourced the AI coding assistant methodology it uses internally, and the method is simple: have an AI that never heard your conversation review your plan. This post gives measured repository data (23,664 stars, 1,740 forks, 223 commits, 39 contributors, Apache-2.0, 8 skills, 10 reviewer personas, 5 review stages), the core mechanism (the elephant keeps the context, the goldfish deliberately forgets), what each of the five stages reviews, three things an owner can copy directly, and four traps you must know: the README states plainly that it is not an official Google product, context isolation has an unfixed #237, maintainer concentration is extreme, and several clients still have not been verified end to end.",
+        "ja": "Google は社内で使っている AI コーディングアシスタントの方法論を公開した。やり方は 1 つだけ。あなたが一度も説明していない AI に、自分の案をレビューさせる。本稿ではリポジトリ実測データ（23,664 スター、1,740 fork、223 コミット、39 コントリビューター、Apache-2.0、8 スキル、10 レビュアー・パーソナ、5 レビュー段階）、コア机制「象は文脈を覚え、魚は意図的に忘れる」、5 段階それぞれの役割、オーナーがそのまま持ち帰れる 3 つのこと、そして知っておくべき 4 つの落とし穴を芷びます。README には「Google 公認の製品ではない」と明記され、文脈分離には未修正の #237 があり、メンテナーは極端に集中し、複数のクライアントで実地検証は未完了です。",
+        "vi": "Google đã mở nguồn phương pháp quản lý trợ lý lập trình AI mà họ dùng nội bộ, cách làm chỉ có một: đổi sang một AI chưa nghe đối thoại của bạn để review phương án. Bài viết đưa ra dữ liệu đo thực tế từ kho mã nguồn (23,664 star, 1,740 fork, 223 lần commit, 39 người đóng góp, Apache-2.0, 8 kỹ năng, 10 nhân cách reviewer, 5 giai đoạn review), cơ chế cốt lõi \"voi ghi nhớ bối cảnh, cá vàng cố tình quên\", mỗi giai đoạn review kiểm tra cái gì, ba việc chủ doanh nghiệp có thể chép ngay, cùng bốn cái bẫy bắt buộc phải biết: README ghi rõ đây không phải sản phẩm chính thức của Google, tính cô lập ngữ cảnh còn lỗi #237 chưa sửa, người duy trì tập trung cực mạnh, và nhiều client thử nghiệm thực tế vẫn chưa chạy thông.",
+        "zh-Hans": "谷歌把内部在用的 AI 编程助手方法论开源了，做法只有一个：换一个没听过你对话的 AI 来审你的方案。本篇给出仓库实测数据（23,664 星、1,740 fork、223 次提交、39 位贡献者、Apache-2.0、8 个技能、10 个评审人格、5 道评审阶段）、核心机制「大象记上下文、金鱼故意失忆」、五个阶段各自审什么、老板能直接抄的三件事，以及四个必须知道的坑：README 明写不是 Google 官方产品、上下文隔离有未修的 #237、维护者极度集中、多个客户端实测仍未跑通。",
+        "zh-Hant": "谷歌把內部在用的 AI 程式設計助手方法論開源了，做法只有一個：換一個沒聽過你對話的 AI 來審你的方案。本篇給出倉庫實測數據（23,664 星、1,740 fork、223 次提交、39 位貢獻者、Apache-2.0、8 個技能、10 個評審人格、5 道評審階段）、核心機制「大象記上下文、金魚故意失憶」、五個階段各自審什麼、老板能直接抄的三件事，以及四個必須知道的坑：README 明寫不是 Google 官方產品、上下文隔離有未修的 #237、維護者極度集中、多個用戶端實測仍未跑通。"
+      },
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Analysis",
+        "AI Tools",
+        "Team Collaboration",
+        "Cost Efficiency",
+        "Methodology"
+      ],
+      "categories": [
+        "AI Tools"
+      ]
+    },
+    {
       "slug": "2026-11-29-inkworks-skill",
       "title": {
         "en": "A 572-Star Open Source Project That Turned \"Explaining a Machine\" Into Reproducible Code",

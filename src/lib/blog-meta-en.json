@@ -37,6 +37,23 @@
       "description": "chaojifeng-video-content-creator is a 111-star open source Skill that turns talking-head video production into a gated pipeline: 9 stages, 26 files that must exist, and a dozen machine checks. It generates no video and no cover, but it delivers a gate system for video production. For a boss, that is worth more than 148 motion effects, because effects go out of date while a delivery standard can be copied. Includes the full tutorial, six transferable viewpoints, and what to copy versus what not to."
     },
     {
+      "slug": "2026-11-29-egm-fresh-review",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Analysis",
+        "AI Tools",
+        "Team Collaboration",
+        "Cost Efficiency",
+        "Methodology"
+      ],
+      "categories": [
+        "AI Tools"
+      ],
+      "title": "Google Open-Sourced Its Internal AI Review Method: Put an AI That Never Heard Your Explanation to Work Tearing Your Plan Apart",
+      "description": "Google open-sourced the AI coding assistant methodology it uses internally, and the method is simple: have an AI that never heard your conversation review your plan. This post gives measured repository data (23,664 stars, 1,740 forks, 223 commits, 39 contributors, Apache-2.0, 8 skills, 10 reviewer personas, 5 review stages), the core mechanism (the elephant keeps the context, the goldfish deliberately forgets), what each of the five stages reviews, three things an owner can copy directly, and four traps you must know: the README states plainly that it is not an official Google product, context isolation has an unfixed #237, maintainer concentration is extreme, and several clients still have not been verified end to end."
+    },
+    {
       "slug": "2026-11-29-inkworks-skill",
       "date": "2026-11-29",
       "author": "瑞哥观势",

@@ -37,6 +37,23 @@
       "description": "Dự án mã nguồn mở mileson/chaojifeng-video-content-creator (MIT, 111 sao) trông như một công cụ làm video AI, nhưng thực ra nó bàn giao một hệ thống cổng kiểm soát giai đoạn cho quy trình sản xuất video: 9 giai đoạn, 26 tệp bắt buộc và hàng chục bước kiểm tra bằng máy. Với một ông chủ, điều này đáng giá hơn 148 hiệu ứng chuyển động, vì hiệu ứng thì lỗi thời còn tiêu chuẩn bàn giao thì có thể sao chép. Bài viết bóc lớp ba triết lý thiết kế, sáu bài học chuyển giao được và một hướng dẫn chạy được từ đầu."
     },
     {
+      "slug": "2026-11-29-egm-fresh-review",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Analysis",
+        "AI Tools",
+        "Team Collaboration",
+        "Cost Efficiency",
+        "Methodology"
+      ],
+      "categories": [
+        "AI Tools"
+      ],
+      "title": "Google đã mở nguồn phương pháp review AI dùng nội bộ: đổi sang một AI \"chưa nghe bạn giải thích\" để tìm lỗi cho bạn",
+      "description": "Google đã mở nguồn phương pháp quản lý trợ lý lập trình AI mà họ dùng nội bộ, cách làm chỉ có một: đổi sang một AI chưa nghe đối thoại của bạn để review phương án. Bài viết đưa ra dữ liệu đo thực tế từ kho mã nguồn (23,664 star, 1,740 fork, 223 lần commit, 39 người đóng góp, Apache-2.0, 8 kỹ năng, 10 nhân cách reviewer, 5 giai đoạn review), cơ chế cốt lõi \"voi ghi nhớ bối cảnh, cá vàng cố tình quên\", mỗi giai đoạn review kiểm tra cái gì, ba việc chủ doanh nghiệp có thể chép ngay, cùng bốn cái bẫy bắt buộc phải biết: README ghi rõ đây không phải sản phẩm chính thức của Google, tính cô lập ngữ cảnh còn lỗi #237 chưa sửa, người duy trì tập trung cực mạnh, và nhiều client thử nghiệm thực tế vẫn chưa chạy thông."
+    },
+    {
       "slug": "2026-11-29-inkworks-skill",
       "date": "2026-11-29",
       "author": "瑞哥观势",
