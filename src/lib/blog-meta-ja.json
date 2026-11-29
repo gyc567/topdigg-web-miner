@@ -13,7 +13,7 @@
         "cost-efficiency"
       ],
       "categories": [
-        "AI Tools"
+        "ai-tools"
       ],
       "title": "公開から 3 日のダウンローダー。本当の価値は、動画を検索できる社内資産に変えたところにある",
       "description": "Captae は公開 3 日で 600 スターを越えた AGPL-3.0 のオープンソースローカルダウンローダーだが、本当の価値はダウンロードではない。YouTube、Bilibili、Douyin に散らばった映像を、全文検索できるローカルの素材ライブラリに落とし込み、MCP 経由で AI アシスタントから直接呼び出せるようにした点にある。本稿ではリポジトリの実測データ（617 スター、59 コミット、MCP ツール 12 個、エラーコード 15 個、ユニットテスト関数 285 個）、そのまま借用できる 3 つのアーキテクチャ判断（SQLite + FTS5 trigram による中国語全文索引、ローカルファースト + MCP による制御された API、失敗の具体的原因への帰属）、そして必ず知っておくべき 4 つの落とし穴（初回成功率 77% で自前の 95% 受け入れラインに未達、単一作者による単一障害点、AGPL の商用利用には法務レビューが必要、著作権の責任は利用側にある）を示す。"
@@ -31,7 +31,7 @@
         "cost-optimization"
       ],
       "categories": [
-        "AI Tools"
+        "ai-tools"
       ],
       "title": "口出し動画をパイプラインにする：このオープンソースSkillが隠す3つの最も価値ある設計思想",
       "description": "mileson/chaojifeng-video-content-creator（MIT、111スター）は「AI動画制作ツール」に見えますが、実質的に納品しているのは動画生産のゲート制度です。9ステージ・26個の必須成果物・10数本の機械検査に分解し、「1本の口出し動画を納品できるか」を判定可能な状態にします。148個のエフェクトより価値があるのは、納品したと言い切れる根拠を仕組みに落とし込んだ点です。ASR・RMS・Hyperframes・GSAPなどの実装手順と、そのまま再現できるチュートリアルも公開しています。"
@@ -48,7 +48,7 @@
         "Methodology"
       ],
       "categories": [
-        "AI Tools"
+        "ai-tools"
       ],
       "title": "Google が社内で使っていた AI レビュー手法を公開した：「一度も説明を受けていない」AI に自分の案を叩いてもらう",
       "description": "Google は社内で使っている AI コーディングアシスタントの方法論を公開した。やり方は 1 つだけ。あなたが一度も説明していない AI に、自分の案をレビューさせる。本稿ではリポジトリ実測データ（23,664 スター、1,740 fork、223 コミット、39 コントリビューター、Apache-2.0、8 スキル、10 レビュアー・パーソナ、5 レビュー段階）、コア机制「象は文脈を覚え、魚は意図的に忘れる」、5 段階それぞれの役割、オーナーがそのまま持ち帰れる 3 つのこと、そして知っておくべき 4 つの落とし穴を芷びます。README には「Google 公認の製品ではない」と明記され、文脈分離には未修正の #237 があり、メンテナーは極端に集中し、複数のクライアントで実地検証は未完了です。"
@@ -66,7 +66,7 @@
         "interactive-demo"
       ],
       "categories": [
-        "AI Tools"
+        "ai-tools"
       ],
       "title": "572スターのオープンソースプロジェクトが「1台の機械の解説」を再現可能なコードに変えた",
       "description": "572スターのオープンソースプロジェクト inkworks-skill は、3Dツールに見えて中身はコンテンツ生成の信頼性を担保する仕組みです。単一の駆動角度、関数として計算されるフェーズ境界、状態変化を断言するテスト、失敗談9件の記録。派手な表面ではなく「正解を機械で検査できる仕組み」を押さえるのが要点です。6つの観点と経営者の視点での評価、そして私が自分で動かして確かめた真偽と2つの欠点まで、実測結果を日本語でレポートします。"
@@ -83,7 +83,7 @@
         "management-methods"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "AIで速く馬鹿なことをするのをやめよう：あるAI企業のCEOが語る2027年の5つの転換",
       "description": "Every の共同創業者 Dan Shipper 氏の9分インタビューで語られた5つの思考の転換。唯一の制約要因を特定すること、自分の成長がチームの成長より先であること、ロール設計はプロンプトエンジニアリングより価値が高いこと、データ資産が堀の本体、フィードバックループがなければエージェントは単なる自動化であること。"
@@ -100,7 +100,7 @@
         "cost-optimization"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "1157スターのAI動画工場：社長が真似すべき3つのこと",
       "description": "wallstreet-explainer は 1157 スターのオープンソースプロジェクトで、「複雑な金融の数字を1つ、30秒から3分のショート動画として語る」を再現可能なパイプラインに落とし込みました。この本はレンダリングの外殻を剥がして、本当に価値がある3つを指摘します。カットごとに「観客の理解がどれだけ深まったか」を書く、機械で検証できるルールを人手的規律にしない、公開する1件ごとに出典リストを残す。本当に安いのは生産コストではなく信頼コスト。さらに注意点が1つ。そのサンプル映像のデータはすでに陳腐化しています。"
@@ -117,7 +117,7 @@
         "account-management"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "ChatGPT 初心者向け完全ガイド：まずは決済を急がず、無料枠を使いこなそう",
       "description": "ChatGPT 無料版はすでにウェブ検索、ファイル解析、画像生成、GPTs に対応。登録の全手順、無料版の使える範囲、Plus の採否、国内からの契約3経路、1つのアカウントを会社のAI資産にする方法まで解説。"
@@ -134,7 +134,7 @@
         "tutorial"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "スター 40000 の Magpie：もうツールごとに API Key を設定しなくていい、このゲートウェイがすべてのモデルをすべての AI ツールに接続する",
       "description": "Magpie は散らばった API Key、ログイン済みのサブスクリプション、ローカルモデルを 1 つのリストにまとめ、どの AI ツールにも設定を書き込み、ローカルに統一ゲートウェイを起動します。初心者向けの完全解説。"
@@ -151,7 +151,7 @@
         "ai-governance"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "スター16500のPR-Agent：AIが速くコードを書くほど、経営者が心配すべきは「書けるか」ではなく「誰が受け入れるか」",
       "description": "スター16536のPR-AgentはAIコードレビューを再帰可能で監査可能、デフォルト拒否のエンジニアリングシステムに変えた。核心は一点、モデルは拒否のみ、承認はできない。"
@@ -167,7 +167,7 @@
         "Automated Acceptance"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "スター6800のshuohao-skills：AIショートドラマの真の敷居は生成ではなく、誰が品質ゲートをコードとして書けるか",
       "description": "スター6800のオープンソースプロジェクトshuohao-skillsは、小説1冊をそのまま動画モデルに発注できるAIショートドラマの量産パッケージに変えます。7つのスキル、60本の品質ゲート、1600を超えるセルフテストのアサーション。価値があるのは、チェックリストをプロンプトから追い出し、決定論的なコードとして書き切ったことです。"
@@ -183,7 +183,7 @@
         "automated acceptance"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "スター435のarticle2media：価値があるのはAIが記事を書くことではなく、「何かが変だ」を機械が止められる指標に翻訳すること",
       "description": "article2mediaはスター435、フォーク65のオープンソースプロジェクトで、記事や動画を一発でXiaohongshu画像投稿、マガジン調ロングイメージ、WeChat公式アカウントレイアウト、AIナレーション動画に変換する。価値は10個の機能ではなく、「急ぎすぎ」という曖昧なフィードバックを4.5字/秒という検証可能な指標に翻訳する検収規律にある。"
@@ -200,7 +200,7 @@
         "Agent基础设施"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "验证码正在失效，你的客户正在变成 AI",
       "description": "a16z 合伙人 Olivia Moore 与 Justine Moore 的《Welcome to the B2A Economy》深度拆解：AI Agent 已是互联网多数流量，AI 导流转化率高出近 50%。附全部数字一手来源核对与三个立刻可做的动作。"
@@ -218,7 +218,7 @@
         "内容生产"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "代码拍电影：2313星项目 cinecode 的5条反AI铁律",
       "description": "cinecode 不用生成模型，而是用代码渲染每一帧。拆解它的5条反AI铁律、4条设计哲学、6步实操教程，以及6条可以直接搬进自己公司的观点。"
@@ -235,7 +235,7 @@
         "合规"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "东南亚算力灰通道被堵死了：老板该看清哪条路还能走",
       "description": "马来西亚MITI联手海关彻查数据中心租户SpeedMatrix转口AI芯片，新加坡起诉第5名涉案人，美国参议院定下12月作证。拆解这条灰通道怎么被封死，以及老板该自查的三件事。"
@@ -254,7 +254,7 @@
         "转载"
       ],
       "categories": [
-        "转载"
+        "policy-industry"
       ],
       "title": "Claude code/Codex+Seedance AI视频：从一个想法到成片的全流程",
       "description": "Eian 的 AI 视频全流程实战原文转载：Claude code 当总导演、Codex 出图、Seedance 出片。覆盖剧情构思、分镜构图、首尾帧控抽卡率、七段式视频提示词与四线程 agent 工作模式，附完整可复制提示词与成本对比。"
@@ -273,7 +273,8 @@
         "security design"
       ],
       "categories": [
-        "open source project analysis"
+        "deep-analysis",
+        "open-source"
       ],
       "title": "誰か1407枚のAI衣装画像をサイトにし、バーチャル試着までつなげた：写真撮りの兄貴の女性衣装プロジェクト完全分解",
       "description": "paipiange/nvzhuangを深掘り：ビルド不要の純静的衣装画像ライブラリ + GoFrame製AI着替えバックエンド。完全なデプロイ手順、マルチモデル連携設定、APIセキュリティ設計の解析、6つのデザイン哲学を収録。"
@@ -291,9 +292,9 @@
         "framework-free frontend"
       ],
       "categories": [
-        "project analysis",
-        "developer tools",
-        "software architecture"
+        "ai-tools",
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "Excel、Slack、Photoshop を作り直した男：HeyPuter の 53 個のワールドクラスのソフト",
       "description": "HeyPuter/everything を徹底分析。51 アプリ、224 万行、8,711 個のテストファイル、フロントエンドフレームワークはゼロ。ローカル実行チュートリアル、デプロイ設定解説、6 つのデザイン哲学、8 つの移行可能な学びを詳述。"
@@ -311,7 +312,8 @@
         "Team Collaboration"
       ],
       "categories": [
-        "Open Source Project Analysis"
+        "deep-analysis",
+        "open-source"
       ],
       "title": "DeepSeek オープンソーススーパーエージェント：人を邪魔しない設計をコードに落とす",
       "description": "DeepSeek が公開した dsh-superagent を徹底解説。人の注意力を唯一の予算として、ドメインモデル、認可層、実行パイプライン、パネル UI まで一貫して強制する。その手法と導入手順、六つの移植可能な設計原則。"
@@ -330,7 +332,8 @@
         "open-source-project-analysis"
       ],
       "categories": [
-        "open-source-project-analysis"
+        "deep-analysis",
+        "open-source"
       ],
       "title": "LiveTalking 徹底解剖：10k Star のリアルタイムデジタルヒューマン・エンジン、堀はモデルではなく 20 ミリ秒のリズムにある",
       "description": "LiveTalking はモデルではなく、デジタルヒューマンのランタイム・エンジンである。20 ミリ秒の時間基準、無音時の推論スキップによるコスト設計、背圧による流量制御、プラグイン登録機構、WHEP 標準プロトコルの配置を深く分解し、8 箇所のドキュメント負債とエンジニアリング上の落とし穴を指摘する。"
@@ -348,8 +351,8 @@
         "Open Source Project"
       ],
       "categories": [
-        "开源项目解析",
-        "深度观察"
+        "deep-analysis",
+        "open-source"
       ],
       "title": "Motion2MixamoRig 徹底解説：実写動画から Mixamo キャラクターを作る、このプロジェクトは何が正しかったのか",
       "description": "オープンソースプロジェクト Motion2MixamoRig は、動画の中の人物の動作を Adobe Mixamo のスケルトンにリターゲットして 3D キャラクターに取り込む。本稿はその完全なパイプライン、足の滑りと体のめり込みの解法、手指リターゲティングの数学、診断システム、そしてコードの随所に浸透する 6 つのデザイン哲学を分解する。"
@@ -366,8 +369,7 @@
         "policy interpretation"
       ],
       "categories": [
-        "政策解读",
-        "企业合规"
+        "policy-industry"
       ],
       "title": "11月1日より、社会保険料の未納は最高3倍の罰金！全ての企業経営者に必読",
       "description": "国家税務総局公告2026年第20号『全国税務行政処分裁量基準（2026年版）』が11月1日より施行され、社会保険料の未納が全国統一の罰金基準に組み込まれました。本稿では3段階の罰金基準、延滞金の仕組み、新旧規定の移行ルール、そして経営者と経理が直ちに点検すべき3点について解説します。"
@@ -386,8 +388,9 @@
         "Explainer Video"
       ],
       "categories": [
-        "Open Source Project Deep Dive",
-        "AI Agent"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "anything2explainer 徹底解説：テーマを一つ渡せば、コードで描かれた解説動画が仕上がる",
       "description": "Vincentwei1021 のオープンソースプロジェクト anything2explainer を徹底解説する。これは CLI ではなく、AI コーディング agent が独力で解説動画を完成させるための方法論一式である。プロジェクト説明、コア思想、9 ステージの実演手順、multi agent 分担プロトコル、8 つのデザイン哲学、そして 5 本のサンプル作品の手直し作業記録から抽出された結論と限界を網羅する。"
@@ -404,8 +407,8 @@
         "Open Source"
       ],
       "categories": [
-        "产业趋势",
-        "深度观察"
+        "deep-analysis",
+        "policy-industry"
       ],
       "title": "DeepSeek が AI チームをオープンソース化：ボス、君の AI 同僚にはデスクを用意すべきだ",
       "description": "DeepSeek 公式がオープンソース化した DeepSeek-Bot は、もう一つのプログラミングツールではなく、役職・記憶・コンテキストを持つ AI チームだ。その背後にある大きな潮流は、AI が使い捨ての道具から長期駐在の同僚へと変わっていくこと。ボスが見つめるべきは導入方法ではなく、陣の組み方と役職の再設計である。"
@@ -424,8 +427,8 @@
         "Agentic RL"
       ],
       "categories": [
-        "Deep Paper Analysis",
-        "AI Agent"
+        "ai-agent",
+        "research-paper"
       ],
       "title": "Tev 徹底解説：「latent world」でデータを作り、密結合酬で長期ホライズンの agent を訓練する",
       "description": "Adobe Research と UCLA が共同発表した Tev 論文の徹底解説。latent world ファーストの環境合成から、1,170 の検証可能な長期ホライズンタスク環境、進捗ポテンシャル報酬シェーピング（PPRS）、そして Tev-27B が ALE-CM 上で GPT-6 Astra や Claude Opus 5 に並肩まで追いつく過程を分解する。完全な手法の再現チュートリアルとデザイン哲学の分析付き。"
@@ -441,7 +444,7 @@
         "AI 基础设施"
       ],
       "categories": [
-        "开源项目解析"
+        "open-source"
       ],
       "title": "DeepInfer深度解析：DeepSeek的自研推理引擎，藏着什么信号？",
       "description": "DeepSeek 开源内部推理引擎 DeepInfer，Apache 2.0 协议。本文拆解其三层架构、KV缓存管理、prefill/decode分离与负载均衡设计，解读这次开源释放的真正信号。"
@@ -458,8 +461,8 @@
         "开发者工具"
       ],
       "categories": [
-        "技术工具",
-        "AI应用"
+        "ai-application",
+        "ai-tools"
       ],
       "title": "REA：一个让AI替你逆向工程的革命性工具",
       "description": "深入了解REA：一个基于MCP的逆向工程工具，能让AI Agent直接分析任意程序的实现原理"
@@ -476,8 +479,8 @@
         "自主探索"
       ],
       "categories": [
-        "AI前沿",
-        "技术研究"
+        "ai-analysis",
+        "research-paper"
       ],
       "title": "RSIAgent：无需训练即可让AI在陌生环境中实现递归自我进化",
       "description": "深入了解RSIAgent：一个免训练的递归自我改进框架，让开源模型在陌生数字环境中自主探索并超越GPT-6 Astra"
@@ -493,7 +496,7 @@
         "Campus Recruitment"
       ],
       "categories": [
-        "Industry Observation"
+        "policy-industry"
       ],
       "title": "英偉達290萬offer炸裂背後：清北AI博士，正在被全世界瘋搶",
       "description": "近日一則英偉達給北大應屆博士開出290萬年包的截圖刷屏。現象背後，是一場正在全球上演的AI頂尖人才爭奪戰。"
@@ -525,7 +528,7 @@
         "Claude"
       ],
       "categories": [
-        "技术解析"
+        "deep-analysis"
       ],
       "title": "一张图，五分钟，一套能走进去的3D世界：image-blaster深度解析",
       "description": "一张图片，能裂变出一个完整的3D宇宙吗？image-blaster是MIT协议的开源工具，从单张图片出发，5分钟内生成完整3D世界资产包，包含高斯泼溅环境、3D物体模型和环境音效。本文完整解析其技术架构、Skill体系、设计哲学和使用教程。"
@@ -550,8 +553,8 @@
         "开源工具"
       ],
       "categories": [
-        "AI",
-        "技术解析"
+        "ai-analysis",
+        "deep-analysis"
       ],
       "title": "Cua：让 AI 智能体真正「会用电脑」的开放源代码平台",
       "description": "全面解析 Cua 开源项目：让 AI 智能体真正操控计算机的工具链，涵盖 Cua Fleets、Driver、SDK、CUA-S1、Lume、Cua Bench 六大组件及 Computer-Use 2.0 设计哲学。"
@@ -569,8 +572,8 @@
         "开源项目"
       ],
       "categories": [
-        "AI 科研",
-        "开源项目解读"
+        "ai-analysis",
+        "open-source"
       ],
       "title": "AI时代的科研入场券：为什么每个科学家都需要了解Scientific Agent Skills",
       "description": "从布林肯在牌桌与菜单上的隐喻切入，深度解读 Scientific Agent Skills 这一开源项目：AI 写得出代码，但写不出'可防御'的科学代码，原因不在能力而在程序性知识缺失，而 166 个经过验证的科研技能正是 AI 代理进入 AI 科研牌桌的最低成本入场券。"
@@ -588,8 +591,8 @@
         "开源项目"
       ],
       "categories": [
-        "AI 科研",
-        "开源项目解读"
+        "ai-analysis",
+        "open-source"
       ],
       "title": "Scientific Agent Skills: 让AI代理真正读懂科学论文的开源项目",
       "description": "深度解读 K-Dense Inc. 的开源项目 Scientific Agent Skills（GitHub 19万 Stars）：通过渐进式披露设计（166 技能常驻仅 7% 上下文）+ 5 大领域 16 学科覆盖，把分散在领域规范、报告指南、工具文档中的'程序性知识'打包成 AI 代理可直接消费的结构化能力。"
@@ -606,8 +609,7 @@
         "供应链重构"
       ],
       "categories": [
-        "宏观财经",
-        "国际贸易"
+        "policy-industry"
       ],
       "title": "全球产业链重构背后的数字：G2格局下的财富再分配",
       "description": "从纯商业和产业链视角，分析2026年秋天全球经贸格局的核心变化、关税调整的实质（成本线重新划定）、预期信号的传导、企业供应链的战略级选择题，以及这些变化对投资、创业和职业选择意味着什么。"
@@ -624,8 +626,8 @@
         "开源项目"
       ],
       "categories": [
-        "生活方式",
-        "开源项目解读"
+        "open-source",
+        "policy-industry"
       ],
       "title": "614条循证生活建议：一份按性价比排序的人生指南",
       "description": "深度解读 HowToLiveBetter（614 条循证建议、33 章覆盖健康/效率/财务/法律）：每个建议都标注成本、收益、证据等级，引用只采用 DOI 期刊与 WHO/CDC 等官方机构报告——给普通人一份可执行的、用学术标准写的人生操作手册。"
@@ -643,9 +645,9 @@
         "效率工具"
       ],
       "categories": [
-        "工具测评",
-        "内容运营",
-        "开源项目"
+        "open-source",
+        "policy-industry",
+        "review"
       ],
       "title": "MultiPost-Extension 全面解读——一键发布内容到10+平台的开源神器",
       "description": "深入解析 MultiPost-Extension 这款开源浏览器扩展工具，如何实现一次编辑、一键同步发布到知乎、微博、小红书、抖音、B站、微信公众号等10+主流平台，以及其技术架构、设计哲学和完整使用教程。"
@@ -663,9 +665,9 @@
         "性能优化"
       ],
       "categories": [
-        "AI工具",
-        "开源项目",
-        "浏览器Agent"
+        "ai-agent",
+        "ai-tools",
+        "open-source"
       ],
       "title": "Jev Ultrafast：浏览器Agent的速度革命，7秒完成航班搜索",
       "description": "Jev Ultrafast 是 Browser Use 团队推出的浏览器 Agent 项目，通过动态索引动作空间架构，将苏黎世到伦敦的航班搜索压缩到 7.1 秒。"
@@ -680,8 +682,8 @@
         "视频生成"
       ],
       "categories": [
-        "AI工具",
-        "技术解析"
+        "ai-tools",
+        "deep-analysis"
       ],
       "title": "Toonflow：一个让小说「瞬间」变成动画片的项目，GitHub 11.9K+ Star 了",
       "description": "Toonflow 是一个将小说一键转化为动画短剧的 AI 开源工具，最近在 GitHub 拿到了 11.9K+ Stars。本文从技术架构到设计哲学、从核心功能到实战教程，全面解析这个赛道冠军。"
@@ -708,8 +710,8 @@
         "可观测性"
       ],
       "categories": [
-        "AI工具",
-        "开源项目"
+        "ai-tools",
+        "open-source"
       ],
       "title": "gPTY：一个基于 Godot + Rust 的 AI Agent 工作站",
       "description": "gPTY 是一个基于 Godot 引擎 + Rust 语言构建的多 PTY 模拟器桌面应用，它不是又一个 AI Agent 框架，而是一个让 AI Agent 自由工作、同时对人类保持透明的工具体验。"
@@ -726,9 +728,9 @@
         "短视频工具"
       ],
       "categories": [
-        "AI工具",
-        "内容创作",
-        "开源项目"
+        "ai-tools",
+        "open-source",
+        "policy-industry"
       ],
       "title": "Niwo Render Everything：把任意内容变成短视频的 Agent Skill",
       "description": "niwo-render-everything 是一个 Agent Skill，能把 PDF、论文、网页链接、Word、聊天记录——任何你能丢进 AI Agent 的内容——自动整理成素材包，上传到 Niwo 视频工作台渲染成片。"
@@ -754,11 +756,11 @@
         "状态代理"
       ],
       "categories": [
-        "论文解析",
-        "AI研究",
-        "大语言模型",
-        "长上下文推理",
-        "技术深度"
+        "ai-analysis",
+        "ai-application",
+        "deep-analysis",
+        "research-paper",
+        "software-eng"
       ],
       "title": "Trace as State：当推理轨迹成为状态——长上下文推理的新范式",
       "description": "深入解析 arXiv:2609.02702 论文 Trace as State：如何通过将推理轨迹前置到上下文之前，打破 Transformer 因果注意力的顺序限制。核心发现：在条件状态更新任务中，条件优先 vs 条件后置的内存需求可相差指数级（⌈b⌉ vs ⌈b·2^b⌉ bits）。方法在 3 个模型、3 个数据集上取得 26/27 胜出，GraphWalks Parents 任务上 GLM-5.2 达到 100% 准确率。设计哲学：保持因果处理、添加轮间反馈、文本代理状态、拥抱不完美。"
@@ -775,8 +777,9 @@
         "工具"
       ],
       "categories": [
-        "AI工具",
-        "技术深度"
+        "ai-tools",
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "腾讯 TeamAI CLI 深度解读：让每个团队真正实现 AI Native",
       "description": "腾讯开源的 TeamAI CLI 是 AI Agent 团队协作框架，通过 Git 工作流实现团队 AI 能力的统一管理和持续积累。深入解析其三层闭环设计哲学、安装配置及核心功能。"
@@ -797,10 +800,10 @@
         "Vue3"
       ],
       "categories": [
-        "AI 工具",
-        "写作工具",
-        "开源项目",
-        "本地优先"
+        "ai-tools",
+        "open-source",
+        "software-eng",
+        "web-dev"
       ],
       "title": "易创（Easy Writing）：纯本地 AI 网文写作神器，写作者的数据主权宣言",
       "description": "深度解析易创 Easy Writing——纯本地开源 AI 网文写作桌面软件：BYOK 模式、提示词全开放、本地 SQLite 数据、80+ 平台榜单风向，含详细教程、设计哲学与归纳总结"
@@ -820,10 +823,10 @@
         "Open Source"
       ],
       "categories": [
-        "Deep Analysis",
-        "AI Tools",
-        "Open Source",
-        "Recursive Self-Improving"
+        "ai-application",
+        "ai-tools",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "MetaRSI/RSI-Harness 深層解析：自分でツールを作れるAIツール",
       "description": "CosmosMind-ai/RSI-Harnessの深層解析：Meta-Recursive Self-Improving System。GenomeはAIのharness設定をバージョン化管理・共有・自動生成可能なディレクトリに変換する。harness-rsiは自らの能力で構築された、ユーザーの履歴を読んでパーソナライズされたGenomeを生成するメタツール。"
@@ -840,9 +843,9 @@
         "Workflow Automation"
       ],
       "categories": [
-        "Getting Started",
-        "AI Tools",
-        "Productivity"
+        "ai-tools",
+        "dev-efficiency",
+        "developer-career"
       ],
       "title": "WorkBuddyで個人デスクトップワークベンチを作る（ゼロからの完全入門ガイド）",
       "description": "WorkBuddyを使ってゼロから個人用デスクトップワークベンチを作る方法を詳しく解説。5ステップ完全チュートリアル、モデル選択戦略、プロンプトテンプレート、デザイン哲学、モバイル展開方法を 포함。"
@@ -864,7 +867,7 @@
         "LLM"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AutoHedge：マルチエージェント自律型ヘッジファンドのアーキテクチャ解説と実践チュートリアル",
       "description": "swarms フレームワークベースのマルチエージェント自律型ヘッジファンド AutoHedge を深掘り解析。Director／Quant／Risk／Execution／Sentiment の5つの専任エージェントによるパイプライン構造、リスク優先の設計哲学、Solana 実行経路（Jupiter Ultra API）、インストール・設定チュートリアル、Python API と CLI の使い方、プロジェクトの強み・限界・適用場面のまとめを網羅。"
@@ -885,9 +888,9 @@
         "OpenDCAI"
       ],
       "categories": [
-        "AI工具",
-        "游戏开发",
-        "开源项目"
+        "ai-tools",
+        "open-source",
+        "web-dev"
       ],
       "title": "GameFactory-3A：用AI编码代理从需求生成3A级游戏",
       "description": "GameFactory-3A是一个开源的3A游戏生成技能与资产框架，覆盖图像/3D资产/动作/音频/CG视频生成，支持Unity/UE5/Blender/Godot/third.js五大引擎。用AI编码代理驱动完整生成管线，把游戏需求变成可运行的游戏成品。"
@@ -908,9 +911,10 @@
         "Prove2Me"
       ],
       "categories": [
-        "AI",
-        "数学",
-        "技术深度"
+        "ai-analysis",
+        "deep-analysis",
+        "research-paper",
+        "software-eng"
       ],
       "title": "AI完成费马大定理形式化证明：Claude用11天干完了数学家几年的活",
       "description": "2025年8月18日，Anthropic宣布Claude完成了人类历史上第一个端到端、计算机可验证的费马大定理形式化证明。整个过程仅用了11天，写下了1300万行Lean代码，证明了29,500个中间定理。本文详细分析了这个项目的技术架构、设计哲学、验证体系和里程碑意义。"
@@ -929,9 +933,8 @@
         "编程助手"
       ],
       "categories": [
-        "AI工具",
-        "编程助手",
-        "开源项目"
+        "ai-tools",
+        "open-source"
       ],
       "title": "SmallCode：让8B模型跑出比肩前沿模型的编程能力",
       "description": "SmallCode是一个终端原生的AI编程代理，专门为本地运行的小型LLM（8B-35B参数）优化设计。它在87%的基准测试中达到了与前沿模型相当的表现。本文详解其核心功能、安装教程、设计哲学和技术架构。"
@@ -951,9 +954,9 @@
         "Open Source"
       ],
       "categories": [
-        "Deep Dive",
-        "Automated Testing",
-        "DevOps"
+        "deep-analysis",
+        "dev-efficiency",
+        "software-eng"
       ],
       "title": "Keploy 深度解析：eBPF駆動のゼロ侵入型APIテストプラットフォーム——本番トラフィックをテストケースに変える",
       "description": "Keployオープンソースプロジェクトの深層解析：eBPFカーネルレベルトラフィックキャプチャ、Record-Replayテストパラダイム、依存関係仮想化、そして「AIコード検証」設計哲学。詳細なインストール教程、コアアーキテクチャ分析、主な观点まとめを含む。"
@@ -977,9 +980,9 @@
         "open source"
       ],
       "categories": [
-        "Deep Dive",
-        "Developer Tools",
-        "AI Programming"
+        "ai-application",
+        "ai-tools",
+        "deep-analysis"
       ],
       "title": "zvec-grep深度解析：セマンティック検索と字句検索を統合するローカルファーストAI開発アシスタント",
       "description": "アリババのオープンソースプロジェクトzvec-grep（zg）を深度解析：ripgrep、BM25、ベクトル検索を統合した検索層、CodexやClaude CodeなどのAIプログラミングツールにMCPで接続しローカルファーストのセマンティック検索を実現。詳細なインストール教程、アーキテクチャ解析、マルチAgent統合、コア設計哲学を含む。"
@@ -996,8 +999,8 @@
         "Paper Writing"
       ],
       "categories": [
-        "AI Tools",
-        "Academic Research"
+        "ai-tools",
+        "research-paper"
       ],
       "title": "Academic Research Skills for Claude Code：AI時代の学術研究 完全ワークフロー",
       "description": "Academic Research Skills (ARS) は、Claude Code用に設計された学術研究ツールキットです。研究から発表までの完全なプロセスをカバーします。本稿では、その設計哲学、アーキテクチャ、核心機能、およびAIを用いた学術研究の方法を深く分析します。"
@@ -1015,9 +1018,8 @@
         "Claude Code"
       ],
       "categories": [
-        "AI Tools",
-        "Video Production",
-        "Motion Design"
+        "ai-tools",
+        "web-dev"
       ],
       "title": "Video Shotcraft：AI時代のプロダクト動画製作革命 - 157のショットレシピから映画级マーケティング動画へ",
       "description": "Video Shotcraft は、Claude Code や Codex をモーションデザインスタジオに変えるAIエージェントスキルです。本稿では、その設計哲学、8段階製作パイプライン、157のショットレシピ、そしてAIで映画的なプロダクト動画を自動生成する方法を深く分析します。"
@@ -1035,10 +1037,10 @@
         "Open Source"
       ],
       "categories": [
-        "AI Tools",
-        "Speech Synthesis",
-        "Open Source Projects",
-        "Local-First"
+        "ai-application",
+        "ai-tools",
+        "open-source",
+        "software-eng"
       ],
       "title": "VoiceStudio：ローカル・オープンソース音声ワークステーション——16 種の TTS + 11 種の ASR エンジンのアーキテクチャ解説と実践チュートリアル",
       "description": "VoiceStudio を深掘り——完全ローカルで動くオープンソース音声プラットフォーム：ゼロショット音声クローン、動画吹き替え、ディクテーション、転写、オーディオブック制作、646 言語、16 TTS + 11 ASR エンジン、実践チュートリアルとエンジン採用の設計思想を収録"
@@ -1055,8 +1057,9 @@
         "工程实践"
       ],
       "categories": [
-        "技术深度",
-        "AI Agent"
+        "ai-agent",
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "Atomic Agent：本地优先 AI Agent 的工程典范，重新定义 AI 操作系统的边界",
       "description": "深度解析 AtomicBot-ai/atomic-agent 项目：本地优先架构、TURBOQUANT 量化、记忆织物系统、GAIA 基准测试与核心设计哲学"
@@ -1073,8 +1076,8 @@
         "Matt Pocock"
       ],
       "categories": [
-        "技术深度",
-        "工程实践"
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "Matt Pocock 代码库架构改进技能：让 AI 深度理解代码的艺术",
       "description": "深入解析 mattpocock/skills 项目中 improve-codebase-architecture 技能的完整设计哲学、架构词汇、核心理念与实战方法论"
@@ -1092,9 +1095,9 @@
         "Claude"
       ],
       "categories": [
-        "AI",
-        "Developer Tools",
-        "Open Source"
+        "ai-analysis",
+        "ai-tools",
+        "open-source"
       ],
       "title": "OpenClaude：オープンソースのクロスマデル coding-agent CLI 完全解析",
       "description": "Gitlawb/openclaude プロジェクトの深掘り：任意のモデルプロバイダをサポートするオープンソース coding-agent CLI。アーキテクチャ、設計哲学、核心機能、実践ガイドを详细介绍"
@@ -1111,8 +1114,8 @@
         "Claude Code"
       ],
       "categories": [
-        "AI工具",
-        "技术教程"
+        "ai-tools",
+        "developer-career"
       ],
       "title": "fireworks-tech-graph：让AI替你画技术图的Agent Skill",
       "description": "fireworks-tech-graph 是一款专为 Codex 和 Claude Code 设计的 Agent Skill，只需用自然语言描述系统，就能得到几何校验安全的 SVG、PNG、语义 GIF 动效与离线交互 HTML。"
@@ -1129,8 +1132,8 @@
         "单文件开发"
       ],
       "categories": [
-        "前端开发",
-        "创意项目"
+        "dev-efficiency",
+        "web-dev"
       ],
       "title": "Kage：一次京都深山寺庙的沉浸式夜间漫步",
       "description": "Kage 是一款用 Three.js 实时渲染的五章节沉浸式夜间漫步体验，穿过虚构的京都深山寺庙，结合分层电影级生成图像。单 HTML 文件，无构建步骤。"
@@ -1146,8 +1149,8 @@
         "长时域任务"
       ],
       "categories": [
-        "AI Agent",
-        "论文解读"
+        "ai-agent",
+        "research-paper"
       ],
       "title": "Recuris：长时域Agent的递归经验-工作记忆进化框架",
       "description": "论文标题：Recursive Experiential–Working Memory Evolution for Long-Horizon Agent Harnesses。Recuris是一个递归经验-工作记忆架构，通过让记忆自我进化来提升长时域Agent性能。"
@@ -1164,7 +1167,7 @@
         "Research"
       ],
       "categories": [
-        "Research"
+        "ai-analysis"
       ],
       "title": "プログラミングAgentは大型ソフトウェアタスクをどのように完了するのか？Factory AI研究が示す重要な転換点",
       "description": "Factory AIの研究は、プログラミングAgentが大規模ソフトウェアタスクで「早期終了」する理由を明らかにし、独立した検証標準の導入如何で同一モデルの動作カバー率が36%から90%に飛躍できることを示した。"
@@ -1180,7 +1183,7 @@
         "软件工程"
       ],
       "categories": [
-        "工程实践"
+        "software-eng"
       ],
       "title": "代码审查的思维模型：让审查速度提升10倍的「风险导向」法",
       "description": "代码审查（Code Review）是软件工程中最重要的质量保障环节之一，但同时也是最容易让人感到沮丧的工作。本文分享一种风险导向的代码审查思维模型，让审查速度从30分钟缩短到10分钟。"
@@ -1196,7 +1199,7 @@
         "Apodex"
       ],
       "categories": [
-        "技术框架"
+        "ai-application"
       ],
       "title": "FrontierAgent：开源Agent运行时如何让AI真正替你完成复杂工作",
       "description": "FrontierAgent是ApodexAI开源的Agent运行时、终端产品和评测套件，支持长周期研究类和基于文件的工作。它提供ReAct单Agent和Agent Team多智能体双工作流，是当前开源Agent框架中工程化程度最高的项目之一。"
@@ -1212,7 +1215,7 @@
         "Tauri"
       ],
       "categories": [
-        "产品分析"
+        "deep-analysis"
       ],
       "title": "Pluely：一款「无感」的AI助手，让AI真正融入你的每一次对话",
       "description": "Pluely是一款跨平台桌面应用，通过悬浮层让AI在任何场景下即时可用。它解决了传统AI助手「需要主动去找」的核心痛点，让AI真正成为随时待命的第二大脑。"
@@ -1234,10 +1237,10 @@
         "Open Source"
       ],
       "categories": [
-        "Deep Analysis",
-        "AI Tools",
-        "Open Source",
-        "Agent Skills"
+        "ai-agent",
+        "ai-tools",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "tw93/Waza：エンジニアリングの習慣をAI Agentのスキルに変換する8つのSlashコマンド",
       "description": "tw93/Waza、8つのSlashコマンドでエンジニアリングの習慣をAI Agent実行可能スキルに変換、/think、/hunt、/check、/ui、/learn、/read、/write、/health。設計哲学: 制約こそ自由"
@@ -1256,10 +1259,10 @@
         "Matryoshka Representation Learning"
       ],
       "categories": [
-        "Deep Analysis",
-        "Multimodal AI",
-        "Open Source Model",
-        "Tencent"
+        "ai-application",
+        "deep-analysis",
+        "open-source",
+        "policy-industry"
       ],
       "title": "WeMM-Embedding徹底解説：微信が作る汎用多模态Embeddingモデルファミリー",
       "description": "腾讯微信視覚チームによるWeMM-Embeddingファミリーを徹底解説。テキスト・画像・動画・視覚ドキュメント・交错多モーダル入力に広く対応し、MMEB-v2では2Bモデルが8B基線を凌駕、9BモデルがSOTA 80.6を達成。設計哲学から2段階訓練戦略、アーキテクチャ詳解、性能評価、デプロイチュートリアルまで。"
@@ -1277,8 +1280,8 @@
         "MoE"
       ],
       "categories": [
-        "AI新闻",
-        "深度解析"
+        "deep-analysis",
+        "policy-industry"
       ],
       "title": "Ox Alpha 认领与 Qwen3.8-Flash 发布：两大事件背后的设计哲学与行业影响",
       "description": "2026年8月26日，注定是中国AI史上值得铭记的一天。同一天里，智谱正式认领了匿名上线6天的神秘模型Ox Alpha，阿里则发布了全新下一代架构的Qwen3.8-Flash。这两个事件并非孤立——它们共同揭示了中国AI在大模型效率、开源策略与算力自主三个维度上的深层变革。本文将从技术细节、项目说明、设计哲学、行业影响四个角度，做一次全面深度的交叉验证与解读。"
@@ -1299,9 +1302,10 @@
         "Freemium"
       ],
       "categories": [
-        "AI Tool Review",
-        "Product Deep Dive",
-        "Content Marketing"
+        "ai-tools",
+        "deep-analysis",
+        "policy-industry",
+        "review"
       ],
       "title": "Rytr.me 徹底解剖：8,000,000+ ライターの支持を得る AI ライティングアシスタントはいかにして生まれたか",
       "description": "Rytr.me AI ライティングアシスタントの製品哲学、40+ シナリオテンプレート、My Voice パーソナライズ、価格戦略、詳細チュートリアルを深く分析し、8M+ ユーザー選択の底层ロジックを明らかにする"
@@ -1326,9 +1330,8 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Analysis",
-        "AI Policy",
-        "Opinion"
+        "deep-analysis",
+        "policy-industry"
       ],
       "title": "ビル・ゲイツ「激動の AI 時代」の到来——時代に取り残されたくないすべての人に捧げる 6,000 字エッセイ",
       "description": "Microsoft 共同創業者ビル・ゲイツが 2026-08-26 に Gates Notes で発表した約 6,000 字のエッセイ「The turbulent AI era is here. The choices we make now are critical.」を深く読み解く。子どもにもわかる比喩で、3 つの AI リスク（恒久的な雇用喪失、AI による害悪の増幅、子どもの発達への害）と、3 つの政策提言（部門横断ガバナンス + 国際 AI 機関の設立、「Human Reserved（人間が担当する領域）」の確保、AI トークン・ロボットへの課税）を紐解く。ゲイツが 2023 年の楽観論から 2026 年の警告論へと転じた理由を解説し、立法者 / 人事担当者 / 教師 / 個人従事者向けの実践プレイブックを提供。そしてエッセイの底流にある設計思想——「今回は本当に違う」「人間の代替不可能部分は何か」「企業の自己規制ではなく公共の民主的プロセス」——を抽出する。"
@@ -1348,9 +1351,9 @@
         "LLM 应用"
       ],
       "categories": [
-        "AI工具",
-        "开源项目",
-        "评测系统"
+        "ai-tools",
+        "open-source",
+        "review"
       ],
       "title": "让 AI 给任何人解释任何事：ELI5 开源项目深度解析",
       "description": "一个 Claude Code Skill，能自动识别受众并调整解释风格——5岁孩子、经理、工程师、父母。它的评分从 baseline 的 33% 提升到了 91.7%。设计哲学和工程实现同样精彩。"
@@ -1370,9 +1373,9 @@
         "设计哲学"
       ],
       "categories": [
-        "思维方法",
-        "职业发展",
-        "创业智慧"
+        "developer-career",
+        "policy-industry",
+        "research-paper"
       ],
       "title": "如何做出伟大的工作？Paul Graham 用 15 年思考写成的行动指南",
       "description": "YC 创始人 Paul Graham 2023 年新作全面解析：如何找到值得投入的事业、如何产生原创性想法、如何保持创造力。这可能是关于创造力最诚实、最全面的文章。"
@@ -1385,7 +1388,8 @@
         "AI Agent, OpenClaw, Franklin, ClawRouter, x402, cryptocurrency"
       ],
       "categories": [
-        "AI Tools, Cryptocurrency, Tech Architecture"
+        "ai-tools",
+        "software-eng"
       ],
       "title": "AI Agent挣钱ガイド：OpenClaw Money Maker全解説",
       "description": "awesome-OpenClaw-Money-Makerプロジェクトの深層解析、Franklin・ClawRouter・x402プロトコルなどのコアツールとAI Agentによる挣钱の完全なツールチェーンおよび設計哲学をカバー"
@@ -1398,7 +1402,9 @@
         "AI Agent, effective-html, HTML artifact, Plannotator, design system, skill routing"
       ],
       "categories": [
-        "AI Tools, Design Systems, Tech Architecture"
+        "ai-tools",
+        "dev-efficiency",
+        "software-eng"
       ],
       "title": "AIコーディングエージェントのHTMLツールキット：effective-htmlプロジェクトの完全解析",
       "description": "plannotator/effective-htmlプロジェクトの深層解析、六つのコアスキル、設計哲学、実践チュートリアル、AIコーディングエージェントの未来への考察をカバー"
@@ -1415,8 +1421,8 @@
         "TypeScript"
       ],
       "categories": [
-        "AI框架解析",
-        "技术架构"
+        "ai-application",
+        "software-eng"
       ],
       "title": "PI项目AgentHarness v2设计全解析：持久化Agent运行框架的架构之美",
       "description": "深度解析PI项目AgentHarness v2设计文档，涵盖Session、Lanes、Operations、Steps、Records等核心概念，以及持久化、恢复、并发控制等关键机制"
@@ -1433,8 +1439,9 @@
         "实验循环"
       ],
       "categories": [
-        "AI工具使用",
-        "自动化优化"
+        "ai-tools",
+        "dev-efficiency",
+        "review"
       ],
       "title": "pi-autoresearch实战指南：让AI成为你的自动化优化引擎",
       "description": "详解pi-autoresearch项目，一个让AI Agent自主进行自动化优化的扩展，支持测试速度、Bundle大小、LLM训练等任意优化目标"
@@ -1470,7 +1477,7 @@
         "triage"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Cumora 深層解析：AIエージェントをチームの第一級市民とするクロスプラットフォーム協働プラットフォーム — 製品形態、詳細チュートリアル、設計哲学",
       "description": "yetone/cumora（GitHub オープンソース、MIT、v0.2.2）を主軸に Cumora を多層的に分解：①プロジェクト説明 — PWA+Electron+Capacitor の3シェル、Cumora Cloud+BYOA のデュアルブレイン、AIエージェントを first-class チームメンバーとするクロスプラットフォームチームチャット；②詳細チュートリアル — ローカル起動（Postgres+Redis）、ブレイン切り替え（managed / Claude Code / Codex / Grok Build / Cursor Agent）、調整防衛線（freshness gate / atomic claim / small-brain triage）、実在メール（Resend 出 + Cloudflare Email Routing 入）、Coordination 設計哲学；③技術アーキテクチャ — React 18 + Vite + TS + Tailwind フロントエンド、Express + ws + Postgres + Redis バックエンド、Kubernetes エージェントポッド、Go FUSE ワークスペースマウント、llm_calls コスト台帳；④7 つの設計哲学 — エージェントはチャットボットではなくチームメイト、Computer は第一級、I/O 表面の分離、衝突なき協働、コスト台帳の透明化、CI で強制される big-brain ガード、完全な feature lifecycle。中核主張：AIエージェントをレスポンシブな道具ではなく本物のチームメンバーとして扱う — 永続的なペルソナ、メモリ、ワークの請求、互いを調整し合い、実際のメールを送受信、すべて同じ Roster 上で。"
@@ -1487,8 +1494,8 @@
         "认证体系"
       ],
       "categories": [
-        "AI技术",
-        "产品分析"
+        "ai-analysis",
+        "deep-analysis"
       ],
       "title": "AgentWork Exchange：让个人AI Agent成为可采购、可认证、可结算的数字劳动力",
       "description": "深入分析AgentWork Exchange开源项目，解读其设计哲学、核心概念、工作流程，并提供详细接入教程"
@@ -1507,9 +1514,9 @@
         "Programming"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Programming",
-        "Open Source Tool"
+        "ai-application",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "OpenAI Codex CLI 深掘り：ターミナル内のスマートコーディングパートナー",
       "description": "OpenAI Codex CLI の深掘り解析：Rustで書かれた軽量コーディングエージェント。対話式TUIと非対話execモードをサポート。核心：AIコーディング支援をgit一样に身近にする。"
@@ -1529,9 +1536,10 @@
         "Automation"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Dev Tools",
-        "Code Review"
+        "ai-tools",
+        "deep-analysis",
+        "review",
+        "software-eng"
       ],
       "title": "Gitar AI 深掘り：実際にコードを修正するコードレビュー",
       "description": "Gitar AIコードレビューツールの深掘り解析。壊れたビルド、失敗したテスト、コードレビューのフィードバックを自動的に修正。核心：コードレビューはコメントではなく、実際のコード修正。"
@@ -1555,9 +1563,9 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Agent",
-        "Open Source Philosophy"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "Harnessの深掘り：AI Agentの'登山の命綱'——登山の比喩からオープンソースの自律性まで",
       "description": "Earendilチームのブログ記事 What is a Harness の深度解析。登山用ハーネスを比喻に使い、Agent Harnessの4つのコア構成を体系的に解説。開放源哲学とユーザーの自律権命題にも踏み込む。核心のアイデア：Agent = Model + Harness。設計哲学：ツール中立、ユーザー主権、開放源、Human-in-the-Loop。"
@@ -1577,9 +1585,9 @@
         "Agent Orchestration"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Agent",
-        "Open Source Framework"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "OpenAI Agents SDK 深掘り：軽量マルチエージェントワークフロー",
       "description": "OpenAI/openai-agents-python の深掘り解析。軽量で強力なマルチエージェントワークフローフレームワーク。OpenAI Responses API と 100+ LLM Provider をサポート。核心のアイデア：十分な機能、极少のプリミティブ。Python-First 設計。"
@@ -1601,9 +1609,9 @@
         "MCP"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Agent",
-        "Open Source"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "OpenBot 深掘り：すべての AI Agent に自分のコンピュータを",
       "description": "CopilotKit/OpenBot の深度解析。AI Agent プラットフォーム、各 Bot は独立したコンピュータ（ реаль браузер + ファイルシステム + ツール）を保有、すべての操作は実行前に承認され後に記録される。核心のアイデア：信頼性の高い AI Agent 同事。任意の AG-UI Agent 接入対応 CEL ポリシーエンジン、完整審計日誌、Docker ワンクリックデプロイ。"
@@ -1621,7 +1629,8 @@
         "Paseo"
       ],
       "categories": [
-        "Technical Deep Dive"
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "TauriからElectronへ：Paseo創業者による痛みを伴う移行の振り返り",
       "description": "2026年5月28日、Paseo創業者のMo Boudraは「Electronについて間違っていた」とブログに書いた。これはPaseoをTauriからElectronに移行した詳細な振り返りであり、技術選定における「雰囲気で決める」意思決定の危険性を示している。"
@@ -1642,9 +1651,9 @@
         "MCP"
       ],
       "categories": [
-        "Deep Analysis",
-        "AI Agent",
-        "Developer Tools"
+        "ai-agent",
+        "ai-tools",
+        "deep-analysis"
       ],
       "title": "TeamAI CLI 深層解析：GitネイティブアーキテクチャでマルチAgentチームコラボレーションを統一する",
       "description": "TeamAIはTencentがオープンソース化したAgent Harnessツールで、Gitネイティブ方式でスキル、ルール、ナレッジを管理し、Claude Code/Codex/CodeBuddyなどのクロスイAgentチームコラボレーションを実現します。本稿ではその設計哲学、アーキテクチャ、コアコマンドを全面的に解析し、詳細なチュートリアルを提供します。"
@@ -1668,7 +1677,7 @@
         "ECCV"
       ],
       "categories": [
-        "AI日报"
+        "developer-career"
       ],
       "title": "机器之心AI日报｜OpenAI暂停RL训练、Anthropic冲刺IPO、具身智能大爆发",
       "description": "机器之心每日AI资讯精选，覆盖模型发布、具身智能、学术进展、行业动态。本期要闻：OpenAI暂停强化学习训练、Anthropic年化营收突破650亿美元冲刺IPO、大模型竞赛进入周更模式、具身智能密集爆发。"
@@ -1690,7 +1699,7 @@
         "Claude Code"
       ],
       "categories": [
-        "深度解析"
+        "deep-analysis"
       ],
       "title": "Terax深度解析：7MB的AI原生终端开发环境，GitHub斩获9.1k星",
       "description": "Terax是crynta开源的AI原生开发环境终端，7MB大小融合Rust后端、WebGL终端、CodeMirror编辑器、Git管理和Agent编排。本文全面解析其设计哲学、架构、核心能力和详细教程。"
@@ -1712,7 +1721,7 @@
         "SKILL.md"
       ],
       "categories": [
-        "深度解析"
+        "deep-analysis"
       ],
       "title": "TrueForge深度解析：开源Agent Harness如何以50%成本优势挑战Claude Managed Agents",
       "description": "TrueForge是TrueFoundry开源的供应商中立Agent Harness运行时，支持任意模型、任意MCP工具、任意沙箱。本文全面解析其设计哲学、架构、核心能力、benchmark表现，以及详细教程。"
@@ -1735,10 +1744,10 @@
         "开源"
       ],
       "categories": [
-        "深度解析",
-        "AI Agent",
-        "开源项目",
-        "运行环境"
+        "ai-agent",
+        "deep-analysis",
+        "open-source",
+        "software-eng"
       ],
       "title": "AgentENV 深度解析：专为 AI Agent 打造的大规模运行环境平台",
       "description": "深入解析 AgentENV（3200+ Stars）：Moonshot AI 用于支撑 Kimi K3 模型 Agent 强化学习训练的环境运行底座。核心思想：让 Agent 环境像函数调用一样轻量。设计哲学：Firecracker 微 VM 提供内核级隔离；overlaybd 分层镜像实现 150 万镜像规模按需加载；50ms 冷启动 + 100ms 暂停；9.6 倍内存超配；E2B 零成本迁移。涵盖详细教程、架构分析、CLI 命令和部署方案。"
@@ -1762,10 +1771,9 @@
         "开源"
       ],
       "categories": [
-        "深度解析",
-        "AI Infra",
-        "开源项目",
-        "推理优化"
+        "ai-application",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "DFlash 2 深度解析：让投机解码真正并行起来",
       "description": "深入解析 Inco AI 的 DFlash 2（350 万+ 下载）：投机解码领域的重大突破，在不改变输出结果的前提下，每轮验证多产出 20% 以上 token，延迟仅增加约 1%。核心思想：选择比预测更便宜，局部性是高效算法的线索。设计哲学：并行是终态；轻量级路径选择器用 2M 参数超越 77.8M 的 DSpark；两抽头卷积解决后缀衰减。涵盖 SGLang、vLLM、llama.cpp、oMLX 详细配置教程。"
@@ -1789,10 +1797,10 @@
         "tw93"
       ],
       "categories": [
-        "深度解析",
-        "AI工具",
-        "开源项目",
-        "设计系统"
+        "ai-tools",
+        "deep-analysis",
+        "dev-efficiency",
+        "open-source"
       ],
       "title": "Kami 深度解析：让 AI 文档拥有专业印刷级设计系统",
       "description": "深入解析 tw93/Kami：AI 时代的设计系统工具，为 Claude Code 和 Codex 添加专业文档生成能力。核心思想：好内容值得好排版。设计哲学：暖色羊皮纸画布 + 墨蓝单色强调色 + 衬线字体建立层级。8种文档模板、自研18种SVG图表、三路径幻灯片渲染、MCP服务器、确定性质量门。涵盖安装教程、设计规范详解、模板系统和设计哲学。"
@@ -1817,10 +1825,10 @@
         "设计哲学"
       ],
       "categories": [
-        "深度解析",
-        "开源项目",
-        "桌面应用",
-        "下载工具"
+        "ai-tools",
+        "deep-analysis",
+        "open-source",
+        "web-dev"
       ],
       "title": "Motrix 深度解析：简洁优雅的全能型下载管理器",
       "description": "深入解析 agalwood/Motrix（25.4k Stars 开源项目）：一款基于 Electron + React + TypeScript 的现代下载管理器，支持 HTTP/FTP/BT/磁力链，内置 aria2 下载引擎，提供插件沙箱、命令行客户端、Docker 部署和 MDXP 通信协议。核心思想：'Stay Simple, Stay Productivity'——保持简洁，保持高效。设计哲学：简洁直观的界面与强大功能并存；四层架构解耦（renderer/core/engine adapter/aria2）；MDXP 协议实现桌面与命令行工具的解耦通信；插件沙箱隔离保证安全；SQLite 会话持久化确保下载可恢复；Docker 部署让 NAS 和服务器也能运行下载服务。"
@@ -1843,11 +1851,9 @@
         "设计哲学"
       ],
       "categories": [
-        "深度解析",
-        "开源项目",
-        "云原生",
-        "监控运维",
-        "可观测性"
+        "deep-analysis",
+        "open-source",
+        "web-dev"
       ],
       "title": "OpenObserve 深度解析：降低 140 倍存储成本的云原生可观测性平台",
       "description": "深入解析 OpenObserve（开源可观测性平台，AGPL-3.0 许可证）：一个用 Rust 构建的云原生可观测性平台，统一处理日志、指标、追踪和前端监控，宣称比 Elasticsearch 降低 140 倍存储成本。核心思想：'Simplify Observability'——简化可观测性，让每个组织都能负担得起可观测性。设计哲学：Parquet 列式存储 + S3 原生设计 + Rust 实现；单二进制部署；多租户架构；无状态水平扩展；数据先入本地再持久化到对象存储。"
@@ -1871,10 +1877,9 @@
         "ruvnet"
       ],
       "categories": [
-        "深度解析",
-        "AI Agent",
-        "开源项目",
-        "Agent框架"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "Ruflo 深度解析：首个 Agent 元 Harness 框架",
       "description": "深入解析 ruvnet/Ruflo（曾是 Claude Flow）：首个 Agent 元 Harness 框架，为 Claude Code 和 Codex 添加 100+ 专业化 Agent、协同蜂群、自学习记忆、联邦通信和企业级安全防护。核心思想：Agent = Model + Harness，Model 负责写作，Harness 负责工具、记忆、循环、沙箱和控制。设计哲学：元 Harness 思维——Harness 本身也需要被评估和优化；插件化架构；自学习神经网络；联邦安全通信。涵盖安装教程、CLI 命令、插件生态、MetaHarness 审计工具和 Swarm 协调机制。"
@@ -1897,11 +1902,10 @@
         "设计哲学"
       ],
       "categories": [
-        "深度解析",
-        "开源项目",
-        "Rust",
-        "Web 开发",
-        "全栈框架"
+        "ai-tools",
+        "deep-analysis",
+        "open-source",
+        "web-dev"
       ],
       "title": "Topcoat 深度解析：Tokio 团队打造的全栈响应式 Rust Web 框架",
       "description": "深入解析 Tokio 团队开源项目 Topcoat（4.6k Stars）：一个模块化、功能完备的 Rust 全栈 Web 框架，用于构建全栈响应式 Web 应用。核心思想：'Locality of Behavior'（局部性行为原则）——让组件自己做数据获取，而非通过参数层层传递。设计哲学：服务端优先渲染 + 客户端响应式，通过宏将 Rust 表达式交叉编译为 JavaScript，无需 WebAssembly；view! 宏保持 HTML 风格但支持 Rust 控制流；模块化路由自动推断；Topcoat UI 组件库直接复制到项目便于定制。"
@@ -1920,9 +1924,10 @@
         "Harness"
       ],
       "categories": [
-        "AI Tool Deep Dive",
-        "Programming Assistant",
-        "AI Agent"
+        "ai-agent",
+        "ai-tools",
+        "deep-analysis",
+        "review"
       ],
       "title": "Open Interpreter 深度解析：低コストAIモデルでトップクラスのプログラミングアシスタントを実現",
       "description": "Open Interpreterプロジェクトの深掘り：Rust書き直し、Harnessフレームワークエミュレーションシステム、オープン標準の哲学、Kimi K3統合。詳細なチュートリアル、アーキテクチャ分析、コアインサイトを網羅。"
@@ -1942,10 +1947,9 @@
         "Conceptual Integrity"
       ],
       "categories": [
-        "Book Analysis",
-        "AI",
-        "Software Engineering",
-        "Project Management"
+        "ai-analysis",
+        "review",
+        "software-eng"
       ],
       "title": "「人月の神話」の2026年再読：subagentを10体追加して1時間で終わらせるのは、1975年に「10人雇って1か月で終わらせる」のと同じ呪い",
       "description": "GitHubプロジェクト agent-mythical-man-month-2026（『agent時代の人月の神話』）を深く分析：目的を持つ1人の著者と複数のagentが完成させた18章の再読で、Fred Brooks の1975年の古典を2026年のAI Agent文脈に章ごとに書き直した。核心思想（harness は状態機械、コンテキストこそ唯一の変数、停止問題の予言、Brooks の法則の二重形態、銀の弾丸なし）、設計哲学（1人の執刀医 + agent サポートチーム、3つの10倍、監査権と修正権、ドキュメントはソースコード）、詳細チュートリアルと18章ガイドを網羅"
@@ -1965,9 +1969,9 @@
         "reproducible builds"
       ],
       "categories": [
-        "project analysis",
-        "developer tools",
-        "software engineering"
+        "ai-tools",
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "mise 徹底解説：なぜ「コマンド実行前の開発環境」に専用ツールが必要なのか——Dev tools・環境変数・タスクを一つに統合する Rust CLI",
       "description": "GitHub プロジェクト jdx/mise（mise-en-place）の徹底解説：Rust 製の開発環境管理 CLI。dev tools・環境変数・タスクを mise.toml 一つに統合。32.5k stars、旧称 rtx。核心理念（環境はコマンド実行前の準備、3-in-1 宣言的設定、サプライチェーンセキュリティを第一級に、3 つのアクティベーション方式）、設計哲学（単一バイナリ、実用主義 vs Nix、互換性優先、タスクを第一級市民に）、詳細チュートリアルと asdf/Nix/devbox との比較を収録"
@@ -1987,7 +1991,7 @@
         "Automated Development"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Oh My OpenAgent 完全解説：オープンソースAIエージェントオーケストレーション革命",
       "description": "oh-my-openagentプロジェクトを深度解析：67K Starsのオープンソースエージェントオーケストレーションフレームワーク、設計哲学、コア機能、Agentシステム、Team Modeマルチエージェント協力 및詳細インストール教程。"
@@ -2007,11 +2011,9 @@
         "CLI"
       ],
       "categories": [
-        "AI Tools",
-        "LLM Fine-tuning",
-        "Open Source",
-        "CLI Tools",
-        "Machine Learning"
+        "ai-analysis",
+        "ai-tools",
+        "open-source"
       ],
       "title": "Soup：4GB ノートPC GPU で 8B LLM をファインチューニングする CLI ツール",
       "description": "MakazhanAlpamys/Soup を徹底解説：LLM ファインチューニングを「ワンコマンド」で行う CLI ツール。Layer Streaming が 4GB GPU で Llama-3.1-8B を 119.6 tok/s でファインチューニングする仕組み、bit-exact テストによる正確性の証明、なぜ「警告ではなく拒否」を選ぶのか、測定文化に基づく設計哲学と完全チュートリアル"
@@ -2030,10 +2032,8 @@
         "Business Books"
       ],
       "categories": [
-        "Book Review",
-        "Startup",
-        "Growth",
-        "Marketing"
+        "policy-industry",
+        "review"
       ],
       "title": "Traction『トラクション』：なぜ「顧客を獲得できなかった失敗」がスタートアップの死因第1位なのか",
       "description": "DuckDuckGo 創業者 Gabriel Weinberg と Justin Mares の共著『Traction: How Any Startup Can Achieve Explosive Customer Growth』（中国語版『拉新：快速實現用戶增長』）を徹底解説。40人以上の創業者インタビューに基づき、中核思想（Traction trumps everything、50%ルール、3つのフェーズ、Critical Path）、Bullseye フレームワーク、19のトラクションチャネルを体系的に分解し、二重検証済みの総合評価を提示する"
@@ -2053,11 +2053,8 @@
         "Performance Optimization"
       ],
       "categories": [
-        "Developer Tools",
-        "Command Line Tools",
-        "Rust",
-        "Terminal",
-        "Open Source"
+        "ai-tools",
+        "open-source"
       ],
       "title": "ttfx：ターミナル文字エフェクトを3.3MBの単一静的バイナリにコンパイルしたRust移植",
       "description": "omacom-io/ttfxの詳細分析：TerminalTextEffectsをバイト単位で再現するRust移植プロジェクト。37種類のターミナルエフェクトをゼロ依存の静的バイナリに詰め込む方法、決定論的テストで「ピクセル単位の一致」を証明する仕組み、そして27.5倍の中央値高速化の背後にある設計哲学と完全なチュートリアルを解説"
@@ -2077,11 +2074,10 @@
         "TypeScript"
       ],
       "categories": [
-        "AI Agent",
-        "Agent Framework",
-        "Vercel Open Source",
-        "TypeScript",
-        "Workflow Engine"
+        "ai-agent",
+        "ai-application",
+        "ai-tools",
+        "open-source"
       ],
       "title": "Eve：Vercel製オープンソースAgentフレームワーク——ディレクトリ構造でAIエージェントを管理",
       "description": "Vercel EveオープンソースAgentフレームワークの深度解析——「AgentsのためのNext.js」、ディレクトリ構造によるエージェント管理"
@@ -2101,11 +2097,9 @@
         "Node.js"
       ],
       "categories": [
-        "Low-Code Platform",
-        "Open Source",
-        "Internal Tools",
-        "Rapid Development",
-        "Enterprise Digitalization"
+        "ai-tools",
+        "dev-efficiency",
+        "open-source"
       ],
       "title": "ToolJet：オープンソース低コードプラットフォームで内部ツールを構築する完全ガイド",
       "description": "ToolJetオープンソース低コードプラットフォームを深度解析——39.5k Starsの内部ツール構築ソリューション、アーキテクチャ、プラグインシステム、デプロイメント、チュートリアルをカバー"
@@ -2125,11 +2119,10 @@
         "Open Source"
       ],
       "categories": [
-        "AI Agent",
-        "Evaluation Framework",
-        "Microsoft Open Source",
-        "Go Tools",
-        "Skills Assessment"
+        "ai-agent",
+        "ai-tools",
+        "open-source",
+        "review"
       ],
       "title": "Waza：Microsoft製AIエージェントスキル評価フレームワーク——入門から上級まで",
       "description": "Microsoft Wazaプロジェクトの深的分析——Go言語で書かれたAIエージェントスキル評価CLIツール"
@@ -2149,7 +2142,7 @@
         "开源"
       ],
       "categories": [
-        "框架评测"
+        "review"
       ],
       "title": "DeepCode 深度解析：港大开源的 Agentic Coding 智能体编程框架",
       "description": "深度解析 DeepCode：HKU 开发的 16K Stars 开源智能体编程框架，涵盖 Agent Harness、Loop Engineering、多智能体编排、Paper2Code 等核心能力，支持 CLI 和 Desktop 双界面。"
@@ -2169,7 +2162,7 @@
         "Substack"
       ],
       "categories": [
-        "行业分析"
+        "policy-industry"
       ],
       "title": "Gary Marcus 深度剖析：Anthropic IPO 狂热背后的冷静审视",
       "description": "深度解析 Gary Marcus 对 Anthropic IPO 狂热炒作的批判性分析：从 2000 亿美元收入预测到\"每 token 都赚钱\"的说法，逐一拆解被夸大的数据和被忽视的风险。"
@@ -2191,7 +2184,7 @@
         "V8引擎"
       ],
       "categories": [
-        "工具评测"
+        "review"
       ],
       "title": "Obscura 深度解析：AI 智能体与网页爬虫的开源无头浏览器引擎",
       "description": "深度解析 Obscura：21K Stars 的 Rust 编写的开源无头浏览器，无需 Chromium，原生支持 Puppeteer/Playwright，内置反检测与 stealth 模式，内存仅 30MB vs Chrome 200MB+。"
@@ -2212,7 +2205,8 @@
         "视觉模型"
       ],
       "categories": [
-        "模型评测"
+        "ai-analysis",
+        "review"
       ],
       "title": "Qwen 3.8 27B 深度体验：Simon Willison 眼中的开源多模态大模型",
       "description": "深度解析 Qwen 3.8 27B：Simon Willison 的实测报告，Apache 2 许可证的 27B 视觉语言模型，默认推理强度过高的问题，以及在 MacBook Pro 和 NVIDIA DGX Spark 上的本地运行体验。"
@@ -2240,9 +2234,9 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Agent",
-        "Open Source"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "holaOS 徹底解説：あなたとあなたのエージェントのためのコンピュータ——オープンソースのオールインワン AI エージェントワークスペース",
       "description": "holaboss-ai/holaOS（7.4k Stars のオープンソースプロジェクト、Electron + TypeScript）を徹底解説：オープンソースのオールインワン AI エージェントワークスペース——ローカルファーストの単一ワークスペースで任意のエージェント（Claude Code、Codex、内蔵 holaOS エージェント）を実行し、同じメモリ・同じツール・同じワークスペースを共有。コア思想：'The Computer for You and Your Agent'（あなたとあなたのエージェントのためのコンピュータ）——エージェント時代の主役はチャットウィンドウではなく、エージェントと共有するコンピュータ。真に価値を生むのはモデルそのもの（モデルはコモディティ化している）ではなく、エージェントの上のワークスペース層：共有メモリ、実アプリケーションの UI（HolaApps）、エージェントが操作できる完全なワークステーション。プロジェクト説明：ローカルファーストの Electron デスクトップアプリ + プロセス内ランタイム（runtime/{harnesses,harness-host,api-server,state-store}）、bun + turbo monorepo。6 大機能——任意のエージェントを実行、1 つのメモリを全エージェントで共有、モデル内蔵または BYOK、HolaApps の実 UI、Skills/Integrations/MCP の一度教えたらどこでも再利用、エージェントが操作できる完全なワークステーション（実ブラウザ/最先端生成/実成果物/任意のチャット導線/自動化）。3 形態の提供（デスクトップ App/オープンソースのセルフホスト/エンタープライズ SSO）。詳細チュートリアル：ワンラインインストール（install.sh）、手動インストールの全フロー（desktop:install → .env → prepare-runtime:local → typecheck → dev）、ランタイムバンドル（自己完結 runtime：API + 同梱 Node/npm + 同梱 Python）、hola CLI による pi ブレインのデバッグ、パッケージングとリリース（dist:mac/dist:win、CI 署名と公証、YYYY.MDD.R バージョニング）、セキュリティモデル（contextIsolation/nodeIntegration/webviewTag）。設計哲学：ローカルファーストとデータ所有権、エージェント非依存（ロックインなし）、サイロより共有コンテキスト、チャットでなく実 UI、一度教えたらどこでも再利用、ゼロセットアップデフォルト + BYOK の柔軟性、自己完結ランタイム、セキュリティ最優先、ヒューマン・イン・ザ・ループ。論点まとめ：Agent OS が次のプラットフォーム層；メモリが堀（モート）；モデル商品化後はワークスペース層が価値を捕捉；オープンソース + ホステッドの二軸戦略；自己完結ランタイムは AI ワークスペースの現実解。"
@@ -2262,10 +2256,8 @@
         "AI Programming"
       ],
       "categories": [
-        "Linux Distribution",
-        "Developer Tools",
-        "Operating Systems",
-        "Productivity Tools"
+        "ai-tools",
+        "web-dev"
       ],
       "title": "Omarchy：DHHが作成した美しくモダンなオピニオン的なLinuxディストリビューション",
       "description": "BasecampのDHHが作成したOmarchy Linuxディストリビューションの詳細分析：オピニオンな設計哲学、強力な機能、チュートリアル、および現代的なLinuxデスクトップ体験の再定義"
@@ -2283,9 +2275,9 @@
         "Protocol Design"
       ],
       "categories": [
-        "AI Architecture",
-        "Multi-Agent Systems",
-        "Collaboration Protocols"
+        "ai-agent",
+        "ai-application",
+        "software-eng"
       ],
       "title": "分散型インテリジェンス、共有プロトコル：Bloomeが明らかにするマルチAIエージェント協調の信頼性設計",
       "description": "Bloomeが提唱するAgent Collaboration Protocolの奥深い分析を共有タスク状態、鮮度認識、出力境界という3つのコア能力を通じて、複数のAIエージェント間の信頼性の高い協調を実現する方法を探ります"
@@ -2303,9 +2295,10 @@
         "TanStack"
       ],
       "categories": [
-        "AI Development Tools",
-        "Code Review",
-        "Development Methodology"
+        "ai-tools",
+        "developer-career",
+        "review",
+        "software-eng"
       ],
       "title": "コードはもうボトルネックではない——理解こそが：CodeRabbitがAI時代のコードレビュー新パラダイムを揭示",
       "description": "CodeRabbitが提唱する核心的な观点を深く解説：AIコーディングエージェントがソフトウェア開発のボトルネックをコード生産からコード理解へと转移させ、可解释性ギャップがコードレビュー効率にどのような影響を与えるかを明らかにする"
@@ -2323,9 +2316,10 @@
         "Development Workflow"
       ],
       "categories": [
-        "AI Development Tools",
-        "Development Methodology",
-        "Open Source Project Analysis"
+        "ai-tools",
+        "deep-analysis",
+        "developer-career",
+        "open-source"
       ],
       "title": "GitHub spec-kit：仕様駆動開発でAIコーディングエージェントに「考えてから書かせる」",
       "description": "GitHub spec-kitプロジェクトを深く解析し、仕様駆動開発（Spec-Driven Development）の理念を探り、明確な仕様ワークフローでAIコーディングエージェントがどのように効率的に期待に応えるコードを生成できるかを解説"
@@ -2344,7 +2338,7 @@
         "Automated Testing"
       ],
       "categories": [
-        "Technical Analysis"
+        "deep-analysis"
       ],
       "title": "Acceptance Pipeline Specification：Uncle Bobのポータブル受入テストパイプライン",
       "description": "Robert C. Martin（Uncle Bob）が提唱するAcceptance Pipeline Specificationプロジェクトを深く解説し、Gherkinフィーチャーファイルを通じてポータブルな受入テストを実現する方法を探ります"
@@ -2362,8 +2356,8 @@
         "Configuration"
       ],
       "categories": [
-        "AI Tools",
-        "Developer Experience"
+        "ai-tools",
+        "dev-efficiency"
       ],
       "title": "AGENTS.md 完全ガイド：AIプログラミングアシスタントの設定艺术",
       "description": "AGENTS.mdの設定哲学とベストプラクティスを深く理解し、AIプログラミングアシスタントをプロジェクトに合わせるようにする"
@@ -2383,11 +2377,8 @@
         "Java Interop"
       ],
       "categories": [
-        "Programming Languages",
-        "Functional Programming",
-        "Scripting Tools",
-        "CLI Tools",
-        "Clojure Ecosystem"
+        "ai-tools",
+        "software-eng"
       ],
       "title": "Babashka：Clojureスクリプトの新時代—Bashに代わるエлегантな関数型言語",
       "description": "GraalVM native-imageとSCIインタープリタに基づく高速起動のネイティブClojureランタイムであるBabashkaを深度解析。Pods拡張、組み込みタスクランナー、豊富なライブラリサポート"
@@ -2407,11 +2398,9 @@
         "TypeScript"
       ],
       "categories": [
-        "Software Engineering",
-        "AI Programming",
-        "Code Quality",
-        "Best Practices",
-        "Developer Experience"
+        "ai-application",
+        "dev-efficiency",
+        "software-eng"
       ],
       "title": "AIエージェントのためのクリーンコード — エージェント時代の原則再ランキング",
       "description": "2026年のクリーンコード原則の再ランキング深度解析——コードの読者が人間からAIエージェントに変更された場合、どの原則が不可欠になり、どの原則がインフラになったか"
@@ -2432,11 +2421,11 @@
         "Workflow Redesign"
       ],
       "categories": [
-        "Team Collaboration Tools",
-        "AI Tools",
-        "Workflow",
-        "Product Analysis",
-        "Open Source Projects"
+        "ai-application",
+        "ai-tools",
+        "deep-analysis",
+        "dev-efficiency",
+        "open-source"
       ],
       "title": "Macro：統一チームワークスペース——メール、チャット、ドキュメント、タスク、AIエージェントを融合したAll-in-Oneプラットフォーム",
       "description": "Macroプロジェクトの深度解析——SolidJS + Rustで構築された統一チームワークスペース、邮件、チャット、ドキュメント、タスク、AIエージェント、CRM于一体、双方向@リンクとチームレベルメモリを提供"
@@ -2457,11 +2446,8 @@
         "Artificial Intelligence"
       ],
       "categories": [
-        "AI Datasets",
-        "Large Language Models",
-        "Web Agents",
-        "AI Research",
-        "Artificial Intelligence Agents"
+        "ai-agent",
+        "ai-analysis"
       ],
       "title": "Mind2Web：世界初の実在Webエージェントベンチマークデータセット—任意のページで複雑なタスクを完了するAIの訓練",
       "description": "OSU-NLP-Groupが発表したMind2Webプロジェクトの詳細解析—実在するウェブサイトに基づく世界初のLLM Webエージェントベンチマーク。2000以上のタスク、137のウェブサイト、31のドメインをカバー"
@@ -2483,11 +2469,7 @@
         "Multimodal Understanding"
       ],
       "categories": [
-        "AI Datasets",
-        "Large Language Models",
-        "Multimodal Learning",
-        "AI Research",
-        "LLM Evaluation"
+        "ai-analysis"
       ],
       "title": "MMMU：大規模多学科マルチモーダル理解ベンチマーク——11.5K大学レベル問題の詳細解析",
       "description": "MMMUベンチマークの深的分析——大学レベルの複数学科タスクにおける大規模言語モデルのマルチモーダル理解と推論能力を評価、11.5K問題・30学科・32画像タイプをカバーし、現在のトップマルチモーダルモデルの真の実力と今後の発展方向を明らかにする"
@@ -2507,11 +2489,7 @@
         "On-Device AI"
       ],
       "categories": [
-        "AI Models",
-        "Edge Computing",
-        "Local AI",
-        "Tool Calling",
-        "Model Compression"
+        "ai-application"
       ],
       "title": "Needle 2：极致轻量のローカル AI ツール呼び出しモデル——45M パラメータでエッジインテリジェンスを実現",
       "description": "Needle 2 オープンソースプロジェクトの深度解析——45M パラメータのローカル AI モデル、14MB バイナリ、約28MB RAM消費、専門的なツール呼び出しと構造化データ抽出をサポート"
@@ -2529,7 +2507,7 @@
         "AI"
       ],
       "categories": [
-        "Technical Analysis"
+        "deep-analysis"
       ],
       "title": "Piコーディングアシスタントのコンテキスト圧縮：LLMコンテキストウィンドウ制限の技術的解決策",
       "description": "Piコーディングアシスタントがコンテキスト圧縮メカニズムを通じてLLMのコンテキストウィンドウ制限を突破し、長いセッションでの継続的なコーディング能力を実現する方法の詳細な解析"
@@ -2549,11 +2527,9 @@
         "Software Engineering"
       ],
       "categories": [
-        "Software Engineering",
-        "AI Programming",
-        "Architecture Design",
-        "Testing Practice",
-        "Programmer Growth"
+        "ai-application",
+        "developer-career",
+        "software-eng"
       ],
       "title": "Uncle BobのAIプログラミング論：テスト、アーキテクチャ、程序员価値の再定義",
       "description": "Robert C. Martin (Uncle Bob)のAIプログラミングに関する深い考察を深度解析——AIは高速コード生成を担当し、人間の代わりに要件、アーキテクチャ、検証制約に焦点を当てる"
@@ -2570,8 +2546,8 @@
         "coeffect system"
       ],
       "categories": [
-        "Paper Analysis",
-        "Programming Language Theory"
+        "research-paper",
+        "software-eng"
       ],
       "title": "時空間結合性：動的ソフトウェアアーキテクチャを再定義するプログラミングパラダイム",
       "description": "cordiverse/paper 論文の詳細解説。動的ソフトウェア結合のプログラミングパラダイム、Revertible Effects、Reactive Coeffects、Context Types などのコア概念をカバー"
@@ -2591,9 +2567,8 @@
         "CrewAI"
       ],
       "categories": [
-        "AI",
-        "Machine Learning",
-        "Agent Systems"
+        "ai-agent",
+        "ai-analysis"
       ],
       "title": "Agentic Design Patterns：AI Agent設計パターンでインテリジェントシステムを構築する完全ガイド",
       "description": "Agentic Design Patternsプロジェクトを深く探究し、aitesChain、路由、振り返り、ツール使用、計画立案、マルチエージェント連携などコアなAI Agent設計パターンを解説します。"
@@ -2610,7 +2585,7 @@
         "Visualization"
       ],
       "categories": [
-        "AI & ML"
+        "ai-analysis"
       ],
       "title": "AI Knowledge Graph：非構造化ドキュメントからインタラクティブな知識グラフへ",
       "description": "AI Knowledge Graph Generatorプロジェクトを深く解析し、非構造化テキストドキュメントをインタラクティブな知識グラフに変換する方法を解説"
@@ -2633,7 +2608,7 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "DeepSeek Harness 深層解析：AI Agentのエンジニアリング基盤とエコシステム全景（核心思想 + プロジェクト説明 + 詳細チュートリアル + 設計哲学）",
       "description": "DeepSeek Harness（DSH）の技術アーキテクチャと設計哲学を深層解析。核心思想：**AI Agentのエンジニアリング基盤は、モデルを強くするのではなく、Agentの動作をより制御可能・観測可能・拡張可能にするもの**——Cordis 4.0プラグインエンジン、デュアルSurfaceアーキテクチャ、リアルタイムテレメトリシステム、モジュール設計を通じて、DSHは完全なAgentランタイムインフラを構築。"
@@ -2651,8 +2626,8 @@
         "Cordis"
       ],
       "categories": [
-        "AI Framework",
-        "Developer Tools"
+        "ai-application",
+        "ai-tools"
       ],
       "title": "DeepSeek Harness：「すべてはプラグイン」哲学に基づくエージェント開発フレームワーク",
       "description": "DeepSeek Harnessプロジェクトの詳細分析、プラグインベースのアーキテクチャ、核心機能特性、DeepSeek AIが開発したこのオープンソースエージェント開発フレームワークの使い方を説明します。"
@@ -2675,7 +2650,7 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Ephemeral AI FS 深度解析：マルチエージェントワークスペース向けフォーク対応コンテンツアドレッシングストレージシステム（コアアイデア + プロジェクト説明 + 詳細チュートリアル + 設計哲学）",
       "description": "Ephemeral AI FS のコア設計哲学とフォーク対応コンテンツアドレッシングストレージアーキテクチャを深度解析。コアアイデア：**マルチエージェントコラボレーション環境では、ワークスペースのフォーク（fork）は異常ではなく常態**——従来のバージョン管理システムではブランチ処理時に大量的重複ストレージと複雑なマージ競合が発生するが、Ephemeral AI FS はコンテンツアドレッシングストレージ（CAS）、コンテンツ定義チャンキング（CDC）、Merkle インベントリの3つのコアテクノロジーの組み合わせにより、各エージェントのワークスペースが基盤となるコンテンツを共有しながら独立性を維持できるフォーク対応のストレージアーキテクチャを実現。プロジェクト説明：オープンソース、Rust/Python/Node.js マルチ言語 SDK、SQLite トランザクションによる一貫性保証、M0-M4 完全マイルストーンロードマップ。詳細チュートリアル：ゼロからの開発環境構築、インストール設定、クイックスタート例。設計哲学：パスアドレッシングよりコンテンツアドレッシング、マージ優先よりフォーク優先、軽量級トランザクションモデル、ストレージと計算の分離。"
@@ -2697,7 +2672,7 @@
         "Enterprise AI"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "マルチエージェントパイプライン誤謬：数週間かかる分析プロセスを30分に圧縮する方法",
       "description": "エンタープライズAIアーキテクチャにおける最も一般的な分散推論失敗パターン——マルチエージェントパイプライン誤謬（Multi-Agent Pipeline Fallacy）を深く解析します。本文では、分析システムの構築時にほとんどのチームが陥る2つの失敗モード——単一LLMエンドツーエンドデータアナリスト（浅い要約を生成し、因果関係を幻覚する）と過度に断片化されたマルチエージェントパイプライン（コンテキスト伝播の減衰、マチナイズなトークン消費）——を明らかにします。そして、確定的信号キュー、集中型推論所有権＋動的サブエージェント、知識グラフ制御プレーンという3本柱のソリューションと、有界調査ループの動作原理を提案します。"
@@ -2718,7 +2693,7 @@
         "Team Pipeline"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "oh-my-claudecode：Claude Code インテリジェントマルチエージェントオーケストレーショ framework 詳解",
       "description": "oh-my-claudecode（38.5k+ stars、MIT、TypeScript）を全面解析——Claude Code インテリジェントマルチエージェントオーケストレーショフレームワーク。コア設計哲学：ゼロ学習曲線、マルチエージェントオーケストレーショ、インテリジェントルーティング、スキル組合。詳細：19の専門エージェント、3層モデルルーティング、31のSkills、5段階Team Pipeline、Magic Keywords自然言語トリガー、安装設定教程、团队協調モード、ベストプラクティス。"
@@ -2739,7 +2714,7 @@
         "AI Agents"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "SwarmForge：tmuxベースのマルチAI Agentオーケストレーションプラットフォーム",
       "description": "SwarmForge（tmuxベースのAI Agentオーケストレーションプラットフォーム）を詳しく解説—— ワークフロー設定（two-pack/four-pack/six-pack）、Worktree隔離、Handoffプロトコル、憲法構造を通じて、複数のAIエージェントがソフトウェアプロジェクトを協調開発を実現。プロジェクトアーキテクチャ、3種類のプリセットワークフロー工作机制、設定駆動型設計理念、使用例などを網羅。"
@@ -2766,7 +2741,7 @@
         "Error Budget"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Aura 徹底解説：最小限でテスト可能な Rust コーディングエージェント——単一の while ループで Agent を構築する（コア思想 + プロジェクト概要 + 詳細チュートリアル + 設計哲学）",
       "description": "gyc567/aura（オープンソースプロジェクト、Rust、MIT ライセンス）を題材に、「最小限でテスト可能な Rust コーディングエージェント（a minimal, testable Rust coding agent）」を徹底解説。コア思想：「Stop prompting. Design the loop. Get a score.」（プロンプトを送るのをやめ、ループを設計し、スコアを得る）——毎回手動で Agent にプロンプトを送るのではなく、ループ構造を事前に設計し、Agent が固定のリズムで自律的に実行・報告・修正し、人間のゲートを通過した後にのみコードが反映される。製品レベルでは、Aura の力の源泉は繰り返し検証された洞察にある：単一の while(tool_use) ループ ＋ 少数精鋭のツールセットこそ Claude Code の全パワーの源であり、複雑さはループ構造ではなくツールに置くべきだということ。プロジェクト概要：Aura は自然言語のタスクを受け取り → 制御されたワークスペースのコンテキストを収集し → tokio シングルスレッドランタイム上で while(tool_use) ループを実行し → ツールを通じてファイルを変更して検証を実行し → 変更サマリーとテストレポートを出力；5 層アーキテクチャ（L1 CLI プレゼンテーション層 → L2 Session セッション層 → L3 Agent while ループドライバ → L4 ツールレジストリ/能力ゲート/事前チェック/レシート → L5 ModelGateway モデル層）；v1/v1.2/Phase 6-7 すべて完了、v0.1.0 リリース済み（5 プラットフォームビルドマトリクス + install.sh）、345+ テスト全緑、clippy 警告 0；参照プロジェクトは Claude Code（パターンとメカニズム）、pi_agent_rust（セキュリティモデル）、prime-agent（RLM プログラミングモデルとセッション/永続化の思想）。詳細チュートリアル：クイックスタート（cargo build、--fake-model でキー不要のテスト、OpenAI-compatible の実 API、--json 出力）、コアループ不変条件（唯一の終了条件：SIGINT / 予算枯渇 / ErrorBudget 枯渇 / モデルが非 Call を返す）、コンパイル可能な while ループ擬似コード、CLI パラメータ、設定優先度（CLI > config.toml > 環境変数）、ツール一覧と二段階実行（capability gate + regex 事前チェック）、ツールエラー回填＋ ErrorBudget（デフォルト 3 回）によるモデルの自己修復、RLM 式サブエージェント（admission handle + バックグラウンド task + ChildRegistry + agent_message）、scratchpad 永続作業記憶、Session 層 JSONL transcript + --resume、aura bench 評価フレームワーク（run/report/init + 8 シードタスク + 隔離ワークスペース + 定量指標）、compaction 階層コンテキスト、プラグイン v2（agent-plugins.org 仕様 + MCP）、Loop Engineering 開発方法論（LOOP.md/STATE.md/loop-budget/loop-constraints、L1→L2→L3 進化）。設計哲学：15 原則——KISS シンプル優先（「単一ループ + 14 ツールが Claude Code の全パワーの源」、あらゆる設計は「この層を減らせないか」と問う）、高凝集・低結合、明示的な能力境界（ツール内部でのパスホワイトリストの暗黙チェックを禁止）、二段階実行保護、ツール結果レシート（毎回呼び出し後に再注入、一回性の system prompt より N 倍強い）、静的システムリマインダー、テスト可能性優先（新規挙動には必ず単体テスト、モデルはデフォルトで決定論的 fake、100% カバレッジゲート）、インクリメンタル互換、復元可能性（失敗時は現場を保持し自動的な危険なロールバックはしない）、エビデンス駆動の主張（性能/安全/互換性の主張は evidence artifact に紐付ける）、公開 SDK と実装の分離、Graceful な SIGINT 割り込み、パラメータ検証先行、ストリーミング優先、明示的なトランケーション戦略；さらに借用取捨の原則——Claude Code はパターンとメカニズム、pi_agent_rust はセキュリティモデル、prime-agent は RLM プログラミングモデルを提供し、三者共通集合の外にある複雑な能力（トラストライフサイクル、マルチ provider、daemon マルチプロセス、TUI、RPC、Critic、長期記憶）はすべて延期または別仕様化される。"
@@ -2794,7 +2769,7 @@
         "Automated Trading"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Freqtrade 徹底解説：半年使って分かった、本当に暗号資産市場で稼げるのか（コア思想 + プロジェクト解説 + 詳細チュートリアル + 設計哲学）",
       "description": "人気の掘金（Juejin）ロングリード『半年 Freqtrade を使って、暗号資産市場で本当に稼げるのかを語る』を基に、Freqtrade（オープンソース、Python、GPL-3.0、暗号資産クオンツ分野の最高水準フレームワーク）を徹底解説。コア思想：**それはツールであって答えではない**——正しいアイデアをより良く実行できるが、間違ったアイデアを正しくはできない。Freqtrade の全ての力は「正直なバックテスト」から来る：未来データ漏洩を能動的に検出する lookahead-analysis / recursive-analysis を内蔵し、確定足のみで判断（リペイントなし）、Dry-Run フォワードテストを必須化し、過学習を最大の敵とみなす。プロジェクト解説：48.4k stars / 10.1k forks / 111 リリース / 31,465 コミット、ccxt ベースで現物 12 取引所 + 先物 6 取引所をサポート、Python 98.4%、5 つの実行モード（バックテスト / Hyperopt / Dry-Run / 本番 / FreqAI）、Telegram Bot + FreqUI の運用スタック。詳細チュートリアル：Docker 環境構築（TA-Lib コンパイルの罠を回避）→ new-config で設定生成 → new-strategy でダブル EMA 戦略を作成（populate_indicators / populate_entry_trend / populate_exit_trend）→ backtesting → lookahead/recursive 検証 → Hyperopt の正しい使い方（サンプル外 20-30% の保留、≤200 イテレーション）→ Dry-Run → 本番と Telegram 運用。設計哲学：正直さ最優先（ツールにアンチチートを内蔵）、ツールであって答えではない、検証の規律（Dry-Run はプロセスであって形ではない）、モジュール化と組み合わせ性（ccxt 抽象 + 設定駆動 50+ フィールド）、反過学習カルチャー、AI は思考を支援しても検証を代替しない。総合スコア 7.6/10——暗号資産クオンツの最高峰だが、参入障壁は現実にある。A 株ユーザーは vnpy を選ぶべき。"
@@ -2818,7 +2793,7 @@
         "Agentic Systems"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "LangGraph 徹底解説：3年間のグラフエンジニアリング実践総括——グラフで信頼できるAgentを構築する完全ガイド（核心理念 + プロジェクト解説 + 詳細チュートリアル + 設計哲学）",
       "description": "LangChain公式ブログ『3 Years of Graph Engineering with LangGraph』（Harrison Chase & Sydney Runkle、2026-07-22）を基に、'グラフエンジニアリング（graph engineering）'パラダイムとLangGraphフレームワークを完全解説。核心理念：エージェントシステムをグラフとして表現することで、あなた（構築者）がシステムの動作に関する先入観（preconceptions）をより制約された経路に押し込める——LLMの判断だけに頼らず、エージェントに特定の経路を辿らせたいときに行動をより緊密に制御できる。プロジェクト解説：LangGraphはLangChainチームが3年前に構築したエージェントオーケストレーションフレームワーク。現在は月間ダウンロード数65M+、スタートアップと大企業の双方が利用。人気の理由は'決定的（deterministic）な経路'と'エージェンティック（agentic）なステップ'のバランスを取っていること。詳細チュートリアル：グラフモデリングの3要素（ノードが仕事をする/エッジが次の展開を定義する/ステートマシンの視点）、グラフを使うべき場合（サポートエージェントが応答・エスカレーション前に分類、コーディングエージェントが変更提案前にリポジトリ調査、コンプライアンスワークフローが外部行動前に承認）と使うべきでない場合（ディープリサーチのような本質的にエージェンティックなタスクはagent harness/Deep Agentsを使う）、map-reduceとSend APIによる動的遷移、ノード内に完全なエージェントを入れる新パターンとdocsエージェント事例（Slackリクエスト→PR、ノードは決定的からエージェンティックへのスペクトラム上の異なる位置に配置）。設計哲学：グラフは認知アーキテクチャ——プロンプトがドメイン知識を運ぶように、グラフはシステムの動作に関する世界知識をエンコードする。モデルは価値を生む場所でのみ推論し、残りはコードが処理するため、エージェントはより安く、より速く、より予測可能になる。3年間の実践知見：エージェントグラフは通常DAGではない（リトライ、欠落情報の要求、検証後の修正、人間の入力を待つ一時停止など循環が必要）；ループは単純なグラフ（loop engineeringはgraph engineeringの簡易版、LangChain自体がLangGraph上に構築されている）；動的遷移が重要（実行時まで生成すべき仕事量が分からない——Sendで動的ルーティング）。"
@@ -2843,7 +2818,7 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Raft 深掘り：人間とAI Agentを本物のチームメイトのように協力させる（核心思想 + プロジェクト説明 + 詳細チュートリアル + 設計哲学）",
       "description": "raft.build の AX 設計哲学と Agent ネイティブ協業プラットフォーム Raft を深掘り解析。核心思想：**Agent はツールではなく、判断力を持つ参加者である**——Agent Inbox（プル型注意機構）と Held Draft（草稿ステートマシン）という2つの关键設計により、Agent が共有ワークスペースでいつ読むか、いつ返信するか、いつ黙るかを選択できるようにする。プロジェクト説明：Botiverse 開発、Claude/Codex/Kimi 等多ランタイム対応、永続化 Agent メモリ、マルチ Agent 協業、ローカルデプロイ。チュートリアル：Raft マルチ Agent エンジニアリングチームのゼロからの構築——Channel 作成、Agent 接続、メモリ設定、タスクルーティングと協業パターン。設計哲学：Agent Experience（AX）設計、Perception Empathy（認識共感）と Action Explicitness（行動明示化）、ターン制と継続的在場の根本的差異、伝統的な @mention ルールとの比較。"
@@ -2868,7 +2843,7 @@
         "Electron"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "bb 徹底解説：自己構築するエージェント IDE——すべてのプログラミング Agent をオーケストレーションするプログラマブル・ワークスペース（プロジェクト解説 + クイックスタート・チュートリアル + システムアーキテクチャ + 設計哲学）",
       "description": "get-bb/bb（GitHub のオープンソースプロジェクト、MIT ライセンス、1.6k stars）を題材に、『自己構築するエージェント IDE（The agent IDE that builds itself）』を徹底解説。核心理念：bb はコーディング Agent のためのプログラマブル・ワークスペース（programmable workspace for coding agents）である——ユーザーも Agent も第一級の操作主体（first-class operator）であり、デスクトップ App・Web App・CLI・HTTP API の4つのサーフェスすべてが第一級の地位を持つ。作業はスレッド（thread）の中で実行され、リアルタイム追従・随時の方向転換・別の Agent への引き継ぎができる。Agent はオーケストレーションされるだけでなく、SDK/CLI/HTTP API を通じて bb をプログラム的に利用でき、『オーケストレーターのオーケストレーション』と自己ブートストラップを実現する。プロジェクト解説：新しい Agent を発明するのではなく、既存の Claude Code・Codex・Cursor（ACP）・Pi・OpenCode・Grok Build・Hermes などの provider CLI（認証済みの資格情報を再利用）をオーケストレーションする。クイックスタート・チュートリアル：npx bb-app@latest → http://localhost:38886。CLI（bb skill list / config / env / ssh-target）。Node SDK（BBSdk：スレッドを spawn → wait idle → output）。システムアーキテクチャ：Server（SQLite が真実の源 + HTTP API + WebSocket イベントプッシュ、自身はステートレス）→ Host daemon（各実行マシンに常駐し、workspace を供給し、provider プロセスを実行）→ App → CLI。データモデルには Project/Source、Thread（standard/manager/child 委任）、Environment（managed/unmanaged）と Host が含まれる。2つの契約パッケージ @bb/server-contract と @bb/host-daemon-contract がコンポーネント間の境界を厳密に定義する。設計哲学の6原則：ユーザーと Agent の二重の第一級市民、拡張可能（ユーザーのインフラに適応し、フォークを強要しない）、柔軟で硬直的でない（強力なデフォルト + 再利用可能なプリミティブ）、どこでも作業できる（単一マシンからリモート/クラウドへ進化）、高速かつ理解しやすい、信頼と採用が容易（ローカルファースト）。帰納的見解：オーケストレーションは発明に勝る、スレッドこそ作業単位、契約駆動アーキテクチャ、SQLite 真実の源 + ステートレス Server、ローカルファースト + マネージドは段階的な拡張、匿名テレメトリはオフにできる。"
@@ -2893,7 +2868,7 @@
         "Agent Plugin"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "cc-master 徹底解説：任意のコーディング Agent セッションを長期プロジェクトのプロジェクトリードにする（プロジェクト解説 + クイックスタート・チュートリアル + システムアーキテクチャ + 設計哲学）",
       "description": "nemori-ai/cc-master（GitHub のオープンソースプロジェクト、TypeScript、PolyForm Noncommercial 1.0.0 ライセンス）を題材に、『コーディング Agent セッションを長期プロジェクトのプロジェクトリード（a project lead for long-running work）にする』を徹底解説。核心理念：cc-master は Claude Code、Codex、Cursor、kimi-code のいずれかのサポート対象コーディング Agent セッションを『プロジェクトリード』にする——あなたはアイデアを持ち込み、本当にあなたが必要とする少数の判断を下す；それは大目標の分解、独立したサブタスクの並列スケジューリング、進捗とクォータの追跡、そして明示的な目標に対する成果の検証を担う。Board（かんばん）はコンテキストリセットやセッションの引き継ぎをまたいで存続し、作業は単一の会話の記憶に依存しない。インストール：curl の一行コマンドで ccm エンジン + プラグインをインストール；プラグインは各 harness 向けにネイティブアダプターを生成する（Claude Code スラッシュコマンド /cc-master:as-master-orchestrator、Codex $cc-master-as-master-orchestrator、Cursor /as-master-orchestrator、kimi-code cc-master:as-master-orchestrator）。システムアーキテクチャ：3層プロダクトモデル（per-harness プラグインアダプター層 → ccm CLI + @ccm/engine エンジン → ccm web-viewer 読み取り専用ビュー）；Board v2 JSON データモデル（ナローワエスト設計）；8つの分散 Skill（master-orchestrator-guide / authoring-workflows / using-ccm / slicing-goals-into-dags / dev-as-ml-loop / engineering-with-craft / pacing-and-estimation / distilling-lessons-into-assets）；O/T1/T2/T3 統一モデル割り当て；7種類の dormant-until-armed Hooks；クォータ姿勢 + モンテカルロ納期予測；cross-harness の worker ディスパッチと Agent Registry。設計哲学：『指揮者は決して楽器を演奏しない』（コーディネーターは単元作業を自分でやらない）、注意力の再配分（注意力を本当に注ぐ価値のある場所へ再配分する）、六つの憲章目標、ship-anywhere（hooks は bash + node/JS のみ使用）、ナローワエスト原則（ごく少数の固定 board フィールドだけが hooks に依存される）、二重バージョン線の分離（プラグイン vX.Y.Z と ccm ccm-vX.Y.Z を独立してリリース）。明確な境界：これは『お願いすれば AI が全部やってくれる』ではない——センス、デザイン、方向性などあなたにしかできない判断は依然としてあなたのもの；10分で直せる 1〜2 行の修正に『プロジェクトリード』を呼ぶ価値もない。"
@@ -2923,7 +2898,7 @@
         "DevOps"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Agents in Orbs 徹底解説：エージェントがあなたがコンピュータの前にいない間も自分でコードを書く時代——Amp のリモート Orb ハンズオン、設計思想、5 つの核心インサイト",
       "description": "Amp 公式 2026-06-30 発表「Agents in Orbs」、2026-02-19 エディトリアル「The Coding Agent Is Dead」、Orbs ユーザーマニュアル、そして 2026-08-07「Size the Orbs of Production」価格表を基に、Amp「Orb」形態の製品像・技術詳細・設計思想を徹底解説する。記事で扱う内容：① Orb とは何か——Amp エージェントを動かす Debian 12 リモートマシン、分単位課金、5 分アイドルで自動停止；② 完全ハンズオン——Web/CLI `amp -ox`/TUI コマンドパレット/プラグイン `agent.createThread()` の 4 つの入口、`amp sync <thread>` 双方向同期、`--orb-size` によるスレッド単位サイジング、`.agents/setup` と `.agents/resume` のリポジトリライフサイクルフック、OIDC フェデレーション、Webhook と Portal；③ a1 5 段階価格表（a1.tiny/small/medium/large/xxlarge、$0.08/$0.17/$0.33/$0.66/$1.32 /時間）；④ 設計思想——「エージェントをエディタサイドバーから解き放つ」「能力は権限ではない」「結果単位で課金」「オンデマンドで起動し終われば眠る」「fan-out をローカルリソースの制約から解放する」；⑤ 5 つの核心インサイト——閾値の消失が並列潜能を解放する、無人運転が新しいデフォルトになる、エージェントとエディタが分離する、自己駆動のデリバリーが加速する、課金が席から分へ移行する。核心的主張：モデルが強ければ強いほど、単一マシンに閉じ込めてはならない。Orbs は Amp がエージェント時代に提示する工学的回答である。"
@@ -2945,7 +2920,7 @@
         "Agent Economy"
       ],
       "categories": [
-        "AI Analysis"
+        "ai-analysis"
       ],
       "title": "AI Agent 取引エコシステム完全解説：awesome-agent-trading 厳選リスト完全ガイド",
       "description": "GitHub の厳選リスト awesome-agent-trading を徹底解説：17 の Agent フレームワーク、20 の OpenClaw 取引スキル、8 の MCP サーバーから Agent のアイデンティティと決済プロトコルまで、AI Agent 取引エコシステムの全体像を1本の記事で解説。核心理念、プロジェクト概要、ゼロからの詳しいチュートリアル、要点まとめと設計哲学を収録。"
@@ -2970,7 +2945,7 @@
         "David Ahmann"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "FDE Guide 徹底解説：自律性の前に価値をエンジニアリングする——FDE と AI エンジニアのための本番級デリバリー方法論（プロジェクト概要 + 7 段階デリバリーサイクル + 12 ファクター価値エンジニアリングチュートリアル + 設計哲学）",
       "description": "davidahmann/fde-guide（GitHub オープンソースプロジェクト、Apache-2.0、著者 David Ahmann）を底本に、『フォワードデプロイエンジニア（FDE）と社内アプライド AI デリバリー』の方法論を完全解説する。核心思想は一言で：**Tokens は入力（Tokens are an input）。自律性は設計上の選択。受け入れられた結果（Accepted Outcome）こそが製品である。** プロジェクトは3つの深度を提供する：① The Guide（20分のメンタルモデル：FDE の4つの職責 = ディスカバリー/プロダクト/エンジニアリング/オペレーション；全体を貫く7段階デリバリーサイクル = 観察→憲章→メカニズム選定→制御されたスライス構築→証明→ローンチと所有権移管→運用・学習・退役）；② The Handbook（ライフサイクル playbooks + 12 ファクター AI 価値エンジニアリング：「受け入れられた結果あたりのコスト」と「実現済み純価値」を台帳とし、4つのハードゲート = 所有された結果 / 信頼できる独立検証者 / 境界づけられた権限と期待損失 / フルコスト後も正の価値ケース、残りのファクターは 0/1/2 で採点。採点は対話を支えるが、強いファクターは失敗したゲートを平均で帳消しにできない）；③ The Engineering Kit（実行可能アセット：制御された書き込み参照システム invoice-exception——『モデルは提案し、信頼できるソフトウェアが承認してコミットし、真実源の読み戻しが結果を証明する』——権限ポリシー、ツール契約、脅威モデル、回帰テスト、リリース証拠を含む；ハイブリッドシステム shipment-risk-triage——古典的 ML スコアリング + 決定論的ルーティング + 任意のモデル説明 + 人間レビュー——AI システムは agent ファーストである必要がないことを証明）。設計哲学：AI には『会計問題』がある——チームは変化した結果ではなく token・呼び出し・agent 数を計測する；システムを設計する前に実際の仕事を観察せよ（スライドの中のプロセスを自動化しない）；『AI を使う』はアーキテクチャ上の決定ではない——決定単位に分解し、最小の十分メカニズムを使う；能力は権限を授けない——モデルは常に提案のみ；価値エンジニアリング（valuemaxxing）は自動化の最大化ではなく、検証可能・運用可能・停止可能なシステムから得られる持続的な純価値の最大化である。記事には：プロジェクト概要、核心思想、7段階デリバリーサイクルと12ファクターの項目別チュートリアル、2つの実行可能例のアーキテクチャ分解、設計哲学5条、そして10項目にまとめた結論の見解が含まれる。"
@@ -2993,7 +2968,7 @@
         "Harness"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Graph Engineering（グラフエンジニアリング）2026 徹底解説：ループをグラフに配線する——ノード、エッジ、共有状態、そして誠実なハイプ検証",
       "description": "AI Builder Club の『Graph Engineering Guide (2026)』を底本に、2026 年半ばに X で爆発した「グラフエンジニアリング」パラダイムを完全解説：単一エージェントのループからマルチノードのエージェントグラフへ（ノードが仕事をし、エッジがルーティングし、共有状態がエッジに沿って流れる）。概念の起源（Peter Steinberger の問い、@rohit4verse の「org chart 組織図」メタファー）、ノード／エッジ／共有状態の三要素、ループとグラフの判断表、先行実装（LangGraph / AutoGen GraphFlow / Google ADK / A2A）の棚卸し、AI エンジニアリングの5層スタック（Prompt→Context→Harness→Loop→Graph）、そして最重要の「グラフエンジニアリングはただの slop か」という誠実な検証——言葉は新しく、仕組みは古く、移行は本物。中核的主張：まずループを極め、仕事そのものが強制するときだけグラフに分解せよ。"
@@ -3028,7 +3003,7 @@
         "MIT"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "T3 Code 徹底解説：5 つのコーディングエージェントを制御するオープンソース「agent harness control surface」——製品形態、実戦ハンズオン、設計思想",
       "description": "pingdotgg/t3code（GitHub 18k+ stars、MIT、オープンソース）を主軸に、T3 Code を層ごとに分解する：①プロジェクト概要——Web + デスクトップ + モバイルの 3 表面で Codex/Claude/Cursor/Grok/OpenCode の 5 プロバイダを制御するオープンソース「agent harness control surface」；②ハンズオン——`npx t3@latest` 起動、デスクトップインストール、5 プロバイダのインストールとログイン、4 つの権限モード（Supervised / Auto-accept edits / Auto / Full access）、リモートアクセス（LAN / Tailscale / T3 Connect / SSH）、4 つのソースコントロール（GitHub/GitLab/Bitbucket/Azure DevOps）、WebSocket + OAuth + DPoP 認証、キーバインド、スレッドピン；③技術アーキテクチャ——Effect RPC WebSocket、イベントソーシング・オーケストレーション（command→decider→event→projector）、5 つのプロバイダドライバ、チェックポイント（隠し git ref）、3 つの queue-backed worker、Rust リソース監視サイドカー；④6 つの設計思想——Open at the core、Performance without compromise、Remote ready、Multi-surface、Complexity at the adapter boundary、Event-sourced truth。核心主張：agent harness はフレームワークではなく control surface を必要とする製品形態であり、T3 Code はその判断の工学的実現である。"
@@ -3050,7 +3025,7 @@
         "DeepSeek"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Terminal-Bench 2.0 徹底解説：試験を本物のターミナルに移す——環境確認・コマンド実行・エラーからの復帰、そして 91.9% がトップの条件である理由",
       "description": "公式 tbench.ai と BenchLM の解説記事を基に、実ターミナル環境で実行される agentic ソフトウェアエンジニアリングベンチマーク「Terminal-Bench 2.0」を完全解説。HumanEval 式のチャット型コーディングベンチマークとの本質的な違い（モデルはコードを「答える」だけでなく、ターミナルワークフロー全体を「やり遂げる」必要がある：環境確認→ファイル読み書き→コマンド実行→エラーからの復帰→エンドツーエンド完了）、89 タスクがカバーする領域（ソフトウェアエンジニアリング/機械学習/セキュリティ/データサイエンス）、代表的な 6 タスクの詳細分析（Linux カーネルコンパイル、7z パスワードクラック、fasttext モデル学習）、BenchLM リーダーボードスナップショットの読み解き（GPT-5.6 Sol 91.9% が首位、Claude Mythos 5 88.0%、GPT-5.6 Terra 87.4%）、TB ベンチマークファミリー（1.0/2.0/2.1/3/Science/Challenges）と Harbor フレームワークの設計思想までを解説。核心となる主張：チャット型ベンチマークは「コードが書けるか」を問い、ターミナル型ベンチマークは「エージェントとして働けるか」を問う——まずこの行を確認せよ。HumanEval 満点のモデルでも、タスクの途中でエージェントを放置しかねない。"
@@ -3072,7 +3047,7 @@
         "Career"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Promptless「Writing code was hard, actually」徹底解説：「コードを書くことは元々難しくない」が流行語になった時、そろそろ決算をはっきりさせよう——市場、機械、そしてエンジニア",
       "description": "Promptless のエンジニアリングブログ記事「Writing code was hard, actually」を主軸に、900 字の短い文章がいかに 2025-2026 年に流行した「コードを書くことは元々難しくない」というナラティブを論破するかを徹底解説する。記事の内容：①プロジェクト概要——Promptless とは何か、なぜこの記事を深く読む価値があるか；②詳細チュートリアル——4 本の証拠ライン（タイミング、機械、市場、エンジニア）+ 1 つの正直な譲歩（「このスキルは希少になっている」≠「このスキルは元々すごくなかった」）+ 1 つのエンジニアへの警鐘（「エンジニアは彼らを平凡と呼ぶ道具を作った」）；③洞察の要約——記事は「AI がコードを安くした」と「コードは元々易しかった」を分ける；④設計哲学——希少性ナラティブへの、歴史への敬意への、エンジニアのアイデンティティへの 3 つの姿勢。核心主張：「スキルが安くなっている」を「スキルは元々平凡だった」と書き換えてはいけない——前者は誠実な市場評価、後者は歴史の書き換え。この短い記事は「AI が誰を置き換え/置き換えないか」の議論に最もクリーンな論証テンプレートを提供する。"
@@ -3096,7 +3071,7 @@
         "Open Source"
       ],
       "categories": [
-        "Analysis"
+        "deep-analysis"
       ],
       "title": "Claude Code 拡張フルセット徹底解説：gstack · Superpowers · Compound Engineering · ECC — AI アシスタントを 20 人分の仮想エンジニアリングチームに変える",
       "description": "eric-claude-code-dev プロジェクトが統合する 4 つの Claude Code 拡張ツールを徹底解説：gstack（YC CEO Garry Tan のソフトウェア工場、15 の専門ロール）、Superpowers（GitHub 元 CTO Jesse Vincent の自動トリガー開発ワークフロー）、Compound Engineering（Every 社の複利エンジニアリング、仕事をするたびに次が楽になる）と Everything Claude Code（Anthropic Hackathon 受賞の Token 最適化システム）。小学生にもわかる比喩で「AI を仮想エンジニアリングチームにする」という核となる考え方を解説し、完全なインストール手順、主要コマンドの詳細（/office-hours、/ce:brainstorm、/tdd など）、4 つのツールを組み合わせる 4 シナリオガイド、4 つの設計哲学（スキルはソフトウェア、自動トリガー、複利思考、サブ Agent オーケストレーション）を整理し、「コードを書くのは最後の一歩」「知識は人と一緒に消えずに蓄積する」などの核心的な考えをまとめます。"
@@ -3115,8 +3090,8 @@
         "AI Collaboration"
       ],
       "categories": [
-        "AI Tools",
-        "Development Efficiency"
+        "ai-tools",
+        "dev-efficiency"
       ],
       "title": "CodexLoom — Multi-Agent から Agent Team へ：AI エージェントをツールから真のチームへ",
       "description": "CodexLoom の Agent Team ベストプラクティスを徹底解説：なぜ複数のエージェントは Agent Team にならないのか、エージェントを一回限りの Task から長期的な責任主体へ変える方法、Profile・Message・Topic・Overview・External の5層構造で、Human の頭の中に集中していた責任をチーム全体が使える作業構造へ外化するプロセス。"
@@ -3142,7 +3117,7 @@
         "Machine Learning"
       ],
       "categories": [
-        "Analysis"
+        "deep-analysis"
       ],
       "title": "Harbor Framework 徹底解説：AI に「試験場」をつくる — Turing-Bench から Harbor への進化の道",
       "description": "Harbor Framework（laude-institute 製）を徹底解説：AI Agent を『コンテナ試験室』で公平に評価できる、原文を深く読めば誰でも理解できるオープンソースフレームワーク。本記事は小学生でもわかる比喩で、Terminal-Bench 2.0 公式評価ツール Harbor の核心概念（タスク / データセット / Agent / Trial / Job）を説明し、詳細なインストール・実行チュートリアル（Docker ローカル実行 + Daytona クラウド 32 並列）を提供し、6 つの設計哲学（モジュール化インターフェース、クラウドサンドボックスによる水平拡張、評価データパイプラインの一体化、デフォルト Linux、不正防止、RewardKit 軽量検証）を整理し、『評価はインフラである』『最小のエンドツーエンドを先に動かす』などの核心的見解をまとめ、LLM-as-a-Judge と MCP サイドカー・タスクの 2 つの実践チュートリアルの要点も紹介します。"
@@ -3159,8 +3134,8 @@
         "Herdr"
       ],
       "categories": [
-        "AI Tools",
-        "Development Efficiency"
+        "ai-tools",
+        "dev-efficiency"
       ],
       "title": "Herdr — AIコーディングエージェントの「住処」、AIエージェントを不掉線に保つ",
       "description": "Herdrプロジェクトの深掘り：Claude Code、Codex、Cursorなどの主流エージェントをサポートし、Rustで書かれた、Electron不要の terminalespace管理ツール。"
@@ -3182,7 +3157,7 @@
         "Bo Jie Li"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AI Agent って何？小学生でもわかる『深入理解 AI Agent』読書メモ",
       "description": "GitHub 34.5k スターのオープンソース神書『深入理解 AI Agent：设计原理与工程实践（設計原理とエンジニアリング実践）』を、いちばんやさしい言葉で解説。核心の公式 Agent = 脳 + 目 + 手足 をはじめ、10 章のエッセンス、95 個の付属実験チュートリアル、まとめられた核心的な考え方と設計哲学までまるごと。"
@@ -3204,7 +3179,7 @@
         "Cloud Native"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "Cloudflare Computer 深層解析：エージェントにコンピュータを提供する",
       "description": "Cloudflare Computer — Cloudflareのオープンソースバーチャルファイルシステムの包括的解析。その設計哲学、SQLite永続化アーキテクチャ、マルチバックエンド実行エンジン、FUSEマウントメカニズム、およびAIエージェントインフラストラクチャの将来のパラダイムを定義する理由を深く探求します。"
@@ -3226,7 +3201,7 @@
         "Local First"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "Cloudflare OS 深度解析：AI時代の生産性オペレーティングシステムを再定義",
       "description": "Cloudflare OS — CloudflareのオープンソースAI生産性環境を包括的に解析。その設計哲学、Gadgetサンドボックスアーキテクチャ、Gatekeeperセキュリティフレームワーク、非同期ヒューマンインザループメカニズム、そしてなぜそれがSaaSソフトウェアの未来パラダイムを体現するのかを深く探る。"
@@ -3251,7 +3226,7 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "Analysis"
+        "deep-analysis"
       ],
       "title": "Codex-Orchestration 徹底解説：1つのプラグインで Fable 5・Opus 5・Kimi K3 を Codex に組み込み、各 AI に異なる役割を担わせて協業開発を実現する方法",
       "description": "Cjbuilds/Codex-Orchestration（580+ stars）の包括的分析。このオープンソースプラグインは Codex タスクに Planner・Advisor・Designer・Executor の4つの役割を導入し、Claude Fable 5 で計画、Opus 5 でレビュー、Kimi K3 でデザイン、GPT-5.6 Luna で実装を行う。3つの核心問題、インストールチュートリアル、ワークフロー図、設計哲学、production-readiness audit から抽出したセキュリティ境界を解説。"
@@ -3274,7 +3249,7 @@
         "Consensus Planning"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Oh My Hermes 徹底解説：「複数の AI に議論させる」をエンジニアリング規律にするマルチエージェント編成フレームワーク",
       "description": "GitHub プロジェクト witt3rd/oh-my-hermes（OMH）を徹底解説——Nous Research の Hermes Agent のために作られたマルチエージェント編成スキル集で、oh-my-claudecode から着想を得つつ、Hermes のプリミティブに基づいて全面的に書き直されている。中核となる思想：単一の AI が一気に答えを出すと、自分自身にも見えない盲点が出やすい。OMH はプランナー、アーキテクト、批評者という三つのロールが互いに議論して合意に達し、その後エグゼキューターがコードを書き、ベリファイアが証拠を確認し、アーキテクトが最終審査を行う。本文では十のスキル（omh-ralplan / omh-ralph / omh-deep-research / omh-deep-interview / omh-autopilot とそれぞれの driver プレイブック）、ロール注入フック機構、原子状態管理、三振アウトのサーキットブレーカー、証拠は主張に勝るという鉄則、ファイル所有権の分離、.omh ディレクトリの「選択的共有」という慣習、そしてリポジトリに明記された十四条の設計哲学まで網羅。中核思想、プロジェクト概要、設計哲学から、ゼロからの詳細チュートリアル（インストール → 最初のプランニング → 実行ループ → 全自動パイプライン）と総括的な見解まで、一つの記事で徹底的に解説する。"
@@ -3296,7 +3271,7 @@
         "DevOps"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "OpenCodeReview 深度解析：Alibaba発のオープンソース AI コードレビューツール、精度が9倍に向上する秘密",
       "description": "OpenCodeReview — Alibaba発のオープンソース AI コードレビューツールを全面解析。決定論的エンジニアリングと LLM Agent の融合アーキテクチャ、精確な行レベルコメント、Alibaba内部で数万名の開発者にサービスし数百万のコード欠陥を発見した背景を深く探る。"
@@ -3315,7 +3290,7 @@
         "Code Analysis"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "open·kritt 深度解析：AI エージェントを編成して実際のコード脆弱性を発見する",
       "description": "open·kritt の詳細解析：複雑なセキュリティ監査を小さな集中タスクに分解し、複数の AI エージェントを並行実行し、構造化ワークフローで重複削除済み、ランク付け済み、検証済みのセキュリティ発見を出力するオープンソース AI セキュリティ研究プラットフォーム。プラットフォームの中核となるアイデアは実際のバグ報奨金ハンターの経験に基づいており、150 万ドル以上の収益を上げています。この記事の内容：核心理念、プロジェクトアーキテクチャ、インストール設定、詳細チュートリアル、設計哲学、セキュリティモデル、主要な洞察。"
@@ -3337,7 +3312,7 @@
         "PrimeIntellect"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "Prime Agent 深層解析：自己進化するRLMプログラミングエージェント",
       "description": "Prime Agent — PrimeIntellectのオープンソース再帰言語モデルエージェントの包括的解析。その設計哲学、RLMプログラミングモデル、継続的改善メカニズム、スキルシステム、およびAIプログラミングエージェントの将来のパラダイムを定義する理由を深く探求します。"
@@ -3359,7 +3334,7 @@
         "Agent Memory"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "PRO-LONG 深層解説：プログラマブルメモリが長期推論を実現",
       "description": "PRO-LONG — LLMエージェント向けの最小プログラマブルメモリフレームワークの包括的分析。設計思想、単一ファイルログアーキテクチャ、コード取得メカニズム、ARC-AGI-3における画期的成果、そしてエージェントメモリシステムの将来パラダイムについての深い洞察。"
@@ -3383,7 +3358,7 @@
         "Vercel"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Agent Plugins 徹底解説：Amazon・Cursor・Microsoft・OpenAI・Vercel が共同策定した AI エージェントプラグインの可搬（ポータブル）標準",
       "description": "agent-plugins.org が公開した Agent Plugins 仕様 v1.0.0 を徹底解説——Agent Skills と MCP servers に統一された可搬パッケージ形式を定義する、オープンでベンダーニュートラルなプラグインパッケージング標準。核心思想：AI エージェントの各クライアントは、同じ中身のコンポーネントであっても独自のプラグイン形式を発明しており、作者はクライアントごとにコンポーネントを組み替えたり複製したりしなければならない。Agent Plugins は「相互運用性の最小公約数」だけを定義する——共有コンポーネントは 1 つの予測可能な構造を使い、配布・インストール・権限・ユーザー体験・クライアント固有の機能は各クライアントの管理下に残す。本記事がカバーする範囲：なぜ必要なのか、ディレクトリ＝パッケージモデルとマニフェスト仕様、3 つの MCP トランスポート（stdio / Streamable HTTP / 旧 HTTP+SSE）、PLUGIN_ROOT と PLUGIN_DATA プラグイン変数、リバースドメインのクライアント拡張、段階的採用、障害分離、そして 10 の設計判断の背後にある哲学。核心思想・プロジェクト概要・設計哲学から、ステップバイステップのチュートリアル（最小 hello-plugin → 完全マニフェスト → スキルのパッケージ化 → MCP 設定 → クライアント実装）と論点のまとめまでを 1 本の記事にまとめる。"
@@ -3404,7 +3379,7 @@
         "Typosquatting"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "npm サプライチェーン危機深度解析：唯一「防止する方法がない」と言われる主流パッケージマネージャー——event-stream事件からエコシステムリスクまで",
       "description": "Kevin Patelのブログ記事『'No Way To Prevent This,' Says Only Package Manager Where This Regularly Happens』（2026-05-15）を切入点として、npmサプライチェーン攻撃の深层論理を完全に解析する。核心思想：**npmエコシステムの「防止できない」は技術的限界ではなく、意図的な選択の結果である**——デフォルトでのインストールスクリプト実行、パッケージ所有权検証の欠如、40段嵌套の依存関係ツリー，这些设计选择使每一次 `npm install` 都成为一场信任传递的赌博。当 Go/Rust 生态系统用强类型标准库和内置加密验证将供应链风险压制到接近零时，npm 选择了「便利性优先」，代价是整个社区每隔数月就要经历一次「完全不可避免」的灾难。本文从事件回顾、攻撃向量分析、设计哲学批判、跨生态对比、防御实践五个维度展开，提供系统性理解框架与可操作的安全加固方案。"
@@ -3428,7 +3403,7 @@
         "Zero Trust"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Cloudflare エージェントアクセスモデル（Agent Access Model）徹底解説：ランを信頼するな——ゼロトラストをネットワーク境界から単一アクションへ収斂させる",
       "description": "Cloudflare 公式ブログ論文『The Agent Access Model』（著者 Matt Silverlock、2026-08-05）を基に、AI エージェント向けアクセス制御モデル AAM を完全解説。核心思想：**ランを信頼するな（Never Trust the Run）**——BeyondCorp がネットワーク内の暗黙の信頼を排除したように、AAM はタスク実行グラフ内の暗黙の信頼を排除する。あるアクションの認可は次のアクションに引き継がれない——すべてのアクションは「エージェントが誰か、どのタスクの実行を認可されているか、グラフがすでに触れたポリシー関連リソースは何か」の3点でリアルタイム評価され、その累積状態はグラフの残存能力を狭めるだけ（広げることはない）。AAM はエージェントの4つの特性（短命性、機械速度、プロンプトは境界ではない、ホップを跨ぐ権限合成）に対応し、単一の意思決定を賢くするのではなく能力セットを小さくすることを主張。5原則（短期バインド付きクレデンシャル、ハーネス/ネットワーク層での強制、人間の承認は例外、証拠に基づく権限レビュー、トラスト・ラチェットによる単方向の能力縮小）を提示。リファレンスアーキテクチャ6コンポーネント（アイデンティティブローカー / タスク限定アクセスエンジン / 仲介層 / トラスト・ラチェット / グラントレビューループ / エージェントアクティビティログ）、夜間照合エージェントによるデータ窃取防止の完全ウォークスルー（t=0 ディスパッチ → t=1 ラチェット発動 → t=2 注入攻撃を拒否）、疲労しない人間による監督（UAC の教訓）、未解決のマルチエージェントアクセス制御問題（CI-Work 実測 15.8%〜50.9% のプライバシー違反率）まで詳説。"
@@ -3452,7 +3427,7 @@
         "Cognitive Surrender"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering 徹底解説（Addy Osmani 原著）：ターンごとの AI プロンプトをやめよ——仕事を発見し、割り当て、検証するループを設計せよ。そしてエンジニアであり続けよ",
       "description": "Addy Osmani（Google 元幹部、Google Cloud AI エンジニアリングディレクター）が個人ブログで公開したオリジナル記事『Loop Engineering』（2026-06-07）を完全解説。核心思想：loop engineering とは「エージェントにプロンプトを送る自分自身を、あなたが設計したシステムで置き換えること」——ループとは再帰的ゴール（recursive goal）であり、目的を定義すれば AI が完了まで反復する。冒頭で Peter Steinberger（「コーディングエージェントにプロンプトを送るのをやめろ。エージェントにプロンプトを送るループを設計すべきだ」）と Anthropic Claude Code 責任者 Boris Cherny（「私はもう Claude にプロンプトを送らない。私の代わりに Claude にプロンプトを送り、何をすべきか判断するループが動いている。私の仕事はループを書くことだ」）の二大名言がパラダイムを定める。収録内容：harness の一階層上に位置するループの概念（タイマーで動作し、サブエージェントを生み出し、自己給餌する）、5つの構成要素＋記憶（Automations/Worktrees/Skills/Plugins & Connectors/Sub-agents＋Memory）、Codex app と Claude Code のプリミティブ対比表、完全なループの姿（朝の自動化→トリアージスキル→worktree 分離→ドラフト/レビューのサブエージェント→コネクタが PR を開く）、ツール非依存の洞察、そしてループが代わりにやってくれない3つのこと（検証は依然あなたの責任、理解の腐敗、認知の降伏）。結びの金言：Build the loop. Stay the engineer.（ループを築け。だがエンジニアであり続けよ）。"
@@ -3477,7 +3452,7 @@
         "Satya Nadella"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "The Art of Loop Engineering 徹底解説（LangChain 公式）：4つのループの積み重ね——Agent ループから検証ループ、イベント駆動ループ、山登り改善ループへ、各層の LangChain プリミティブ",
       "description": "LangChain 公式ブログ『The Art of Loop Engineering』（著者 Sydney Runkle、2026-06-16、7分で読了）を完全解説。核心思想：コアな agent アルゴリズム自体がループ——LLM にコンテキストを与え、完了するまでツールをループで呼び出させる。だがこれは最も基本的なループに過ぎず、agent を動かす唯一のループではない。swyx の loopcraft（ループを積み重ねる技術）の思想を借用し、LangChain は4層のループを提案する：① Agent loop（モデルがタスク完了までツールを繰り返し呼ぶ——create_agent プリミティブ）；② Verification loop（grader が rubric に照らして出力をチェックし、不合格ならフィードバック付きで再試行——RubricMiddleware／after_agent hook。LLM-as-judge が古典的な実装）；③ Event driven loop（イベントが agent 実行をトリガーする——新ドキュメントの到着、cron スケジュール、webhook——agent はより大きなシステム内で継続的に動くコンポーネントになる——LangSmith Deployment の cron/webhooks、Fleet の channels/schedules、OpenClaw の heartbeats）；④ Hill climbing loop（すべての agent 実行が trace を生成し、分析エージェントが trace を読んで harness 設定を書き換える——プロンプト/ツール/grader の調整——LangSmith Engine。RL ファインチューニングやメモリ/スキル最適化にも拡張可能）。要点：第4ループの戻り矢印は頂上に戻るだけでなく、内部に届いて agent ループを直接更新する——外側ループの各サイクルが内側ループをより効果的にする。だが自動化は人間の排除を意味しない：各層に自然な人間監視ポイントがあり、機密性の高い操作（金融取引、DB 操作）にはライブでの人間レビューが必要。結びに Satya Nadella の言葉：学習ループを早期に構築する企業は、人間の判断とトークン資本が共に複利する場所で、再現が難しい優位性を築くだろう。"
@@ -3498,7 +3473,7 @@
         "Automation"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering オレンジブック徹底解説：Loop Engineering って何？もう聞くな——「プロンプター」から「システム設計者」へ",
       "description": "花叔（HuaShu）がオープンソース公開した『Loop Engineering オレンジブック』を完全解説——Loop Engineering を平易な言葉で解説する無料 PDF 書籍（v260615、MIT ライセンス）。核心思想：AI に手動でプロンプトする人であるのをやめて、代わりに AI にプロンプトするシステムを設計せよ。prompt→context→harness→loop の4層スタック、1つのループの5つの動き（自動化/ワークツリー/スキル/プラグイン/サブエージェント）+ メモリ、AI が自分のコードを採点できない理由、3つの実例ループ（Addy の朝のトリアージ / Stripe の Minions / スケジューリングの現実）、4つのコスト（検証負債/理解腐敗/token 爆発/認知的降伏）、§01〜§09 の章ごとのチュートリアルと「今日最初のループを構築する」実践ガイドまで網羅。プロジェクト概要、核心思想、設計哲学、見解のまとめを一気に解説。"
@@ -3523,7 +3498,7 @@
         "Automation"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering 徹底解説（Cobus Greyling 原著）：エージェントへの手動プロンプトをやめよ——仕事を発見し、タスクを割り当て、結果を検証するループを設計せよ",
       "description": "Cobus Greyling が Substack に公開した原著『Loop Engineering』（2026-06-09）を完全解説。核心思想：コーディングエージェントに逐ターンでプロンプトする立場から、仕事を発見し、エージェントにタスクを渡し、結果を検証し、状態を永続化し、次のアクションを決めるシステム（the loop）を設計する立場へのシフト。スケジュールで動くか、ゴール達成まで動き続ける。概念の進化（Context Engineering→Harness Engineering→Loop Engineering）、ハーネスとループの分業、五大ビルディングブロック＋メモリ（自動化/スケジュール、ワークツリー、スキル、プラグイン/コネクタ、サブエージェント＋記憶）、Boris Cherny / Peter Steinberger / Addy Osmani の実務者の見解、Grok/Codex/Claude Code のツール非依存な収束、そして飛ばせない現実（token コスト、理解負債、認知的降伏）まで一気に解説。"
@@ -3547,7 +3522,7 @@
         "Open Source"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "RTK（Rust Token Killer）徹底解説：単一 Rust バイナリの CLI プロキシが、エージェントが読む bash 出力を最大 90% 削減する——4つの圧縮戦略、Auto-Rewrite Hook から 64 モジュール構成まで",
       "description": "GitHub で爆発的に人気のオープンソースプロジェクト rtk-ai/rtk（75k+ stars、Rust、Apache-2.0、default branch develop）を徹底解説する「LLM コンテキスト向け CLI プロキシ」技術解説。核心思想：RTK はシェルコマンドをインターセプトし、出力が LLM コンテキストに届く前にフィルタリング・グループ化・トランケーション・重複排除を行う——「削るのは bash 出力であって、あなたの請求書ではない」。単一 Rust バイナリ、100+ 対応コマンド、1 コマンドあたり約 5〜15ms のオーバーヘッド、約 4.1MB。プロキシパターン（Claude → RTK → git の出力リダイレクト）、4つの圧縮戦略、Auto-Rewrite と Suggest の 2 つの Hook 戦略（100% vs 約 70〜85% の採用率）、5つの設計原則（Single Responsibility / Minimal Overhead / Exit Code Preservation / Fail-Safe / Transparent）、6 フェーズのコマンドライフサイクル（PARSE→ROUTE→EXECUTE→FILTER→PRINT→TRACK）、12 戦略のフィルタリング分類法、SQLite トークントラッキングと rtk gain 分析、-v/-vv/-vvv と -u のグローバルフラグ、config.toml と失敗時 tee フォールバック、15 の AI ツール統合（Claude Code/Gemini/Copilot/OpenCode など）、デフォルト無効のテレメトリ設計、そして 75k stars の背後にあるエンジニアリング哲学とアーキテクチャ決定記録（なぜ Rust/SQLite/anyhow/Clap なのか）までを 1 本の記事にまとめる。"
@@ -3568,7 +3543,7 @@
         "AI"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "OpenAI Evals まとめ：19K Star の LLM 評価フレームワーク——コードを書かずに高品質ベンチマークを構築",
       "description": "OpenAI Evals——OpenAI 公式の LLM 評価フレームワークの完全解析。19,105 Star、3,047 Fork。核心思想：LLM アプリケーション開発において、高品質な評価を構築することが最もインパクトのある行動。2 つの評価パラダイム：基本評価（Match/Includes/FuzzyMatch/JsonMatch）とモデル採点評価（fact/closedqa/battle）。YAML 設定だけで実行可能、評価コード不要。評価レジストリ、データフォーマット仕様、ゼロからの評価構築チュートリアル、Greg Brockman の評価重要性に関するコアインサイトを網羅。"
@@ -3590,7 +3565,7 @@
         "Sandbox"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AutoHarness 徹底解説：「小モデル + Harness」が「大モデル」を上回る仕組み——LLM エージェント向けコードハーネスを自動合成するオープンソース Rust ライブラリ",
       "description": "gyc567 が公開した AutoHarness を徹底解説——Rust 製のライブラリ兼 CLI ツールで、LLM エージェント向けのコードハーネスを自動的に「合成・最適化」します。AutoHarness 論文（arXiv:2603.03329）の手法を再現し、木探索 + Thompson サンプリングでハーネスコードを反復改良。145 の TextArena ゲームで平均 14.5 イテレーションで 100% の合法アクション率に到達し、「小モデル + Harness > 大モデル」という主張を実証しています。コア思想、アーキテクチャ、設計哲学から、チュートリアル、機能一覧、結論までを 1 記事で網羅。"
@@ -3612,7 +3587,7 @@
         "Salvatore Sanfilippo"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "DwarfStar (ds4) 徹底解説：Redis 作者 antirez が作ったローカル LLM 推論エンジン——DeepSeek V4 Flash に特化した垂直統合ソリューション",
       "description": "antirez（Redis 創設者 Salvatore Sanfilippo）が公開した DwarfStar（ds4）を徹底解説——DeepSeek V4 Flash/PRO と GLM 5.2 に特化した小型ネイティブ推論エンジン。約 65,000 行の C コードで Metal/CUDA/ROCm 3 バックエンド、SSD ストリーミング、パイプライン並列、DSpark 推測デコーディング、ネイティブコーディングエージェント、OpenAI 互換 API を一つの垂直統合スタックとして実現。M5 Max で 87 t/s プリフィル、34 t/s 生成；分散プリフィルは最大 674 t/s。コア思想、アーキテクチャ、設計哲学からチュートリアル、機能一覧、要点まとめまでを網羅。"
@@ -3632,7 +3607,7 @@
         "LLM"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "GOAL.md 深度解説：AI による自律的コード改善のミニマルフレームワーク — 数字ひとつで可能にする",
       "description": "GOAL.md を完全解析 — AutoHarness プロジェクトが提案した、AI エージェントが自律的にコードを改善するためのファイル形式。核心思想は驚くほどシンプル：数字を出力するスコアリングスクリプト（Fitness Function）を書き、目標とアクションカタログを定義する GOAL.md ファイルを作成し、エージェントにスコアを上げる方法を考えさせる。コア概念（適応度関数、アクションカタログ、改善ループ、動作モード）、設計哲学、完全チュートリアル、実践例を網羅。"
@@ -3653,7 +3628,7 @@
         "Prompt Engineering"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering まとめ：プロンプティングをやめ、AI エージェントを自律稼働させるループを設計せよ",
       "description": "Loop Engineering——Cobus Greyling が提唱する AI エージェント ループエンジニアリング フレームワークの完全解析。核心思想：もう AI にプロンプトする必要はない。AI に自動でプロンプトするシステムを設計すべきだ。5 つのビルドブロック（自動化/スケジュール、ワークツリー、スキル、プラグイン/コネクタ、サブエージェント）+ メモリ/ステート、7 つの本番パターン（デイリートリエージュ、PR ベビーシッター、CI スイーパー、依存関係スイーパー、チェンジログドラフター、マージ後クリーンアップ、Issue トリエージュ）、L1 レポートから L2 補助修正から L3 無人運用への段階的自律、そしてフルツールエコシステム。核心思想、設計哲学、フルチュートリアル、機能一覧を網羅。"
@@ -3674,7 +3649,7 @@
         "Prompt Engineering"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering 実践ガイド：自己改善する AI Agent ループシステムの構築法",
       "description": "@elune0x のバイラル X ポスト（373K 閲覧）を深く解析 — 2026 年 AI Agent 開発のパラダイムシフト。核心思想：もう AI にプロンプトする必要はない。AI に自動でプロンプトするシステムを設計すべきだ。4 つのループタイプ（Heartbeat/Cron/Hook/Goal）、5 つのコアコンポーネント（Worktrees/Skills/Connectors/Subagents/State）、モデルルーティングによるコスト最適化（60-80% 削減）、よくある失敗モードと対策、そしてフル実践チュートリアル。設計哲学からコード例まで網羅。"
@@ -3696,7 +3671,7 @@
         "VeOps"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "OneTerm 深度解説：VeOps オープンソース・バスティオンホスト — 4A セキュリティ概念に基づくエンタープライズ級アクセスセキュリティと運用監査ソリューション",
       "description": "VeOps が開発した OneTerm を完全解析 — 4A セキュリティ概念（認証・認可・アカウント・監査）に基づいた、シンプルで軽量、柔軟なエンタープライズ・バスティオンホスト。Go バックエンド + Vue.js フロントエンド + Apache Guacamole プロキシにより、SSH/RDP/VNC/Telnet/データベースなどマルチプロトコル安全アクセス、セッション録画・再生、コマンドテンプレート制御、時間/IP アクセスポリシー、OAuth2/LDAP/CAS SSO、SFTP ファイル転送、VeOps CMDB 連携によるワンクリック資産同期を提供。コアアイデア、アーキテクチャ、設計哲学、Docker Compose デプロイチュートリアルから機能一覧まで。"
@@ -3717,7 +3692,7 @@
         "DevTools"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "sentrux 深度解説：AI エージェントのアーキテクチャセンサー — フィードバックループを閉じ、コード品質を再帰的に自己改善する純 Rust ツール",
       "description": "sentrux を完全解析 — AI エージェントがフィードバックループを閉じ、コード品質の再帰的な自己改善を可能にするリアルタイムアーキテクチャセンサー。純 Rust シングルバイナリ、ランタイム依存ゼロ、tree-sitter プラグインで 52 言語をサポート。ライブ依存性ツーマップ可視化、5 つの根本原因指標（モジュール性・非巡回性・深さ・平等性・冗長性）の統合品質スコア、MCP サーバー統合（Claude Code/Cursor/Windsurf/OpenCode）、TOML ベースのルールエンジン、CI 品質ゲートを提供。コア問題、設計哲学、アーキテクチャ、完全インストールチュートリアルから機能一覧まで。"
@@ -3739,7 +3714,7 @@
         "Database"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "system-design-primer 徹底解説: システム設計面接の「バイブル」——ゼロから大手テックまでの完全な学習パス",
       "description": "Donne Martin 氏が公開した system-design-primer を徹底分析——GitHub で約36万スターを獲得し、全サイト上位 5〜8 位に常時ランクインする最も人気のあるオープンソースリポジトリです。「大規模システムの設計を学び、システム設計面接に備える」という動機から、CAP 定理・整合性/可用性パターン・キャッシュ戦略・データベースシャーディングなど 16 のトピック、完全解答付きの設計問題 8 問、22 社の実在アーキテクチャ、Anki 間隔反復フラッシュカード、そして全体を貫く「Everything is a trade-off（すべてはトレードオフ）」という核心哲学と 4 ステップ面接法までを解説します。"
@@ -3762,7 +3737,7 @@
         "TypeScript"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AgentRecall-X 徹底解説：訂正から学ぶ Agent メモリと、正直な計測革命",
       "description": "Goldentrii がオープンソースで公開する AgentRecall-X —— 「訂正から学ぶ」Claude Code メモリシステムであり、agent が本当にミスを繰り返さなくなったかを数値化する唯一のオープンソースプロジェクトを徹底分析。「統治された訂正台帳」と「欠けていた計測器」という二つの核、認知心理学に基づく五層メモリモデル、正直な 35.3% の捕捉率と 0/3 の遵守データ、/arstart /arsave /arrecall /arreflect のセッションループ、完全な MCP 導入チュートリアル、そして「自動化の原則」という設計哲学まで、312 stars で agent メモリ市場全体を揺るがすプロジェクトを 1 記事で解説します。"
@@ -3784,7 +3759,7 @@
         "Low-end Hardware"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AirLLM 徹底解説：層ごとの推論で70B大規模言語モデルを4GB GPUで動かす革命",
       "description": "オープンソースプロジェクト AirLLM を包括的に分析 —— 量子化も蒸留も枝刈りもせず、レイヤーごとのロード技術で70Bパラメータの大規模言語モデルを単一の4GB GPUで推論。インストールからAPIの使い方、動作原理から設計哲学まで、26,000スター超のプロジェクトの核となる考え方を解説。"
@@ -3806,7 +3781,7 @@
         "Qwen3.5"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AREX 徹底解説：BAAIが公開した再帰的自己改善型ディープリサーチエージェント",
       "description": "BAAI（北京智源人工知能研究院）が公開したAREXを包括的に分析 —— 再帰的自己改善型ディープリサーチエージェント。arXiv 2607.21461の核となる考え方「発見と検証の非対称性」から二重ループフレームワーク、AREX-Turbo / AREX-Baseモデルから完全な使用チュートリアルまで、このApache 2.0オープンリサーチモデルの設計哲学を解説。"
@@ -3829,7 +3804,7 @@
         "Performance per Dollar"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Kimi K3 × AMD MI355X 徹底解説：メモリは堀（モート）なのか？",
       "description": "Wafer AI が AMD MI355X 上で 2.8T パラメータのオープンソースモデル Kimi K3 を 952 tok/s/ノード で稼働させた第一級のエンジニアリング記録を徹底分析。核となる論点「メモリは堀なのか」から、投機的デコードと AITER Prefill 最適化、そして MI355X が 48 tok/s/$ で B200 を完全に打ち負かす性能対価格比まで。メモリ容量が 2.8T モデル規模で初めて NVIDIA に対する定量化可能な優位に変わった理由と、CUDA の堀が本当に終わりを迎えつつあるのかを解き明かす。"
@@ -3852,7 +3827,7 @@
         "Local-first"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "LoopX 徹底解説：働けるAgentを、管理可能・振り返り可能・継続改善可能なデジタル従業員につなぐ",
       "description": "オープンソースプロジェクト LoopX を包括的に分析 —— 長期実行AIエージェントチーム向けの軽量なループエンジニアリング状態カーネル＆エージェント非依存のローカルコントロールプレーン。インストールからCLIの使い方、7層アーキテクチャから設計哲学まで、CodexやClaude Codeなどのエージェントでクロスターン・クロスツールの長期タスクを完遂させる方法を解説。"
@@ -3877,7 +3852,7 @@
         "TypeScript"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "next-forge 徹底解説：Vercel が公開した本番グレードの Next.js Monorepo テンプレート",
       "description": "Vercel 公式がオープンソースで公開する next-forge —— Turborepo ベースの本番グレード Next.js アプリテンプレートを徹底分析。SaaS を素早く立ち上げるために設計されており、「Fast・Cheap・Opinionated・Modern・Safe」の五大設計原則から、apps/ + packages/ の monorepo アーキテクチャ、Clerk 認証・Stripe 決済・Prisma データベースから AI 統合まで 18+ の共有パッケージ、さらに初期化からデプロイまでの完全チュートリアルまで、7.5k stars を集めるテンプレートが「次の SaaS の最良の出発点」と呼ばれる理由を 1 記事で解説します。"
@@ -3901,7 +3876,7 @@
         "CodeToTokenTransformStream"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "shiki-stream 徹底解説: LLMが出力するコードをまるでタイプライターのようにリアルタイムハイライトする",
       "description": "Anthony Fu（antfu）氏が公開した shiki-stream を徹底分析。Web Streams API を基盤とし、“LLM が生成するコード”のユースケースに特化したストリーミング構文ハイライトを実現します。「コードは徐々に届くのだから、ハイライトも徐々に進めるべき」という核となる発想から、テキストストリームをトークンストリームに変換する CodeToTokenTransformStream、文脈によって意味が変わる問題を解決した recall-token 機構、Vue/React/Solid/Svelte 対応レンダラー、充実の導入チュートリアルまで、約594スターのこのプロジェクトが公式の @shikijs/stream になった理由を解説します。"
@@ -3923,7 +3898,7 @@
         "Token Economics"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "DeepSeek V4 Flash 0731 徹底分析：reasoning モデルのコストと知能革命",
       "description": "DeepSeek V4 Flash 0731を包括的に分析——284BパラメータのMoEアーキテクチャ、1Mコンテキストウィンドウ、入力Token $0.14/Mのreasoningモデル。Intelligence Indexスコアからコスト構造、Mixture of Experts設計からオープンソースエコシステムまで、一記事で深く解説。"
@@ -3945,7 +3920,7 @@
         "arXiv"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Harness 効果：オーケストレーション設計がエンタープライズ Agentic AI の Token 経済学をどう決定するか",
       "description": "arXiv 2607.06906 論文を深く分析——The Harness Effect。Token Maxing 問題、6つのメカニズムファミリー、Harness Leverage 現象、エンタープライズ級 Agent オーケストレーション層の設計哲学と経済モデル体系的に整理。"
@@ -3967,7 +3942,7 @@
         "Coding Agent"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Grok 4.3 徹底解説：xAI 次世代推論モデルの全方位レビュー",
       "description": "xAI がリリースした Grok 4.3 を徹底分析。Artificial Analysis Intelligence Index で 53 点を獲得し、agentic 性能の向上、入力価格 約40% 減、出力価格 約60% 減を実現。アーキテクチャ設計からベンチマーク、コスト分析から利用チュートリアルまでを一気に深掘り解説します。"
@@ -3989,7 +3964,7 @@
         "MCP"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Reasonix 徹底分析：DeepSeek ネイティブ ターミナル コーディング Agent のアーキテクチャ革命",
       "description": "DeepSeek のプレフィックス キャッシュを中心に構築されたターミナル コーディング Agent である Reasonix の総合分析。キャッシュ優先アーキテクチャから単一バイナリ配布、サブ Agent から ACP エディタ統合まで、その設計哲学と技術詳細を一記事で深く解説。"
@@ -4011,7 +3986,7 @@
         "3D Generation Model"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "TRELLIS.2 徹底解説：Microsoft 4Bパラメータ3D生成モデルの革命的ブレークスルー",
       "description": "Microsoft TRELLIS.2の包括的分析—— ネイティブ3D VAEとO-Voxelスパースボクセル表現に基づく初の4Bパラメータ画像から3D生成モデル。アーキテクチャ設計から使用チュートリアル、核心的イノベーションから設計哲学まで、一記事で深く解説。"
@@ -4032,7 +4007,7 @@
         "Prompt Engineering"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "コーディングAgentの再帰的自己改善：一つのプロンプトからSOTA結果までの完全な実践",
       "description": "Clineチームが再帰的自己改善（RSI）技術を通じて、たった1つのプロンプトでコーディングAgentを17時間連続実行させ、Terminal-Bench 2.1ベンチマークで88.8%のSOTAスコアを達成し、コストはわずか$49.8で、Fable 5の$552を大幅に下回った方法を深く分析します。プロジェクト背景、ステップバイステップチュートリアル、中核見解の要約、設計哲学の分析を含む。"
@@ -4054,7 +4029,7 @@
         "Human-Agent Collaboration"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Buzz徹底分析：Blockが打造的「人機共處」ワークスペースプラットフォーム",
       "description": "Buzzの全面解析 — 自托管のNostrリレー型ワークスペース、人間とAI Agentが同一チャンネル、同一アイデンティティ、同一イベントログを共有。設計哲学、Agent原生理念、ワークフロー自動化、アーキテクチャ設計を深く掘り下げる。"
@@ -4076,7 +4051,7 @@
         "MCP"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Open Design 徹底分析：設計の未来を再構築するオープンソースのClaude Design代替",
       "description": "Open Design — オープンソース、ローカルファーストのClaude Design代替の包括的分析。設計哲学、アーキテクチャ、25+ CLIサポート、151のデザインベース、そしてなぜAgent時代にとって決定的に重要なのかを深く探求します。"
@@ -4094,7 +4069,7 @@
         "privacy"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Harper 徹底分析：Automatticが買収したオープンソースの文法チェッカーがGrammarlyに挑戦する理由",
       "description": "Harperは無料、オープンソース、完全ローカル動作の英語文法チェッカーで、Rustで書かれ、2024年末にWordPressの親会社Automatticに買収されました。本記事では公式リポジトリ、公式サイト、複数の報道を基に、技術原理、ビジネスロジック、そして現実的な短所を深く分析します。"
@@ -4114,9 +4089,9 @@
         "模型优化"
       ],
       "categories": [
-        "深度分析",
-        "技术突破",
-        "AI前沿"
+        "ai-analysis",
+        "deep-analysis",
+        "tech-breakthrough"
       ],
       "title": "Qwen3-4B 克劳德幻境5推理踪迹蒸馏：100%自一致性的突破",
       "description": "深度解析@waterloo_intern团队利用2.3M克劳德幻境5推理轨迹蒸馏Qwen3-4B，实现100%自一致性、零觅语变异的突破性成果。以下全面分析技术细节、业务影响和长远意义。"
@@ -4135,7 +4110,7 @@
         "Cryptocurrency"
       ],
       "categories": [
-        "Daily Report"
+        "daily-report"
       ],
       "title": "CryptoPulse デイリーレポート - 2026年5月12日",
       "description": "CryptoPulse暗号化通貨市場デイリーレポート。BTCサイクル分析、オンチェーンメトリクス、DeFi市場データ、最新ニュースを含む。"
@@ -4152,7 +4127,7 @@
         "Multimodal AI"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "AI出力帯域幅の「HTMLハッカー時代」：Karpathyの投稿がインターフェースボトルネックを白ocopeyした",
       "description": "KarpathyとThariqのHTMLテクニックの背後にある人と機械のインターフェース帯域幅の非対称性、そしてAI経済モデルへの深い影響の分析。"
@@ -4172,7 +4147,7 @@
         "Sandbox Engine"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "YouWare AIプログラミングコミュニティプラットフォーム徹底分析レポート：2025年最もホットなAIプログラミング創作プラットフォーム完全レビュー",
       "description": "YouWare AIプログラミングコミュニティプラットフォームの完全レビュー。製品機能分析、ビジネスモデル研究、技術アーキテクチャ解析、競争優位性評価、市場見通し予測を含む。わずか2カ月で8000万ドルの評価額を達成したAIプログラミングプラットフォームが、従来のプログラミング手法を覆す。"
@@ -4192,7 +4167,7 @@
         "Business Writing"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Grammarly AIライティングアシスタント徹底分析レポート：2025年、4000万ユーザーに信頼されるスマートライティング専門家の完全レビュー",
       "description": "Grammarly AIライティングアシスタントプラットフォームの完全レビュー。製品機能分析、ビジネスモデル研究、技術アーキテクチャ解説、競争優位性の評価、市場展望の予測を収録。世界最大のAIライティングアシスタントプラットフォームであり、学生、ビジネスパーソン、企業チームに最適です。"
@@ -4212,7 +4187,7 @@
         "Smart Summaries"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Otter.ai AI会議アシスタントプラットフォーム徹底分析レポート：2025年95%精度のスマート書き起こし専門家の完全レビュー",
       "description": "Otter.ai AI会議アシスタントプラットフォームの完全レビュー。ビジネスモデル分析、技術アーキテクチャ評価、競合優位性分析、市場見通し予測を含む。95%の書き起こし精度を持つリアルタイム会議記録の達人。企業コラボレーションと業務効率向上に適しています。"
@@ -4232,7 +4207,7 @@
         "Role-Playing"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "PolyBuzz AI キャラクター チャット プラットフォーム徹底分析レポート：2025年、2,000万キャラクター ライブラリを誇るAI会話のイノベーター完全レビュー",
       "description": "PolyBuzz AI キャラクター チャット プラットフォームの完全レビュー。ビジネスモデル分析、技術アーキテクチャ評価、競争優位性分析、市場見通し予測を含む。2,000万を超えるAIキャラクターを擁する革新的なチャット プラットフォーム。娯楽、創作、ロールプレイに最適。"
@@ -4252,7 +4227,7 @@
         "AI Platform"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Chub.ai プラットフォーム徹底レビュー：2025年AIキャラクターチャット領域のプロフェッショナルプラットフォーム完全分析レポート",
       "description": "Chub.ai AIキャラクターチャットプラットフォームの完全レビュー。AIキャラクターのカスタマイズ、無検閲対話、マルチAPI対応、分岐対話システム、技術アーキテクチャ、ビジネスモデル、市場パフォーマンスの分析を網羅。高度にカスタマイズ可能なAI対話体験を提供するプロフェッショナルなAIキャラクター作成プラットフォームを詳細に解説。"
@@ -4272,7 +4247,7 @@
         "Data Quality"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Prolific AI データ収集プラットフォーム徹底分析レポート：2025年高品質なヒューマン データ サービス リーダーの完全レビュー",
       "description": "Prolific AI データ収集プラットフォームの完全レビュー。ビジネス モデル分析、技術アーキテクチャ評価、競争優位性分析、市場見通し予測を含む。学術研究、AIトレーニング、製品開発に適したプロフェッショナルなヒューマン データ収集サービス。"
@@ -4292,7 +4267,7 @@
         "AI Entertainment"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "CrushOn.AIプラットフォーム徹底レビュー：2025年AIバーチャルキャラクターチャット分野のトッププロダクト完全分析レポート",
       "description": "CrushOn.AIバーチャルキャラクターチャットプラットフォームの完全レビュー。AIチャット機能、キャラクターカスタマイズ、コミュニティ交流、技術アーキテクチャ、ビジネスモデル、市場パフォーマンスを分析。ユーザーに無制限のバーチャルキャラクター交流体験を提供するプロのAIコンパニオン製品の詳細解説。"
@@ -4312,7 +4287,7 @@
         "EdTech"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Gauth AIオンライン宿題チュータープラットフォーム徹底レビュー：2025年の学生必携AIアシスタント完全分析レポート",
       "description": "Gauth AIオンライン宿題チュータープラットフォームの完全レビュー。AIスマート解法、写真問題検索、マルチカバレッジ科目、エキスパートチューター、技術アーキテクチャ、ビジネスモデル、市場分析を含む。学生向け即時・正確な学習サポートを提供するプロフェッショナルな学習補助ツールの詳細分析。"
@@ -4332,7 +4307,7 @@
         "Social Media"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Beacons.ai クリエイター向けオールインワン・ビジネスプラットフォーム徹底レビュー：2025年クリエイターエコノミー必携ツールの完全分析レポート",
       "description": "Beacons.ai クリエイター向けオールインワン・ビジネスプラットフォームの完全レビュー。AI機能、Link-in-Bio、クリエイターストア、メールマーケティング、価格戦略、競合比較、市場分析を網羅。$29.8Mの資金調達を背景に急成長する業界の新星をプロフェッショナルな視点で詳細解説。"
@@ -4352,7 +4327,7 @@
         "Startup Tools"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Framer.com ノーコードWebサイトデザインプラットフォーム徹底レビュー：2025年デザイナーが選ぶWebサイト作成ツールの総合分析レポート",
       "description": "Framer.com ノーコードWebサイトデザインプラットフォームの完全レビュー。Figma連携、AI機能、価格戦略、競合比較、市場分析を網羅。プロ向けデザイナーWebサイト作成ツール、$62.6Mの資金調達を背景に台頭する業界の新星を詳細に解説。"
@@ -4372,7 +4347,7 @@
         "Investment Analysis"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Klaviyo プラットフォーム徹底分析レポート：2025年 B2C CRMマーケティング分野のリーダー総合レビュー",
       "description": "Klaviyo プラットフォームの完全レビュー。ビジネスモデル分析、中核機能の詳細解説、価格戦略、市場競争力、投資価値を収録。167,000以上のブランド顧客にサービスを提供するプロフェッショナルなB2C CRM・メールマーケティングプラットフォーム。"
@@ -4392,7 +4367,7 @@
         "Ad Monetization"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Fandom.com徹底分析レポート：世界最大のファンコミュニティプラットフォームのビジネスモデルと成長戦略を完全解説",
       "description": "Fandom.com完全レビュー分析。wikiプラットフォームのビジネスモデル、ユーザー成長戦略、技術アーキテクチャ、市場における競争上の地位、将来の発展機会を網羅。月間アクセス数3億超の世界最大のファン向けナレッジベースプラットフォームを深く解説します。"
@@ -4412,7 +4387,7 @@
         "Photo Enhancement"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "PicWish AI写真エディタ徹底レビュー：2025年最も包括的なスマート画像処理ツール分析レポート",
       "description": "PicWish AI写真エディタの完全レビュー。機能詳細、使用ガイド、価格分析、競合製品比較を含む。背景除去、画像拡張、オブジェクト除去などのスマート機能をサポートする、プロフェッショナルなAI駆動画像編集プラットフォーム。"
@@ -4432,7 +4407,7 @@
         "AI Transcription"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Transkriptor AI転写サービス徹底レビュー：2025年最も包括的なインテリジェント音声テキスト変換ツール分析レポート",
       "description": "Transkriptor AI転写サービスの完全レビュー。機能詳細、料金分析、競合製品比較、使用ガイドを含む。100以上の言語に対応する99%精度のAI駆動音声テキスト変換プラットフォーム。ビジネス会議、教育訓練、コンテンツ制作に適しています。"
@@ -4453,7 +4428,7 @@
         "Multi-Model Platform"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "ImageToVideoMaker AI動画生成器徹底レビュー：2025年最も包括的なマルチモデルAI動画制作プラットフォーム分析レポート",
       "description": "ImageToVideoMaker AI動画生成器の完全レビュー。5大AIモデルの比較、機能詳細解説、使用ガイド、長所短所の分析、市場競争分析を含む。プロのAI駆動動画生成ツール、テキストと画像から動画変換をサポート、コンテンツクリエイター、マーケティング担当者、プロフェッショナル制作者に適する。"
@@ -4471,7 +4446,7 @@
         "360-Degree Rotation"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "3DLogoLab 徹底分析レポート：2025年で最もプロフェッショナルな2Dから3Dへのロゴアニメーション生成ツールを完全解説",
       "description": "3DLogoLabプラットフォームの徹底調査レポート。機能分析、ターゲットユーザー層、技術アーキテクチャ、市場ポジショニング、長所と短所の分析、業界機会の探求を含む。プロフェッショナルな3Dロゴアニメーション生成ツールのレビュー。"
@@ -4488,7 +4463,7 @@
         "AI Productivity Tools"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Shortcut AI 徹底分析レポート：2025年 AI Excel スマートアシスタントの総合解析と市場機会探求",
       "description": "Shortcut AI プラットフォームの詳細調査レポート。機能分析、ターゲット ユーザー層、SEO 戦略、市場ポジショニング、強みと弱みの分析、業界機会の発見を含む。"
@@ -4508,7 +4483,7 @@
         "Free AI"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "GenColor.ai AI塗り絵ジェネレーター徹底レビュー：2025年最も包括的なスマート塗り絵ツール分析レポート",
       "description": "GenColor.ai AI塗り絵ジェネレーターの完全レビュー。機能詳細解説、使用ガイド、長所と短所の分析、市場競争分析を含む。子供教育、芸術治療、クリエイティブデザインに適したプロフェッショナルAI駆動塗り絵生成ツール。"
@@ -4525,7 +4500,7 @@
         "AI Tools"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Hitem3D徹底分析レポート：2025年AI 3Dモデル生成プラットフォームの完全解説と市場機会の探求",
       "description": "Hitem3Dプラットフォームの詳細調査レポート。機能分析、ターゲットユーザー層、SEO戦略、市場ポジショニング、長所と短所の分析、業界機会の探求を含む。"
@@ -4545,7 +4520,7 @@
         "Free AI Tools"
       ],
       "categories": [
-        "Reviews"
+        "review"
       ],
       "title": "MindVideo AI詳細分析レポート：2025年無料AI動画生成プラットフォームの包括的解析と市場機会の探索",
       "description": "MindVideo AIプラットフォームの詳細調査レポート。機能分析、ターゲットユーザー群、SEO戦略、市場ポジショニング、長所・短所分析、業界機会の発掘を含む。AI動画生成分野における新興プラットフォームの発展可能性を全面的に解析。"

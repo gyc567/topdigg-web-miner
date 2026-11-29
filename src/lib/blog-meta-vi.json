@@ -13,7 +13,7 @@
         "cost-efficiency"
       ],
       "categories": [
-        "AI Tools"
+        "ai-tools"
       ],
       "title": "Một trình tải video mới mở mã nguồn ba ngày, giá trị thật nằm ở chỗ nó biến video thành tài sản công ty có thể tìm kiếm",
       "description": "Captae là một trình tải video mã nguồn mở chạy cục bộ theo AGPL-3.0, vượt 600 sao chỉ trong ba ngày, nhưng giá trị thật của nó không nằm ở việc tải, mà ở việc gom nội dung rải rác trên YouTube, Bilibili, Douyin thành một thư viện tư liệu cục bộ có thể tìm kiếm toàn văn, rồi để trợ lý AI gọi trực tiếp qua MCP. Bài viết này đưa ra số liệu đo thực tế từ repo (617 sao, 59 commit, 12 công cụ MCP, 15 mã lỗi, 285 hàm unit test), ba quyết định kiến trúc đáng chép (SQLite + FTS5 trigram cho tìm kiếm toàn văn tiếng Trung, ưu tiên cục bộ + giao diện MCP có kiểm soát, quy trách nhiệm thất bại về từng nguyên nhân cụ thể), cùng bốn cái bẫy bắt buộc phải biết: tỷ lệ thành công lần đầu 77% chưa đạt ngưỡng nghiệm thu 95% do chính tác giả đặt, rủi ro điểm lỗi đơn vì một tác giả, dùng thương mại AGPL cần qua pháp chế, trách nhiệm bản quyền thuộc về người dùng."
@@ -31,7 +31,7 @@
         "cost-optimization"
       ],
       "categories": [
-        "AI Tools"
+        "ai-tools"
       ],
       "title": "Biến video lời dẫn thành dây chuyền: ba triết lý thiết kế đắt giá nhất ẩn trong Skill mã nguồn mở này",
       "description": "Dự án mã nguồn mở mileson/chaojifeng-video-content-creator (MIT, 111 sao) trông như một công cụ làm video AI, nhưng thực ra nó bàn giao một hệ thống cổng kiểm soát giai đoạn cho quy trình sản xuất video: 9 giai đoạn, 26 tệp bắt buộc và hàng chục bước kiểm tra bằng máy. Với một ông chủ, điều này đáng giá hơn 148 hiệu ứng chuyển động, vì hiệu ứng thì lỗi thời còn tiêu chuẩn bàn giao thì có thể sao chép. Bài viết bóc lớp ba triết lý thiết kế, sáu bài học chuyển giao được và một hướng dẫn chạy được từ đầu."
@@ -48,7 +48,7 @@
         "Methodology"
       ],
       "categories": [
-        "AI Tools"
+        "ai-tools"
       ],
       "title": "Google đã mở nguồn phương pháp review AI dùng nội bộ: đổi sang một AI \"chưa nghe bạn giải thích\" để tìm lỗi cho bạn",
       "description": "Google đã mở nguồn phương pháp quản lý trợ lý lập trình AI mà họ dùng nội bộ, cách làm chỉ có một: đổi sang một AI chưa nghe đối thoại của bạn để review phương án. Bài viết đưa ra dữ liệu đo thực tế từ kho mã nguồn (23,664 star, 1,740 fork, 223 lần commit, 39 người đóng góp, Apache-2.0, 8 kỹ năng, 10 nhân cách reviewer, 5 giai đoạn review), cơ chế cốt lõi \"voi ghi nhớ bối cảnh, cá vàng cố tình quên\", mỗi giai đoạn review kiểm tra cái gì, ba việc chủ doanh nghiệp có thể chép ngay, cùng bốn cái bẫy bắt buộc phải biết: README ghi rõ đây không phải sản phẩm chính thức của Google, tính cô lập ngữ cảnh còn lỗi #237 chưa sửa, người duy trì tập trung cực mạnh, và nhiều client thử nghiệm thực tế vẫn chưa chạy thông."
@@ -66,7 +66,7 @@
         "interactive-demo"
       ],
       "categories": [
-        "AI Tools"
+        "ai-tools"
       ],
       "title": "Một dự án mã nguồn mở 572 sao biến việc \"giải thích một cỗ máy\" thành mã có thể sao chép",
       "description": "inkworks-skill là một dự án mã nguồn mở 572 sao theo giấy phép MIT, trông bề ngoài giống một công cụ dựng 3D nhưng thực ra nó bàn giao một cơ chế kiểm chứng độ tin cậy cho sản xuất nội dung. Sản phẩm của nó không phải mô hình 3D, cũng không phải video, mà là một bản giải thích có thể được máy kiểm tra. Bài viết bóc lớp ba triết lý thiết kế (một biến dẫn động duy nhất, pha phải trung thực, vẽ chứ không phải render), đi qua từng bước dựng một cơ cấu hoàn chỉnh, rồi trình bày kết quả tự kiểm thử thực tế của tác giả: ba cơ cấu đều all checks passed, CI chính thức xanh, và hai lỗi nhỏ có thật. Thông điệp cho ông chủ: điều đáng chép không phải là 3D, mà là việc biến quy tắc thành thứ máy kiểm tra được."
@@ -83,7 +83,7 @@
         "management-methods"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "Đừng dùng AI để nhanh hơn trong việc làm điều ngu: Một CEO công ty AI bóc sẻ 5 chuyển đổi của năm 2027",
       "description": "Bài phỏng vấn 9 phút của Dan Shipper, đồng sáng lập Every, nói về 5 chuyển đổi tư duy: tìm nút thắt duy nhất, bạn dùng AI tốt hơn cả đội ngũ, thiết kế vai trò thay cho prompt engineering, quyền lợi dữ liệu mới là pháo đài, và không có vòng lặp học thì không gọi là agent."
@@ -100,7 +100,7 @@
         "cost-optimization"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "Xưởng làm video AI 1157 sao: ba điều ông chủ nên chép lại",
       "description": "wallstreet-explainer là một dự án mã nguồn mở 1157 sao, biến việc \"kể một bản số phức tạp thành video tài chính dài từ 30 giây đến 3 phút\" thành một quy trình có thể lặp lại. Bài viết bóc lớp vỏ render và chỉ ra ba thứ thực sự đáng giá: với mỗi cảnh phải viết rõ khán giả hiểu thêm điều gì, quy tắc máy kiểm tra được thì đừng biến thành kỷ luật của con người, và mỗi bản phát hành đều phải giữ danh sách nguồn. Giá trị thật của nó là giảm chi phí tin cậy, không phải giảm chi phí sản xuất. Và một cảnh báo: dữ liệu trong chính các video mẫu của nó đã lỗi thời."
@@ -117,7 +117,7 @@
         "account-management"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "Hướng dẫn ChatGPT từ A đến Z: Đừng vội nạp tiền, ông chủ hãy dùng hết hạn mức miễn phí đã",
       "description": "ChatGPT bản miễn phí nay đã tìm kiếm web, đọc tệp, tạo ảnh, dùng GPTs. Hướng dẫn đăng ký, quyền lợi bản miễn phí, 3 cách nâng Plus và cách biến tài khoản thành tài sản AI của công ty."
@@ -134,7 +134,7 @@
         "tutorial"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "magpie 40000 sao: đừng cấu hình API Key từng công cụ một nữa, cổng kết nối này đưa mọi mô hình vào mọi công cụ AI",
       "description": "magpie gom API Key, gói đăng nhập và mô hình cục bộ thành một danh sách, ghi vào mọi công cụ AI, chạy cổng kết nối chung. Hướng dẫn từ A đến Z."
@@ -151,7 +151,7 @@
         "ai-governance"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "PR-Agent 16.500 sao: AI viết code càng mạnh, thứ chủ tịnh nên lo không phải 'có viết được không', mà là 'ai là người duyệt'",
       "description": "PR-Agent 16.536 sao biến việc AI review code thành hệ thống kỹ thuật có thể hồi quy, kiểm toán được, mặc định từ chối. Bảo lưu quý nhất: mô hình chỉ được phủ quyết, không được phê duyệt."
@@ -167,7 +167,7 @@
         "Automated Acceptance"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "shuohao-skills với 6800 sao: ngưỡng thật của AI short drama không phải là khả năng tạo, mà là ai dám viết quality gate thành code",
       "description": "Dự án mã nguồn mở shuohao-skills với 6800 sao biến một cuốn tiểu thuyết thành gói sản xuất AI short drama đặt hàng được: 7 skill, 60 quality gate, hơn 1600 assertion tự kiểm tra. Giá trị thật nằm ở việc đuổi checklist ra khỏi prompt và viết nó thành code tất định."
@@ -183,7 +183,7 @@
         "automated acceptance"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "article2media với 435 sao: thứ đáng giá không phải là AI viết bài, mà là biến cảm giác 'có gì đó sai' thành những chỉ số mà script có thể chặn",
       "description": "article2media là dự án mã nguồn mở với 435 sao và 65 lượt fork, biến một bài viết hoặc một video thành ảnh bài đăng Xiaohongshu, ảnh dài kiểu tạp chí, bố cục WeChat và video lồng tiếng AI. Giá trị thật không nằm ở 10 năng lực mà ở kỷ luật nghiệm thu: biến phản hồi mơ hồ như 'quá gấp' thành 4.5 chữ/giây."
@@ -200,7 +200,7 @@
         "Agent基础设施"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "验证码正在失效，你的客户正在变成 AI",
       "description": "a16z 合伙人 Olivia Moore 与 Justine Moore 的《Welcome to the B2A Economy》深度拆解：AI Agent 已是互联网多数流量，AI 导流转化率高出近 50%。附全部数字一手来源核对与三个立刻可做的动作。"
@@ -218,7 +218,7 @@
         "内容生产"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "代码拍电影：2313星项目 cinecode 的5条反AI铁律",
       "description": "cinecode 不用生成模型，而是用代码渲染每一帧。拆解它的5条反AI铁律、4条设计哲学、6步实操教程，以及6条可以直接搬进自己公司的观点。"
@@ -235,7 +235,7 @@
         "合规"
       ],
       "categories": [
-        "AI应用"
+        "ai-application"
       ],
       "title": "东南亚算力灰通道被堵死了：老板该看清哪条路还能走",
       "description": "马来西亚MITI联手海关彻查数据中心租户SpeedMatrix转口AI芯片，新加坡起诉第5名涉案人，美国参议院定下12月作证。拆解这条灰通道怎么被封死，以及老板该自查的三件事。"
@@ -254,7 +254,7 @@
         "转载"
       ],
       "categories": [
-        "转载"
+        "policy-industry"
       ],
       "title": "Claude code/Codex+Seedance AI视频：从一个想法到成片的全流程",
       "description": "Eian 的 AI 视频全流程实战原文转载：Claude code 当总导演、Codex 出图、Seedance 出片。覆盖剧情构思、分镜构图、首尾帧控抽卡率、七段式视频提示词与四线程 agent 工作模式，附完整可复制提示词与成本对比。"
@@ -273,7 +273,8 @@
         "security design"
       ],
       "categories": [
-        "open source project analysis"
+        "deep-analysis",
+        "open-source"
       ],
       "title": "Có người biến 1407 ảnh trang phục AI thành một website, thậm chí còn tích hợp cả thử đồ ảo: Phân tích toàn diện dự án trang phục nữ của anh chàng chụp ảnh",
       "description": "Phân tích chuyên sâu paipiange/nvzhuang: một thư viện ảnh trang phục tĩnh thuần, không cần build, kèm backend AI thay đồ viết bằng GoFrame. Bao gồm hướng dẫn triển khai đầy đủ, cấu hình tích hợp đa mô hình, phân tích thiết kế bảo mật API và sáu triết lý thiết kế."
@@ -291,9 +292,9 @@
         "framework-free frontend"
       ],
       "categories": [
-        "project analysis",
-        "developer tools",
-        "software architecture"
+        "ai-tools",
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "有人把 Excel、Slack、PS 全部重写了一遍：HeyPuter 的 53 个世界级软件",
       "description": "深度拆解 HeyPuter/everything 单仓库项目：51 个应用、224 万行代码、8711 个测试文件、零前端框架。附完整本地运行教程、Amplify 部署配置解析、六大设计哲学与八个可迁移观点。"
@@ -311,7 +312,8 @@
         "Team Collaboration"
       ],
       "categories": [
-        "Open Source Project Analysis"
+        "deep-analysis",
+        "open-source"
       ],
       "title": "Superagent mã nguồn mở của DeepSeek: Đưa việc không làm phiền con người vào trong kiến trúc",
       "description": "Phân tích toàn diện dsh-superagent mã nguồn mở của DeepSeek: coi sự chú ý của con người là ngân sách duy nhất, rồi siết nó từ mô hình miền, lớp phân quyền, quy trình thực thi cho tới UI bảng điều khiển. Kèm hướng dẫn cài đặt đầy đủ và sáu nguyên tắc thiết kế có thể mang đi."
@@ -330,7 +332,8 @@
         "open-source-project-analysis"
       ],
       "categories": [
-        "open-source-project-analysis"
+        "deep-analysis",
+        "open-source"
       ],
       "title": "Phân tích chuyên sâu LiveTalking: engine digital human thời gian thực 10k Star, lợi thế cố hữu không nằm ở model mà nằm ở nhịp 20 mili giây",
       "description": "LiveTalking không phải là model, mà là runtime engine của digital human. Phân tích chuyên sâu chuẩn thời gian 20 mili giây, thiết kế bỏ qua suy luận khi im lặng để giảm chi phí, backpressure giới hạn tốc độ, cơ chế đăng ký plugin, bố trí giao thức chuẩn WHEP, đồng thời chỉ ra 8 khoản nợ tài liệu và bẫy kỹ thuật."
@@ -348,8 +351,8 @@
         "Open Source Project"
       ],
       "categories": [
-        "开源项目解析",
-        "深度观察"
+        "deep-analysis",
+        "open-source"
       ],
       "title": "Phân tích chuyên sâu Motion2MixamoRig: Biến video người thật thành nhân vật Mixamo, dự án này làm đúng những gì",
       "description": "Dự án mã nguồn mở Motion2MixamoRig chuyển chuyển động người trong video sang nhân vật 3D có bộ xương Adobe Mixamo. Bài viết phân tích toàn bộ quy trình, cách giải quyết chân trượt và xuyên cơ thể, toán học chuyển động ngón tay, hệ thống chẩn đoán, cùng sáu triết lý thiết kế xuyên suốt mã nguồn."
@@ -366,8 +369,7 @@
         "policy interpretation"
       ],
       "categories": [
-        "政策解读",
-        "企业合规"
+        "policy-industry"
       ],
       "title": "Từ ngày 1/11, nợ đóng bảo hiểm xã hội phạt tối đa gấp 3 lần! Mọi chủ doanh nghiệp đều phải đọc",
       "description": "Thông báo số 20 năm 2026 của Cục Thuế nhà nước《Khung cơ sở phán quyết về xử phạt hành chính thuế toàn quốc (bản 2026)》có hiệu lực từ ngày 1/11, đưa việc nợ đóng bảo hiểm xã hội vào thang đo xử phạt thống nhất trên toàn quốc. Bài viết làm rõ ba bậc tiêu chuẩn phạt, cơ chế phạt chậm, quy tắc chuyển giao giữa quy định cũ và mới, cùng ba việc mà chủ doanh nghiệp và kế toán phải tự kiểm tra ngay lập tức."
@@ -386,8 +388,9 @@
         "Explainer Video"
       ],
       "categories": [
-        "Open Source Project Deep Dive",
-        "AI Agent"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "anything2explainer phân tích chuyên sâu: đưa một chủ đề, tạo ra một video giải thích được vẽ bằng code",
       "description": "Phân tích chuyên sâu dự án mã nguồn mở anything2explainer của Vincentwei1021: đây không phải là một CLI, mà là cả một phương pháp giúp AI coding agent tự hoàn thành video giải thích khoa học. Bao gồm giới thiệu dự án, tư tưởng cốt lõi, hướng dẫn thực hành đầy đủ 9 giai đoạn, giao thức phân công multi agent, 8 triết lý thiết kế, cùng kết luận và giới hạn rút ra từ nhật ký làm lại của năm phim mẫu."
@@ -404,8 +407,8 @@
         "Open Source"
       ],
       "categories": [
-        "产业趋势",
-        "深度观察"
+        "deep-analysis",
+        "policy-industry"
       ],
       "title": "DeepSeek mở nguồn một đội AI: Sếp ơi, đồng nghiệp AI của bạn nên có chỗ làm việc rồi",
       "description": "DeepSeek-Bot được DeepSeek mở nguồn chính thức không phải là thêm một công cụ lập trình nữa, mà là một đội AI có vị trí, có trí nhớ, có ngữ cảnh. Đằng sau nó chỉ ra một xu hướng lớn: AI chuyển từ công cụ dùng một lần thành đồng nghiệp cư trú lâu dài. Điều sếp cần quan tâm không phải là cách cài đặt, mà là cách bố trí nhân sự và cách thiết kế lại vị trí công việc."
@@ -424,8 +427,8 @@
         "Agentic RL"
       ],
       "categories": [
-        "Deep Paper Analysis",
-        "AI Agent"
+        "ai-agent",
+        "research-paper"
       ],
       "title": "Phân tích chuyên sâu Tev: dùng «latent world» để tạo dữ liệu, dùng phần thưởng mật độ để huấn luyện agent dài hạn",
       "description": "Phân tích chuyên sâu bài báo Tev do Adobe Research và UCLA phối hợp công bố: từ tổng hợp môi trường ưu tiên latent world, mổ xẻ 1,170 môi trường tác vụ dài hạn có thể kiểm chứng, định hình phần thưởng theo tiềm năng tiến độ (PPRS), cùng cách Tev-27B bắt kịp GPT-6 Astra và Claude Opus 5 trên ALE-CM. Kèm hướng dẫn tái tạo đầy đủ và phân tích triết lý thiết kế."
@@ -441,7 +444,7 @@
         "AI 基础设施"
       ],
       "categories": [
-        "开源项目解析"
+        "open-source"
       ],
       "title": "DeepInfer深度解析：DeepSeek的自研推理引擎，藏着什么信号？",
       "description": "DeepSeek 开源内部推理引擎 DeepInfer，Apache 2.0 协议。本文拆解其三层架构、KV缓存管理、prefill/decode分离与负载均衡设计，解读这次开源释放的真正信号。"
@@ -458,8 +461,8 @@
         "开发者工具"
       ],
       "categories": [
-        "技术工具",
-        "AI应用"
+        "ai-application",
+        "ai-tools"
       ],
       "title": "REA：一个让AI替你逆向工程的革命性工具",
       "description": "深入了解REA：一个基于MCP的逆向工程工具，能让AI Agent直接分析任意程序的实现原理"
@@ -476,8 +479,8 @@
         "自主探索"
       ],
       "categories": [
-        "AI前沿",
-        "技术研究"
+        "ai-analysis",
+        "research-paper"
       ],
       "title": "RSIAgent：无需训练即可让AI在陌生环境中实现递归自我进化",
       "description": "深入了解RSIAgent：一个免训练的递归自我改进框架，让开源模型在陌生数字环境中自主探索并超越GPT-6 Astra"
@@ -493,7 +496,7 @@
         "Campus Recruitment"
       ],
       "categories": [
-        "Industry Observation"
+        "policy-industry"
       ],
       "title": "英偉達290萬offer炸裂背後：清北AI博士，正在被全世界瘋搶",
       "description": "近日一則英偉達給北大應屆博士開出290萬年包的截圖刷屏。現象背後，是一場正在全球上演的AI頂尖人才爭奪戰。"
@@ -525,7 +528,7 @@
         "Claude"
       ],
       "categories": [
-        "技术解析"
+        "deep-analysis"
       ],
       "title": "一张图，五分钟，一套能走进去的3D世界：image-blaster深度解析",
       "description": "一张图片，能裂变出一个完整的3D宇宙吗？image-blaster是MIT协议的开源工具，从单张图片出发，5分钟内生成完整3D世界资产包，包含高斯泼溅环境、3D物体模型和环境音效。本文完整解析其技术架构、Skill体系、设计哲学和使用教程。"
@@ -550,8 +553,8 @@
         "开源工具"
       ],
       "categories": [
-        "AI",
-        "技术解析"
+        "ai-analysis",
+        "deep-analysis"
       ],
       "title": "Cua：让 AI 智能体真正「会用电脑」的开放源代码平台",
       "description": "全面解析 Cua 开源项目：让 AI 智能体真正操控计算机的工具链，涵盖 Cua Fleets、Driver、SDK、CUA-S1、Lume、Cua Bench 六大组件及 Computer-Use 2.0 设计哲学。"
@@ -569,8 +572,8 @@
         "开源项目"
       ],
       "categories": [
-        "AI 科研",
-        "开源项目解读"
+        "ai-analysis",
+        "open-source"
       ],
       "title": "AI时代的科研入场券：为什么每个科学家都需要了解Scientific Agent Skills",
       "description": "从布林肯在牌桌与菜单上的隐喻切入，深度解读 Scientific Agent Skills 这一开源项目：AI 写得出代码，但写不出'可防御'的科学代码，原因不在能力而在程序性知识缺失，而 166 个经过验证的科研技能正是 AI 代理进入 AI 科研牌桌的最低成本入场券。"
@@ -588,8 +591,8 @@
         "开源项目"
       ],
       "categories": [
-        "AI 科研",
-        "开源项目解读"
+        "ai-analysis",
+        "open-source"
       ],
       "title": "Scientific Agent Skills: 让AI代理真正读懂科学论文的开源项目",
       "description": "深度解读 K-Dense Inc. 的开源项目 Scientific Agent Skills（GitHub 19万 Stars）：通过渐进式披露设计（166 技能常驻仅 7% 上下文）+ 5 大领域 16 学科覆盖，把分散在领域规范、报告指南、工具文档中的'程序性知识'打包成 AI 代理可直接消费的结构化能力。"
@@ -606,8 +609,7 @@
         "供应链重构"
       ],
       "categories": [
-        "宏观财经",
-        "国际贸易"
+        "policy-industry"
       ],
       "title": "全球产业链重构背后的数字：G2格局下的财富再分配",
       "description": "从纯商业和产业链视角，分析2026年秋天全球经贸格局的核心变化、关税调整的实质（成本线重新划定）、预期信号的传导、企业供应链的战略级选择题，以及这些变化对投资、创业和职业选择意味着什么。"
@@ -624,8 +626,8 @@
         "开源项目"
       ],
       "categories": [
-        "生活方式",
-        "开源项目解读"
+        "open-source",
+        "policy-industry"
       ],
       "title": "614条循证生活建议：一份按性价比排序的人生指南",
       "description": "深度解读 HowToLiveBetter（614 条循证建议、33 章覆盖健康/效率/财务/法律）：每个建议都标注成本、收益、证据等级，引用只采用 DOI 期刊与 WHO/CDC 等官方机构报告——给普通人一份可执行的、用学术标准写的人生操作手册。"
@@ -643,9 +645,9 @@
         "效率工具"
       ],
       "categories": [
-        "工具测评",
-        "内容运营",
-        "开源项目"
+        "open-source",
+        "policy-industry",
+        "review"
       ],
       "title": "MultiPost-Extension 全面解读——一键发布内容到10+平台的开源神器",
       "description": "深入解析 MultiPost-Extension 这款开源浏览器扩展工具，如何实现一次编辑、一键同步发布到知乎、微博、小红书、抖音、B站、微信公众号等10+主流平台，以及其技术架构、设计哲学和完整使用教程。"
@@ -663,9 +665,9 @@
         "性能优化"
       ],
       "categories": [
-        "AI工具",
-        "开源项目",
-        "浏览器Agent"
+        "ai-agent",
+        "ai-tools",
+        "open-source"
       ],
       "title": "Jev Ultrafast：浏览器Agent的速度革命，7秒完成航班搜索",
       "description": "Jev Ultrafast 是 Browser Use 团队推出的浏览器 Agent 项目，通过动态索引动作空间架构，将苏黎世到伦敦的航班搜索压缩到 7.1 秒。"
@@ -680,8 +682,8 @@
         "视频生成"
       ],
       "categories": [
-        "AI工具",
-        "技术解析"
+        "ai-tools",
+        "deep-analysis"
       ],
       "title": "Toonflow：一个让小说「瞬间」变成动画片的项目，GitHub 11.9K+ Star 了",
       "description": "Toonflow 是一个将小说一键转化为动画短剧的 AI 开源工具，最近在 GitHub 拿到了 11.9K+ Stars。本文从技术架构到设计哲学、从核心功能到实战教程，全面解析这个赛道冠军。"
@@ -708,8 +710,8 @@
         "可观测性"
       ],
       "categories": [
-        "AI工具",
-        "开源项目"
+        "ai-tools",
+        "open-source"
       ],
       "title": "gPTY：一个基于 Godot + Rust 的 AI Agent 工作站",
       "description": "gPTY 是一个基于 Godot 引擎 + Rust 语言构建的多 PTY 模拟器桌面应用，它不是又一个 AI Agent 框架，而是一个让 AI Agent 自由工作、同时对人类保持透明的工具体验。"
@@ -726,9 +728,9 @@
         "短视频工具"
       ],
       "categories": [
-        "AI工具",
-        "内容创作",
-        "开源项目"
+        "ai-tools",
+        "open-source",
+        "policy-industry"
       ],
       "title": "Niwo Render Everything：把任意内容变成短视频的 Agent Skill",
       "description": "niwo-render-everything 是一个 Agent Skill，能把 PDF、论文、网页链接、Word、聊天记录——任何你能丢进 AI Agent 的内容——自动整理成素材包，上传到 Niwo 视频工作台渲染成片。"
@@ -754,11 +756,11 @@
         "状态代理"
       ],
       "categories": [
-        "论文解析",
-        "AI研究",
-        "大语言模型",
-        "长上下文推理",
-        "技术深度"
+        "ai-analysis",
+        "ai-application",
+        "deep-analysis",
+        "research-paper",
+        "software-eng"
       ],
       "title": "Trace as State：当推理轨迹成为状态——长上下文推理的新范式",
       "description": "深入解析 arXiv:2609.02702 论文 Trace as State：如何通过将推理轨迹前置到上下文之前，打破 Transformer 因果注意力的顺序限制。核心发现：在条件状态更新任务中，条件优先 vs 条件后置的内存需求可相差指数级（⌈b⌉ vs ⌈b·2^b⌉ bits）。方法在 3 个模型、3 个数据集上取得 26/27 胜出，GraphWalks Parents 任务上 GLM-5.2 达到 100% 准确率。设计哲学：保持因果处理、添加轮间反馈、文本代理状态、拥抱不完美。"
@@ -775,8 +777,9 @@
         "工具"
       ],
       "categories": [
-        "AI工具",
-        "技术深度"
+        "ai-tools",
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "腾讯 TeamAI CLI 深度解读：让每个团队真正实现 AI Native",
       "description": "腾讯开源的 TeamAI CLI 是 AI Agent 团队协作框架，通过 Git 工作流实现团队 AI 能力的统一管理和持续积累。深入解析其三层闭环设计哲学、安装配置及核心功能。"
@@ -797,10 +800,10 @@
         "Vue3"
       ],
       "categories": [
-        "AI 工具",
-        "写作工具",
-        "开源项目",
-        "本地优先"
+        "ai-tools",
+        "open-source",
+        "software-eng",
+        "web-dev"
       ],
       "title": "易创（Easy Writing）：纯本地 AI 网文写作神器，写作者的数据主权宣言",
       "description": "深度解析易创 Easy Writing——纯本地开源 AI 网文写作桌面软件：BYOK 模式、提示词全开放、本地 SQLite 数据、80+ 平台榜单风向，含详细教程、设计哲学与归纳总结"
@@ -820,10 +823,10 @@
         "Open Source"
       ],
       "categories": [
-        "Deep Analysis",
-        "AI Tools",
-        "Open Source",
-        "Recursive Self-Improving"
+        "ai-application",
+        "ai-tools",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "MetaRSI/RSI-Harness Phân tích sâu: Công cụ AI có thể tự chế tạo công cụ của mình",
       "description": "Phân tích sâu RSI-Harness của CosmosMind-ai: Hệ thống Tự Cải Thiện Đệ Quy Siêu Cấp (Meta-Recursive Self-Improving System). Genome biến cấu hình harness của AI thành thư mục có thể versioning, chia sẻ và tạo tự động; harness-rsi là một meta-tool được xây dựng từ chính năng lực của nó, đọc lịch sử của bạn để tạo Genome cá nhân hóa."
@@ -840,9 +843,9 @@
         "Workflow Automation"
       ],
       "categories": [
-        "Getting Started",
-        "AI Tools",
-        "Productivity"
+        "ai-tools",
+        "dev-efficiency",
+        "developer-career"
       ],
       "title": "Dựng Personal Desktop Workbench với WorkBuddy（Hướng dẫn từ Zero）",
       "description": "Hướng dẫn chi tiết cách dựng personal desktop workbench từ đầu với WorkBuddy, bao gồm 5 bước hoàn chỉnh, chiến lược chọn model, prompt template, triết lý thiết kế và cách deploy lên mobile."
@@ -864,7 +867,7 @@
         "LLM"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AutoHedge: Phân tích kiến trúc và hướng dẫn thực hành quỹ đầu cơ đa tác tử tự chủ",
       "description": "Phân tích chuyên sâu AutoHedge — quỹ đầu cơ đa tác tử tự chủ xây dựng trên framework swarms. Bao gồm: kiến trúc pipeline của 5 tác tử chuyên trách Director/Quant/Risk/Execution/Sentiment, triết lý thiết kế ưu tiên rủi ro, luồng thực thi trên Solana (Jupiter Ultra API), hướng dẫn cài đặt cấu hình chi tiết, cách dùng Python API và CLI, cùng tổng hợp điểm mạnh, hạn chế và bối cảnh áp dụng của dự án."
@@ -885,9 +888,9 @@
         "OpenDCAI"
       ],
       "categories": [
-        "AI工具",
-        "游戏开发",
-        "开源项目"
+        "ai-tools",
+        "open-source",
+        "web-dev"
       ],
       "title": "GameFactory-3A：用AI编码代理从需求生成3A级游戏",
       "description": "GameFactory-3A是一个开源的3A游戏生成技能与资产框架，覆盖图像/3D资产/动作/音频/CG视频生成，支持Unity/UE5/Blender/Godot/third.js五大引擎。用AI编码代理驱动完整生成管线，把游戏需求变成可运行的游戏成品。"
@@ -908,9 +911,10 @@
         "Prove2Me"
       ],
       "categories": [
-        "AI",
-        "数学",
-        "技术深度"
+        "ai-analysis",
+        "deep-analysis",
+        "research-paper",
+        "software-eng"
       ],
       "title": "AI完成费马大定理形式化证明：Claude用11天干完了数学家几年的活",
       "description": "2025年8月18日，Anthropic宣布Claude完成了人类历史上第一个端到端、计算机可验证的费马大定理形式化证明。整个过程仅用了11天，写下了1300万行Lean代码，证明了29,500个中间定理。本文详细分析了这个项目的技术架构、设计哲学、验证体系和里程碑意义。"
@@ -929,9 +933,8 @@
         "编程助手"
       ],
       "categories": [
-        "AI工具",
-        "编程助手",
-        "开源项目"
+        "ai-tools",
+        "open-source"
       ],
       "title": "SmallCode：让8B模型跑出比肩前沿模型的编程能力",
       "description": "SmallCode是一个终端原生的AI编程代理，专门为本地运行的小型LLM（8B-35B参数）优化设计。它在87%的基准测试中达到了与前沿模型相当的表现。本文详解其核心功能、安装教程、设计哲学和技术架构。"
@@ -951,9 +954,9 @@
         "Open Source"
       ],
       "categories": [
-        "Deep Dive",
-        "Automated Testing",
-        "DevOps"
+        "deep-analysis",
+        "dev-efficiency",
+        "software-eng"
       ],
       "title": "Keploy - Nền tảng kiểm thử API không xâm lấn dựa trên eBPF: Biến lưu lượng sản xuất thành các trường hợp kiểm thử",
       "description": "Phân tích chuyên sâu dự án mã nguồn mở Keploy: chụp lưu lượng ở cấp độ hạt nhân với eBPF, mô hình kiểm thử Record-Replay, ảo hóa phụ thuộc, và triết lý thiết kế 'Xác minh mã AI'. Bao gồm hướng dẫn cài đặt chi tiết, phân tích kiến trúc cốt lõi và tổng hợp các quan điểm chính."
@@ -977,9 +980,9 @@
         "open source"
       ],
       "categories": [
-        "Deep Dive",
-        "Developer Tools",
-        "AI Programming"
+        "ai-application",
+        "ai-tools",
+        "deep-analysis"
       ],
       "title": "zvec-grep - Trợ lý Lập trình AI Ưu tiên Cục bộ: Tìm kiếm Thống nhất Ngữ nghĩa và Từ vựng",
       "description": "Phân tích chuyên sâu dự án mã nguồn mở zvec-grep (zg) của Alibaba: lớp tìm kiếm thống nhất kết hợp ripgrep, BM25 và tìm kiếm vector, kết nối với các công cụ lập trình AI như Codex và Claude Code qua MCP, thực hiện tìm kiếm ngữ nghĩa ưu tiên cục bộ. Bao gồm hướng dẫn cài đặt chi tiết, phân tích kiến trúc, tích hợp đa Agent và triết lý thiết kế cốt lõi."
@@ -996,8 +999,8 @@
         "Paper Writing"
       ],
       "categories": [
-        "AI Tools",
-        "Academic Research"
+        "ai-tools",
+        "research-paper"
       ],
       "title": "Academic Research Skills for Claude Code: Quy Trình Nghiên Cứu Học Thuật Toàn Diện Trong Kỷ Nguyên AI",
       "description": "Academic Research Skills (ARS) là bộ công cụ nghiên cứu học thuật được thiết kế riêng cho Claude Code, bao phủ toàn bộ quy trình từ nghiên cứu đến công bố. Bài viết này phân tích sâu về triết lý thiết kế, kiến trúc hệ thống, các tính năng cốt lõi và cách sử dụng AI để hỗ trợ nghiên cứu học thuật."
@@ -1015,9 +1018,8 @@
         "Claude Code"
       ],
       "categories": [
-        "AI Tools",
-        "Video Production",
-        "Motion Design"
+        "ai-tools",
+        "web-dev"
       ],
       "title": "Video Shotcraft: Cách Mạng Sản Xuất Video Sản Phẩm Trong Kỷ Nguyên AI - Từ 157 Thẻ Công Thức Shot Đến Video Marketing Điện Ảnh",
       "description": "Video Shotcraft là một kỹ năng agent AI biến Claude Code hoặc Codex thành một studio thiết kế chuyển động. Bài viết này phân tích sâu về triết lý thiết kế, quy trình sản xuất 8 giai đoạn, 157 thẻ công thức shot, và cách tạo video sản phẩm điện ảnh tự động bằng AI."
@@ -1035,10 +1037,10 @@
         "Open Source"
       ],
       "categories": [
-        "AI Tools",
-        "Speech Synthesis",
-        "Open Source Projects",
-        "Local-First"
+        "ai-application",
+        "ai-tools",
+        "open-source",
+        "software-eng"
       ],
       "title": "VoiceStudio: Trạm làm việc giọng nói mã nguồn mở chạy cục bộ — Phân tích kiến trúc và hướng dẫn thực chiến với 16 engine TTS + 11 engine ASR",
       "description": "Phân tích sâu VoiceStudio — nền tảng giọng nói mã nguồn mở chạy hoàn toàn cục bộ: nhân bản giọng nói zero-shot, lồng tiếng video, tạo văn bản bằng giọng nói, phiên âm và sản xuất sách nói, 646 ngôn ngữ, 16 engine TTS + 11 engine ASR, kèm hướng dẫn thực chiến và triết lý thiết kế cơ chế tiếp nhận engine"
@@ -1055,8 +1057,9 @@
         "工程实践"
       ],
       "categories": [
-        "技术深度",
-        "AI Agent"
+        "ai-agent",
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "Atomic Agent：本地优先 AI Agent 的工程典范，重新定义 AI 操作系统的边界",
       "description": "深度解析 AtomicBot-ai/atomic-agent 项目：本地优先架构、TURBOQUANT 量化、记忆织物系统、GAIA 基准测试与核心设计哲学"
@@ -1073,8 +1076,8 @@
         "Matt Pocock"
       ],
       "categories": [
-        "技术深度",
-        "工程实践"
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "Matt Pocock 代码库架构改进技能：让 AI 深度理解代码的艺术",
       "description": "深入解析 mattpocock/skills 项目中 improve-codebase-architecture 技能的完整设计哲学、架构词汇、核心理念与实战方法论"
@@ -1092,9 +1095,9 @@
         "Claude"
       ],
       "categories": [
-        "AI",
-        "Developer Tools",
-        "Open Source"
+        "ai-analysis",
+        "ai-tools",
+        "open-source"
       ],
       "title": "OpenClaude: CLI Coding-Agent Đa Nhà Cung Cấp Mã Nguồn Mở - Phân Tích Toàn Diện",
       "description": "Phân tích sâu dự án Gitlawb/openclaude: CLI coding-agent mã nguồn mở hỗ trợ 20+ nhà cung cấp model bao gồm Claude, GPT, Gemini, DeepSeek, và Ollama cục bộ"
@@ -1111,8 +1114,8 @@
         "Claude Code"
       ],
       "categories": [
-        "AI工具",
-        "技术教程"
+        "ai-tools",
+        "developer-career"
       ],
       "title": "fireworks-tech-graph：让AI替你画技术图的Agent Skill",
       "description": "fireworks-tech-graph 是一款专为 Codex 和 Claude Code 设计的 Agent Skill，只需用自然语言描述系统，就能得到几何校验安全的 SVG、PNG、语义 GIF 动效与离线交互 HTML。"
@@ -1129,8 +1132,8 @@
         "单文件开发"
       ],
       "categories": [
-        "前端开发",
-        "创意项目"
+        "dev-efficiency",
+        "web-dev"
       ],
       "title": "Kage：一次京都深山寺庙的沉浸式夜间漫步",
       "description": "Kage 是一款用 Three.js 实时渲染的五章节沉浸式夜间漫步体验，穿过虚构的京都深山寺庙，结合分层电影级生成图像。单 HTML 文件，无构建步骤。"
@@ -1146,8 +1149,8 @@
         "长时域任务"
       ],
       "categories": [
-        "AI Agent",
-        "论文解读"
+        "ai-agent",
+        "research-paper"
       ],
       "title": "Recuris：长时域Agent的递归经验-工作记忆进化框架",
       "description": "论文标题：Recursive Experiential–Working Memory Evolution for Long-Horizon Agent Harnesses。Recuris是一个递归经验-工作记忆架构，通过让记忆自我进化来提升长时域Agent性能。"
@@ -1164,7 +1167,7 @@
         "Research"
       ],
       "categories": [
-        "Research"
+        "ai-analysis"
       ],
       "title": "Làm thế nào để Coding Agent hoàn thành các tác vụ phần mềm lớn? Nghiên cứu của Factory AI tiết lộ bước ngoặt quan trọng",
       "description": "Nghiên cứu của Factory AI tiết lộ lý do tại sao các coding agent dừng sớm trên các tác vụ phần mềm lớn, và việc thêm tiêu chuẩn xác minh độc lập có thể cải thiện đáng kể tỷ lệ hoàn thành từ 36% lên 90%."
@@ -1180,7 +1183,7 @@
         "软件工程"
       ],
       "categories": [
-        "工程实践"
+        "software-eng"
       ],
       "title": "代码审查的思维模型：让审查速度提升10倍的「风险导向」法",
       "description": "代码审查（Code Review）是软件工程中最重要的质量保障环节之一，但同时也是最容易让人感到沮丧的工作。本文分享一种风险导向的代码审查思维模型，让审查速度从30分钟缩短到10分钟。"
@@ -1196,7 +1199,7 @@
         "Apodex"
       ],
       "categories": [
-        "技术框架"
+        "ai-application"
       ],
       "title": "FrontierAgent：开源Agent运行时如何让AI真正替你完成复杂工作",
       "description": "FrontierAgent是ApodexAI开源的Agent运行时、终端产品和评测套件，支持长周期研究类和基于文件的工作。它提供ReAct单Agent和Agent Team多智能体双工作流，是当前开源Agent框架中工程化程度最高的项目之一。"
@@ -1212,7 +1215,7 @@
         "Tauri"
       ],
       "categories": [
-        "产品分析"
+        "deep-analysis"
       ],
       "title": "Pluely：一款「无感」的AI助手，让AI真正融入你的每一次对话",
       "description": "Pluely是一款跨平台桌面应用，通过悬浮层让AI在任何场景下即时可用。它解决了传统AI助手「需要主动去找」的核心痛点，让AI真正成为随时待命的第二大脑。"
@@ -1234,10 +1237,10 @@
         "Open Source"
       ],
       "categories": [
-        "Deep Analysis",
-        "AI Tools",
-        "Open Source",
-        "Agent Skills"
+        "ai-agent",
+        "ai-tools",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "tw93/Waza: Chuyển Thói quen Kỹ thuật Thành Kỹ năng AI Agent",
       "description": "tw93/Waza, 8 lệnh Slash chuyển thói quen kỹ thuật thành kỹ năng AI Agent, thiết kế theo triết lý 'ràng buộc tạo nên tự do'"
@@ -1256,10 +1259,10 @@
         "Matryoshka Representation Learning"
       ],
       "categories": [
-        "Deep Analysis",
-        "Multimodal AI",
-        "Open Source Model",
-        "Tencent"
+        "ai-application",
+        "deep-analysis",
+        "open-source",
+        "policy-industry"
       ],
       "title": "WeMM-Embedding: Mô Hình Embedding Đa Phương Thức Phổ Quát Từ Đội Ngũ Tencent WeChat Vision",
       "description": "Phân tích chuyên sâu mô hình WeMM-Embedding của đội ngũ Tencent WeChat Vision — hỗ trợ văn bản, hình ảnh, video và đầu vào đa phương thức xen kẽ; mô hình 2B vượt qua baseline 8B trên MMEB-v2; mô hình 9B đạt SOTA 80.6 trên MMEB-v3."
@@ -1277,8 +1280,8 @@
         "MoE"
       ],
       "categories": [
-        "AI新闻",
-        "深度解析"
+        "deep-analysis",
+        "policy-industry"
       ],
       "title": "Ox Alpha 认领与 Qwen3.8-Flash 发布：两大事件背后的设计哲学与行业影响",
       "description": "2026年8月26日，注定是中国AI史上值得铭记的一天。同一天里，智谱正式认领了匿名上线6天的神秘模型Ox Alpha，阿里则发布了全新下一代架构的Qwen3.8-Flash。这两个事件并非孤立——它们共同揭示了中国AI在大模型效率、开源策略与算力自主三个维度上的深层变革。本文将从技术细节、项目说明、设计哲学、行业影响四个角度，做一次全面深度的交叉验证与解读。"
@@ -1299,9 +1302,10 @@
         "Freemium"
       ],
       "categories": [
-        "AI Tool Review",
-        "Product Deep Dive",
-        "Content Marketing"
+        "ai-tools",
+        "deep-analysis",
+        "policy-industry",
+        "review"
       ],
       "title": "Rytr.me Phân Tích Chuyên Sâu: Trợ Lý Viết AI Đã Chinh Phục 8.000.000+ Người Viết Như Thế Nào",
       "description": "Phân tích chuyên sâu triết lý sản phẩm, 40+ mẫu kịch bản, cá nhân hóa My Voice, chiến lược giá và hướng dẫn chi tiết của trợ lý viết AI Rytr.me — khám phá logic底层 của việc 8M+ người dùng lựa chọn"
@@ -1326,9 +1330,8 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Analysis",
-        "AI Policy",
-        "Opinion"
+        "deep-analysis",
+        "policy-industry"
       ],
       "title": "\"Kỷ Nguyên AI Đầy Biến Động\" Của Bill Gates — Bài Tiểu Luận 6.000 Từ Dành Cho Ai Không Muốn Bị Bỏ Lại Phía Sau",
       "description": "Phân tích chuyên sâu bài tiểu luận ~6.000 từ của Bill Gates, đồng sáng lập Microsoft, đăng trên Gates Notes ngày 2026-08-26: 'Kỷ nguyên AI đầy biến động đã tới. Những lựa chọn chúng ta đưa ra ngay bây giờ là tối quan trọng.' Bài viết dùng những phép ví von mà học sinh tiểu học cũng hiểu được để mổ xẻ ba rủi ro AI (mất việc vĩnh viễn, tác hại được AI hỗ trợ, tổn hại sự phát triển của trẻ em) và ba đề xuất chính sách (quản trị xuyên ngành + cơ quan AI toàn cầu, dành riêng một lĩnh vực 'Human Reserved' (lĩnh vực dành riêng cho con người) cho con người, đánh thuế AI token và robot). Chúng tôi giải thích vì sao Gates chuyển từ sự lạc quan năm 2023 sang tiếng chuông báo động 2026, đưa ra sách lược hành động cho nhà hoạch định chính sách / HR / giáo viên / người lao động cá nhân, và chắt lọc triết lý thiết kế ẩn sau bài viết — 'Lần này thực sự khác', 'Phần nào của nhân tính là không thể thay thế', 'Quy trình dân chủ công khai thay cho tự điều chỉnh của doanh nghiệp'."
@@ -1348,9 +1351,9 @@
         "LLM 应用"
       ],
       "categories": [
-        "AI工具",
-        "开源项目",
-        "评测系统"
+        "ai-tools",
+        "open-source",
+        "review"
       ],
       "title": "让 AI 给任何人解释任何事：ELI5 开源项目深度解析",
       "description": "一个 Claude Code Skill，能自动识别受众并调整解释风格——5岁孩子、经理、工程师、父母。它的评分从 baseline 的 33% 提升到了 91.7%。设计哲学和工程实现同样精彩。"
@@ -1370,9 +1373,9 @@
         "设计哲学"
       ],
       "categories": [
-        "思维方法",
-        "职业发展",
-        "创业智慧"
+        "developer-career",
+        "policy-industry",
+        "research-paper"
       ],
       "title": "如何做出伟大的工作？Paul Graham 用 15 年思考写成的行动指南",
       "description": "YC 创始人 Paul Graham 2023 年新作全面解析：如何找到值得投入的事业、如何产生原创性想法、如何保持创造力。这可能是关于创造力最诚实、最全面的文章。"
@@ -1385,7 +1388,8 @@
         "AI Agent, OpenClaw, Franklin, ClawRouter, x402, cryptocurrency"
       ],
       "categories": [
-        "AI Tools, Cryptocurrency, Tech Architecture"
+        "ai-tools",
+        "software-eng"
       ],
       "title": "Hướng Dẫn Kiếm Tiền với AI Agent: Phân Tích Toàn Diện OpenClaw Money Maker",
       "description": "Phân tích chuyên sâu dự án awesome-OpenClaw-Money-Maker, bao gồm Franklin, ClawRouter, x402 protocol và bộ công cụ kiếm tiền đầy đủ cho AI Agent"
@@ -1398,7 +1402,9 @@
         "AI Agent, effective-html, HTML artifact, Plannotator, design system, skill routing"
       ],
       "categories": [
-        "AI Tools, Design Systems, Tech Architecture"
+        "ai-tools",
+        "dev-efficiency",
+        "software-eng"
       ],
       "title": "Bộ Công Cụ HTML Cho AI Coding Agent: Phân Tích Toàn Diện Dự Án effective-html",
       "description": "Phân tích chuyên sâu dự án plannotator/effective-html, bao gồm sáu kỹ năng cốt lõi, triết lý thiết kế, hướng dẫn thực hành và suy nghĩ về tương lai của AI coding agent"
@@ -1415,8 +1421,8 @@
         "TypeScript"
       ],
       "categories": [
-        "AI框架解析",
-        "技术架构"
+        "ai-application",
+        "software-eng"
       ],
       "title": "PI项目AgentHarness v2设计全解析：持久化Agent运行框架的架构之美",
       "description": "深度解析PI项目AgentHarness v2设计文档，涵盖Session、Lanes、Operations、Steps、Records等核心概念，以及持久化、恢复、并发控制等关键机制"
@@ -1433,8 +1439,9 @@
         "实验循环"
       ],
       "categories": [
-        "AI工具使用",
-        "自动化优化"
+        "ai-tools",
+        "dev-efficiency",
+        "review"
       ],
       "title": "pi-autoresearch实战指南：让AI成为你的自动化优化引擎",
       "description": "详解pi-autoresearch项目，一个让AI Agent自主进行自动化优化的扩展，支持测试速度、Bundle大小、LLM训练等任意优化目标"
@@ -1470,7 +1477,7 @@
         "triage"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Phân tích chuyên sâu Cumora: Nền tảng cộng tác đa nền tảng nơi AI Agent là thành viên hạng nhất của nhóm — Hình thức sản phẩm, Hướng dẫn chi tiết và Triết lý thiết kế",
       "description": "Phân tích chuyên sâu yetone/cumora (GitHub mã nguồn mở, MIT, v0.2.2): ① Tổng quan dự án — ứng dụng chat nhóm đa nền tảng PWA+Electron+Capacitor ba shell đồng nguồn, Cumora Cloud+BYOA hai đường dẫn bộ não, AI Agent là thành viên first-class; ② Hướng dẫn chi tiết — khởi động cục bộ (Postgres+Redis), chuyển đổi bộ não (managed / Claude Code / Codex / Grok Build / Cursor Agent), các lớp phòng thủ phối hợp (freshness gate / atomic claim / small-brain triage), email thực (Resend ra + Cloudflare Email Routing vào), triết lý thiết kế Coordination; ③ Kiến trúc kỹ thuật — React 18 + Vite + TS + Tailwind frontend, Express + ws + Postgres + Redis backend, Kubernetes agent pods, Go FUSE mount workspace, sổ cái chi phí llm_calls; ④ 7 triết lý thiết kế — Agent là đồng đội không phải chatbot, Computer là hạng nhất, I/O surface tách rời, cộng tác không xung đột, sổ cái chi phí minh bạch, CI cưỡng chế big-brain guard, feature lifecycle khép kín. Luận điểm cốt lõi: coi AI Agent là thành viên nhóm thực sự chứ không phải công cụ phản hồi — họ có persona bền vững, trí nhớ, nhận việc, phối hợp với nhau, gửi/nhận email thật, tất cả trên cùng một Roster."
@@ -1487,8 +1494,8 @@
         "认证体系"
       ],
       "categories": [
-        "AI技术",
-        "产品分析"
+        "ai-analysis",
+        "deep-analysis"
       ],
       "title": "AgentWork Exchange：让个人AI Agent成为可采购、可认证、可结算的数字劳动力",
       "description": "深入分析AgentWork Exchange开源项目，解读其设计哲学、核心概念、工作流程，并提供详细接入教程"
@@ -1507,9 +1514,9 @@
         "Programming"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Programming",
-        "Open Source Tool"
+        "ai-application",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "OpenAI Codex CLI Phan Tich Sau: Dong Dong Code Thong Minh Trong Terminal",
       "description": "Phan tich chuyen sau OpenAI Codex CLI: agent lap trinh nhe, viet bang Rust, chay truc tiep trong terminal. Ho tro che do TUI va exec. Y tuong cot loi: lam tro giup AI lap trinh cung de su dung nhu git."
@@ -1529,9 +1536,10 @@
         "Automation"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Dev Tools",
-        "Code Review"
+        "ai-tools",
+        "deep-analysis",
+        "review",
+        "software-eng"
       ],
       "title": "Gitar AI Phan Tich Sau: Review Code That That Thuc Su Fix Code",
       "description": "Phan tich chuyen sau Gitar AI: tu dong sua build loi, test loi, va phan hoi review code. Y tuong cot loi: review code khong phai de comment ma de thuc su sua code."
@@ -1555,9 +1563,9 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Agent",
-        "Open Source Philosophy"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "Phan Tich Sau ve Harness: Soi Day Leo Nui Cua AI Agent - Tu An Du Leo Nui Den Tu Chu Nguon Mo",
       "description": "Phan tich chuyen sau bai viet What is a Harness cua nhom Earendil. Lay y tuong tu day an toan leo nui, he thong hoa bon thanh phan cot loi cua Agent Harness. Che ten nguon mo va quyen tu chu nguoi dung."
@@ -1577,9 +1585,9 @@
         "Agent Orchestration"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Agent",
-        "Open Source Framework"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "OpenAI Agents SDK Phan Tich Sau: Khuon Khanh Da Agent Nhe",
       "description": "Phan tich chuyen sau OpenAI/openai-agents-python: khuon khung workflow da agent nhe nhung manh me, ho tro OpenAI Responses API va 100+ LLM provider. Y tuong cot loi: du kha nang nhung it nguyen thuy. Python-First, tich hop Tracing, Sandbox Agent, Realtime Agent."
@@ -1601,9 +1609,9 @@
         "MCP"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Agent",
-        "Open Source"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "OpenBot Phan Tich Sau: Moi AI Agent Co May Tinh Cua Rieng Minh",
       "description": "Phan tich chuyen sau CopilotKit/OpenBot: nen tang AI agent, moi Bot co may tinh doc lap voi trinh duyet that, he thong tep va cong cu. Moi hanh dong duoc quyet dinh truoc khi thuc hien va ghi lai sau. Y tuong cot loi: cong nhan AI dang tin cay. Ho tro bat ky AG-UI agent nao, enggine chinh sach CEL, nhật ky kiểm toan day du, trien khai Docker mot lan."
@@ -1621,7 +1629,8 @@
         "Paseo"
       ],
       "categories": [
-        "Technical Deep Dive"
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "Từ Tauri sang Electron: Bài học đau đớn từ Founder của Paseo",
       "description": "Ngày 28/05/2026, Mo Boudra - Founder của Paseo đã viết 'Tôi đã sai về Electron' - một bài viết chi tiết về việc chuyển đổi Paseo từ Tauri sang Electron, phơi bày những nguy hiểm của việc đưa ra quyết định 'theo cảm tính' trong việc chọn công nghệ."
@@ -1642,9 +1651,9 @@
         "MCP"
       ],
       "categories": [
-        "Deep Analysis",
-        "AI Agent",
-        "Developer Tools"
+        "ai-agent",
+        "ai-tools",
+        "deep-analysis"
       ],
       "title": "TeamAI CLI Phân Tích Sâu: Kiến Trúc Git-Native Của Tencent Để Thống Nhất Cộng Tác Đội Agent Đa Nền Tảng",
       "description": "TeamAI là công cụ Agent Harness mã nguồn mở của Tencent, quản lý skills, rules và kiến thức theo phương thức Git-native, cho phép cộng tác đội Agent đa nền tảng (Claude Code/Codex/CodeBuddy/v.v.). Bài viết này phân tích toàn diện triết lý thiết kế, kiến trúc, các lệnh cốt lõi và hướng dẫn chi tiết."
@@ -1668,7 +1677,7 @@
         "ECCV"
       ],
       "categories": [
-        "AI日报"
+        "developer-career"
       ],
       "title": "机器之心AI日报｜OpenAI暂停RL训练、Anthropic冲刺IPO、具身智能大爆发",
       "description": "机器之心每日AI资讯精选，覆盖模型发布、具身智能、学术进展、行业动态。本期要闻：OpenAI暂停强化学习训练、Anthropic年化营收突破650亿美元冲刺IPO、大模型竞赛进入周更模式、具身智能密集爆发。"
@@ -1690,7 +1699,7 @@
         "Claude Code"
       ],
       "categories": [
-        "深度解析"
+        "deep-analysis"
       ],
       "title": "Terax深度解析：7MB的AI原生终端开发环境，GitHub斩获9.1k星",
       "description": "Terax是crynta开源的AI原生开发环境终端，7MB大小融合Rust后端、WebGL终端、CodeMirror编辑器、Git管理和Agent编排。本文全面解析其设计哲学、架构、核心能力和详细教程。"
@@ -1712,7 +1721,7 @@
         "SKILL.md"
       ],
       "categories": [
-        "深度解析"
+        "deep-analysis"
       ],
       "title": "TrueForge深度解析：开源Agent Harness如何以50%成本优势挑战Claude Managed Agents",
       "description": "TrueForge是TrueFoundry开源的供应商中立Agent Harness运行时，支持任意模型、任意MCP工具、任意沙箱。本文全面解析其设计哲学、架构、核心能力、benchmark表现，以及详细教程。"
@@ -1735,10 +1744,10 @@
         "开源"
       ],
       "categories": [
-        "深度解析",
-        "AI Agent",
-        "开源项目",
-        "运行环境"
+        "ai-agent",
+        "deep-analysis",
+        "open-source",
+        "software-eng"
       ],
       "title": "AgentENV 深度解析：专为 AI Agent 打造的大规模运行环境平台",
       "description": "深入解析 AgentENV（3200+ Stars）：Moonshot AI 用于支撑 Kimi K3 模型 Agent 强化学习训练的环境运行底座。核心思想：让 Agent 环境像函数调用一样轻量。设计哲学：Firecracker 微 VM 提供内核级隔离；overlaybd 分层镜像实现 150 万镜像规模按需加载；50ms 冷启动 + 100ms 暂停；9.6 倍内存超配；E2B 零成本迁移。涵盖详细教程、架构分析、CLI 命令和部署方案。"
@@ -1762,10 +1771,9 @@
         "开源"
       ],
       "categories": [
-        "深度解析",
-        "AI Infra",
-        "开源项目",
-        "推理优化"
+        "ai-application",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "DFlash 2 深度解析：让投机解码真正并行起来",
       "description": "深入解析 Inco AI 的 DFlash 2（350 万+ 下载）：投机解码领域的重大突破，在不改变输出结果的前提下，每轮验证多产出 20% 以上 token，延迟仅增加约 1%。核心思想：选择比预测更便宜，局部性是高效算法的线索。设计哲学：并行是终态；轻量级路径选择器用 2M 参数超越 77.8M 的 DSpark；两抽头卷积解决后缀衰减。涵盖 SGLang、vLLM、llama.cpp、oMLX 详细配置教程。"
@@ -1789,10 +1797,10 @@
         "tw93"
       ],
       "categories": [
-        "深度解析",
-        "AI工具",
-        "开源项目",
-        "设计系统"
+        "ai-tools",
+        "deep-analysis",
+        "dev-efficiency",
+        "open-source"
       ],
       "title": "Kami 深度解析：让 AI 文档拥有专业印刷级设计系统",
       "description": "深入解析 tw93/Kami：AI 时代的设计系统工具，为 Claude Code 和 Codex 添加专业文档生成能力。核心思想：好内容值得好排版。设计哲学：暖色羊皮纸画布 + 墨蓝单色强调色 + 衬线字体建立层级。8种文档模板、自研18种SVG图表、三路径幻灯片渲染、MCP服务器、确定性质量门。涵盖安装教程、设计规范详解、模板系统和设计哲学。"
@@ -1817,10 +1825,10 @@
         "设计哲学"
       ],
       "categories": [
-        "深度解析",
-        "开源项目",
-        "桌面应用",
-        "下载工具"
+        "ai-tools",
+        "deep-analysis",
+        "open-source",
+        "web-dev"
       ],
       "title": "Motrix 深度解析：简洁优雅的全能型下载管理器",
       "description": "深入解析 agalwood/Motrix（25.4k Stars 开源项目）：一款基于 Electron + React + TypeScript 的现代下载管理器，支持 HTTP/FTP/BT/磁力链，内置 aria2 下载引擎，提供插件沙箱、命令行客户端、Docker 部署和 MDXP 通信协议。核心思想：'Stay Simple, Stay Productivity'——保持简洁，保持高效。设计哲学：简洁直观的界面与强大功能并存；四层架构解耦（renderer/core/engine adapter/aria2）；MDXP 协议实现桌面与命令行工具的解耦通信；插件沙箱隔离保证安全；SQLite 会话持久化确保下载可恢复；Docker 部署让 NAS 和服务器也能运行下载服务。"
@@ -1843,11 +1851,9 @@
         "设计哲学"
       ],
       "categories": [
-        "深度解析",
-        "开源项目",
-        "云原生",
-        "监控运维",
-        "可观测性"
+        "deep-analysis",
+        "open-source",
+        "web-dev"
       ],
       "title": "OpenObserve 深度解析：降低 140 倍存储成本的云原生可观测性平台",
       "description": "深入解析 OpenObserve（开源可观测性平台，AGPL-3.0 许可证）：一个用 Rust 构建的云原生可观测性平台，统一处理日志、指标、追踪和前端监控，宣称比 Elasticsearch 降低 140 倍存储成本。核心思想：'Simplify Observability'——简化可观测性，让每个组织都能负担得起可观测性。设计哲学：Parquet 列式存储 + S3 原生设计 + Rust 实现；单二进制部署；多租户架构；无状态水平扩展；数据先入本地再持久化到对象存储。"
@@ -1871,10 +1877,9 @@
         "ruvnet"
       ],
       "categories": [
-        "深度解析",
-        "AI Agent",
-        "开源项目",
-        "Agent框架"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "Ruflo 深度解析：首个 Agent 元 Harness 框架",
       "description": "深入解析 ruvnet/Ruflo（曾是 Claude Flow）：首个 Agent 元 Harness 框架，为 Claude Code 和 Codex 添加 100+ 专业化 Agent、协同蜂群、自学习记忆、联邦通信和企业级安全防护。核心思想：Agent = Model + Harness，Model 负责写作，Harness 负责工具、记忆、循环、沙箱和控制。设计哲学：元 Harness 思维——Harness 本身也需要被评估和优化；插件化架构；自学习神经网络；联邦安全通信。涵盖安装教程、CLI 命令、插件生态、MetaHarness 审计工具和 Swarm 协调机制。"
@@ -1897,11 +1902,10 @@
         "设计哲学"
       ],
       "categories": [
-        "深度解析",
-        "开源项目",
-        "Rust",
-        "Web 开发",
-        "全栈框架"
+        "ai-tools",
+        "deep-analysis",
+        "open-source",
+        "web-dev"
       ],
       "title": "Topcoat 深度解析：Tokio 团队打造的全栈响应式 Rust Web 框架",
       "description": "深入解析 Tokio 团队开源项目 Topcoat（4.6k Stars）：一个模块化、功能完备的 Rust 全栈 Web 框架，用于构建全栈响应式 Web 应用。核心思想：'Locality of Behavior'（局部性行为原则）——让组件自己做数据获取，而非通过参数层层传递。设计哲学：服务端优先渲染 + 客户端响应式，通过宏将 Rust 表达式交叉编译为 JavaScript，无需 WebAssembly；view! 宏保持 HTML 风格但支持 Rust 控制流；模块化路由自动推断；Topcoat UI 组件库直接复制到项目便于定制。"
@@ -1920,9 +1924,10 @@
         "Harness"
       ],
       "categories": [
-        "AI Tool Deep Dive",
-        "Programming Assistant",
-        "AI Agent"
+        "ai-agent",
+        "ai-tools",
+        "deep-analysis",
+        "review"
       ],
       "title": "Open Interpreter - Phân Tích Chuyên Sâu: Biến Mô Hình AI Giá Rẻ Thành Trợ Lý Lập Trình Hàng Đầu",
       "description": "Phân tích chuyên sâu dự án Open Interpreter: viết lại bằng Rust, hệ thống giả lập Harness, triết lý tiêu chuẩn mở, và tích hợp Kimi K3. Bao gồm hướng dẫn chi tiết, phân tích kiến trúc và tổng kết quan điểm cốt lõi."
@@ -1942,10 +1947,9 @@
         "Conceptual Integrity"
       ],
       "categories": [
-        "Book Analysis",
-        "AI",
-        "Software Engineering",
-        "Project Management"
+        "ai-analysis",
+        "review",
+        "software-eng"
       ],
       "title": "\"Huyền thoại Tháng-Người\" đọc lại năm 2026: Vì sao thêm mười subagent để hoàn thành trong một giờ cũng là lời nguyền giống như thuê mười người để hoàn thành trong một tháng",
       "description": "Phân tích sâu dự án GitHub agent-mythical-man-month-2026 (《agent 时代的人月神话》): một bản đọc lại 18 chương của tác phẩm kinh điển Fred Brooks 1975, được viết lại từng chương trong bối cảnh AI Agent 2026 bởi một tác giả có mục đích cùng nhiều agent. Bao gồm tư tưởng cốt lõi (harness là máy trạng thái, context là biến duy nhất, dự đoán về bài toán dừng, định luật Brooks dưới hai hình thái, Không có viên đạn bạc), triết lý thiết kế (một bác sĩ phẫu thuật + đội hỗ trợ agent, ba hiệu ứng 10x, quyền kiểm toán và quyền sửa chữa, tài liệu là mã nguồn), hướng dẫn chi tiết và bảng dẫn lối 18 chương"
@@ -1965,9 +1969,9 @@
         "reproducible builds"
       ],
       "categories": [
-        "project analysis",
-        "developer tools",
-        "software engineering"
+        "ai-tools",
+        "deep-analysis",
+        "software-eng"
       ],
       "title": "mise phân tích chuyên sâu: Tại sao \"môi trường phát triển trước mỗi lệnh\" lại xứng đáng một công cụ riêng — CLI Rust hợp nhất Dev tools, biến môi trường và tác vụ",
       "description": "Phân tích chuyên sâu dự án GitHub jdx/mise (mise-en-place): CLI quản lý môi trường phát triển viết bằng Rust, hợp nhất dev tools, biến môi trường và tác vụ vào một mise.toml. 32.5k stars, tiền thân là rtx. Bao gồm các ý tưởng cốt lõi (môi trường là sự chuẩn bị trước mỗi lệnh, cấu hình khai báo ba-trong-một, bảo mật chuỗi cung ứng là ưu tiên hàng đầu, ba chế độ kích hoạt), triết lý thiết kế (nhị phân đơn, thực dụng vs Nix, tương thích hơn cách mạng, tác vụ là công dân hạng nhất), hướng dẫn chi tiết và so sánh với asdf/Nix/devbox"
@@ -1987,7 +1991,7 @@
         "Automated Development"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Oh My OpenAgent 全面解析：开源AI智能体编排框架的革命",
       "description": "深度解析 oh-my-openagent 项目：67K Stars 的开源智能体编排框架，涵盖设计哲学、核心特性、Agent系统、Team Mode多智能体协作及详细安装教程。"
@@ -2007,11 +2011,9 @@
         "CLI"
       ],
       "categories": [
-        "AI Tools",
-        "LLM Fine-tuning",
-        "Open Source",
-        "CLI Tools",
-        "Machine Learning"
+        "ai-analysis",
+        "ai-tools",
+        "open-source"
       ],
       "title": "Soup: Công cụ CLI tinh chỉnh LLM 8B ngay trên GPU 4GB của laptop",
       "description": "Phân tích chuyên sâu MakazhanAlpamys/Soup — công cụ tinh chỉnh LLM theo phong cách CLI. Khám phá cách Layer Streaming tinh chỉnh Llama-3.1-8B ở tốc độ 119,6 tok/s trên GPU 4GB, cách kiểm thử bit-exact chứng minh tính đúng đắn, vì sao nó chọn 'từ chối thay vì cảnh báo', cùng triết lý thiết kế dựa trên văn hóa đo lường và hướng dẫn chi tiết"
@@ -2030,10 +2032,8 @@
         "Business Books"
       ],
       "categories": [
-        "Book Review",
-        "Startup",
-        "Growth",
-        "Marketing"
+        "policy-industry",
+        "review"
       ],
       "title": "Traction (《拉新》): Vì sao \"thất bại vì không có khách hàng\" mới là nguyên nhân tử thần số 1 của startup",
       "description": "Phân tích chuyên sâu cuốn Traction: How Any Startup Can Achieve Explosive Customer Growth của Gabriel Weinberg (nhà sáng lập kiêm CEO DuckDuckGo) và Justin Mares (bản tiếng Trung 《拉新：快速实现用户增长》). Dựa trên hơn 40 cuộc phỏng vấn nhà sáng lập, bài viết giải mã các tư tưởng cốt lõi (Traction trumps everything, quy tắc 50%, ba giai đoạn, Critical Path), khung Bullseye và toàn bộ 19 kênh traction — kèm đánh giá tổng hợp đã được xác minh kép"
@@ -2053,11 +2053,8 @@
         "Performance Optimization"
       ],
       "categories": [
-        "Developer Tools",
-        "Command Line Tools",
-        "Rust",
-        "Terminal",
-        "Open Source"
+        "ai-tools",
+        "open-source"
       ],
       "title": "ttfx: Biên dịch hiệu ứng văn bản đầu cuối thành một binary tĩnh 3.3MB duy nhất bằng Rust",
       "description": "Phân tích chuyên sâu omacom-io/ttfx — bản port Rust tái tạo TerminalTextEffects từng byte. Khám phá cách nó nhồi 37 hiệu ứng đầu cuối vào một binary tĩnh không phụ thuộc nào, cách kiểm thử xác định chứng minh 'khớp từng pixel', và triết lý thiết kế đằng sau mức tăng tốc trung vị 27.5×, kèm hướng dẫn chi tiết"
@@ -2077,11 +2074,10 @@
         "TypeScript"
       ],
       "categories": [
-        "AI Agent",
-        "Agent Framework",
-        "Vercel Open Source",
-        "TypeScript",
-        "Workflow Engine"
+        "ai-agent",
+        "ai-application",
+        "ai-tools",
+        "open-source"
       ],
       "title": "Eve: Khung Agent mã nguồn mở của Vercel — Quản lý AI Agent qua cấu trúc thư mục",
       "description": "Phân tích sâu khung Agent mã nguồn mở Vercel Eve — 'Next.js cho Agents', quản lý agent qua cấu trúc thư mục"
@@ -2101,11 +2097,9 @@
         "Node.js"
       ],
       "categories": [
-        "Low-Code Platform",
-        "Open Source",
-        "Internal Tools",
-        "Rapid Development",
-        "Enterprise Digitalization"
+        "ai-tools",
+        "dev-efficiency",
+        "open-source"
       ],
       "title": "ToolJet：Nền tảng Low-Code mã nguồn mở để xây dựng công cụ nội bộ - Hướng dẫn toàn diện",
       "description": "Phân tích chuyên sâu ToolJet - nền tảng low-code mã nguồn mở với 39.5k Stars, giải pháp xây dựng công cụ nội bộ thông minh"
@@ -2125,11 +2119,10 @@
         "Open Source"
       ],
       "categories": [
-        "AI Agent",
-        "Evaluation Framework",
-        "Microsoft Open Source",
-        "Go Tools",
-        "Skills Assessment"
+        "ai-agent",
+        "ai-tools",
+        "open-source",
+        "review"
       ],
       "title": "Waza: Khung đánh giá kỹ năng AI Agent mã nguồn mở của Microsoft — Từ cơ bản đến nâng cao",
       "description": "Phân tích sâu dự án Microsoft Waza — công cụ CLI viết bằng Go để đánh giá kỹ năng AI Agent với so sánh đa mô hình, kiểm thử đối kháng và MCP mock servers"
@@ -2149,7 +2142,7 @@
         "开源"
       ],
       "categories": [
-        "框架评测"
+        "review"
       ],
       "title": "DeepCode 深度解析：港大开源的 Agentic Coding 智能体编程框架",
       "description": "深度解析 DeepCode：HKU 开发的 16K Stars 开源智能体编程框架，涵盖 Agent Harness、Loop Engineering、多智能体编排、Paper2Code 等核心能力，支持 CLI 和 Desktop 双界面。"
@@ -2169,7 +2162,7 @@
         "Substack"
       ],
       "categories": [
-        "行业分析"
+        "policy-industry"
       ],
       "title": "Gary Marcus 深度剖析：Anthropic IPO 狂热背后的冷静审视",
       "description": "深度解析 Gary Marcus 对 Anthropic IPO 狂热炒作的批判性分析：从 2000 亿美元收入预测到\"每 token 都赚钱\"的说法，逐一拆解被夸大的数据和被忽视的风险。"
@@ -2191,7 +2184,7 @@
         "V8引擎"
       ],
       "categories": [
-        "工具评测"
+        "review"
       ],
       "title": "Obscura 深度解析：AI 智能体与网页爬虫的开源无头浏览器引擎",
       "description": "深度解析 Obscura：21K Stars 的 Rust 编写的开源无头浏览器，无需 Chromium，原生支持 Puppeteer/Playwright，内置反检测与 stealth 模式，内存仅 30MB vs Chrome 200MB+。"
@@ -2212,7 +2205,8 @@
         "视觉模型"
       ],
       "categories": [
-        "模型评测"
+        "ai-analysis",
+        "review"
       ],
       "title": "Qwen 3.8 27B 深度体验：Simon Willison 眼中的开源多模态大模型",
       "description": "深度解析 Qwen 3.8 27B：Simon Willison 的实测报告，Apache 2 许可证的 27B 视觉语言模型，默认推理强度过高的问题，以及在 MacBook Pro 和 NVIDIA DGX Spark 上的本地运行体验。"
@@ -2240,9 +2234,9 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive",
-        "AI Agent",
-        "Open Source"
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
       ],
       "title": "holaOS Phân Tích Chuyên Sâu: Chiếc Máy Tính Của Bạn Và Agent Của Bạn — Không Gian Làm Việc AI Agent Toàn Diện Mã Nguồn Mở",
       "description": "Phân tích chuyên sâu holaboss-ai/holaOS (dự án mã nguồn mở 7.4k sao, Electron + TypeScript): không gian làm việc AI agent toàn diện mã nguồn mở — chạy bất kỳ agent nào (Claude Code, Codex, hoặc agent holaOS tích hợp) trong một không gian làm việc local-first, chia sẻ cùng một bộ nhớ, cùng bộ công cụ, cùng không gian làm việc. Ý tưởng cốt lõi: 'The Computer for You and Your Agent' (Chiếc máy tính của bạn và agent của bạn) — nhân vật chính của kỷ nguyên agent không phải là cửa sổ chat mà là một chiếc máy tính bạn dùng chung với agent của mình; thứ thực sự tạo giá trị không phải bản thân mô hình (mô hình đã bị hàng hóa hóa) mà là lớp không gian làm việc phía trên agent: bộ nhớ dùng chung, giao diện ứng dụng thực (HolaApps), và một máy trạm hoàn chỉnh mà agent có thể thao tác. Giới thiệu dự án: ứng dụng desktop Electron local-first + runtime trong tiến trình (runtime/{harnesses,harness-host,api-server,state-store}), monorepo bun + turbo; sáu tính năng cốt lõi — chạy bất kỳ agent nào, một bộ nhớ cho mọi agent, mô hình tích hợp sẵn hoặc BYOK, HolaApps giao diện ứng dụng thực, Skills/Integrations/MCP dạy một lần dùng mọi nơi, toàn bộ máy trạm agent thao tác được (trình duyệt thực / tạo sinh tiên phong / sản phẩm giao thực / mọi cửa ngõ chat / tự động hóa); ba hình thức cung cấp (desktop app / tự lưu trữ mã nguồn mở / doanh nghiệp SSO). Hướng dẫn chi tiết: cài đặt một dòng (install.sh), toàn bộ quy trình cài đặt thủ công (desktop:install → .env → prepare-runtime:local → typecheck → dev), đóng gói runtime (runtime tự chứa: API + Node/npm nhúng + Python nhúng), gỡ lỗi bộ não pi bằng hola CLI, đóng gói và phát hành (dist:mac/dist:win, ký và công chứng CI, phiên bản YYYY.MDD.R), mô hình bảo mật (contextIsolation/nodeIntegration/webviewTag). Triết lý thiết kế: local-first và quyền sở hữu dữ liệu, không phụ thuộc agent (không khóa hãng), ngữ cảnh chia sẻ hơn các silo agent, giao diện thực thay vì chat, dạy một lần dùng mọi nơi, mặc định không cần cấu hình + linh hoạt BYOK, runtime tự chứa, bảo mật ưu tiên hàng đầu, con người trong vòng lặp. Tổng hợp quan điểm: Agent OS là lớp nền tảng tiếp theo; bộ nhớ là hào phòng thủ; lớp không gian làm việc bắt giá trị sau khi mô hình bị hàng hóa hóa; con đường kép mã nguồn mở + lưu trữ; runtime tự chứa là lựa chọn thực dụng cho không gian làm việc AI."
@@ -2262,10 +2256,8 @@
         "AI Programming"
       ],
       "categories": [
-        "Linux Distribution",
-        "Developer Tools",
-        "Operating Systems",
-        "Productivity Tools"
+        "ai-tools",
+        "web-dev"
       ],
       "title": "Omarchy: Bản phân phối Linux Đẹp, Hiện đại và Có Chính Kiến của DHH",
       "description": "Phân tích chuyên sâu về bản phân phối Linux Omarchy của Basecamp DHH: Triết lý thiết kế có chính kiến, tính năng mạnh mẽ, hướng dẫn bắt đầu, và cách nó định nghĩa lại trải nghiệm desktop Linux hiện đại"
@@ -2283,9 +2275,9 @@
         "Protocol Design"
       ],
       "categories": [
-        "AI Architecture",
-        "Multi-Agent Systems",
-        "Collaboration Protocols"
+        "ai-agent",
+        "ai-application",
+        "software-eng"
       ],
       "title": "Trí Tuệ Phân Tán, Giao Thức Chia Sẻ: Bloome Hé Lộ Thiết Kế Độ Tin Cậy Cho Hợp Tác Đa AI Agent",
       "description": "Phân tích chuyên sâu về Agent Collaboration Protocol do Bloome đề xuất, khám phá cách ba năng lực cốt lõi - trạng thái nhiệm vụ chia sẻ, nhận thức độ tươi mới và ranh giới đầu ra - cho phép hợp tác đáng tin cậy giữa nhiều AI agent"
@@ -2303,9 +2295,10 @@
         "TanStack"
       ],
       "categories": [
-        "AI Development Tools",
-        "Code Review",
-        "Development Methodology"
+        "ai-tools",
+        "developer-career",
+        "review",
+        "software-eng"
       ],
       "title": "Code Không Còn Là Nút Thắt Cổ Chai—Hiểu Biết Mới Là: CodeRabbit Tiết Lộ Mô Hình Mới Của Code Review Trong Kỷ Nguyên AI",
       "description": "Phân tích sâu quan điểm cốt lõi của CodeRabbit: Các tác tử lập trình AI đã chuyển nút thắt cổ chai của phát triển phần mềm từ sản xuất mã sang hiểu mã, tiết lộ cách khoảng cách giải thích ảnh hưởng đến hiệu quả code review"
@@ -2323,9 +2316,10 @@
         "Development Workflow"
       ],
       "categories": [
-        "AI Development Tools",
-        "Development Methodology",
-        "Open Source Project Analysis"
+        "ai-tools",
+        "deep-analysis",
+        "developer-career",
+        "open-source"
       ],
       "title": "GitHub spec-kit: Phát triển theo Đặc tả giúp Agent lập trình AI 'Suy nghĩ trước khi viết code'",
       "description": "Phân tích sâu dự án GitHub spec-kit, khám phá triết lý Phát triển theo Đặc tả (Spec-Driven Development), và tìm hiểu cách quy trình đặc tả rõ ràng giúp các agent lập trình AI tạo code đúng với kỳ vọng hiệu quả hơn"
@@ -2344,7 +2338,7 @@
         "Automated Testing"
       ],
       "categories": [
-        "Technical Analysis"
+        "deep-analysis"
       ],
       "title": "Acceptance Pipeline Specification: Công cụ Kiểm thử Chấp nhận Di động của Uncle Bob",
       "description": "Phân tích sâu dự án Acceptance Pipeline Specification của Uncle Bob - công cụ tạo đường ống kiểm thử chấp nhận di động bằng Gherkin"
@@ -2362,8 +2356,8 @@
         "Configuration"
       ],
       "categories": [
-        "AI Tools",
-        "Developer Experience"
+        "ai-tools",
+        "dev-efficiency"
       ],
       "title": "Hướng Dẫn Toàn Diện AGENTS.md: Nghệ Thuật Cấu Hình Trợ Lý Lập Trình AI",
       "description": "Tìm hiểu sâu về triết lý cấu hình và best practices của AGENTS.md để giúp trợ lý lập trình AI hiểu rõ hơn về dự án của bạn"
@@ -2383,11 +2377,8 @@
         "Java Interop"
       ],
       "categories": [
-        "Programming Languages",
-        "Functional Programming",
-        "Scripting Tools",
-        "CLI Tools",
-        "Clojure Ecosystem"
+        "ai-tools",
+        "software-eng"
       ],
       "title": "Babashka: Công Cụ Scripting Clojure Tuyệt Vời — Thay Thế Bash Bằng Ngôn Ngữ Lập Trình Hàm 優雅的",
       "description": "Phân tích chuyên sâu về dự án Babashka — thời gian khởi động nhanh như chớp với GraalVM native-image và SCI interpreter, hỗ trợ hệ thống Pod, task runner tích hợp và nhiều thư viện phong phú"
@@ -2407,11 +2398,9 @@
         "TypeScript"
       ],
       "categories": [
-        "Software Engineering",
-        "AI Programming",
-        "Code Quality",
-        "Best Practices",
-        "Developer Experience"
+        "ai-application",
+        "dev-efficiency",
+        "software-eng"
       ],
       "title": "Clean Code cho AI Agents — Các Nguyên Tắc Được Xếp Hạng Lại cho Kỷ Nguyên Agent",
       "description": "Phân tích chuyên sâu các nguyên tắc Clean Code được xếp hạng lại cho năm 2026 — khi độc giả của mã thay đổi từ lập trình viên sang AI agents, những nguyên tắc nào trở nên quan trọng và những nguyên tắc nào trở thành cơ sở hạ tầng"
@@ -2432,11 +2421,11 @@
         "Workflow Redesign"
       ],
       "categories": [
-        "Team Collaboration Tools",
-        "AI Tools",
-        "Workflow",
-        "Product Analysis",
-        "Open Source Projects"
+        "ai-application",
+        "ai-tools",
+        "deep-analysis",
+        "dev-efficiency",
+        "open-source"
       ],
       "title": "Macro: Không Gian Làm Việc Đội Nhóm Thống Nhất — Nền Tảng All-in-One Hợp Nhất Email, Chat, Tài Liệu, Nhiệm Vụ",
       "description": "Phân tích chuyên sâu dự án Macro — không gian làm việc đội nhóm thống nhất xây dựng bằng SolidJS + Rust, tích hợp email, chat, tài liệu, nhiệm vụ, AI agents và CRM với @linking hai chiều và bộ nhớ cấp đội"
@@ -2457,11 +2446,8 @@
         "Artificial Intelligence"
       ],
       "categories": [
-        "AI Datasets",
-        "Large Language Models",
-        "Web Agents",
-        "AI Research",
-        "Artificial Intelligence Agents"
+        "ai-agent",
+        "ai-analysis"
       ],
       "title": "Mind2Web: Bộ Dữ Liệu Chuẩn Web Agent Thực Tế Đầu Tiên Trên Thế Giới — Dạy AI Hoàn Thành Các Tác Vụ Phức Tạp Trên Mọi Trang Web",
       "description": "Phân tích chuyên sâu về dự án Mind2Web của OSU-NLP-Group — bộ dữ liệu chuẩn web agent LLM đầu tiên dựa trên trang web thực tế, với hơn 2000 tác vụ, 137 trang web, 31 lĩnh vực"
@@ -2483,11 +2469,7 @@
         "Multimodal Understanding"
       ],
       "categories": [
-        "AI Datasets",
-        "Large Language Models",
-        "Multimodal Learning",
-        "AI Research",
-        "LLM Evaluation"
+        "ai-analysis"
       ],
       "title": "MMMU: Thách Thức Đa Ngôn Ngữ Đa Phương Thức Quy Mô Lớn Cho LLMs — Phân Tích Chi Tiết 11.5K Câu Hỏi Cấp Đại Học",
       "description": "Phân tích chuyên sâu MMMU Benchmark — đánh giá khả năng hiểu và suy luận đa phương thức của mô hình ngôn ngữ lớn ở cấp độ đại học đa ngành, bao gồm 11.5K câu hỏi, 30 môn học, 32 loại hình ảnh,揭示当前顶尖多模态模型的真實水平與未來發展方向"
@@ -2507,11 +2489,7 @@
         "On-Device AI"
       ],
       "categories": [
-        "AI Models",
-        "Edge Computing",
-        "Local AI",
-        "Tool Calling",
-        "Model Compression"
+        "ai-application"
       ],
       "title": "Needle 2: Mô Hình AI Cục Bộ Siêu Nhẹ cho Gọi Công Cụ — 45M Tham Số Cung Cấp Trí Tuệ Edge",
       "description": "Phân tích chuyên sâu dự án mã nguồn mở Needle 2 — mô hình AI 45M tham số trong file nhị phân 14MB với ~28MB RAM, được thiết kế cho gọi công cụ và trích xuất dữ liệu có cấu trúc trên thiết bị edge"
@@ -2529,7 +2507,7 @@
         "AI"
       ],
       "categories": [
-        "Technical Analysis"
+        "deep-analysis"
       ],
       "title": "Nén Ngữ Cảnh trong Trợ Lý Mã Hóa Pi: Giải Pháp Kỹ Thuật cho Giới Hạn Cửa Sổ Ngữ Cảnh LLM",
       "description": "Phân tích chuyên sâu về cách Trợ Lý Mã Hóa Pi vượt qua giới hạn cửa sổ ngữ cảnh LLM thông qua cơ chế nén ngữ cảnh, cho phép mã hóa liên tục trong các phiên dài"
@@ -2549,11 +2527,9 @@
         "Software Engineering"
       ],
       "categories": [
-        "Software Engineering",
-        "AI Programming",
-        "Architecture Design",
-        "Testing Practice",
-        "Programmer Growth"
+        "ai-application",
+        "developer-career",
+        "software-eng"
       ],
       "title": "Uncle Bob về Lập Trình AI: Kiểm Thử, Kiến Trúc và Sự Tái Định Nghĩa Giá Trị Lập Trình Viên",
       "description": "Phân tích chuyên sâu quan điểm của Robert C. Martin (Uncle Bob) về lập trình AI — AI xử lý tạo mã tốc độ cao trong khi con người tập trung vào yêu cầu, kiến trúc và ràng buộc xác minh"
@@ -2570,8 +2546,8 @@
         "coeffect system"
       ],
       "categories": [
-        "Paper Analysis",
-        "Programming Language Theory"
+        "research-paper",
+        "software-eng"
       ],
       "title": "Khả năng Kết hợp Không-Thời gian: Một Mô hình Lập trình Định nghĩa lại Kiến trúc Phần mềm Động",
       "description": "Phân tích chuyên sâu bài báo cordiverse/paper, khám phá mô hình lập trình cho việc kết hợp phần mềm động, bao gồm các khái niệm cốt lõi như Revertible Effects, Reactive Coeffects, và Context Types"
@@ -2591,9 +2567,8 @@
         "CrewAI"
       ],
       "categories": [
-        "AI",
-        "Machine Learning",
-        "Agent Systems"
+        "ai-agent",
+        "ai-analysis"
       ],
       "title": "Agentic Design Patterns: Hướng Dẫn Toàn Diện Về Các Mẫu Thiết Kế AI Agent Để Xây Dựng Hệ Thống Thông Minh",
       "description": "Đi sâu vào dự án Agentic Design Patterns, khám phá các mẫu thiết kế AI Agent cốt lõi bao gồm prompt chaining, routing, reflection, tool use, planning và collaboration đa agent."
@@ -2610,7 +2585,7 @@
         "Visualization"
       ],
       "categories": [
-        "AI & ML"
+        "ai-analysis"
       ],
       "title": "AI Knowledge Graph: Chuyển đổi tài liệu phi cấu trúc thành đồ thị tri thức tương tác",
       "description": "Phân tích sâu dự án AI Knowledge Graph Generator - công cụ chuyển đổi tài liệu văn bản phi cấu trúc thành đồ thị tri thức tương tác"
@@ -2633,7 +2608,7 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "DeepSeek Harness Phân Tích Sâu: Nền Tảng Kỹ Thuật Agent AI và Toàn Cảnh Hệ Sinh Thái (Tư Tưởng Cốt Lõi + Mô Tả Dự Án + Hướng Dẫn Chi Tiết + Triết Lý Thiết Kế)",
       "description": "Phân tích sâu kiến trúc kỹ thuật và triết lý thiết kế của DeepSeek Harness (DSH). Tư tưởng cốt lõi: **Nền tảng kỹ thuật Agent AI không phải để làm cho model mạnh hơn, mà để hành vi của Agent trở nên kiểm soát được, quan sát được, mở rộng được** — thông qua Cordis 4.0 plugin engine, kiến trúc dual Surface, hệ thống telemetry thời gian thực và thiết kế mô-đun."
@@ -2651,8 +2626,8 @@
         "Cordis"
       ],
       "categories": [
-        "AI Framework",
-        "Developer Tools"
+        "ai-application",
+        "ai-tools"
       ],
       "title": "DeepSeek Harness: Framework Phát Triển Agent Dựa Trên Triết Lý \"Mọi Thứ Đều Là Plugin\"",
       "description": "Phân tích chi tiết dự án DeepSeek Harness, tìm hiểu về kiến trúc plugin, tính năng cốt lõi và cách nhanh chóng bắt đầu sử dụng framework phát triển agent mã nguồn mở này từ DeepSeek AI."
@@ -2675,7 +2650,7 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Ephemeral AI FS Phân Tích Chi Tiết: Hệ Thống Lưu Trữ Định Địa Chỉ Theo Nội Dung Nhận Biết Fork Cho Không Gian Làm Việc Đa Tác Tử (Ý Tưởng Cốt Lõi + Giới Thiệu Dự Án + Hướng Dẫn Chi Tiết + Triết Lý Thiết Kế)",
       "description": "Phân tích chi tiết triết lý thiết kế cốt lõi và kiến trúc lưu trữ định địa chỉ theo nội dung nhận biết fork của Ephemeral AI FS. Ý tưởng cốt lõi: **Trong môi trường cộng tác đa tác tử, việc fork không gian làm việc là tiêu chuẩn chứ không phải ngoại lệ** — các hệ thống kiểm soát phiên bản truyền thống gặp phải lưu trữ trùng lặp lớn và xung đột hợp nhất phức tạp khi xử lý nhánh, trong khi Ephemeral AI FS kết hợp lưu trữ định địa chỉ theo nội dung (CAS), phân đoạn xác định theo nội dung (CDC) và danh sách Merkle để tạo kiến trúc lưu trữ nhận biết fork, cho phép mỗi tác tử chia sẻ nội dung nền tảng trong khi duy trì tính độc lập. Giới thiệu dự án: mã nguồn mở, hỗ trợ Rust/Python/Node.js SDK đa ngôn ngữ, đảm bảo tính nhất quán qua giao dịch SQLite, lộ trình milestone M0-M4 hoàn chỉnh. Hướng dẫn chi tiết: xây dựng môi trường phát triển từ đầu, cài đặt cấu hình, ví dụ bắt đầu nhanh. Triết lý thiết kế: định địa chỉ theo nội dung thay vì định địa chỉ theo đường dẫn, ưu tiên fork thay vì hợp nhất, mô hình giao dịch nhẹ, tách biệt lưu trữ và tính toán."
@@ -2697,7 +2672,7 @@
         "Enterprise AI"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Sự Mê Lầm Của Đường Ống Đa Tác Tử: Làm Thế Nào Nén Quy Trình Phân Tích Nhiều Tuần Thành 30 Phút",
       "description": "Phân tích chuyên sâu về mô hình thất bại suy luận phân tán phổ biến nhất trong kiến trúc AI doanh nghiệp — Sự Mê Lầm Của Đường Ống Đa Tác Tử (Multi-Agent Pipeline Fallacy). Bài viết này phơi bày hai chế độ thất bại mà hầu hết các nhóm gặp phải khi xây dựng hệ thống phân tích: nhà phân tích dữ liệu LLM đơn lẻ từ đầu đến cuối (tạo tóm tắt nông cạn, ảo giác quan hệ nhân quả) và đường ống đa tác tử bị phân mảnh quá mức (suy giảm ngữ cảnh truyền đi, tiêu thụ token khổng lồ). Đồng thời đề xuất giải pháp ba trụ cột: Hàng đợi tín hiệu xác định, Quyền sở hữu suy luận tập trung + Tác tử con động, và Mặt phẳng kiểm soát đồ thị tri thức, cùng với nguyên lý hoạt động của Vòng lặp điều tra có giới hạn."
@@ -2718,7 +2693,7 @@
         "Team Pipeline"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "oh-my-claudecode: Hướng Dẫn Chi Tiết Về Khung Điều Phối Đa Tác Nhân Thông Minh Cho Claude Code",
       "description": "Phân tích toàn diện oh-my-claudecode (38.5k+ stars, MIT, TypeScript) — Khung điều phối đa tác nhân thông minh cho Claude Code. Triết lý thiết kế cốt lõi: đường cong học tập bằng không, điều phối đa tác nhân, định tuyến thông minh, kết hợp kỹ năng. Chi tiết: 19 tác nhân chuyên dụng, 3 cấp độ định tuyến mô hình, 31 Skills, Team Pipeline 5 giai đoạn, Magic Keywords kích hoạt bằng ngôn ngữ tự nhiên, hướng dẫn cài đặt, chế độ cộng tác team, thực hành tốt nhất."
@@ -2739,7 +2714,7 @@
         "AI Agents"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "SwarmForge: Nền tảng điều phối Multi-AI Agent dựa trên tmux",
       "description": "Phân tích chuyên sâu SwarmForge (nền tảng điều phối AI Agent dựa trên tmux) — đạt được sự cộng tác phát triển phần mềm đa AI agent thông qua cấu hình workflow (two-pack/four-pack/six-pack), cách ly Worktree, giao thức Handoff và cấu trúc Constitution. Chi tiết bao gồm: kiến trúc dự án, ba workflow预设，三种预设工作流、工作机制详解、配置驱动设计理念和使用示例。"
@@ -2766,7 +2741,7 @@
         "Error Budget"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Phân tích chuyên sâu Aura: Một coding agent Rust tối giản, có thể kiểm thử — Xây dựng Agent bằng một vòng lặp while duy nhất (Ý tưởng cốt lõi + Tổng quan dự án + Hướng dẫn chi tiết + Triết lý thiết kế)",
       "description": "Phân tích toàn diện gyc567/aura (dự án mã nguồn mở, Rust, giấy phép MIT) — 'một coding agent Rust tối giản, có thể kiểm thử (a minimal, testable Rust coding agent)'. Ý tưởng cốt lõi: 'Stop prompting. Design the loop. Get a score.' (Ngừng gửi prompt. Thiết kế vòng lặp. Nhận điểm số) — thay vì thủ công gửi prompt cho agent mỗi lần, ta thiết kế trước cấu trúc vòng lặp để agent tự chạy, báo cáo và sửa lỗi theo nhịp cố định, với cổng kiểm duyệt của con người trước khi bất kỳ dòng code nào được hạ cánh. Ở cấp độ sản phẩm, toàn bộ sức mạnh của Aura đến từ một sự thật được kiểm chứng lặp đi lặp lại: một vòng lặp while(tool_use) duy nhất cộng với một bộ công cụ nhỏ gọn và sắc bén chính là nguồn gốc toàn bộ sức mạnh của Claude Code — độ phức tạp nên sống trong công cụ, không phải trong cấu trúc vòng lặp. Tổng quan dự án: Aura nhận nhiệm vụ ngôn ngữ tự nhiên → thu thập ngữ cảnh workspace được kiểm soát → chạy vòng lặp while(tool_use) trên tokio single-thread runtime → thông qua công cụ sửa đổi file và chạy xác minh → xuất bản tóm tắt thay đổi + báo cáo kiểm thử; kiến trúc năm lớp (L1 CLI presentation → L2 Session layer → L3 Agent while-loop driver → L4 Tool Registry/Policy/Precheck/Reminders → L5 ModelGateway); v1/v1.2/Phase 6-7 đã hoàn thành, v0.1.0 đã phát hành (ma trận build 5 nền tảng + install.sh), 345+ test xanh, clippy 0 cảnh báo; tham chiếu Claude Code (patterns & mechanisms), pi_agent_rust (security model), prime-agent (RLM programming model & session/persistence concepts). Hướng dẫn chi tiết: khởi động nhanh (cargo build, --fake-model kiểm thử không cần key, OpenAI-compatible API thật, output --json), bất biến vòng lặp cốt lõi (điều kiện thoát duy nhất: SIGINT / budget cạn kiệt / ErrorBudget cạn kiệt / model trả về non-Call), mã giả có thể biên dịch của vòng lặp while, tham số CLI, thứ tự ưu tiên cấu hình (CLI > config.toml > env vars), danh sách công cụ và thực thi hai giai đoạn (capability gate + regex precheck), tool error backfill + ErrorBudget (mặc định 3) để model tự phục hồi, subagent kiểu RLM (admission handle + background task + ChildRegistry + agent_message), scratchpad bộ nhớ làm việc liên tục, lớp Session JSONL transcript + --resume, framework đánh giá aura bench (run/report/init + 8 seed task + workspace cô lập + chỉ số định lượng), compaction ngữ cảnh phân lớp, plugin v2 (đặc tả agent-plugins.org + MCP), và phương pháp luận phát triển Loop Engineering (LOOP.md/STATE.md/loop-budget/loop-constraints, tiến hóa L1→L2→L3). Triết lý thiết kế: 15 nguyên tắc — KISS ưu tiên đơn giản ('vòng lặp đơn + 14 công cụ là nguồn gốc toàn bộ sức mạnh của Claude Code', mọi thiết kế đều hỏi 'có thể bớt lớp này không'), high cohesion low coupling, ranh giới năng lực rõ ràng (cấm kiểm tra whitelist đường dẫn âm thầm bên trong công cụ), bảo vệ thực thi hai giai đoạn, biên nhận kết quả công cụ (mỗi lần gọi tái tiêm vào, mạnh hơn N lần so với system prompt một lần), nhắc nhở hệ thống tĩnh, ưu tiên khả kiểm thử (hành vi mới phải có unit test, model mặc định dùng fake mang tính quyết định, cổng phủ 100%), tương thích tăng dần, có thể phục hồi (thất bại giữ nguyên hiện trường không tự động rollback nguy hiểm), tuyên bố dựa trên bằng chứng (tuyên bố hiệu năng/an toàn/tương thích phải gắn evidence artifact), tách SDK công khai với triển khai, Graceful SIGINT ngắt, xác thực tham số trước, ưu tiên streaming, chiến lược cắt ngắn rõ ràng; cùng nguyên tắc mượn chọn lọc — Claude Code cung cấp patterns & mechanisms, pi_agent_rust cung cấp security model, prime-agent cung cấp RLM programming model, mọi năng lực phức tạp ngoài giao của ba nguồn (vòng đời tin cậy, multi-provider, daemon đa tiến trình, TUI, RPC, Critic, bộ nhớ dài hạn) đều trì hoãn hoặc tách thành đặc tả độc lập."
@@ -2794,7 +2769,7 @@
         "Automated Trading"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Freqtrade Chuyên Sâu: Sau Nửa Năm Dùng Thử, Nó Có Thực Sự Giúp Bạn Kiếm Tiền Trên Thị Trường Crypto? (Ý Tưởng Cốt Lõi + Giới Thiệu Dự Án + Hướng Dẫn Chi Tiết + Triết Lý Thiết Kế)",
       "description": "Dựa trên bài viết dài nổi tiếng trên Juejin 'Tôi dùng Freqtrade nửa năm — để tôi nói cho bạn biết nó có thực sự giúp bạn kiếm tiền trên thị trường crypto hay không', phân tích chuyên sâu Freqtrade (mã nguồn mở, Python, GPL-3.0, framework đẳng cấp cao nhất trong lĩnh vực quant crypto). Ý tưởng cốt lõi: **nó là một công cụ, không phải là câu trả lời** — nó có thể thực thi ý tưởng đúng tốt hơn, nhưng không thể biến ý tưởng sai thành đúng; toàn bộ sức mạnh của Freqtrade đến từ 'backtest trung thực': tích hợp sẵn lệnh lookahead-analysis / recursive-analysis chủ động phát hiện rò rỉ dữ liệu tương lai, chỉ ra quyết định trên nến đã đóng cửa (không repainting), bắt buộc Dry-Run forward-test, coi overfitting là kẻ thù số một. Giới thiệu dự án: 48.4k stars / 10.1k forks / 111 bản phát hành / 31.465 commit, dựa trên ccxt hỗ trợ 12 sàn spot + 6 sàn futures, Python 98.4%, năm chế độ vận hành (backtest / Hyperopt / Dry-Run / live / FreqAI), kèm Telegram Bot + FreqUI. Hướng dẫn chi tiết: cài đặt Docker (tránh bẫy biên dịch TA-Lib) → new-config tạo cấu hình → new-strategy viết chiến lược EMA cắt nhau (populate_indicators / populate_entry_trend / populate_exit_trend) → backtesting → kiểm tra lookahead/recursive → dùng Hyperopt đúng cách (giữ 20-30% ngoài mẫu, ≤200 vòng lặp) → Dry-Run → live và vận hành Telegram. Triết lý thiết kế: trung thực ưu tiên (nhúng chống gian lận vào công cụ), công cụ không phải câu trả lời, kỷ luật kiểm chứng (Dry-Run là quy trình không phải hình thức), mô-đun hóa và kết hợp (trừu tượng hóa ccxt + cấu hình 50+ trường), văn hóa chống overfitting, AI hỗ trợ suy nghĩ nhưng không thay thế kiểm chứng. Điểm tổng 7.6/10 — đỉnh cao quant crypto nhưng rào cản là thật; người dùng chứng khoán A-share hãy chọn vnpy."
@@ -2818,7 +2793,7 @@
         "Agentic Systems"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "LangGraph Giải Mã Chuyên Sâu: 3 Năm Kỹ Thuật Đồ Thị — Hướng Dẫn Hoàn Chỉnh Xây Dựng Agent Đáng Tin Cậy Bằng Đồ Thị (Ý Tưởng Cốt Lõi + Giới Thiệu Dự Án + Hướng Dẫn Chi Tiết + Triết Lý Thiết Kế)",
       "description": "Dựa trên bài blog chính thức của LangChain '3 Years of Graph Engineering with LangGraph' (Harrison Chase & Sydney Runkle, 2026-07-22), đây là bản phân tích hoàn chỉnh về mô hình 'kỹ thuật đồ thị (graph engineering)' và khung LangGraph. Ý tưởng cốt lõi: biểu diễn hệ thống agentic dưới dạng đồ thị cho phép bạn (người xây dựng) áp đặt những định kiến (preconceptions) của mình về cách hệ thống nên hoạt động vào các đường dẫn bị ràng buộc hơn, thay vì chỉ dựa vào phán đoán của LLM — giúp kiểm soát hành vi chặt chẽ hơn khi bạn muốn agent đi theo các đường dẫn cụ thể. Giới thiệu dự án: LangGraph là khung điều phối agent mà nhóm LangChain xây dựng ba năm trước; hiện đạt 65M+ lượt tải mỗi tháng, được cả startup và doanh nghiệp lớn sử dụng, phổ biến nhờ cân bằng giữa đường dẫn xác định (deterministic) và bước agentic. Hướng dẫn chi tiết: ba yếu tố của mô hình hóa đồ thị (nút làm việc / cạnh định nghĩa bước tiếp theo / góc nhìn máy trạng thái), khi nào dùng đồ thị (agent hỗ trợ phân loại trước khi trả lời hoặc nâng cấp, agent mã hóa kiểm tra kho lưu trữ trước khi đề xuất thay đổi, quy trình tuân thủ cần phê duyệt trước khi hành động) và khi nào không (các tác vụ bản chất agentic như deep research dùng agent harness/Deep Agents), map-reduce và chuyển đổi động với Send API, và mẫu mới đặt một agent hoàn chỉnh bên trong nút, kèm nghiên cứu tình huống docs agent (Yêu cầu Slack → PR, các nút nằm ở các vị trí khác nhau trên phổ từ xác định đến agentic). Triết lý thiết kế: đồ thị là một kiến trúc nhận thức — giống như prompt mang tri thức miền, đồ thị mã hóa tri thức thế giới của bạn về cách hệ thống nên hoạt động; mô hình chỉ suy luận nơi nó tạo giá trị, phần còn lại do mã xử lý, nên agent rẻ hơn, nhanh hơn và dễ dự đoán hơn. Bài học ba năm: đồ thị agent thường không phải DAG (cần vòng lặp: thử lại lệnh gọi công cụ thất bại, hỏi người dùng thông tin còn thiếu, sửa đổi câu trả lời sau khi xác thực, tạm dừng chờ đầu vào con người); vòng lặp là đồ thị đơn giản (loop engineering là phiên bản đơn giản hơn của graph engineering, và bản thân LangChain được xây trên LangGraph); chuyển đổi động rất quan trọng (thường không biết cần sinh bao nhiêu công việc cho đến lúc chạy — định tuyến động bằng Send)."
@@ -2843,7 +2818,7 @@
         "Design Philosophy"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Raft Phân Tích Sâu: Giúp Con Người và AI Agent Cộng Tác Như Đồng Đội Thật Sự (Ý Tưởng Cốt Lõi + Giới Thiệu Dự Án + Hướng Dẫn Chi Tiết + Triết Lý Thiết Kế)",
       "description": "Phân tích sâu triết lý thiết kế AX và nền tảng cộng tác native cho Agent của raft.build. Ý tưởng cốt lõi: **Agent không phải công cụ, mà là người tham gia có khả năng phán đoán.** Qua hai thiết kế chủ chốt — Agent Inbox (chú ý kiểu pull) và Held Draft (máy trạng thái bản nháp) — Raft giúp Agent có ý thức quyết định khi nào đọc, khi nào trả lời, khi nào im lặng trong không gian làm việc chung, tránh nhiễu và va chạm vô nghĩa. Giới thiệu dự án: Do Botiverse phát triển, hỗ trợ nhiều runtime như Claude/Codex/Kimi, bộ nhớ Agent persistent, cộng tác multi-agent, triển khai local. Hướng dẫn: Xây dựng đội engineering multi-agent trên Raft từ đầu — tạo Channel, kết nối Agent, cấu hình bộ nhớ, định tuyến tác vụ và mô hình cộng tác. Triết lý thiết kế: Thiết kế Agent Experience (AX), Perception Empathy và Action Explicitness, khác biệt cơ bản giữa turn-based và continuous-presence, so sánh với giải pháp lọc @mention truyền thống."
@@ -2868,7 +2843,7 @@
         "Electron"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "bb Phân tích chuyên sâu: IDE tác tử tự xây dựng chính nó — không gian làm việc có thể lập trình để điều phối mọi tác tử lập trình (Tổng quan dự án + Hướng dẫn khởi động nhanh + Kiến trúc hệ thống + Triết lý thiết kế)",
       "description": "Lấy get-bb/bb (dự án nguồn mở trên GitHub, giấy phép MIT, 1,6k stars) làm nền tảng, phân tích toàn diện 'IDE tác tử tự xây dựng chính nó (The agent IDE that builds itself)'. Ý tưởng cốt lõi: bb là một không gian làm việc có thể lập trình dành cho các tác tử lập trình (programmable workspace for coding agents) — người dùng và tác tử đều là những operator công dân hạng nhất, cả bốn bề mặt gồm desktop App, Web App, CLI và HTTP API đều là công dân hạng nhất; công việc chạy trong thread (luồng công việc), có thể theo dõi theo thời gian thực, đổi hướng bất cứ lúc nào, bàn giao cho một tác tử khác; tác tử không chỉ bị điều phối, mà còn có thể sử dụng bb theo cách lập trình qua SDK/CLI/HTTP API, hiện thực hóa 'sự điều phối của kẻ điều phối' và tự khởi động. Tổng quan dự án: không phát minh ra tác tử mới, mà điều phối các provider CLI bạn đã có như Claude Code, Codex, Cursor (ACP), Pi, OpenCode, Grok Build, Hermes (tái sử dụng thông tin xác thực đã xác minh). Hướng dẫn khởi động nhanh: npx bb-app@latest → http://localhost:38886; CLI (bb skill list / config / env / ssh-target); Node SDK (BBSdk: spawn thread → wait idle → output). Kiến trúc hệ thống: Server (SQLite nguồn chân lý + HTTP API + WebSocket đẩy sự kiện, tự thân không trạng thái) → Host daemon (trú tại mỗi máy thực thi, cung cấp workspace, chạy tiến trình provider) → App → CLI; mô hình dữ liệu gồm Project/Source, Thread (standard/manager/child ủy thác), Environment (managed/unmanaged) và Host; hai gói contract @bb/server-contract và @bb/host-daemon-contract phân chia ranh giới thành phần một cách nghiêm ngặt. Triết lý thiết kế sáu nguyên tắc: người dùng và tác tử đều là công dân hạng nhất, có thể mở rộng (thích ứng với hạ tầng của người dùng thay vì ép họ fork), linh hoạt không cứng nhắc (giá trị mặc định mạnh + nguyên thủy tái sử dụng), làm việc ở mọi nơi (tiến hóa từ máy đơn đến từ xa/đám mây), nhanh và dễ hiểu, dễ tin tưởng và áp dụng (ưu tiên cục bộ). Quan điểm tổng kết: điều phối tốt hơn phát minh, thread là đơn vị công việc, kiến trúc hướng contract, SQLite nguồn chân lý + Server không trạng thái, ưu tiên cục bộ + quản lý như phép tăng dần, telemetry ẩn danh có thể tắt."
@@ -2893,7 +2868,7 @@
         "Agent Plugin"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "cc-master Phân tích chuyên sâu: biến bất kỳ phiên coding agent nào thành trưởng dự án dài hạn (Tổng quan dự án + Hướng dẫn khởi động nhanh + Kiến trúc hệ thống + Triết lý thiết kế)",
       "description": "Lấy nemori-ai/cc-master (dự án nguồn mở, TypeScript, giấy phép PolyForm Noncommercial 1.0.0) làm nền tảng, phân tích toàn diện 'biến phiên coding agent thành trưởng dự án dài hạn (a project lead for long-running work)'. Ý tưởng cốt lõi: cc-master biến bất kỳ phiên coding agent được hỗ trợ nào trong số Claude Code, Codex, Cursor, kimi-code thành 'trưởng dự án' — bạn mang đến ý tưởng, thực hiện số ít những quyết định thực sự cần đến bạn; nó phụ trách phân rã mục tiêu lớn, điều phối song song các nhiệm vụ con độc lập, theo dõi tiến độ và hạn ngạch, đồng thời xác minh kết quả đối chiếu với mục tiêu tường minh. Board (bảng kế hoạch) sống sót qua các lần đặt lại ngữ cảnh và bàn giao phiên, công việc không phụ thuộc vào trí nhớ của một cuộc hội thoại. Cài đặt: lệnh curl một dòng cài engine ccm + plugin; plugin tạo bộ điều hợp native cho từng harness (lệnh slash Claude Code /cc-master:as-master-orchestrator, Codex $cc-master-as-master-orchestrator, Cursor /as-master-orchestrator, kimi-code cc-master:as-master-orchestrator). Kiến trúc hệ thống: mô hình sản phẩm ba lớp (lớp bộ điều hợp plugin per-harness → CLI ccm + engine @ccm/engine → web-viewer ccm chỉ đọc); mô hình dữ liệu JSON Board v2 (thiết kế eo hẹp); 8 Skill phân tán (master-orchestrator-guide / authoring-workflows / using-ccm / slicing-goals-into-dags / dev-as-ml-loop / engineering-with-craft / pacing-and-estimation / distilling-lessons-into-assets); phân bổ mô hình thống nhất O/T1/T2/T3; 7 loại Hooks dormant-until-armed; trạng thái hạn ngạch + dự đoán bàn giao Monte Carlo; phái cử worker xuyên harness và Agent Registry. Triết lý thiết kế: 'nhạc trưởng không bao giờ tự chơi nhạc cụ' (người điều phối không tự làm công việc đơn vị), tái phân bổ sự chú ý (tái phân bổ sự chú ý vào nơi thực sự đáng để dành thời gian), sáu mục tiêu hiến chương, ship-anywhere (hooks chỉ dùng bash + node/JS), nguyên tắc eo hẹp (chỉ một số ít trường board cố định được hooks phụ thuộc), tách rời hai đường phiên bản (plugin vX.Y.Z và ccm ccm-vX.Y.Z phát hành độc lập). Ranh giới rõ ràng: đây không phải 'ước một điều là AI lo hết' — những quyết định chỉ bạn mới có thể đưa ra như gu thẩm mỹ, thiết kế, định hướng vẫn thuộc về bạn; sửa một hai dòng mà mười phút xong cũng không đáng để mời 'trưởng dự án'."
@@ -2923,7 +2898,7 @@
         "DevOps"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Agents in Orbs phân tích chuyên sâu: Khi agent học cách tự chạy code khi bạn không ngồi trước máy tính — Hướng dẫn thực hành Orb từ xa của Amp, triết lý thiết kế và năm điểm cốt lõi",
       "description": "Dựa trên thông báo chính thức ngày 2026-06-30 'Agents in Orbs' của Amp, bài xã luận ngày 2026-02-19 'The Coding Agent Is Dead', Hướng dẫn sử dụng Orbs, và bảng giá ngày 2026-08-07 'Size the Orbs of Production', bài viết phân tích toàn diện hình thái sản phẩm, chi tiết kỹ thuật và triết lý thiết kế của Amp 'Orb'. Nội dung bao gồm: (1) Orb là gì — một máy từ xa Debian 12 chạy Amp agent, tính phí theo phút, tự động tạm dừng sau 5 phút không hoạt động; (2) hướng dẫn thực hành đầy đủ — bốn điểm vào (Web / CLI `amp -ox` / bảng lệnh TUI / plugin `agent.createThread()`), `amp sync <thread>` đồng bộ hai chiều, `--orb-size` chọn kích thước theo thread, hook vòng đời `.agents/setup` và `.agents/resume`, liên kết OIDC, webhook và portal; (3) bảng giá năm cấp a1 (a1.tiny/small/medium/large/xxlarge ở $0,08/$0,17/$0,33/$0,66/$1,32 mỗi giờ); (4) triết lý thiết kế — 'giải phóng agent khỏi thanh bên của trình soạn thảo', 'năng lực không phải quyền lực', 'tính phí theo kết quả chứ không phải theo chỗ ngồi', 'đánh thức theo nhu cầu, ngủ khi xong', 'để fan-out không còn bị giới hạn bởi tài nguyên cục bộ'; (5) năm điểm cốt lõi: ngưỡng biến mất giải phóng tiềm năng song song, không người giám sát trở thành mặc định, agent tách khỏi trình soạn thảo, giao hàng tự thúc đẩy tăng tốc, đơn vị tính phí chuyển từ chỗ ngồi sang phút. Luận điểm cốt lõi: mô hình càng mạnh, bạn càng không nên nhốt nó trên một máy duy nhất; Orbs là câu trả lời kỹ thuật của Amp cho kỷ nguyên agent."
@@ -2945,7 +2920,7 @@
         "Agent Economy"
       ],
       "categories": [
-        "AI Analysis"
+        "ai-analysis"
       ],
       "title": "Toàn cảnh hệ sinh thái giao dịch Agent AI: Hướng dẫn chuyên sâu về danh sách tuyển chọn awesome-agent-trading",
       "description": "Phân tích chuyên sâu danh sách tuyển chọn awesome-agent-trading trên GitHub: từ 17 framework Agent, 20 kỹ năng giao dịch OpenClaw, 8 MCP server đến các giao thức danh tính và thanh toán Agent — bài viết lột tả trọn vẹn bức tranh hệ sinh thái giao dịch Agent AI. Bao gồm ý tưởng cốt lõi, giới thiệu dự án, hướng dẫn chi tiết từ con số không, tổng kết các quan điểm then chốt và triết lý thiết kế."
@@ -2970,7 +2945,7 @@
         "David Ahmann"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "FDE Guide phân tích chuyên sâu: Kỹ thuật hóa giá trị trước khi có quyền tự chủ — Phương pháp luận giao hàng cấp sản xuất dành cho FDE và kỹ sư AI (Giới thiệu dự án + Vòng giao hàng 7 giai đoạn + Hướng dẫn kỹ thuật giá trị 12 yếu tố + Triết lý thiết kế)",
       "description": "Lấy davidahmann/fde-guide (dự án mã nguồn mở GitHub, Apache-2.0, tác giả David Ahmann) làm bản gốc, phân tích toàn diện phương pháp luận 'kỹ sư triển khai tiền phương (FDE) và giao hàng AI ứng dụng nội bộ'. Ý tưởng cốt lõi trong một câu: **Tokens là đầu vào, quyền tự chủ là một lựa chọn thiết kế, kết quả được chấp nhận (Accepted Outcome) mới là sản phẩm.** Dự án cung cấp ba độ sâu: ① The Guide (mô hình tư duy 20 phút: bốn trách nhiệm của FDE = khám phá/sản phẩm/kỹ thuật/vận hành; một vòng giao hàng 7 giai đoạn xuyên suốt = quan sát→hiến chương→chọn cơ chế→xây lát cắt có kiểm soát→chứng minh→lên sóng bàn giao→vận hành học hỏi hoặc ngừng vận hành); ② The Handbook (playbooks vòng đời + kỹ thuật giá trị AI 12 yếu tố: lấy 'chi phí mỗi kết quả được chấp nhận' và 'giá trị ròng đã hiện thực' làm sổ cái, 4 cổng cứng = kết quả có chủ sở hữu / người xác minh độc lập đáng tin cậy / quyền hạn và tổn thất dự kiến có giới hạn / đề xuất giá trị dương sau toàn bộ chi phí, các yếu tố còn lại chấm theo 0/1/2, điểm số hỗ trợ đối thoại nhưng yếu tố mạnh không thể làm trung bình hóa cổng đã thất bại); ③ The Engineering Kit (tài sản thực thi: hệ thống tham chiếu ghi có kiểm soát invoice-exception — 'mô hình đề xuất, phần mềm đáng tin cậy ủy quyền và cam kết, đọc lại nguồn sự thật chứng minh kết quả', bao gồm chính sách quyền hạn, hợp đồng công cụ, mô hình mối đe dọa, kiểm thử hồi quy và bằng chứng phát hành; hệ thống hỗn hợp shipment-risk-triage — chấm điểm ML cổ điển + định tuyến tất định + giải thích mô hình tùy chọn + xem xét thủ công, chứng minh hệ thống AI không nhất thiết phải ưu tiên agent). Triết lý thiết kế: AI có 'vấn đề kế toán' — đội ngũ đo lường token, lời gọi, số agent thay vì kết quả được thay đổi; quan sát công việc thực tế trước khi thiết kế hệ thống (đừng tự động hóa quy trình trên slide thuyết trình); 'dùng AI' không phải quyết định kiến trúc, phân rã theo quyết định và dùng cơ chế tối giản đủ dùng; năng lực không bằng quyền hạn, mô hình mãi mãi chỉ có thể đề xuất; kỹ thuật hóa giá trị (valuemaxxing) không phải tối đa hóa tự động hóa, mà là tối đa hóa giá trị ròng bền vững có thể thu được từ một hệ thống được xác minh, vận hành và dừng lại được. Bài viết bao gồm: giới thiệu dự án, ý tưởng cốt lõi, hướng dẫn từng yếu tố của vòng giao hàng 7 giai đoạn và 12 yếu tố, phân rã kiến trúc của hai ví dụ thực thi, năm nguyên tắc triết lý thiết kế, và 10 quan điểm tổng kết."
@@ -2993,7 +2968,7 @@
         "Harness"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Graph Engineering (Kỹ thuật đồ thị) 2026 — Phân tích chuyên sâu: Nối các vòng lặp thành một đồ thị — Node, cạnh, trạng thái dùng chung, và một cuộc kiểm chứng hype trung thực",
       "description": "Dựa trên 'Graph Engineering Guide (2026)' của AI Builder Club, phân tích toàn diện mô hình 'kỹ thuật đồ thị' bùng nổ trên X vào giữa năm 2026: từ một vòng lặp agent đơn lẻ lên đồ thị agent đa node (node làm việc, cạnh định tuyến, trạng thái dùng chung chảy dọc theo cạnh). Bao gồm nguồn gốc khái niệm (câu hỏi của Peter Steinberger, ẩn dụ 'org chart sơ đồ tổ chức' của @rohit4verse), bộ ba node/cạnh/trạng thái dùng chung, bảng quyết định vòng lặp vs đồ thị, tổng quan các nền tảng tiên phong (LangGraph / AutoGen GraphFlow / Google ADK / A2A), 5 tầng kỹ thuật AI (Prompt→Context→Harness→Loop→Graph), và quan trọng nhất — kiểm chứng hype trung thực: kỹ thuật đồ thị có phải chỉ là slop không? Từ mới, cơ chế cũ, sự dịch chuyển là thật. Luận điểm cốt lõi: hãy thành thạo vòng lặp trước, và chỉ tách thành đồ thị khi công việc buộc bạn phải làm."
@@ -3028,7 +3003,7 @@
         "MIT"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "T3 Code phân tích chuyên sâu: Một 'agent harness control surface' mã nguồn mở điều khiển năm coding agent — Hình thái sản phẩm, hướng dẫn thực hành và triết lý thiết kế",
       "description": "Dùng pingdotgg/t3code (GitHub 18k+ stars, MIT, mã nguồn mở) làm trục chính, bài viết bóc tách T3 Code theo từng lớp: (1) tổng quan dự án — một 'agent harness control surface' mã nguồn mở điều khiển Codex / Claude / Cursor / Grok / OpenCode từ web + desktop + mobile; (2) hướng dẫn thực hành — khởi chạy `npx t3@latest`, cài desktop, 5 provider với lệnh đăng nhập, 4 chế độ phân quyền (Supervised / Auto-accept edits / Auto / Full access), truy cập từ xa (LAN / Tailscale / T3 Connect / SSH), 4 source-control (GitHub/GitLab/Bitbucket/Azure DevOps), xác thực WebSocket + OAuth + DPoP, keybindings và thread pin; (3) kiến trúc kỹ thuật — Effect RPC WebSocket, event-sourced orchestration (command→decider→event→projector), 5 provider driver, checkpoint (hidden git ref), 3 queue-backed worker, sidecar giám sát tài nguyên Rust; (4) 6 triết lý thiết kế — Open at the core, Performance without compromise, Remote ready, Multi-surface, Complexity at the adapter boundary, Event-sourced truth. Luận điểm cốt lõi: agent harness là một hình thái sản phẩm cần control surface, không phải một framework agent khác; T3 Code là hiện thực hóa kỹ thuật của phán đoán đó."
@@ -3050,7 +3025,7 @@
         "DeepSeek"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Terminal-Bench 2.0 phân tích chuyên sâu: Đưa kỳ thi vào một terminal thật — Kiểm tra, chạy, phục hồi, và vì sao 91,9% mới là con số để đứng vị trí số 1",
       "description": "Lấy trang chính thức tbench.ai và bài phân tích chuyên sâu của BenchLM làm bản gốc, bài viết này mổ xẻ toàn diện Terminal-Bench 2.0 — một benchmark kỹ thuật phần mềm agentic được thực thi trong môi trường terminal thực. Bài viết đi qua sự khác biệt nền tảng so với các benchmark mã hóa kiểu chat như HumanEval (mô hình không còn chỉ 'trả lời' bằng mã — chúng phải 'làm' cả một quy trình terminal: kiểm tra môi trường → đọc/sửa tệp → chạy lệnh → phục hồi từ lỗi → hoàn thành từ đầu đến cuối), 89 nhiệm vụ trải dài kỹ thuật phần mềm / học máy / bảo mật / khoa học dữ liệu, phân tích từng nhiệm vụ của sáu nhiệm vụ tiêu biểu (biên dịch nhân Linux, bẻ khóa hash 7z, huấn luyện mô hình fasttext), bảng xếp hạng BenchLM (GPT-5.6 Sol dẫn đầu với 91,9%, Claude Mythos 5 với 88,0%, GPT-5.6 Terra với 87,4%), và triết lý thiết kế đằng sau gia đình benchmark TB (1.0/2.0/2.1/3/Science/Challenges) cùng khung Harbor. Luận điểm cốt lõi: benchmark kiểu chat hỏi mô hình có viết được mã không; benchmark terminal hỏi nó có hành động như một agent không — hãy xem hàng này trước, vì một mô hình đạt điểm tuyệt đối HumanEval vẫn có thể khiến một agent mắc kẹt giữa chừng nhiệm vụ."
@@ -3072,7 +3047,7 @@
         "Career"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Promptless 'Writing code was hard, actually' phân tích chuyên sâu: Khi 'Code chưa bao giờ là phần khó' trở thành hot take, đã đến lúc chốt sổ — Thị trường, cỗ máy, và kỹ sư",
       "description": "Lấy bài viết trên blog kỹ thuật của Promptless 'Writing code was hard, actually' làm trục chính, bài phân tích này mổ xẻ cách một bài ngắn 900 từ bác bỏ câu chuyện đang viral 2025-2026 rằng 'viết code chưa bao giờ là phần khó.' Nội dung: (1) tổng quan dự án — Promptless là gì và tại sao bài ngắn này đáng đọc sâu; (2) hướng dẫn chi tiết — bốn đường bằng chứng (thời điểm, cỗ máy, thị trường, kỹ sư) + một nhượng bộ trung thực ('kỹ năng này đang khan hiếm đi' ≠ 'kỹ năng này chưa bao giờ xuất sắc') + một cảnh báo cho kỹ sư ('kỹ sư đã tạo ra công cụ đang được dùng để gọi họ là tầm thường'); (3) tổng hợp quan điểm — bài viết tách 'AI làm code rẻ đi' khỏi 'code vốn đã dễ'; (4) triết lý thiết kế — ba thái độ đối với kể chuyện về sự khan hiếm, sự tôn trọng lịch sử, và bản sắc kỹ sư. Luận điểm cốt lõi: đừng viết lại 'kỹ năng đang trở nên rẻ hơn' thành 'kỹ năng vốn đã tầm thường' — cái trước là đánh giá thị trường trung thực, cái sau là viết lại lịch sử. Bài ngắn này cung cấp khuôn mẫu lập luận sạch nhất cho bất kỳ cuộc tranh luận 'AI có thay thế / không thay thế ai' nào."
@@ -3096,7 +3071,7 @@
         "Open Source"
       ],
       "categories": [
-        "Analysis"
+        "deep-analysis"
       ],
       "title": "Phân Tích Chuyên Sâu Bộ Công Cụ Tăng Cường Claude Code: gstack · Superpowers · Compound Engineering · ECC — Biến Trợ Lý AI Thành Đội Ngũ Kỹ Thuật Ảo 20 Người Của Bạn",
       "description": "Phân tích toàn diện bốn công cụ tăng cường Claude Code được tích hợp trong dự án eric-claude-code-dev: gstack (nhà máy phần mềm của CEO YC Garry Tan, 15 vai trò chuyên nghiệp), Superpowers (quy trình phát triển tự động kích hoạt của cựu CTO GitHub Jesse Vincent), Compound Engineering (kỹ thuật lãi kép của công ty Every — mỗi lần làm việc khiến lần sau dễ hơn) và Everything Claude Code (hệ thống tối ưu Token từng đoạt giải tại Anthropic Hackathon). Bài viết dùng những phép so sánh mà học sinh tiểu học cũng hiểu được để giảng rõ ý tưởng cốt lõi 'biến AI thành đội ngũ kỹ thuật ảo', kèm hướng dẫn cài đặt đầy đủ, giải thích chi tiết các lệnh chính (/office-hours, /ce:brainstorm, /tdd...), hướng dẫn kết hợp bốn công cụ trong bốn tình huống, tóm tắt bốn triết lý thiết kế (kỹ năng là phần mềm, tự động kích hoạt, tư duy lãi kép, điều phối sub-agent), và tổng kết các quan điểm cốt lõi như 'viết code chỉ là bước cuối cùng', 'kiến thức phải được tích lũy chứ không đi theo con người'."
@@ -3115,8 +3090,8 @@
         "AI Collaboration"
       ],
       "categories": [
-        "AI Tools",
-        "Development Efficiency"
+        "ai-tools",
+        "dev-efficiency"
       ],
       "title": "CodexLoom — Từ Multi-Agent đến Agent Team: Đưa AI Agent từ công cụ thành một đội ngũ thực thụ",
       "description": "Giải mã sâu về Agent Team Best Practices của CodexLoom: tại sao nhiều agent không tự động trở thành một Agent Team, cách biến agent từ Task dùng một lần thành các chủ thể chịu trách nhiệm dài hạn, và cấu trúc 5 lớp Profile · Message · Topic · Overview · External để chuyển trách nhiệm từ trong đầu Human ra thành cấu trúc làm việc mà cả đội có thể dùng chung."
@@ -3142,7 +3117,7 @@
         "Machine Learning"
       ],
       "categories": [
-        "Analysis"
+        "deep-analysis"
       ],
       "title": "Phân tích chuyên sâu Harbor Framework: Xây cho AI một 'trường thi' — Hành trình tiến hóa từ Turing-Bench đến Harbor",
       "description": "Phân tích toàn diện Harbor Framework (do laude-institute phát hành): một framework mã nguồn mở giúp AI Agent được đánh giá công bằng trong 'phòng thi container', đọc kỹ bài gốc là bạn sẽ hiểu. Bài viết dùng những phép so sánh mà học sinh tiểu học cũng hiểu được để giải thích rõ các khái niệm cốt lõi của Harbor — công cụ đánh giá chính thức của Terminal-Bench 2.0 (Task/Dataset/Agent/Trial/Job), cung cấp hướng dẫn cài đặt và chạy chi tiết (gồm chạy Docker cục bộ + Daytona đám mây 32 luồng song song), tổng kết sáu triết lý thiết kế (giao diện mô-đun, mở rộng ngang với cloud sandbox, đường ống dữ liệu đánh giá hợp nhất, mặc định Linux, chống gian lận, xác minh nhẹ với RewardKit), và tóm tắt các quan điểm cốt lõi như 'đánh giá là hạ tầng' và 'chạy thông tối thiểu end-to-end trước', kèm điểm chính của hai hướng dẫn thực tế LLM-as-a-Judge và MCP sidecar task."
@@ -3159,8 +3134,8 @@
         "Herdr"
       ],
       "categories": [
-        "AI Tools",
-        "Development Efficiency"
+        "ai-tools",
+        "dev-efficiency"
       ],
       "title": "Herdr — 编程智能体的\"栖息地\"，让 AI 代理永不中断",
       "description": "深度解析 Herdr 项目：一款让 AI 编程代理永不掉线的终端工作区管理器，支持 Claude Code、Codex、Cursor 等主流代理，内置 Rust 编写、零 Electron、开源免费。"
@@ -3182,7 +3157,7 @@
         "Bo Jie Li"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AI Agent là gì? Ghi chú đọc sách《Hiểu sâu về AI Agent》mà học sinh tiểu học cũng hiểu được",
       "description": "Giải thích bằng ngôn ngữ dễ hiểu nhất cuốn sách mã nguồn mở 34.5k sao trên GitHub《Hiểu sâu về AI Agent: Nguyên lý thiết kế và thực hành kỹ thuật》. Một bài viết nói rõ công thức cốt lõi Agent = Bộ não + Đôi mắt + Đôi tay, bao gồm tinh hoa 10 chương, 95 hướng dẫn thí nghiệm đi kèm, cùng những quan điểm cốt lõi và triết lý thiết kế được tổng kết."
@@ -3204,7 +3179,7 @@
         "Cloud Native"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "Cloudflare Computer Phân Tích Sâu: Cung Cấp Máy Tính Cho Agent",
       "description": "Phân tích toàn diện Cloudflare Computer — hệ thống tập tin ảo mã nguồn mở của Cloudflare. Khám phá sâu về triết lý thiết kế, kiến trúc SQLite persistence, đa backend thực thi, cơ chế FUSE mount và tại sao nó đại diện cho mô hình tương lai của cơ sở hạ tầng AI Agent."
@@ -3226,7 +3201,7 @@
         "Local First"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "Cloudflare OS Phân Tích Sâu: Định Nghĩa Lại Hệ Điều Hành Năng Suất Cho Thời Đại AI",
       "description": "Phân tích toàn diện Cloudflare OS — Môi trường năng suất AI mã nguồn mở của Cloudflare. Khám phá sâu triết lý thiết kế, kiến trúc sandbox Gadget, khung bảo mật Gatekeeper, cơ chế con người trong vòng async, và tại sao nó đại diện cho mô hình tương lai của phần mềm SaaS."
@@ -3251,7 +3226,7 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "Analysis"
+        "deep-analysis"
       ],
       "title": "Codex-Orchestration Phân tích sâu: Cách một plugin đưa Fable 5, Opus 5, Kimi K3 vào Codex để mỗi AI đảm nhận vai trò khác nhau hợp tác phát triển",
       "description": "Phân tích toàn diện Codex-Orchestration (580+ stars). Plugin nguồn mở này giới thiệu 4 vai trò Planner, Advisor, Designer, Executor vào Codex, để Fable 5 lập kế hoạch, Opus 5 review, Kimi K3 thiết kế, GPT-5.6 Luna triển khai. Giải quyết 3 vấn đề cốt lõi, hướng dẫn cài đặt chi tiết, sơ đồ quy trình, triết lý thiết kế, ranh giới bảo mật từ production-readiness audit."
@@ -3274,7 +3249,7 @@
         "Consensus Planning"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Phân tích chuyên sâu Oh My Hermes: khung điều phối đa tác tử biến 'nhiều AI cãi nhau' thành kỷ luật kỹ thuật",
       "description": "Phân tích toàn diện dự án GitHub witt3rd/oh-my-hermes (OMH) — bộ kỹ năng điều phối đa tác tử dành cho Hermes Agent của Nous Research, lấy cảm hứng từ oh-my-claudecode nhưng được viết lại hoàn toàn dựa trên các nguyên thủy của Hermes. Ý tưởng cốt lõi: một AI đưa ra câu trả lời trong một lần thường có những điểm mù; OMH để ba vai trò người lập kế hoạch, kiến trúc sư và nhà phê bình tranh luận với nhau đến khi đạt đồng thuận, rồi mới để người thực thi viết code, người xác minh kiểm tra bằng chứng và kiến trúc sư thẩm định cuối cùng. Bài viết bao phủ toàn bộ: mười kỹ năng (omh-ralplan / omh-ralph / omh-deep-research / omh-deep-interview / omh-autopilot cùng các kịch bản driver tương ứng), cơ chế hook chèn vai trò, quản lý trạng thái nguyên tử, bộ ngắt mạch ba lần đánh bại, quy tắc sắt 'bằng chứng cao hơn khẳng định', cách ly quyền sở hữu tệp, quy ước 'chia sẻ có chọn lọc' của thư mục .omh, cùng mười bốn triết lý thiết kế được viết rõ ràng trong kho. Từ ý tưởng cốt lõi, giới thiệu dự án, triết lý thiết kế cho đến hướng dẫn chi tiết cho người mới bắt đầu (cài đặt → lập kế hoạch đầu tiên → vòng lặp thực thi → đường ống hoàn toàn tự động) và các quan điểm tổng kết, tất cả được trình bày trọn vẹn trong một bài viết."
@@ -3296,7 +3271,7 @@
         "DevOps"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "OpenCodeReview Phân Tích Sâu: Công Cụ Review Code AI Mã Nguồn Mở Của Alibaba, Bí Quyết Tăng Độ Chính Xác 9 Lần",
       "description": "Phân tích toàn diện OpenCodeReview — Công cụ review code CLI mã nguồn mở của Alibaba. Khám phá sâu triết lý thiết kế kiến trúc lai, sự kết hợp giữa kỹ thuật xác định và LLM Agent, cơ chế bình luận chính xác theo dòng, và cách nó phục vụ hàng trăm nghìn nhà phát triển tại Alibaba đồng thời phát hiện hàng triệu lỗi code."
@@ -3315,7 +3290,7 @@
         "Code Analysis"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "open·kritt Phân Tích Sâu: Điều Phối AI Agents Để Tìm Lỗ Hổng Code Thực Sự",
       "description": "Phân tích chuyên sâu open·kritt, một nền tảng bảo mật AI mã nguồn mở phân rã các cuộc kiểm toán bảo mật phức tạp thành các tác vụ nhỏ và tập trung, chạy song song nhiều AI agents, và xuất ra các phát hiện bảo mật có thể khử trùng lặp, xếp hạng và xác minh. Tư duy cốt lõi của nền tảng đến từ kinh nghiệm săn tiền thưởng lỗ hổng thực tế, đã tích lũy hơn 1,5 triệu USD tiền thưởng. Bài viết bao gồm: tư duy cốt lõi, kiến trúc dự án, cài đặt cấu hình, hướng dẫn chi tiết, triết lý thiết kế, mô hình bảo mật, và tổng kết quan điểm."
@@ -3337,7 +3312,7 @@
         "PrimeIntellect"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "Prime Agent Phân Tích Sâu: Đại Diện Lập Trình RLM Tự Cải Tiến",
       "description": "Phân tích toàn diện Prime Agent — đại diện ngôn ngữ đệ quy mã nguồn mở của PrimeIntellect. Khám phá sâu về triết lý thiết kế, mô hình lập trình RLM, cơ chế cải tiến liên tục, hệ thống kỹ năng và tại sao nó đại diện cho mô hình tương lai của các đại diện lập trình AI."
@@ -3359,7 +3334,7 @@
         "Agent Memory"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "PRO-LONG Phân Tích Sâu: Bộ Nhớ Chương Trình Hóa Cho Suy Luận Dài Hạn",
       "description": "Phân tích toàn diện về PRO-LONG — một khuôn khổ bộ nhớ chương trình hóa tối giản cho các tác tử LLM. Khám phá sâu về triết lý thiết kế, kiến trúc nhật ký tệp đơn, cơ chế truy xuất dựa trên mã, thành tựu đột phá trên ARC-AGI-3, và tại sao nó đại diện cho mô hình tương lai của hệ thống bộ nhớ tác tử."
@@ -3383,7 +3358,7 @@
         "Vercel"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Agent Plugins Phân Tích Chuyên Sâu: Tiêu Chuẩn Đóng Gói Plugin AI Agent Trung Lập Về Nhà Cung Cấp — Đồng Sáng Lập bởi Amazon, Cursor, Microsoft, OpenAI và Vercel",
       "description": "Bài phân tích toàn diện về đặc tả Agent Plugins v1.0.0 được công bố tại agent-plugins.org — một tiêu chuẩn mở, trung lập về nhà cung cấp để đóng gói các thành phần tái sử dụng thành plugin di động, định nghĩa một định dạng dùng chung cho Agent Skills và MCP servers. Ý tưởng cốt lõi: mọi client AI agent đều tự phát minh ra định dạng plugin riêng dù plugin chứa cùng các thành phần cơ bản, buộc tác giả phải sắp xếp lại hoặc nhân bản thành phần cho từng client. Agent Plugins định nghĩa một 'tầng tương tác tối thiểu' — các thành phần dùng chung dùng một cấu trúc có thể dự đoán được, trong khi phân phối, cài đặt, quyền hạn, trải nghiệm người dùng và khả năng riêng của từng client vẫn nằm dưới sự kiểm soát của mỗi client. Bài viết này bao quát tất cả: vì sao nó tồn tại, mô hình thư mục-là-gói và đặc tả manifest, ba giao thức vận chuyển MCP (stdio / Streamable HTTP / HTTP+SSE cũ), biến plugin PLUGIN_ROOT và PLUGIN_DATA, phần mở rộng client theo tên miền ngược, áp dụng từng phần, cô lập lỗi, và triết lý đằng sau mười quyết định thiết kế. Từ ý tưởng cốt lõi, tổng quan dự án và triết lý thiết kế đến hướng dẫn từng bước (hello-plugin tối thiểu → manifest đầy đủ → đóng gói kỹ năng → cấu hình MCP → triển khai client) cùng phần tóm tắt quan điểm và kết luận."
@@ -3404,7 +3379,7 @@
         "Typosquatting"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "npm 供应链危机深度解析：唯一「无法预防」的主流包管理器——从 event-stream 事件到生态系统性风险",
       "description": "以 Kevin Patel 博文《'No Way To Prevent This,' Says Only Package Manager Where This Regularly Happens》（2026-05-15）为切入点，完整解析 npm 供应链攻击的深层逻辑。核心思想：**npm 生态的「无法预防」并非技术局限，而是刻意选择的结果**——默认执行安装脚本、缺乏包所有权验证机制、40 层嵌套依赖树无人审查，这些设计选择使每一次 `npm install` 都成为一场信任传递的赌博。当 Go/Rust 生态用强类型标准库和内置加密验证将供应链风险压制到接近零时，npm 选择了「便利性优先」，代价是整个社区每隔数月就要经历一次「完全不可避免」的灾难。本文从事件回顾、攻击向量分析、设计哲学批判、跨生态对比、防御实践五个维度展开，提供系统性理解框架与可操作的安全加固方案。"
@@ -3428,7 +3403,7 @@
         "Zero Trust"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Phân Tích Chuyên Sâu Mô Hình Truy Cập Agent Của Cloudflare: Never Trust the Run — Thu Hẹp Zero Trust Từ Ranh Giới Mạng Đến Một Hành Động Đơn Lẻ",
       "description": "Một phân tích toàn diện về bài báo blog chính thức của Cloudflare 'The Agent Access Model' (của Matt Silverlock, 2026-08-05) — một mô hình kiểm soát truy cập được xây dựng cho AI agent. Ý tưởng cốt lõi: Never Trust the Run. BeyondCorp đã loại bỏ niềm tin ngầm định vào mạng; AAM loại bỏ niềm tin ngầm định vào đồ thị thực thi tác vụ. Ủy quyền cho một hành động không chuyển tiếp sang hành động tiếp theo — mọi hành động được đánh giá theo thời gian thực dựa trên ba sự thật: agent là ai, nó được ủy quyền thực hiện tác vụ gì, và đồ thị đã chạm vào những tài nguyên liên quan đến chính sách nào. AAM được thiết kế quanh bốn đặc điểm của agent (tính nhất thời, tốc độ máy móc, prompt-không-phải-ranh-giới, và sự kết hợp quyền hạn qua nhiều chặng), lập luận cho việc thu nhỏ tập khả năng thay vì chỉ làm cho các quyết định đơn lẻ thông minh hơn, và đề xuất năm nguyên tắc (thông tin xác thực ngắn hạn có ràng buộc, thực thi tại lớp harness/mạng, phê duyệt con người là ngoại lệ, đánh giá cấp quyền dựa trên bằng chứng, và trạng thái khả năng một chiều qua Trust Ratchet). Bao quát kiến trúc tham chiếu sáu thành phần (Identity Broker / Task-Bound Access Engine / Mediation Layer / Trust Ratchet / Grant Review Loop / Agent Activity Log), toàn bộ quy trình chống đánh cắp dữ liệu của một agent đối soát ban đêm (t=0 dispatch → t=1 ratchet kích hoạt → t=2 từ chối tiêm nhiễm), giám sát con người không mệt mỏi (bài học từ UAC), và vấn đề kiểm soát truy cập đa agent chưa được giải quyết (CI-Work đo tỷ lệ vi phạm quyền riêng tư 15,8%–50,9%)."
@@ -3452,7 +3427,7 @@
         "Cognitive Surrender"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering Đi Sâu (Bài Gốc Của Addy Osmani): Ngừng Nhắc AI Từng Bước — Thiết Kế Một Vòng Lặp Tự Tìm Việc, Phân Việc Và Kiểm Chứng Kết Quả, Rồi Vẫn Giữ Vai Trò Kỹ Sư",
       "description": "Bài phân tích toàn diện về bài viết gốc 'Loop Engineering' (2026-06-07) của Addy Osmani — giám đốc kỹ thuật AI của Google Cloud và cựu thành viên nhóm Chrome. Ý tưởng cốt lõi: loop engineering là thay thế chính bạn — người đang nhắc agent — bằng một vòng lặp: một mục tiêu đệ quy nơi bạn xác định mục đích và AI lặp lại cho đến khi hoàn thành. Mở đầu bằng hai trích dẫn định khung cho toàn bộ mô hình: Peter Steinberger ('Bạn không nên nhắc coding agent nữa. Bạn nên thiết kế các vòng lặp nhắc agent của mình.') và trưởng nhóm Claude Code của Anthropic Boris Cherny ('Tôi không nhắc Claude nữa. Tôi có các vòng lặp đang chạy để nhắc Claude và quyết định việc cần làm. Công việc của tôi là viết vòng lặp.'). Bao quát: cách vòng lặp nằm một tầng trên harness (chạy theo timer, sinh sub-agent, tự nạp cho chính nó), năm khối xây dựng + bộ nhớ (Automations / Worktrees / Skills / Plugins & Connectors / Sub-agents + Memory), ánh xạ từng nguyên thủy giữa Codex app và Claude Code, một vòng lặp hoàn chỉnh trông như thế nào (automation buổi sáng → skill phân loại → worktree cô lập → sub-agent soạn thảo/rà soát → connector mở PR), hiểu biết không phụ thuộc công cụ (ngừng tranh cãi về công cụ khi hình dạng giống nhau), và ba điều vòng lặp vẫn KHÔNG làm thay bạn (kiểm chứng vẫn thuộc về bạn, sự mai một hiểu biết, đầu hàng nhận thức). Câu kết: Hãy xây vòng lặp. Vẫn là kỹ sư."
@@ -3477,7 +3452,7 @@
         "Satya Nadella"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Nghệ Thuật Loop Engineering Phân Tích Chuyên Sâu (Bài Gốc LangChain): Bốn Vòng Lặp Xếp Chồng — Từ Agent Loop Đến Verification, Event-Driven và Hill-Climbing Loops, với Primitive LangChain Cho Từng Lớp",
       "description": "Một bài phân tích toàn diện về bài viết blog chính thức của LangChain 'The Art of Loop Engineering' (Sydney Runkle, 2026-06-16, 7 phút đọc). Ý tưởng cốt lõi: thuật toán agent cốt lõi tự nó là một vòng lặp — đưa ngữ cảnh cho LLM và để nó gọi công cụ trong một vòng lặp cho đến khi hoàn thành. Nhưng nó không phải là vòng lặp duy nhất làm nên sức mạnh của agent. Vay mượn từ 'loopcraft: the art of stacking loops' của swyx, LangChain đề xuất bốn vòng lặp xếp chồng: ① Agent loop (mô hình gọi công cụ lặp đi lặp lại cho đến khi nhiệm vụ hoàn tất — primitive create_agent); ② Verification loop (một bộ chấm điểm kiểm tra đầu ra của agent theo một bảng tiêu chí và gửi lại kèm phản hồi khi chưa đạt — RubricMiddleware / hook after_agent; LLM-as-judge là cách triển khai kinh điển); ③ Event driven loop (các sự kiện kích hoạt các lần chạy agent — một tài liệu mới được đưa vào, một lịch trình kích hoạt, một webhook đến — agent trở thành một thành phần chạy liên tục bên trong một hệ thống lớn hơn — LangSmith Deployment cron/webhooks, Fleet channels/schedules, OpenClaw heartbeats); ④ Hill climbing loop (mỗi lần chạy agent tạo ra một trace; một agent phân tích đọc các trace đó và dùng phát hiện để viết lại cấu hình harness — các tinh chỉnh prompt/tool/grader — LangSmith Engine; mở rộng được đến RL fine-tuning và tối ưu hóa memory/retrieved-skill). Động thái then chốt: mũi tên quay về của vòng lặp thứ tư không chỉ quay lại đỉnh — nó thò vào bên trong và cập nhật trực tiếp agent loop; mỗi chu kỳ của vòng lặp ngoài khiến các vòng lặp trong hiệu quả hơn. Tự động hóa không có nghĩa là loại bỏ con người: mọi cấp độ đều có điểm giám sát con người tự nhiên, và các hành động nhạy cảm (giao dịch tài chính, thao tác cơ sở dữ liệu) cần sự phê duyệt trực tiếp của con người. Kết lại bằng Satya Nadella: các công ty xây dựng learning loops sớm — nơi phán đoán con người và token capital tích lũy cùng nhau — sẽ xây dựng một lợi thế khó sao chép."
@@ -3498,7 +3473,7 @@
         "Automation"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering Orange Book Đi Sâu: Ngừng Hỏi Nó Là Gì — Từ Người Nhắc Đến Người Thiết Kế Hệ Thống",
       "description": "Bài phân tích toàn diện về Loop Engineering Orange Book (v260615, MIT) của HuaShu (花叔) — một cuốn sách PDF mã nguồn mở miễn phí giải thích loop engineering bằng ngôn ngữ giản dị. Ý tưởng cốt lõi: ngừng là người nhắc agent — thiết kế hệ thống nhắc nó thay bạn. Bao quát ngăn xếp prompt→context→harness→loop, năm nước đi của một vòng lặp (Automations/Worktrees/Skills/Plugins/Sub-agents) + Memory, vì sao AI không thể tự chấm điểm mã của chính mình, ba vòng lặp thực tế (phân loại buổi sáng của Addy / Minions của Stripe / thực tế lập lịch), bốn cái giá (nợ kiểm chứng / mai một hiểu biết / bùng nổ token / đầu hàng nhận thức), cộng hướng dẫn từng chương đầy đủ từ §01 đến §09 và cẩm nang thực hành xây vòng lặp đầu tiên của bạn ngay hôm nay. Tổng quan dự án, ý tưởng cốt lõi, triết lý thiết kế và bài học chính trong một bài đọc."
@@ -3523,7 +3498,7 @@
         "Automation"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering Phân Tích Chuyên Sâu (Bản Gốc Cobus Greyling): Ngừng Prompting Agent — Thiết Kế Vòng Lặp Phát Hiện Công Việc, Phân Công Nhiệm Vụ, và Xác Minh Kết Quả",
       "description": "Một bài phân tích toàn diện về bài viết gốc trên Substack của Cobus Greyling 'Loop Engineering' (2026-06-09). Ý tưởng cốt lõi: sự chuyển dịch từ việc prompting coding agent từng bước một sang việc thiết kế một hệ thống (vòng lặp) tự phát hiện công việc, giao nhiệm vụ cho các (sub-)agent, xác minh kết quả, duy trì trạng thái, và quyết định hành động tiếp theo — theo lịch trình hoặc cho đến khi đạt mục tiêu. Bao quát sự tiến hóa khái niệm (Context Engineering → Harness Engineering → Loop Engineering), sự phân công lao động harness/loop, năm khối xây dựng + memory (Automations/Scheduling, Worktrees, Skills, Plugins & Connectors, Sub-agents + Memory), các tiếng nói trực tiếp (Boris Cherny, Peter Steinberger, Addy Osmani), sự hội tụ không phụ thuộc công cụ của các primitive Grok/Codex/Claude Code, và những thực tế không nên bỏ qua (chi phí token, nợ hiểu biết, đầu hàng nhận thức)."
@@ -3547,7 +3522,7 @@
         "Open Source"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "RTK (Rust Token Killer) Phân Tích Chuyên Sâu: Một CLI Proxy Nhị Phân Rust Duy Nhất Cắt Tới 90% Đầu Ra Bash Mà Agent Của Bạn Đọc — Từ Bốn Chiến Lược Nén Và Auto-Rewrite Hook Đến Kiến Trúc 64 Module",
       "description": "Bài phân tích toàn diện về dự án mã nguồn mở bùng nổ rtk-ai/rtk (75k+ stars, Rust, Apache-2.0, nhánh mặc định develop) — một 'CLI proxy nhận biết ngữ cảnh LLM'. Ý tưởng cốt lõi: RTK chặn các lệnh shell và lọc, nhóm, cắt ngắn, khử trùng lặp đầu ra trước khi nó đến ngữ cảnh LLM — 'nó cắt đầu ra bash, không phải hóa đơn của bạn'. Một nhị phân Rust duy nhất, 100+ lệnh được hỗ trợ, chi phí ~5-15ms mỗi lệnh, kích thước ~4.1MB. Bài viết này bao quát tất cả: mô hình proxy (Claude → RTK → chuyển hướng đầu ra git), bốn chiến lược nén, hai chiến lược hook (Auto-Rewrite vs Suggest, 100% vs ~70-85% áp dụng), năm nguyên tắc thiết kế (Single Responsibility / Minimal Overhead / Exit Code Preservation / Fail-Safe / Transparent), vòng đời lệnh sáu pha (PARSE→ROUTE→EXECUTE→FILTER→PRINT→TRACK), phân loại 12 chiến lược lọc, theo dõi token SQLite với phân tích rtk gain, các cờ toàn cục -v/-vv/-vvv và -u, config.toml với dự phòng tee khi lỗi, tích hợp 15 công cụ AI (Claude Code/Gemini/Copilot/OpenCode và hơn thế), thiết kế telemetry ưu tiên quyền riêng tư, và triết lý kỹ thuật cùng hồ sơ quyết định kiến trúc đằng sau 75k stars (vì sao Rust/SQLite/anyhow/Clap)."
@@ -3568,7 +3543,7 @@
         "AI"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "OpenAI Evals Chuyên Sâu: Framework Đánh Giá LLM 19K Sao — Xây Dựng Benchmark Chất Lượng Không Cần Viết Mã",
       "description": "Phân tích hoàn chỉnh về OpenAI Evals — framework đánh giá LLM chính thức của OpenAI, 19.105 Sao, 3.047 Fork. Ý tưởng cốt lõi: xây dựng các đánh giá chất lượng cao là điều có tác động lớn nhất bạn có thể làm trong phát triển ứng dụng LLM. Hỗ trợ hai mô hình đánh giá: basic evals (Match/Includes/FuzzyMatch/JsonMatch) và model-graded evals (fact/closedqa/battle), chạy được qua cấu hình YAML với không một dòng mã đánh giá nào. Bao gồm eval registry, đặc tả định dạng dữ liệu, hướng dẫn end-to-end xây dựng đánh giá từ đầu, và những hiểu biết cốt lõi của Greg Brockman về tầm quan trọng của đánh giá."
@@ -3590,7 +3565,7 @@
         "Sandbox"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AutoHarness Phân Tích Chuyên Sâu: Cách 'Mô Hình Nhỏ + Harness' Đánh Bại 'Mô Hình Lớn' — Một Thư Viện Rust Mã Nguồn Mở Tự Động Tổng Hợp Code Harness Cho LLM Agents",
       "description": "Một bài phân tích toàn diện về AutoHarness của gyc567 — một thư viện và công cụ CLI Rust tự động tổng hợp và tối ưu hóa code harness cho LLM agents, triển khai phương pháp từ bài báo AutoHarness (arXiv:2603.03329). Dùng tìm kiếm cây với Thompson sampling để tinh chỉnh mã harness lặp đi lặp lại, nó đạt tỷ lệ hành động hợp lệ 100% trung bình sau 14.5 lần lặp trên 145 trò chơi TextArena — xác thực thực nghiệm tuyên bố 'mô hình nhỏ + harness > mô hình lớn không harness.' Từ các ý tưởng cốt lõi và kiến trúc đến triết lý thiết kế, một hướng dẫn đầy đủ, danh sách tính năng, và các bài học then chốt, bài viết này bao quát tất cả."
@@ -3612,7 +3587,7 @@
         "Salvatore Sanfilippo"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "DwarfStar (ds4) Chuyên Sâu: antirez (Người Tạo Redis) Đã Xây Dựng Một Engine Suy Luận LLM Bản Địa Như Thế Nào — Giải Pháp Tích Hợp Dọc Cho DeepSeek V4 Flash",
       "description": "Phân tích hoàn chỉnh về DwarfStar (ds4) của antirez (Salvatore Sanfilippo, người tạo Redis) — một engine suy luận bản địa nhỏ được thiết kế riêng cho DeepSeek V4 Flash/PRO và GLM 5.2. Trong khoảng ~65.000 dòng C, nó mang lại các backend Metal/CUDA/ROCm, streaming SSD, song song pipeline, giải mã suy đoán DSpark, một agent lập trình bản địa, và API tương thích OpenAI như một ngăn xếp tích hợp dọc duy nhất. 87 t/s prefill và 34 t/s sinh mỗi thế hệ trên M5 Max; prefill phân tán lên tới 674 t/s trên hai máy. Từ ý tưởng cốt lõi và kiến trúc đến triết lý thiết kế, hướng dẫn đầy đủ, danh sách tính năng và các điểm chốt chính."
@@ -3632,7 +3607,7 @@
         "LLM"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "GOAL.md Đi Sâu: Một Framework Tối Giản Cho Việc Cải Thiện Mã Tự Động Bằng AI — Chỉ Cần Đưa Nó Một Con Số",
       "description": "Bài phân tích toàn diện về GOAL.md — một định dạng file từ AutoHarness cho phép các AI agent tự động cải thiện mã. Ý tưởng cốt lõi đơn giản đến bất ngờ: viết một script chấm điểm xuất ra một con số (Fitness Function), viết một file GOAL.md định nghĩa mục tiêu và danh mục hành động, rồi để agent tự tìm ra cách làm con số tăng lên. Bài viết này bao quát các khái niệm cốt lõi (Fitness Function, Action Catalog, Improvement Loop, Operating Modes), triết lý thiết kế, hướng dẫn hoàn chỉnh và các ví dụ thực tế — cho thấy GOAL.md biến AI agent thành những kỹ sư chất lượng mã tự động."
@@ -3653,7 +3628,7 @@
         "Prompt Engineering"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering Đi Sâu: Ngừng Nhắc — Thiết Kế Vòng Lặp Chạy AI Agent Của Bạn Một Cách Tự Động",
       "description": "Bài phân tích toàn diện về Loop Engineering — framework kỹ thuật vòng lặp AI agent của Cobus Greyling. Ý tưởng cốt lõi: bạn không cần nhắc AI nữa. Bạn cần thiết kế một hệ thống tự động nhắc AI. Bao gồm 5 khối xây dựng (Automations/Schedule, Worktrees, Skills, Plugins/Connectors, Sub-agents) + Memory/State, 7 khuôn mẫu sản xuất (Daily Triage, PR Babysitter, CI Sweeper, Dependency Sweeper, Changelog Drafter, Post-Merge Cleanup, Issue Triage), sự tự chủ tiến bộ từ L1 chỉ báo cáo đến L2 sửa có hỗ trợ đến L3 không người trông, và một hệ sinh thái công cụ đầy đủ (loop-audit/loop-init/loop-cost/loop-sync/loop-context/loop-worktree/loop-gate/loop-sandbox/loop-swarm). Bao quát ý tưởng cốt lõi, triết lý thiết kế, hướng dẫn đầy đủ và danh mục tính năng."
@@ -3674,7 +3649,7 @@
         "Prompt Engineering"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Loop Engineering Hướng Dẫn Thực Hành: Cách Xây Dựng Các Vòng Lặp AI Agent Tự Cải Thiện",
       "description": "Phân tích chuyên sâu bài đăng X lan truyền của @elune0x (373K lượt xem) về Loop Engineering — sự chuyển dịch mô hình trong phát triển AI Agent năm 2026. Ý tưởng cốt lõi: bạn không cần prompt AI nữa. Hãy thiết kế hệ thống tự động prompt AI. Bao quát 4 loại vòng lặp (Heartbeat/Cron/Hook/Goal), 5 thành phần cốt lõi (Worktrees/Skills/Connectors/Subagents/State), tối ưu chi phí model routing (giảm 60-80%), các chế độ lỗi phổ biến, và một hướng dẫn thực hành đầy đủ. Từ triết lý thiết kế đến ví dụ code, mọi thứ bạn cần."
@@ -3696,7 +3671,7 @@
         "VeOps"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "OneTerm Phân Tích Chuyên Sâu: Máy Chủ Bastion Mã Nguồn Mở Của VeOps — Giải Pháp Truy Cập Bảo Mật & Kiểm Toán Vận Hành Cấp Doanh Nghiệp Dựa Trên Khái Niệm 4A",
       "description": "Bài phân tích toàn diện về OneTerm của VeOps — một máy chủ bastion doanh nghiệp đơn giản, nhẹ, linh hoạt được xây dựng trên khái niệm bảo mật 4A (Authentication, Authorization, Account, Audit). Với backend Go, frontend Vue.js, và proxy Apache Guacamole, nó mang lại truy cập bảo mật đa giao thức (SSH/RDP/VNC/Telnet/CSDL), ghi & phát lại phiên, kiểm soát lệnh, chính sách truy cập theo thời gian/IP, SSO OAuth2/LDAP/CAS, truyền tệp SFTP, và đồng bộ tài sản một cú nhấp với VeOps CMDB. Từ ý tưởng cốt lõi và kiến trúc đến triết lý thiết kế, hướng dẫn triển khai Docker Compose đầy đủ, và danh sách tính năng."
@@ -3717,7 +3692,7 @@
         "DevTools"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "sentrux Chuyên Sâu: Cảm Biến Kiến Trúc Cho AI Agent — Đóng Vòng Phản Hồi Để Tự Cải Thiện Đệ Quy Chất Lượng Mã",
       "description": "Phân tích hoàn chỉnh về sentrux — một cảm biến kiến trúc thời gian thực giúp AI agent đóng vòng phản hồi, cho phép tự cải thiện đệ quy chất lượng mã. Nhị phân Rust thuần duy nhất không có phụ thuộc runtime, hỗ trợ 52 ngôn ngữ qua plugin tree-sitter. Có trực quan hóa treemap phụ thuộc trực tiếp, 5 chỉ số nguyên nhân gốc (modularity/acyclicity/depth/equality/redundancy) hợp nhất thành một điểm chất lượng duy nhất, tích hợp máy chủ MCP (Claude Code/Cursor/Windsurf/OpenCode), engine quy tắc dựa trên TOML và cổng chất lượng CI. Từ vấn đề cốt lõi và triết lý thiết kế đến kiến trúc, hướng dẫn cài đặt đầy đủ và danh sách tính năng."
@@ -3739,7 +3714,7 @@
         "Database"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "system-design-primer Chuyên Sâu: \"Kinh Thánh\" của Phỏng Vấn Thiết Kế Hệ Thống — Lộ Trình Học Tập Hoàn Chỉnh Từ Con Số Không Đến Big Tech",
       "description": "Phân tích hoàn chỉnh về hệ thống-design-primer mã nguồn mở của Donne Martin — một trong những kho lưu trữ có nhiều sao nhất trên GitHub với ~360k sao, thường xuyên xếp hạng trong top 5–8 toàn cầu. Từ động lực 'học cách thiết kế hệ thống quy mô lớn, chuẩn bị cho phỏng vấn thiết kế hệ thống', bài viết này bao quát toàn bộ 16 mục chủ đề (định lý CAP, các mẫu nhất quán/khả dụng, chiến lược bộ nhớ đệm, phân mảnh cơ sở dữ liệu), 8 bài toán thiết kế được giải đầy đủ, 22 kiến trúc công ty thực tế, thẻ ghi nhớ lặp lại ngắt quãng Anki, và triết lý cốt lõi xuyên suốt mọi thứ: 'mọi thứ đều là sự đánh đổi' — cùng phương pháp phỏng vấn bốn bước."
@@ -3762,7 +3737,7 @@
         "TypeScript"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AgentRecall-X Phân Tích Chuyên Sâu: Một Agent Học Từ Sửa Chữa — và Cuộc Cách Mạng Đo Lường Trung Thực",
       "description": "Một bài phân tích toàn diện về AgentRecall-X, được Goldentrii mở nguồn — một hệ thống bộ nhớ cho Claude Code học từ các sửa chữa, và là dự án mã nguồn mở duy nhất thực sự định lượng được liệu một agent có ngừng lặp lại sai lầm hay không. Từ bộ đôi cốt lõi — một sổ ghi chép sửa chữa có quản trị cùng công cụ đo lường còn thiếu — đến mô hình bộ nhớ năm lớp dựa trên tâm lý học nhận thức, từ tỷ lệ ghi nhận 35.3% trung thực và dữ liệu tuân thủ 0/3, đến vòng lặp phiên /arstart /arsave /arrecall /arreflect, đến một hướng dẫn thiết lập MCP đầy đủ và triết lý thiết kế Nguyên Tắc Tự Động Hóa, bài viết này giải thích vì sao một dự án 312 sao đang làm rung chuyển toàn bộ lĩnh vực bộ nhớ agent."
@@ -3784,7 +3759,7 @@
         "Low-end Hardware"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AirLLM Đi Sâu: Cuộc Cách Mạng Suy Luận Từng Lớp Chạy LLM 70B Trên GPU 4GB",
       "description": "Bài phân tích toàn diện về dự án mã nguồn mở AirLLM — không lượng tử hóa, không chưng cất, không tỉa bớt. Thông qua việc tải từng lớp một, nó chạy được LLM 70B tham số trên một GPU 4GB duy nhất. Từ cài đặt đến sử dụng API, từ cách nó hoạt động đến triết lý thiết kế, bài viết này bao quát các ý tưởng cốt lõi đằng sau một dự án 26k sao."
@@ -3806,7 +3781,7 @@
         "Qwen3.5"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "AREX Chuyên Sâu: Agent Nghiên Cứu Sâu Tự Cải Thiện Đệ Quy Mã Nguồn Mở của BAAI",
       "description": "Phân tích toàn diện về AREX mã nguồn mở của BAAI — một agent nghiên cứu sâu tự cải thiện đệ quy. Từ hiểu biết cốt lõi về 'bất đối xứng khám phá-xác minh' trong arXiv 2607.21461 đến khung vòng lặp kép, từ các mô hình AREX-Turbo / AREX-Base đến hướng dẫn sử dụng hoàn chỉnh, bài viết này giải thích triết lý thiết kế của mô hình nghiên cứu mở Apache 2.0 này."
@@ -3829,7 +3804,7 @@
         "Performance per Dollar"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Kimi K3 × AMD MI355X Phân Tích Chuyên Sâu: Bộ Nhớ Có Phải Là Con Hào Không?",
       "description": "Bài phân tích toàn diện về bài blog kỹ thuật của Wafer AI về việc phục vụ mô hình mã nguồn mở 2.8T Kimi K3 trên AMD MI355X với tốc độ 952 tok/s/node. Từ luận điểm cốt lõi 'bộ nhớ là con hào', đến speculative decoding và tối ưu prefill AITER, cho đến MI355X đè bẹp B200 với 48 tok/s/$, bài viết giải thích vì sao dung lượng bộ nhớ mang lại cho AMD một lợi thế đo lường được trước NVIDIA ở quy mô mô hình 2.8T — và liệu con hào CUDA có thực sự đang chết hay không."
@@ -3852,7 +3827,7 @@
         "Local-first"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "LoopX Phân Tích Chuyên Sâu: Biến Các Agent Có Năng Lực Thành Những Nhân Viên Số Có Thể Quản Lý, Rà Soát Và Cải Tiến Liên Tục",
       "description": "Bài phân tích toàn diện về dự án mã nguồn mở LoopX — một hạt nhân trạng thái loop-engineering nhẹ và mặt phẳng điều khiển cục bộ không phụ thuộc agent cho các nhóm AI agent chạy dài hạn. Từ cài đặt đến sử dụng CLI, từ kiến trúc bảy lớp đến triết lý thiết kế, bài viết giải thích cách biến Codex, Claude Code và các agent khác hoàn thành các tác vụ chạy dài xuyên lượt, xuyên công cụ."
@@ -3877,7 +3852,7 @@
         "TypeScript"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "next-forge Phân Tích Chuyên Sâu: Template Monorepo Next.js Đạt Chuẩn Sản Xuất Của Vercel",
       "description": "Một bài phân tích toàn diện về next-forge, template Turborepo đạt chuẩn sản xuất cho các ứng dụng Next.js được Vercel mở nguồn, được thiết kế riêng cho việc đưa SaaS ra thị trường nhanh. Từ năm nguyên tắc thiết kế — Fast, Cheap, Opinionated, Modern, Safe — đến kiến trúc monorepo apps/ + packages/, từ xác thực Clerk, thanh toán Stripe và cơ sở dữ liệu Prisma đến 18+ package dùng chung bao gồm tích hợp AI, bài viết này bao quát mọi thứ: hướng dẫn đầy đủ, phân tích dự án, các quan điểm, và triết lý thiết kế đằng sau template 7.5k sao thường được gọi là 'điểm khởi đầu tốt nhất cho SaaS tiếp theo của bạn'."
@@ -3901,7 +3876,7 @@
         "CodeToTokenTransformStream"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "shiki-stream Đi Sâu: Để Mã Do LLM Sinh Ra Được Tô Màu Theo Thời Gian Thực, Giống Như Một Chiếc Máy Đánh Chữ",
       "description": "Bài phân tích toàn diện về shiki-stream, được Anthony Fu (antfu) mở nguồn — một thư viện tô màu cú pháp theo dòng (streaming) xây dựng trên Web Streams API, được thiết kế riêng cho tình huống 'mã do LLM sinh ra'. Từ hiểu biết cốt lõi rằng mã đến dần dần nên việc tô màu cũng phải dần dần, đến CodeToTokenTransformStream biến một luồng văn bản thành luồng token ngay trên đường đi, từ cơ chế recall-token khéo léo giải quyết vấn đề 'cú pháp phụ thuộc vào ngữ cảnh', đến các renderer Vue/React/Solid/Svelte có sẵn ngay và hướng dẫn cài đặt/sử dụng đầy đủ — bài viết này giải thích vì sao dự án 594 sao này trở thành @shikijs/stream chính thức."
@@ -3923,7 +3898,7 @@
         "Token Economics"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "DeepSeek V4 Flash 0731 Phân Tích Chuyên Sâu: Cuộc Cách Mạng về Chi Phí và Trí Tuệ của Dòng Mô Hình Suy Luận",
       "description": "Phân tích toàn diện về DeepSeek V4 Flash 0731 — kiến trúc MoE 284B tham số, cửa sổ ngữ cảnh 1M, mô hình suy luận $0.14/M input token. Từ điểm Intelligence Index đến cấu trúc chi phí, từ thiết kế Mixture of Experts đến hệ sinh thái mã nguồn mở."
@@ -3945,7 +3920,7 @@
         "arXiv"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Hiệu Ứng Harness: Thiết Kế Điều Phối Định Hình Kinh Tế Token Của AI Tác Nhân Cấp Doanh Nghiệp",
       "description": "Phân tích chuyên sâu bài báo arXiv 2607.06906 — The Harness Effect. Bao quát có hệ thống về Token Maxing, sáu họ cơ chế, Harness Leverage, và triết lý thiết kế của các lớp điều phối tác nhân cấp doanh nghiệp."
@@ -3967,7 +3942,7 @@
         "Coding Agent"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Phân Tích Chuyên Sâu Grok 4.3: Đánh Giá Toàn Diện Mô Hình Lý Luận Thế Hệ Mới Của xAI",
       "description": "Phân tích toàn diện Grok 4.3 được xAI phát hành — achieving 53 on the Artificial Analysis Intelligence Index with improved agentic performance, ~40% lower input price, and ~60% lower output price. Từ thiết kế kiến trúc đến kiểm thử chuẩn, từ phân tích chi phí đến hướng dẫn sử dụng, tất cả trong một bài viết chuyên sâu."
@@ -3989,7 +3964,7 @@
         "MCP"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Phân Tích Chuyên Sâu Reasonix: Cuộc Cách Mạng Kiến Trúc Của Agent Mã Hóa Terminal Thuần DeepSeek",
       "description": "Phân tích toàn diện Reasonix — agent mã hóa terminal được xây dựng xung quanh bộ nhớ đệm tiền tố DeepSeek. Từ kiến trúc ưu tiên bộ nhớ đệm đến phân phối đơn nhị phân, từ agent con đến tích hợp trình soạn thảo ACP, bài viết này phân tích chuyên sâu triết lý thiết kế và chi tiết kỹ thuật của dự án."
@@ -4011,7 +3986,7 @@
         "3D Generation Model"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Phân Tích Chuyên Sâu TRELLIS.2: Bước Đột Phá Cách Mạng Của Mô Hình Tạo 3D 4B Tham Số Của Microsoft",
       "description": "Phân tích toàn diện về TRELLIS.2 của Microsoft — mô hình tạo 3D 4B tham số đầu tiên dựa trên 3D VAE gốc và biểu diễn voxel thưa O-Voxel. Từ thiết kế kiến trúc đến hướng dẫn sử dụng, từ đổi mới cốt lõi đến triết lý thiết kế, tất cả được phân tích sâu trong một bài viết."
@@ -4032,7 +4007,7 @@
         "Prompt Engineering"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Tự Cải Thiện Đệ Quy Cho Coding Agents: Từ Một Prompt Đến Kết Quả SOTA",
       "description": "Phân tích chuyên sâu về cách đội ngũ Cline đạt điểm SOTA 88.8% trên Terminal-Bench 2.1 nhờ tự cải thiện đệ quy, chỉ tốn $49.8 — chưa bằng một phần mười chi phí của các phương pháp cạnh tranh. Bao gồm hướng dẫn đầy đủ, các quan điểm, và triết lý thiết kế."
@@ -4054,7 +4029,7 @@
         "Human-Agent Collaboration"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Buzz Phân Tích Chuyên Sâu: Nền Tảng Workspace 'Cộng Tác Người – Agent' Của Block",
       "description": "Phân tích toàn diện về Buzz — nền tảng workspace mã nguồn mở, tự triển khai của Block, được xây dựng trên Nostr. Đi sâu vào kiến trúc, tự động hóa workflow, thiết kế hướng agent, và triết lý thiết kế đằng sau mô hình relay-như-workspace."
@@ -4076,7 +4051,7 @@
         "MCP"
       ],
       "categories": [
-        "Deep Dive"
+        "deep-analysis"
       ],
       "title": "Open Design Chuyên Sâu: Lựa Chọn Thay Thế Claude Design Mã Nguồn Mở Đang Định Hình Tương Lai Của Ngành Thiết Kế",
       "description": "Phân tích toàn diện về Open Design — lựa chọn thay thế Claude Design mã nguồn mở, ưu tiên cục bộ. Đi sâu vào triết lý thiết kế, kiến trúc, hỗ trợ 25+ CLI, 151 hệ thống thiết kế, và vì sao nó quan trọng trong kỷ nguyên agent."
@@ -4094,7 +4069,7 @@
         "privacy"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Harper Phân Tích Chuyên Sâu: Trình Kiểm Tra Ngữ Pháp Mã Nguồn Mở Mà Automattic Mua Để Thách Thức Grammarly",
       "description": "Harper là một trình kiểm tra ngữ pháp tiếng Anh miễn phí, mã nguồn mở, chạy hoàn toàn cục bộ, viết bằng Rust, được Automattic mua lại vào cuối năm 2024. Báo cáo này được xác minh kép đối với repo chính thức, trang web chính thức, và các bài đưa tin độc lập, phân tích công nghệ, logic kinh doanh, và những hạn chế thực tế của nó."
@@ -4114,9 +4089,9 @@
         "模型优化"
       ],
       "categories": [
-        "深度分析",
-        "技术突破",
-        "AI前沿"
+        "ai-analysis",
+        "deep-analysis",
+        "tech-breakthrough"
       ],
       "title": "Qwen3-4B Chưng Cất Dấu Vết Suy Luận Claude Fable 5: Đột Phá 100% Tự Nhất Quán",
       "description": "Phân tích chuyên sâu việc nhóm @waterloo_intern sử dụng 2,3M dấu vết suy luận của Claude Fable 5 để chưng cất Qwen3-4B, đạt được thành quả đột phá với 100% tự nhất quán và biến thể phát ngôn bằng không. Dưới đây là phân tích toàn diện về chi tiết kỹ thuật, tác động kinh doanh và ý nghĩa lâu dài."
@@ -4135,7 +4110,7 @@
         "Cryptocurrency"
       ],
       "categories": [
-        "Daily Report"
+        "daily-report"
       ],
       "title": "Báo Cáo Hàng Ngày CryptoPulse - 12 Tháng 5, 2026",
       "description": "Báo cáo thị trường tiền mã hóa hàng ngày của CryptoPulse với phân tích chu kỳ BTC, các chỉ số on-chain, dữ liệu thị trường DeFi, và tin tức mới nhất."
@@ -4152,7 +4127,7 @@
         "Multimodal AI"
       ],
       "categories": [
-        "Deep Analysis"
+        "deep-analysis"
       ],
       "title": "\"Kỷ Nguyên HTML Hacker\" Của Băng Thông Đầu Ra AI: Tweet Của Karpathy Vạch Trần Nút Thắt Giao Diện",
       "description": "Một bài phân tích sâu về sự bất đối xứng băng thông giao diện người–máy đằng sau mẹo HTML của Karpathy và Thariq, cùng những hàm ý sâu sắc của nó đối với mô hình kinh tế AI."
@@ -4172,7 +4147,7 @@
         "Sandbox Engine"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo Cáo Phân Tích Chuyên Sâu Về YouWare AI: Đánh Giá Toàn Diện Nền Tảng Lập Trình Sáng Tạo AI Hot Nhất 2025",
       "description": "Đánh giá toàn diện nền tảng cộng đồng lập trình AI YouWare, bao gồm phân tích chức năng sản phẩm, nghiên cứu mô hình kinh doanh, phân tích kiến trúc kỹ thuật, đánh giá lợi thế cạnh tranh và dự báo triển vọng thị trường. Nền tảng lập trình AI được định giá 80 triệu USD chỉ trong hai tháng, cách mạng hóa phương thức lập trình truyền thống."
@@ -4192,7 +4167,7 @@
         "Business Writing"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo Cáo Phân Tích Chuyên Sâu Nền Tảng Grammarly AI: Đánh Giá Toàn Diện 2025 Về Chuyên Gia Viết Thông Minh Được 40 Triệu Người Dùng Tin Tưởng",
       "description": "Đánh giá toàn diện nền tảng trợ lý viết lách AI Grammarly, bao gồm phân tích tính năng sản phẩm, nghiên cứu mô hình kinh doanh, phân tích kiến trúc kỹ thuật, đánh giá lợi thế cạnh tranh và dự báo triển vọng thị trường. Nền tảng trợ lý viết lách AI lớn nhất thế giới, phù hợp cho sinh viên, chuyên gia và đội ngũ doanh nghiệp."
@@ -4212,7 +4187,7 @@
         "Smart Summaries"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo Cáo Phân Tích Chuyên Sâu Otter.ai Nền Tảng Trợ Lý Họp AI: Đánh Giá Toàn Diện Chuyên Gia Phiên Âm Thông Minh Độ Chính Xác 95% Năm 2025",
       "description": "Đánh giá toàn diện nền tảng trợ lý họp AI Otter.ai, bao gồm phân tích mô hình kinh doanh, đánh giá kiến trúc công nghệ, phân tích lợi thế cạnh tranh và dự báo triển vọng thị trường. Chuyên gia ghi chép cuộc họp thời gian thực với độ chính xác phiên âm 95%, phù hợp cho cộng tác doanh nghiệp và nâng cao hiệu quả."
@@ -4232,7 +4207,7 @@
         "Role-Playing"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo cáo phân tích chuyên sâu nền tảng trò chuyện nhân vật PolyBuzz AI: Đánh giá toàn diện về người đổi mới hội thoại AI với kho nhân vật 20 triệu năm 2025",
       "description": "Đánh giá toàn diện nền tảng trò chuyện nhân vật PolyBuzz AI, bao gồm phân tích mô hình kinh doanh, đánh giá kiến trúc kỹ thuật, phân tích lợi thế cạnh tranh và dự báo triển vọng thị trường. Nền tảng trò chuyện sáng tạo với hơn 20 triệu nhân vật AI, phù hợp cho giải trí, sáng tạo và nhập vai."
@@ -4252,7 +4227,7 @@
         "AI Platform"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Đánh Giá Chuyên Sâu Nền Tảng Chub.ai: Báo Cáo Phân Tích Toàn Diện Năm 2025 Về Nền Tảng Chat Nhân Vật AI Chuyên Nghiệp",
       "description": "Đánh giá toàn diện nền tảng chat nhân vật AI Chub.ai, bao gồm tùy chỉnh nhân vật AI, hội thoại không kiểm duyệt, hỗ trợ nhiều API, hệ thống hội thoại phân nhánh, kiến trúc kỹ thuật, mô hình kinh doanh và hiệu quả thị trường. Phân tích chi tiết nền tảng tạo nhân vật AI chuyên nghiệp, mang đến trải nghiệm hội thoại AI có khả năng tùy biến cao."
@@ -4272,7 +4247,7 @@
         "Data Quality"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo Cáo Phân Tích Chuyên Sâu Nền Tảng Thu Thập Dữ Liệu AI Prolific: Đánh Giá Toàn Diện Nhà Cung Cấp Dịch Vụ Dữ Liệu Con Người Chất Lượng Cao Năm 2025",
       "description": "Đánh giá toàn diện nền tảng thu thập dữ liệu AI Prolific, bao gồm phân tích mô hình kinh doanh, đánh giá kiến trúc kỹ thuật, phân tích lợi thế cạnh tranh và dự báo triển vọng thị trường. Dịch vụ dữ liệu con người chuyên nghiệp, phù hợp cho nghiên cứu học thuật, huấn luyện AI và phát triển sản phẩm."
@@ -4292,7 +4267,7 @@
         "AI Entertainment"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Đánh Giá Chuyên Sâu Nền Tảng CrushOn.AI: Báo Cáo Phân Tích Toàn Diện Năm 2025 Về Sản Phẩm Hàng Đầu Trong Lĩnh Vực Chat Nhân Vật Ảo AI",
       "description": "Đánh giá toàn diện nền tảng chat nhân vật ảo AI CrushOn.AI, bao gồm chức năng chat AI, tùy chỉnh nhân vật, tương tác cộng đồng, kiến trúc kỹ thuật, mô hình kinh doanh và hiệu quả thị trường. Phân tích chi tiết sản phẩm đồng hành AI chuyên nghiệp, mang đến trải nghiệm trò chuyện với nhân vật ảo không giới hạn."
@@ -4312,7 +4287,7 @@
         "EdTech"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Đánh giá chuyên sâu nền tảng hỗ trợ bài tập trực tuyến Gauth AI: Báo cáo phân tích toàn diện trợ lý AI thiết yếu cho học sinh năm 2025",
       "description": "Đánh giá đầy đủ nền tảng hỗ trợ bài tập trực tuyến Gauth AI, bao gồm giải bài thông minh bằng AI, tìm kiếm bài tập qua ảnh, phạm vi đa môn học, hướng dẫn từ chuyên gia, kiến trúc công nghệ, mô hình kinh doanh và phân tích thị trường. Phân tích chi tiết công cụ hỗ trợ học tập chuyên nghiệp, cung cấp hỗ trợ học tập tức thời và chính xác cho học sinh."
@@ -4332,7 +4307,7 @@
         "Social Media"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo cáo đánh giá chuyên sâu nền tảng kinh doanh toàn năng cho nhà sáng tạo Beacons.ai: Phân tích toàn diện công cụ thiết yếu cho nền kinh tế sáng tạo năm 2025",
       "description": "Đánh giá đầy đủ nền tảng kinh doanh toàn năng Beacons.ai dành cho nhà sáng tạo, bao gồm tính năng AI thông minh, Link-in-Bio, cửa hàng nhà sáng tạo, email marketing, chiến lược giá, so sánh đối thủ và phân tích thị trường. Phân tích chi tiết ngôi sao mới trong ngành công cụ kinh tế sáng tạo với nền tảng đã huy động 29,8 triệu USD."
@@ -4352,7 +4327,7 @@
         "Startup Tools"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Đánh Giá Chuyên Sâu Framer.com – Nền Tảng Thiết Kế Website Không Cần Code: Báo Cáo Toàn Diện Về Công Cụ Xây Dựng Website Được Nhà Thiết Kế Ưa Chuộng Năm 2025",
       "description": "Đánh giá toàn diện nền tảng thiết kế website không cần code Framer.com, bao gồm tích hợp Figma, tính năng AI, chiến lược giá, so sánh đối thủ và phân tích thị trường. Phân tích chuyên sâu về ngôi sao mới nổi trong ngành với nguồn vốn $62,6M."
@@ -4372,7 +4347,7 @@
         "Investment Analysis"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo Cáo Phân Tích Chuyên Sâu Klaviyo: Đánh Giá Toàn Diện Nhà Lãnh Đạo Lĩnh Vực B2C CRM Marketing Năm 2025",
       "description": "Đánh giá toàn diện nền tảng Klaviyo, bao gồm phân tích mô hình kinh doanh, giải thích chi tiết tính năng cốt lõi, chiến lược giá, sức cạnh tranh thị trường và giá trị đầu tư. Nền tảng B2C CRM và email marketing chuyên nghiệp, phục vụ hơn 167.000 thương hiệu khách hàng."
@@ -4392,7 +4367,7 @@
         "Ad Monetization"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo Cáo Phân Tích Chuyên Sâu Fandom.com: Giải Mã Toàn Diện Mô Hình Kinh Doanh Và Chiến Lược Phát Triển Của Nền Tảng Cộng Đồng Người Hâm Mộ Lớn Nhất Thế Giới",
       "description": "Đánh giá và phân tích toàn diện Fandom.com, bao quát mô hình kinh doanh nền tảng wiki, chiến lược tăng trưởng người dùng, kiến trúc kỹ thuật, vị thế cạnh tranh trên thị trường và cơ hội phát triển trong tương lai. Phân tích chuyên sâu nền tảng kho tri thức người hâm mộ lớn nhất thế giới với hơn 300 triệu lượt truy cập mỗi tháng."
@@ -4412,7 +4387,7 @@
         "Photo Enhancement"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Đánh giá chuyên sâu trình chỉnh sửa ảnh PicWish AI: Báo cáo phân tích toàn diện về công cụ xử lý ảnh thông minh năm 2025",
       "description": "Đánh giá đầy đủ trình chỉnh sửa ảnh PicWish AI, bao gồm phân tích tính năng, hướng dẫn sử dụng, giá cả và so sánh đối thủ. Nền tảng chỉnh sửa ảnh chuyên nghiệp được AI hỗ trợ, với các tính năng thông minh như xóa nền, nâng cao hình ảnh và xóa đối tượng."
@@ -4432,7 +4407,7 @@
         "AI Transcription"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Đánh Giá Chuyên Sâu Dịch Vụ Phiên Âm AI Transkriptor: Báo Cáo Phân Tích Toàn Diện Công Cụ Giọng Nói Sang Văn Bản Thông Minh Hàng Đầu Năm 2025",
       "description": "Đánh giá đầy đủ về dịch vụ phiên âm AI Transkriptor, bao gồm phân tích chi tiết tính năng, phân tích giá, so sánh đối thủ cạnh tranh và hướng dẫn sử dụng. Nền tảng chuyển giọng nói thành văn bản được hỗ trợ bởi AI chuyên nghiệp, hỗ trợ 100+ ngôn ngữ, độ chính xác 99%, phù hợp cho họp kinh doanh, giáo dục và sáng tạo nội dung."
@@ -4453,7 +4428,7 @@
         "Multi-Model Platform"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Đánh Giá Chuyên Sâu Trình Tạo Video AI ImageToVideoMaker: Báo Cáo Phân Tích Toàn Diện Nền Tảng Sáng Tạo Video AI Đa Mô Hình 2025",
       "description": "Đánh giá đầy đủ về trình tạo video AI ImageToVideoMaker, bao gồm so sánh năm mô hình AI hàng đầu, phân tích tính năng chi tiết, hướng dẫn sử dụng, phân tích ưu nhược điểm và phân tích cạnh tranh thị trường. Công cụ tạo video được hỗ trợ bởi AI chuyên nghiệp, hỗ trợ chuyển đổi văn bản và hình ảnh sang video, phù hợp cho người sáng tạo nội dung, nhân viên marketing và nhà sản xuất chuyên nghiệp."
@@ -4471,7 +4446,7 @@
         "360-Degree Rotation"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo cáo phân tích chuyên sâu 3DLogoLab: Trình tạo animation Logo 2D sang 3D chuyên nghiệp nhất năm 2025",
       "description": "Báo cáo nghiên cứu chuyên sâu về nền tảng 3DLogoLab, bao gồm phân tích tính năng, nhóm người dùng mục tiêu, kiến trúc công nghệ, định vị thị trường, ưu nhược điểm và cơ hội ngành. Đánh giá công cụ tạo animation Logo 3D chuyên nghiệp."
@@ -4488,7 +4463,7 @@
         "AI Productivity Tools"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo Cáo Phân Tích Chuyên Sâu Shortcut AI: Phân Tích Toàn Diện Trợ Lý Excel Thông Minh AI Năm 2025 Và Khám Phá Cơ Hội Thị Trường",
       "description": "Báo cáo nghiên cứu chuyên sâu về nền tảng Shortcut AI, bao gồm phân tích tính năng, nhóm người dùng mục tiêu, chiến lược SEO, định vị thị trường, phân tích ưu nhược điểm và khai thác cơ hội ngành."
@@ -4508,7 +4483,7 @@
         "Free AI"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Đánh giá chuyên sâu trình tạo trang tô màu AI GenColor.ai: Báo cáo phân tích toàn diện công cụ tô màu thông minh tốt nhất năm 2025",
       "description": "Đánh giá đầy đủ trình tạo trang tô màu AI GenColor.ai, bao gồm phân tích tính năng chi tiết, hướng dẫn sử dụng, phân tích ưu nhược điểm và phân tích cạnh tranh thị trường. Công cụ tạo trang tô màu chuyên nghiệp vận hành bởi AI, phù hợp với giáo dục trẻ em, trị liệu nghệ thuật và thiết kế sáng tạo."
@@ -4525,7 +4500,7 @@
         "AI Tools"
       ],
       "categories": [
-        "Review"
+        "review"
       ],
       "title": "Báo Cáo Phân Tích Chuyên Sâu Hitem3D: Phân Tích Toàn Diện Nền Tảng Tạo Mô Hình 3D AI Năm 2025 Và Khám Phá Cơ Hội Thị Trường",
       "description": "Báo cáo nghiên cứu chuyên sâu về nền tảng Hitem3D, bao gồm phân tích tính năng, nhóm người dùng mục tiêu, chiến lược SEO, định vị thị trường, phân tích ưu nhược điểm và khai thác cơ hội ngành."
@@ -4545,7 +4520,7 @@
         "Free AI Tools"
       ],
       "categories": [
-        "Reviews"
+        "review"
       ],
       "title": "Báo Cáo Phân Tích Chuyên Sâu MindVideo AI: Đánh Giá Toàn Diện Nền Tảng Tạo Video AI Miễn Phí và Cơ Hội Thị Trường Năm 2025",
       "description": "Báo cáo nghiên cứu toàn diện về nền tảng MindVideo AI bao gồm phân tích chức năng, nhóm người dùng mục tiêu, chiến lược SEO, định vị thị trường, phân tích ưu nhược điểm và khám phá cơ hội ngành. Phân tích đầy đủ tiềm năng phát triển của nền tảng mới nổi trong lĩnh vực tạo video AI."

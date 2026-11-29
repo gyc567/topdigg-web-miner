@@ -1,0 +1,3002 @@
+{
+ "slugs": [
+  "ai-tools",
+  "ai-agent",
+  "ai-application",
+  "ai-analysis",
+  "deep-analysis",
+  "open-source",
+  "review",
+  "software-eng",
+  "dev-efficiency",
+  "research-paper",
+  "policy-industry",
+  "web-dev",
+  "developer-career",
+  "daily-report",
+  "tech-breakthrough"
+ ],
+ "labelToSlugs": {
+  "开源项目解析": [
+   "open-source"
+  ],
+  "Paper Analysis": [
+   "research-paper"
+  ],
+  "Programming Language Theory": [
+   "software-eng"
+  ],
+  "AI Architecture": [
+   "ai-application"
+  ],
+  "Multi-Agent Systems": [
+   "ai-agent"
+  ],
+  "Collaboration Protocols": [
+   "software-eng"
+  ],
+  "AI Development Tools": [
+   "ai-tools"
+  ],
+  "Code Review": [
+   "review",
+   "software-eng"
+  ],
+  "Development Methodology": [
+   "developer-career"
+  ],
+  "Open Source Project Analysis": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "Deep Dive": [
+   "deep-analysis"
+  ],
+  "AI Agent": [
+   "ai-agent"
+  ],
+  "Open Source": [
+   "open-source"
+  ],
+  "Linux Distribution": [
+   "web-dev"
+  ],
+  "Developer Tools": [
+   "ai-tools"
+  ],
+  "Operating Systems": [
+   "web-dev"
+  ],
+  "Productivity Tools": [
+   "ai-tools"
+  ],
+  "Book Analysis": [
+   "review"
+  ],
+  "AI": [
+   "ai-analysis"
+  ],
+  "Software Engineering": [
+   "software-eng"
+  ],
+  "Project Management": [
+   "software-eng"
+  ],
+  "project analysis": [
+   "deep-analysis"
+  ],
+  "developer tools": [
+   "ai-tools"
+  ],
+  "software engineering": [
+   "software-eng"
+  ],
+  "Review": [
+   "review"
+  ],
+  "AI Tools": [
+   "ai-tools"
+  ],
+  "LLM Fine-tuning": [
+   "ai-analysis"
+  ],
+  "CLI Tools": [
+   "ai-tools"
+  ],
+  "Machine Learning": [
+   "ai-analysis"
+  ],
+  "Book Review": [
+   "review"
+  ],
+  "Startup": [
+   "policy-industry"
+  ],
+  "Growth": [
+   "policy-industry"
+  ],
+  "Marketing": [
+   "policy-industry"
+  ],
+  "Command Line Tools": [
+   "ai-tools"
+  ],
+  "Rust": [
+   "ai-tools"
+  ],
+  "Terminal": [
+   "ai-tools"
+  ],
+  "AI Tool Deep Dive": [
+   "ai-tools",
+   "deep-analysis",
+   "review"
+  ],
+  "Programming Assistant": [
+   "ai-tools"
+  ],
+  "Technical Deep Dive": [
+   "deep-analysis",
+   "software-eng"
+  ],
+  "Deep Analysis": [
+   "deep-analysis"
+  ],
+  "AI Programming": [
+   "ai-application"
+  ],
+  "Open Source Tool": [
+   "open-source"
+  ],
+  "AI Dev Tools": [
+   "ai-tools"
+  ],
+  "Open Source Philosophy": [
+   "open-source"
+  ],
+  "Open Source Framework": [
+   "open-source"
+  ],
+  "Cryptocurrency": [
+   "policy-industry"
+  ],
+  "Tech Architecture": [
+   "software-eng"
+  ],
+  "Design Systems": [
+   "dev-efficiency"
+  ],
+  "AI框架解析": [
+   "ai-application"
+  ],
+  "技术架构": [
+   "software-eng"
+  ],
+  "AI工具使用": [
+   "ai-tools",
+   "review"
+  ],
+  "自动化优化": [
+   "dev-efficiency"
+  ],
+  "AI Tool Review": [
+   "ai-tools",
+   "review"
+  ],
+  "Product Deep Dive": [
+   "deep-analysis"
+  ],
+  "Content Marketing": [
+   "policy-industry"
+  ],
+  "AI Policy": [
+   "policy-industry"
+  ],
+  "Opinion": [
+   "deep-analysis"
+  ],
+  "Agent Skills": [
+   "ai-agent"
+  ],
+  "Multimodal AI": [
+   "ai-application"
+  ],
+  "Open Source Model": [
+   "open-source"
+  ],
+  "Tencent": [
+   "policy-industry"
+  ],
+  "Research": [
+   "ai-analysis"
+  ],
+  "Automated Testing": [
+   "dev-efficiency",
+   "software-eng"
+  ],
+  "DevOps": [
+   "software-eng"
+  ],
+  "Recursive Self-Improving": [
+   "ai-application"
+  ],
+  "Getting Started": [
+   "developer-career"
+  ],
+  "Productivity": [
+   "dev-efficiency"
+  ],
+  "Industry Observation": [
+   "policy-industry"
+  ],
+  "Open Source Project Deep Dive": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "产业趋势": [
+   "policy-industry"
+  ],
+  "深度观察": [
+   "deep-analysis"
+  ],
+  "Deep Paper Analysis": [
+   "research-paper"
+  ],
+  "政策解读": [
+   "policy-industry"
+  ],
+  "企业合规": [
+   "policy-industry"
+  ],
+  "open-source-project-analysis": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "software architecture": [
+   "software-eng"
+  ],
+  "open source project analysis": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "AI应用": [
+   "ai-application"
+  ],
+  "Academic Research": [
+   "research-paper"
+  ],
+  "Technical Analysis": [
+   "deep-analysis"
+  ],
+  "Agent Systems": [
+   "ai-agent"
+  ],
+  "Developer Experience": [
+   "dev-efficiency"
+  ],
+  "AI & ML": [
+   "ai-analysis"
+  ],
+  "AI Analysis": [
+   "ai-analysis"
+  ],
+  "Programming Languages": [
+   "software-eng"
+  ],
+  "Functional Programming": [
+   "software-eng"
+  ],
+  "Scripting Tools": [
+   "ai-tools"
+  ],
+  "Clojure Ecosystem": [
+   "software-eng"
+  ],
+  "Analysis": [
+   "deep-analysis"
+  ],
+  "Code Quality": [
+   "software-eng"
+  ],
+  "Best Practices": [
+   "dev-efficiency",
+   "software-eng"
+  ],
+  "Development Efficiency": [
+   "dev-efficiency"
+  ],
+  "Daily Report": [
+   "daily-report"
+  ],
+  "AI Framework": [
+   "ai-application"
+  ],
+  "Agent Framework": [
+   "ai-agent"
+  ],
+  "Vercel Open Source": [
+   "open-source"
+  ],
+  "TypeScript": [
+   "ai-tools"
+  ],
+  "Workflow Engine": [
+   "ai-application"
+  ],
+  "Team Collaboration Tools": [
+   "dev-efficiency"
+  ],
+  "Workflow": [
+   "ai-application"
+  ],
+  "Product Analysis": [
+   "deep-analysis"
+  ],
+  "Open Source Projects": [
+   "open-source"
+  ],
+  "AI Datasets": [
+   "ai-analysis"
+  ],
+  "Large Language Models": [
+   "ai-analysis"
+  ],
+  "Web Agents": [
+   "ai-agent"
+  ],
+  "AI Research": [
+   "ai-analysis"
+  ],
+  "Artificial Intelligence Agents": [
+   "ai-agent",
+   "ai-analysis"
+  ],
+  "Reviews": [
+   "review"
+  ],
+  "Multimodal Learning": [
+   "ai-analysis"
+  ],
+  "LLM Evaluation": [
+   "ai-analysis"
+  ],
+  "AI Models": [
+   "ai-application"
+  ],
+  "Edge Computing": [
+   "ai-application"
+  ],
+  "Local AI": [
+   "ai-application"
+  ],
+  "Tool Calling": [
+   "ai-application"
+  ],
+  "Model Compression": [
+   "ai-application"
+  ],
+  "深度分析": [
+   "deep-analysis"
+  ],
+  "技术突破": [
+   "tech-breakthrough"
+  ],
+  "AI前沿": [
+   "ai-analysis"
+  ],
+  "Low-Code Platform": [
+   "ai-tools",
+   "dev-efficiency"
+  ],
+  "Internal Tools": [
+   "ai-tools"
+  ],
+  "Rapid Development": [
+   "dev-efficiency"
+  ],
+  "Enterprise Digitalization": [
+   "dev-efficiency"
+  ],
+  "Architecture Design": [
+   "software-eng"
+  ],
+  "Testing Practice": [
+   "software-eng"
+  ],
+  "Programmer Growth": [
+   "developer-career"
+  ],
+  "Video Production": [
+   "web-dev"
+  ],
+  "Motion Design": [
+   "web-dev"
+  ],
+  "Speech Synthesis": [
+   "ai-application"
+  ],
+  "Local-First": [
+   "software-eng"
+  ],
+  "Evaluation Framework": [
+   "review"
+  ],
+  "Microsoft Open Source": [
+   "open-source"
+  ],
+  "Go Tools": [
+   "ai-tools"
+  ],
+  "Skills Assessment": [
+   "review"
+  ],
+  "論文解説": [
+   "research-paper"
+  ],
+  "プログラミング言語理論": [
+   "research-paper",
+   "software-eng"
+  ],
+  "AIアーキテクチャ": [
+   "ai-application"
+  ],
+  "マルチエージェントシステム": [
+   "ai-agent"
+  ],
+  "協調プロトコル": [
+   "software-eng"
+  ],
+  "AI 開発ツール": [
+   "ai-tools"
+  ],
+  "コードレビュー": [
+   "review",
+   "software-eng"
+  ],
+  "開発方法論": [
+   "developer-career"
+  ],
+  "AI開発ツール": [
+   "ai-tools"
+  ],
+  "オープンソースプロジェクト解説": [
+   "open-source"
+  ],
+  "徹底解説": [
+   "deep-analysis"
+  ],
+  "オープンソース": [
+   "open-source"
+  ],
+  "Linux ディストリビューション": [
+   "web-dev"
+  ],
+  "開発ツール": [
+   "ai-tools"
+  ],
+  "オペレーティングシステム": [
+   "web-dev"
+  ],
+  "生産性ツール": [
+   "ai-tools"
+  ],
+  "書籍解説": [
+   "review"
+  ],
+  "ソフトウェア工学": [
+   "software-eng"
+  ],
+  "プロジェクト管理": [
+   "software-eng"
+  ],
+  "プロジェクト分析": [
+   "deep-analysis"
+  ],
+  "レビュー": [
+   "review"
+  ],
+  "AI ツール": [
+   "ai-tools"
+  ],
+  "LLM ファインチューニング": [
+   "ai-analysis"
+  ],
+  "CLI ツール": [
+   "ai-tools"
+  ],
+  "機械学習": [
+   "ai-analysis"
+  ],
+  "スタートアップ": [
+   "policy-industry"
+  ],
+  "グロース": [
+   "policy-industry"
+  ],
+  "マーケティング": [
+   "policy-industry"
+  ],
+  "コマンドラインツール": [
+   "ai-tools"
+  ],
+  "ターミナル": [
+   "ai-tools"
+  ],
+  "AIツール深掘り": [
+   "ai-tools"
+  ],
+  "プログラミングアシスタント": [
+   "ai-tools"
+  ],
+  "技術深掘り": [
+   "deep-analysis"
+  ],
+  "深層解析": [
+   "deep-analysis"
+  ],
+  "深度解析": [
+   "deep-analysis"
+  ],
+  "AI プログラミング": [
+   "ai-application"
+  ],
+  "オープンソースツール": [
+   "open-source"
+  ],
+  "AIエージェント": [
+   "ai-agent"
+  ],
+  "オープンソース哲学": [
+   "open-source"
+  ],
+  "オープンソースフレームワーク": [
+   "open-source"
+  ],
+  "AIツール解析": [
+   "ai-tools"
+  ],
+  "加密通貨": [
+   "policy-industry"
+  ],
+  "技術アーキテクチャ": [
+   "software-eng"
+  ],
+  "AIツール": [
+   "ai-tools"
+  ],
+  "デザインシステム": [
+   "dev-efficiency"
+  ],
+  "AIツールレビュー": [
+   "ai-tools",
+   "review"
+  ],
+  "製品深部分析": [
+   "deep-analysis"
+  ],
+  "コンテンツマーケティング": [
+   "policy-industry"
+  ],
+  "深掘り": [
+   "deep-analysis"
+  ],
+  "AI 政策": [
+   "policy-industry"
+  ],
+  "オピニオン": [
+   "deep-analysis"
+  ],
+  "Agentスキル": [
+   "ai-agent"
+  ],
+  "マルチモーダルAI": [
+   "ai-application"
+  ],
+  "オープンソースモデル": [
+   "open-source"
+  ],
+  "テンセント": [
+   "policy-industry"
+  ],
+  "研究": [
+   "ai-analysis"
+  ],
+  "AI ツール深度解析": [
+   "ai-tools",
+   "deep-analysis",
+   "review"
+  ],
+  "自動化テスト": [
+   "dev-efficiency"
+  ],
+  "開発効率ツール": [
+   "dev-efficiency"
+  ],
+  "AIプログラミング": [
+   "ai-application"
+  ],
+  "再帰的自己改善": [
+   "ai-application"
+  ],
+  "入門ガイド": [
+   "developer-career"
+  ],
+  "効率向上": [
+   "dev-efficiency"
+  ],
+  "業界観察": [
+   "policy-industry"
+  ],
+  "オープンソースプロジェクトの徹底解説": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "論文徹底解説": [
+   "deep-analysis",
+   "research-paper"
+  ],
+  "オープンソースプロジェクト分析": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "開発者ツール": [
+   "ai-tools"
+  ],
+  "ソフトウェアアーキテクチャ": [
+   "software-eng"
+  ],
+  "学術研究": [
+   "research-paper"
+  ],
+  "技術解説": [
+   "deep-analysis"
+  ],
+  "深掘り解説": [
+   "deep-analysis"
+  ],
+  "AI 分析": [
+   "ai-analysis"
+  ],
+  "プログラミング言語": [
+   "software-eng"
+  ],
+  "関数型プログラミング": [
+   "software-eng"
+  ],
+  "スクリプトツール": [
+   "ai-tools"
+  ],
+  "CLIツール": [
+   "ai-tools"
+  ],
+  "Clojureエコシステム": [
+   "software-eng"
+  ],
+  "徹底分析": [
+   "deep-analysis"
+  ],
+  "コード品質": [
+   "software-eng"
+  ],
+  "ベストプラクティス": [
+   "software-eng"
+  ],
+  "開発者体験": [
+   "dev-efficiency"
+  ],
+  "開発効率": [
+   "dev-efficiency"
+  ],
+  "デイリーレポート": [
+   "daily-report"
+  ],
+  "AIフレームワーク": [
+   "ai-application"
+  ],
+  "Agentフレームワーク": [
+   "ai-agent"
+  ],
+  "Vercelオープンソース": [
+   "open-source"
+  ],
+  "ワークフローエンジン": [
+   "ai-application"
+  ],
+  "チームコラボレーション": [
+   "dev-efficiency"
+  ],
+  "ワークフロー": [
+   "ai-application"
+  ],
+  "製品分析": [
+   "deep-analysis"
+  ],
+  "AIデータセット": [
+   "ai-analysis"
+  ],
+  "大規模言語モデル": [
+   "ai-analysis"
+  ],
+  "Webエージェント": [
+   "ai-agent"
+  ],
+  "AI研究": [
+   "ai-analysis"
+  ],
+  "人工知能エージェント": [
+   "ai-agent",
+   "ai-analysis"
+  ],
+  "評価": [
+   "review"
+  ],
+  "マルチモーダル学習": [
+   "ai-analysis"
+  ],
+  "LLM評価": [
+   "ai-analysis"
+  ],
+  "AI モデル": [
+   "ai-application"
+  ],
+  "エッジコンピューティング": [
+   "ai-application"
+  ],
+  "ローカル AI": [
+   "ai-application"
+  ],
+  "ツール呼び出し": [
+   "ai-application"
+  ],
+  "モデル圧縮": [
+   "ai-application"
+  ],
+  "技術解析": [
+   "deep-analysis"
+  ],
+  "深層解説": [
+   "deep-analysis"
+  ],
+  "低コードプラットフォーム": [
+   "ai-tools",
+   "dev-efficiency"
+  ],
+  "内部ツール": [
+   "ai-tools",
+   "dev-efficiency"
+  ],
+  "企業デジタル化": [
+   "dev-efficiency"
+  ],
+  "アーキテクチャ設計": [
+   "software-eng"
+  ],
+  "テスト実践": [
+   "software-eng"
+  ],
+  "程序员成長": [
+   "developer-career"
+  ],
+  "動画製作": [
+   "web-dev"
+  ],
+  "モーションデザイン": [
+   "web-dev"
+  ],
+  "音声合成": [
+   "ai-application"
+  ],
+  "オープンソースプロジェクト": [
+   "open-source"
+  ],
+  "ローカルファースト": [
+   "software-eng"
+  ],
+  "評価フレームワーク": [
+   "review"
+  ],
+  "Microsoftオープンソース": [
+   "open-source"
+  ],
+  "Goツール": [
+   "ai-tools"
+  ],
+  "スキル評価": [
+   "review"
+  ],
+  "Phân tích Bài báo": [
+   "research-paper"
+  ],
+  "Lý thuyết Ngôn ngữ Lập trình": [
+   "research-paper",
+   "software-eng"
+  ],
+  "Kiến Trúc AI": [
+   "ai-application"
+  ],
+  "Hệ Thống Đa Agent": [
+   "ai-agent"
+  ],
+  "Giao Thức Hợp Tác": [
+   "software-eng"
+  ],
+  "Công cụ phát triển AI": [
+   "ai-tools"
+  ],
+  "Phương pháp phát triển": [
+   "developer-career"
+  ],
+  "Phương pháp luận phát triển": [
+   "developer-career"
+  ],
+  "Phân tích dự án nguồn mở": [
+   "deep-analysis"
+  ],
+  "Phân tích chuyên sâu": [
+   "deep-analysis"
+  ],
+  "Mã nguồn mở": [
+   "open-source"
+  ],
+  "Bản phân phối Linux": [
+   "web-dev"
+  ],
+  "Công cụ phát triển": [
+   "ai-tools"
+  ],
+  "Hệ điều hành": [
+   "web-dev"
+  ],
+  "Năng suất": [
+   "ai-tools"
+  ],
+  "Phân tích sách": [
+   "review"
+  ],
+  "Kỹ thuật phần mềm": [
+   "software-eng"
+  ],
+  "Quản lý dự án": [
+   "software-eng"
+  ],
+  "phân tích dự án": [
+   "deep-analysis"
+  ],
+  "công cụ phát triển": [
+   "ai-tools"
+  ],
+  "kỹ thuật phần mềm": [
+   "software-eng"
+  ],
+  "Công cụ AI": [
+   "ai-tools"
+  ],
+  "Tinh chỉnh LLM": [
+   "ai-analysis"
+  ],
+  "Công cụ CLI": [
+   "ai-tools"
+  ],
+  "Máy học": [
+   "ai-analysis"
+  ],
+  "Giải mã sách": [
+   "review"
+  ],
+  "Khởi nghiệp": [
+   "policy-industry"
+  ],
+  "Tăng trưởng": [
+   "policy-industry"
+  ],
+  "Công cụ dòng lệnh": [
+   "ai-tools"
+  ],
+  "Phân Tích Sâu AI Tool": [
+   "ai-tools",
+   "deep-analysis"
+  ],
+  "Trợ Lý Lập Trình": [
+   "ai-tools"
+  ],
+  "Chuyên sâu kỹ thuật": [
+   "deep-analysis"
+  ],
+  "Phân Tích Sâu": [
+   "deep-analysis"
+  ],
+  "Phan tich chuyen sau": [
+   "deep-analysis"
+  ],
+  "Cong cu nguon mo": [
+   "open-source"
+  ],
+  "Che ten nguon mo": [
+   "open-source"
+  ],
+  "Khung nguon mo": [
+   "open-source"
+  ],
+  "Du an nguon mo": [
+   "open-source"
+  ],
+  "�ánh Giá Công Cụ AI": [
+   "ai-tools"
+  ],
+  "Phân Tích Sản Phẩm Chuyên Sâu": [
+   "deep-analysis"
+  ],
+  "Phân Tích Chuyên Sâu": [
+   "deep-analysis"
+  ],
+  "Chính Sách AI": [
+   "policy-industry"
+  ],
+  "Quan Điểm": [
+   "deep-analysis"
+  ],
+  "Dự án nguồn mở": [
+   "open-source"
+  ],
+  "Kỹ năng Agent": [
+   "ai-agent"
+  ],
+  "AI đa phương thức": [
+   "ai-application"
+  ],
+  "Mô hình mã nguồn mở": [
+   "open-source"
+  ],
+  "Phân tích công cụ AI": [
+   "ai-tools",
+   "review"
+  ],
+  "Kiểm thử tự động": [
+   "software-eng"
+  ],
+  "Công cụ năng suất phát triển": [
+   "ai-tools",
+   "dev-efficiency"
+  ],
+  "Lập trình AI": [
+   "ai-application"
+  ],
+  "Phân tích sâu": [
+   "deep-analysis"
+  ],
+  "Hướng dẫn": [
+   "developer-career"
+  ],
+  "Phân tích chuyên sâu dự án mã nguồn mở": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "Phân tích chuyên sâu bài báo": [
+   "deep-analysis",
+   "research-paper"
+  ],
+  "开源项目分析": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "Phân tích dự án mã nguồn mở": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "phân tích dự án mã nguồn mở": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "Đánh giá": [
+   "review"
+  ],
+  "Công Cụ AI": [
+   "ai-tools"
+  ],
+  "Nghiên Cứu Học Thuật": [
+   "research-paper"
+  ],
+  "Giải thích kỹ thuật": [
+   "deep-analysis"
+  ],
+  "Phân tích AI": [
+   "ai-analysis"
+  ],
+  "Ngôn Ngữ Lập Trình": [
+   "software-eng"
+  ],
+  "Lập Trình Hàm": [
+   "software-eng"
+  ],
+  "Công Cụ Scripting": [
+   "ai-tools"
+  ],
+  "Công Cụ CLI": [
+   "ai-tools"
+  ],
+  "Hệ Sinh Thái Clojure": [
+   "software-eng"
+  ],
+  "Kỹ Nghệ Phần Mềm": [
+   "software-eng"
+  ],
+  "Lập Trình AI": [
+   "ai-application"
+  ],
+  "Chất Lượng Code": [
+   "software-eng"
+  ],
+  "Thực Hành Tốt Nhất": [
+   "software-eng"
+  ],
+  "Trải Nghiệm Nhà Phát Triển": [
+   "dev-efficiency"
+  ],
+  "Hiệu suất phát triển": [
+   "dev-efficiency"
+  ],
+  "Framework AI": [
+   "ai-application"
+  ],
+  "Công Cụ Phát Triển": [
+   "ai-tools"
+  ],
+  "Khung Agent": [
+   "ai-agent"
+  ],
+  "Đánh Giá": [
+   "review"
+  ],
+  "Công Cụ Cộng Tác Đội Nhóm": [
+   "dev-efficiency"
+  ],
+  "Phân Tích Sản Phẩm": [
+   "deep-analysis"
+  ],
+  "Dự Án Mã Nguồn Mở": [
+   "open-source"
+  ],
+  "AI Dataset": [
+   "ai-analysis"
+  ],
+  "Tập Dữ Liệu AI": [
+   "ai-analysis"
+  ],
+  "Mô Hình Ngôn Ngữ Lớn": [
+   "ai-analysis"
+  ],
+  "Học Đa Phương Thức": [
+   "ai-analysis"
+  ],
+  "Nghiên Cứu AI": [
+   "ai-analysis"
+  ],
+  "Đánh Giá LLM": [
+   "ai-analysis",
+   "review"
+  ],
+  "Mô Hình AI": [
+   "ai-application"
+  ],
+  "AI Cục Bộ": [
+   "ai-application"
+  ],
+  "Nén Mô Hình": [
+   "ai-application"
+  ],
+  "Phân Tích Kỹ Thuật": [
+   "deep-analysis"
+  ],
+  "Nền tảng Low-Code": [
+   "ai-tools",
+   "dev-efficiency"
+  ],
+  "Công cụ nội bộ": [
+   "ai-tools",
+   "dev-efficiency"
+  ],
+  "Phát triển nhanh": [
+   "dev-efficiency"
+  ],
+  "Số hóa doanh nghiệp": [
+   "dev-efficiency"
+  ],
+  "Thiết Kế Kiến Trúc": [
+   "software-eng"
+  ],
+  "Thực Hành Kiểm Thử": [
+   "software-eng"
+  ],
+  "Phát Triển Lập Trình Viên": [
+   "developer-career"
+  ],
+  "Sản Xuất Video": [
+   "web-dev"
+  ],
+  "Thiết Kế Chuyển Động": [
+   "web-dev"
+  ],
+  "Tổng hợp giọng nói": [
+   "ai-application"
+  ],
+  "Dự án mã nguồn mở": [
+   "open-source"
+  ],
+  "Ưu tiên cục bộ": [
+   "software-eng"
+  ],
+  "Khung đánh giá": [
+   "review"
+  ],
+  "Đánh giá kỹ năng": [
+   "review"
+  ],
+  "技术论文解读": [
+   "research-paper"
+  ],
+  "编程语言理论": [
+   "research-paper",
+   "software-eng"
+  ],
+  "AI架构": [
+   "ai-application"
+  ],
+  "多代理系统": [
+   "ai-agent"
+  ],
+  "协作协议": [
+   "software-eng"
+  ],
+  "AI 开发工具": [
+   "ai-tools"
+  ],
+  "代码审查": [
+   "software-eng"
+  ],
+  "开发方法论": [
+   "developer-career"
+  ],
+  "开源项目解读": [
+   "open-source"
+  ],
+  "开源项目": [
+   "open-source"
+  ],
+  "Linux 发行版": [
+   "web-dev"
+  ],
+  "开发工具": [
+   "ai-tools"
+  ],
+  "操作系统": [
+   "web-dev"
+  ],
+  "生产力工具": [
+   "ai-tools"
+  ],
+  "书籍解读": [
+   "review"
+  ],
+  "软件工程": [
+   "software-eng"
+  ],
+  "项目管理": [
+   "software-eng"
+  ],
+  "框架评测": [
+   "review"
+  ],
+  "行业分析": [
+   "policy-industry"
+  ],
+  "项目分析": [
+   "deep-analysis"
+  ],
+  "工具评测": [
+   "review"
+  ],
+  "评测": [
+   "review"
+  ],
+  "模型评测": [
+   "ai-analysis",
+   "review"
+  ],
+  "AI 工具": [
+   "ai-tools"
+  ],
+  "LLM 微调": [
+   "ai-analysis"
+  ],
+  "命令行工具": [
+   "ai-tools"
+  ],
+  "机器学习": [
+   "ai-analysis"
+  ],
+  "创业": [
+   "policy-industry"
+  ],
+  "用户增长": [
+   "policy-industry"
+  ],
+  "营销": [
+   "policy-industry"
+  ],
+  "终端": [
+   "ai-tools"
+  ],
+  "AI 工具深度解析": [
+   "ai-tools",
+   "deep-analysis",
+   "review"
+  ],
+  "编程助手": [
+   "ai-tools"
+  ],
+  "运行环境": [
+   "software-eng"
+  ],
+  "AI Infra": [
+   "ai-application"
+  ],
+  "推理优化": [
+   "ai-application"
+  ],
+  "AI工具": [
+   "ai-tools"
+  ],
+  "设计系统": [
+   "dev-efficiency"
+  ],
+  "桌面应用": [
+   "web-dev"
+  ],
+  "下载工具": [
+   "ai-tools"
+  ],
+  "云原生": [
+   "web-dev"
+  ],
+  "监控运维": [
+   "web-dev"
+  ],
+  "可观测性": [
+   "web-dev"
+  ],
+  "Agent框架": [
+   "ai-agent"
+  ],
+  "Web 开发": [
+   "web-dev"
+  ],
+  "全栈框架": [
+   "web-dev"
+  ],
+  "AI日报": [
+   "developer-career"
+  ],
+  "技术深度": [
+   "deep-analysis",
+   "software-eng"
+  ],
+  "AI 编程": [
+   "ai-application"
+  ],
+  "开源工具": [
+   "open-source"
+  ],
+  "开源哲学": [
+   "open-source"
+  ],
+  "开源框架": [
+   "open-source"
+  ],
+  "AI技术": [
+   "ai-analysis"
+  ],
+  "产品分析": [
+   "deep-analysis"
+  ],
+  "AI工具解析": [
+   "ai-tools",
+   "review"
+  ],
+  "加密货币": [
+   "policy-industry"
+  ],
+  "评测系统": [
+   "review"
+  ],
+  "思维方法": [
+   "research-paper"
+  ],
+  "职业发展": [
+   "developer-career"
+  ],
+  "创业智慧": [
+   "policy-industry"
+  ],
+  "AI工具评测": [
+   "ai-tools",
+   "review"
+  ],
+  "产品深度分析": [
+   "deep-analysis"
+  ],
+  "内容营销": [
+   "policy-industry"
+  ],
+  "观点": [
+   "deep-analysis"
+  ],
+  "AI新闻": [
+   "policy-industry"
+  ],
+  "Agent技能": [
+   "ai-agent"
+  ],
+  "多模态AI": [
+   "ai-application"
+  ],
+  "开源模型": [
+   "open-source"
+  ],
+  "腾讯": [
+   "policy-industry"
+  ],
+  "工程实践": [
+   "software-eng"
+  ],
+  "技术框架": [
+   "ai-application"
+  ],
+  "技术教程": [
+   "developer-career"
+  ],
+  "前端开发": [
+   "web-dev"
+  ],
+  "创意项目": [
+   "dev-efficiency"
+  ],
+  "论文解读": [
+   "research-paper"
+  ],
+  "自动化测试": [
+   "dev-efficiency",
+   "software-eng"
+  ],
+  "开发效率工具": [
+   "dev-efficiency"
+  ],
+  "AI编程": [
+   "ai-application"
+  ],
+  "数学": [
+   "research-paper"
+  ],
+  "游戏开发": [
+   "web-dev"
+  ],
+  "递归自我改进": [
+   "ai-application"
+  ],
+  "入门教程": [
+   "developer-career"
+  ],
+  "效率提升": [
+   "dev-efficiency"
+  ],
+  "论文解析": [
+   "research-paper"
+  ],
+  "大语言模型": [
+   "ai-analysis"
+  ],
+  "长上下文推理": [
+   "ai-application"
+  ],
+  "内容创作": [
+   "policy-industry"
+  ],
+  "技术解析": [
+   "deep-analysis"
+  ],
+  "浏览器Agent": [
+   "ai-agent"
+  ],
+  "工具测评": [
+   "review"
+  ],
+  "内容运营": [
+   "policy-industry"
+  ],
+  "行业观察": [
+   "policy-industry"
+  ],
+  "技术工具": [
+   "ai-tools"
+  ],
+  "技术研究": [
+   "research-paper"
+  ],
+  "开源项目深度解析": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "论文深度解析": [
+   "deep-analysis",
+   "research-paper"
+  ],
+  "转载": [
+   "policy-industry"
+  ],
+  "学术研究": [
+   "research-paper"
+  ],
+  "编程语言": [
+   "software-eng"
+  ],
+  "函数式编程": [
+   "software-eng"
+  ],
+  "脚本工具": [
+   "ai-tools"
+  ],
+  "Clojure生态": [
+   "software-eng"
+  ],
+  "AI 科研": [
+   "ai-analysis"
+  ],
+  "代码质量": [
+   "software-eng"
+  ],
+  "最佳实践": [
+   "dev-efficiency",
+   "software-eng"
+  ],
+  "开发者体验": [
+   "dev-efficiency"
+  ],
+  "开发效率": [
+   "dev-efficiency"
+  ],
+  "每日报告": [
+   "daily-report"
+  ],
+  "AI框架": [
+   "ai-application"
+  ],
+  "开发者工具": [
+   "ai-tools"
+  ],
+  "写作工具": [
+   "web-dev"
+  ],
+  "本地优先": [
+   "software-eng"
+  ],
+  "智能体框架": [
+   "ai-agent"
+  ],
+  "Vercel 开源": [
+   "open-source"
+  ],
+  "工作流引擎": [
+   "ai-application"
+  ],
+  "团队协作工具": [
+   "dev-efficiency"
+  ],
+  "工作流": [
+   "ai-application"
+  ],
+  "AI数据集": [
+   "ai-analysis"
+  ],
+  "Web代理": [
+   "ai-agent"
+  ],
+  "人工智能代理": [
+   "ai-agent",
+   "ai-analysis"
+  ],
+  "多模态学习": [
+   "ai-analysis"
+  ],
+  "大模型评估": [
+   "ai-analysis"
+  ],
+  "AI 模型": [
+   "ai-application"
+  ],
+  "边缘计算": [
+   "ai-application"
+  ],
+  "本地 AI": [
+   "ai-application"
+  ],
+  "工具调用": [
+   "ai-application"
+  ],
+  "模型压缩": [
+   "ai-application"
+  ],
+  "低代码平台": [
+   "ai-tools"
+  ],
+  "内部工具": [
+   "ai-tools",
+   "dev-efficiency"
+  ],
+  "快速开发": [
+   "dev-efficiency"
+  ],
+  "企业数字化": [
+   "dev-efficiency"
+  ],
+  "架构设计": [
+   "software-eng"
+  ],
+  "测试实践": [
+   "software-eng"
+  ],
+  "程序员成长": [
+   "developer-career"
+  ],
+  "视频制作": [
+   "web-dev"
+  ],
+  "运动设计": [
+   "web-dev"
+  ],
+  "语音合成": [
+   "ai-application"
+  ],
+  "评估框架": [
+   "review"
+  ],
+  "微软开源": [
+   "open-source"
+  ],
+  "Go工具": [
+   "ai-tools"
+  ],
+  "技能评估": [
+   "review"
+  ],
+  "技術論文解讀": [
+   "research-paper"
+  ],
+  "編程語言理論": [
+   "research-paper",
+   "software-eng"
+  ],
+  "AI架構": [
+   "ai-application"
+  ],
+  "多代理系統": [
+   "ai-agent"
+  ],
+  "協作協定": [
+   "software-eng"
+  ],
+  "AI 開發工具": [
+   "ai-tools"
+  ],
+  "程式碼審查": [
+   "review",
+   "software-eng"
+  ],
+  "開發方法論": [
+   "developer-career"
+  ],
+  "開源專案解讀": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "開源專案": [
+   "open-source"
+  ],
+  "Linux 發行版": [
+   "web-dev"
+  ],
+  "開發工具": [
+   "ai-tools"
+  ],
+  "操作系統": [
+   "web-dev"
+  ],
+  "生產力工具": [
+   "ai-tools"
+  ],
+  "書籍解讀": [
+   "review"
+  ],
+  "軟體工程": [
+   "software-eng"
+  ],
+  "專案管理": [
+   "software-eng"
+  ],
+  "專案分析": [
+   "deep-analysis"
+  ],
+  "評測": [
+   "review"
+  ],
+  "LLM 微調": [
+   "ai-analysis"
+  ],
+  "命令列工具": [
+   "ai-tools"
+  ],
+  "機器學習": [
+   "ai-analysis"
+  ],
+  "創業": [
+   "policy-industry"
+  ],
+  "用戶增長": [
+   "policy-industry"
+  ],
+  "行銷": [
+   "policy-industry"
+  ],
+  "終端": [
+   "ai-tools"
+  ],
+  "編程助手": [
+   "ai-tools"
+  ],
+  "技術深度": [
+   "deep-analysis"
+  ],
+  "AI 編程": [
+   "ai-application"
+  ],
+  "開源工具": [
+   "open-source"
+  ],
+  "代碼審查": [
+   "software-eng"
+  ],
+  "開源哲學": [
+   "open-source"
+  ],
+  "開源框架": [
+   "open-source"
+  ],
+  "開源項目": [
+   "open-source"
+  ],
+  "加密貨幣": [
+   "policy-industry"
+  ],
+  "技術架構": [
+   "software-eng"
+  ],
+  "設計系統": [
+   "dev-efficiency"
+  ],
+  "AI工具評測": [
+   "ai-tools",
+   "review"
+  ],
+  "產品深度分析": [
+   "deep-analysis"
+  ],
+  "內容行銷": [
+   "policy-industry"
+  ],
+  "觀點": [
+   "deep-analysis"
+  ],
+  "多模態AI": [
+   "ai-application"
+  ],
+  "開源模型": [
+   "open-source"
+  ],
+  "騰訊": [
+   "policy-industry"
+  ],
+  "自動化測試": [
+   "dev-efficiency",
+   "software-eng"
+  ],
+  "開發效率工具": [
+   "dev-efficiency"
+  ],
+  "AI編程": [
+   "ai-application"
+  ],
+  "遞迴自我改進": [
+   "ai-application"
+  ],
+  "入門教程": [
+   "developer-career"
+  ],
+  "行業界觀察": [
+   "policy-industry"
+  ],
+  "開源專案深度解析": [
+   "deep-analysis"
+  ],
+  "產業趨勢": [
+   "policy-industry"
+  ],
+  "深度觀察": [
+   "deep-analysis"
+  ],
+  "論文深度解析": [
+   "deep-analysis",
+   "research-paper"
+  ],
+  "開源項目分析": [
+   "deep-analysis",
+   "open-source"
+  ],
+  "開源專案分析": [
+   "deep-analysis"
+  ],
+  "AI應用": [
+   "ai-application"
+  ],
+  "學術研究": [
+   "research-paper"
+  ],
+  "編程語言": [
+   "software-eng"
+  ],
+  "函數式編程": [
+   "software-eng"
+  ],
+  "腳本工具": [
+   "ai-tools"
+  ],
+  "Clojure生態": [
+   "software-eng"
+  ],
+  "代碼品質": [
+   "software-eng"
+  ],
+  "最佳實踐": [
+   "software-eng"
+  ],
+  "開發者體驗": [
+   "dev-efficiency"
+  ],
+  "開發效率": [
+   "dev-efficiency"
+  ],
+  "每日報告": [
+   "daily-report"
+  ],
+  "開發者工具": [
+   "ai-tools"
+  ],
+  "智慧體框架": [
+   "ai-agent"
+  ],
+  "Vercel 開源": [
+   "open-source"
+  ],
+  "團隊協作工具": [
+   "dev-efficiency"
+  ],
+  "產品分析": [
+   "deep-analysis"
+  ],
+  "AI數據集": [
+   "ai-analysis"
+  ],
+  "大語言模型": [
+   "ai-analysis"
+  ],
+  "多模態學習": [
+   "ai-analysis"
+  ],
+  "大模型評估": [
+   "ai-analysis"
+  ],
+  "邊緣計算": [
+   "ai-application"
+  ],
+  "工具調用": [
+   "ai-application"
+  ],
+  "模型壓縮": [
+   "ai-application"
+  ],
+  "低代碼平台": [
+   "ai-tools"
+  ],
+  "內部工具": [
+   "ai-tools",
+   "dev-efficiency"
+  ],
+  "快速開發": [
+   "dev-efficiency"
+  ],
+  "企業數位化": [
+   "dev-efficiency"
+  ],
+  "架構設計": [
+   "software-eng"
+  ],
+  "測試實踐": [
+   "software-eng"
+  ],
+  "程式設計師成長": [
+   "developer-career"
+  ],
+  "視頻製作": [
+   "web-dev"
+  ],
+  "運動設計": [
+   "web-dev"
+  ],
+  "語音合成": [
+   "ai-application"
+  ],
+  "本機優先": [
+   "software-eng"
+  ],
+  "評估框架": [
+   "review"
+  ],
+  "Microsoft開源": [
+   "open-source"
+  ],
+  "技能評估": [
+   "review"
+  ],
+  "宏观财经": [
+   "policy-industry"
+  ],
+  "国际贸易": [
+   "policy-industry"
+  ],
+  "生活方式": [
+   "policy-industry"
+  ]
+ },
+ "labelToPrimary": {
+  "开源项目解析": "open-source",
+  "Paper Analysis": "research-paper",
+  "Programming Language Theory": "software-eng",
+  "AI Architecture": "ai-application",
+  "Multi-Agent Systems": "ai-agent",
+  "Collaboration Protocols": "software-eng",
+  "AI Development Tools": "ai-tools",
+  "Development Methodology": "developer-career",
+  "Deep Dive": "deep-analysis",
+  "AI Agent": "ai-agent",
+  "Open Source": "open-source",
+  "Linux Distribution": "web-dev",
+  "Developer Tools": "ai-tools",
+  "Operating Systems": "web-dev",
+  "Productivity Tools": "ai-tools",
+  "Book Analysis": "review",
+  "AI": "ai-analysis",
+  "Software Engineering": "software-eng",
+  "Project Management": "software-eng",
+  "project analysis": "deep-analysis",
+  "developer tools": "ai-tools",
+  "software engineering": "software-eng",
+  "Review": "review",
+  "AI Tools": "ai-tools",
+  "LLM Fine-tuning": "ai-analysis",
+  "CLI Tools": "ai-tools",
+  "Machine Learning": "ai-analysis",
+  "Book Review": "review",
+  "Startup": "policy-industry",
+  "Growth": "policy-industry",
+  "Marketing": "policy-industry",
+  "Command Line Tools": "ai-tools",
+  "Rust": "ai-tools",
+  "Terminal": "ai-tools",
+  "Programming Assistant": "ai-tools",
+  "Deep Analysis": "deep-analysis",
+  "AI Programming": "ai-application",
+  "Open Source Tool": "open-source",
+  "AI Dev Tools": "ai-tools",
+  "Open Source Philosophy": "open-source",
+  "Open Source Framework": "open-source",
+  "Cryptocurrency": "policy-industry",
+  "Tech Architecture": "software-eng",
+  "Design Systems": "dev-efficiency",
+  "AI框架解析": "ai-application",
+  "技术架构": "software-eng",
+  "自动化优化": "dev-efficiency",
+  "Product Deep Dive": "deep-analysis",
+  "Content Marketing": "policy-industry",
+  "AI Policy": "policy-industry",
+  "Opinion": "deep-analysis",
+  "Agent Skills": "ai-agent",
+  "Multimodal AI": "ai-application",
+  "Open Source Model": "open-source",
+  "Tencent": "policy-industry",
+  "Research": "ai-analysis",
+  "DevOps": "software-eng",
+  "Recursive Self-Improving": "ai-application",
+  "Getting Started": "developer-career",
+  "Productivity": "dev-efficiency",
+  "Industry Observation": "policy-industry",
+  "产业趋势": "policy-industry",
+  "深度观察": "deep-analysis",
+  "Deep Paper Analysis": "research-paper",
+  "政策解读": "policy-industry",
+  "企业合规": "policy-industry",
+  "software architecture": "software-eng",
+  "AI应用": "ai-application",
+  "Academic Research": "research-paper",
+  "Technical Analysis": "deep-analysis",
+  "Agent Systems": "ai-agent",
+  "Developer Experience": "dev-efficiency",
+  "AI & ML": "ai-analysis",
+  "AI Analysis": "ai-analysis",
+  "Programming Languages": "software-eng",
+  "Functional Programming": "software-eng",
+  "Scripting Tools": "ai-tools",
+  "Clojure Ecosystem": "software-eng",
+  "Analysis": "deep-analysis",
+  "Code Quality": "software-eng",
+  "Development Efficiency": "dev-efficiency",
+  "Daily Report": "daily-report",
+  "AI Framework": "ai-application",
+  "Agent Framework": "ai-agent",
+  "Vercel Open Source": "open-source",
+  "TypeScript": "ai-tools",
+  "Workflow Engine": "ai-application",
+  "Team Collaboration Tools": "dev-efficiency",
+  "Workflow": "ai-application",
+  "Product Analysis": "deep-analysis",
+  "Open Source Projects": "open-source",
+  "AI Datasets": "ai-analysis",
+  "Large Language Models": "ai-analysis",
+  "Web Agents": "ai-agent",
+  "AI Research": "ai-analysis",
+  "Reviews": "review",
+  "Multimodal Learning": "ai-analysis",
+  "LLM Evaluation": "ai-analysis",
+  "AI Models": "ai-application",
+  "Edge Computing": "ai-application",
+  "Local AI": "ai-application",
+  "Tool Calling": "ai-application",
+  "Model Compression": "ai-application",
+  "深度分析": "deep-analysis",
+  "技术突破": "tech-breakthrough",
+  "AI前沿": "ai-analysis",
+  "Internal Tools": "ai-tools",
+  "Rapid Development": "dev-efficiency",
+  "Enterprise Digitalization": "dev-efficiency",
+  "Architecture Design": "software-eng",
+  "Testing Practice": "software-eng",
+  "Programmer Growth": "developer-career",
+  "Video Production": "web-dev",
+  "Motion Design": "web-dev",
+  "Speech Synthesis": "ai-application",
+  "Local-First": "software-eng",
+  "Evaluation Framework": "review",
+  "Microsoft Open Source": "open-source",
+  "Go Tools": "ai-tools",
+  "Skills Assessment": "review",
+  "論文解説": "research-paper",
+  "AIアーキテクチャ": "ai-application",
+  "マルチエージェントシステム": "ai-agent",
+  "協調プロトコル": "software-eng",
+  "AI 開発ツール": "ai-tools",
+  "開発方法論": "developer-career",
+  "AI開発ツール": "ai-tools",
+  "オープンソースプロジェクト解説": "open-source",
+  "徹底解説": "deep-analysis",
+  "オープンソース": "open-source",
+  "Linux ディストリビューション": "web-dev",
+  "開発ツール": "ai-tools",
+  "オペレーティングシステム": "web-dev",
+  "生産性ツール": "ai-tools",
+  "書籍解説": "review",
+  "ソフトウェア工学": "software-eng",
+  "プロジェクト管理": "software-eng",
+  "プロジェクト分析": "deep-analysis",
+  "レビュー": "review",
+  "AI ツール": "ai-tools",
+  "LLM ファインチューニング": "ai-analysis",
+  "CLI ツール": "ai-tools",
+  "機械学習": "ai-analysis",
+  "スタートアップ": "policy-industry",
+  "グロース": "policy-industry",
+  "マーケティング": "policy-industry",
+  "コマンドラインツール": "ai-tools",
+  "ターミナル": "ai-tools",
+  "AIツール深掘り": "ai-tools",
+  "プログラミングアシスタント": "ai-tools",
+  "技術深掘り": "deep-analysis",
+  "深層解析": "deep-analysis",
+  "深度解析": "deep-analysis",
+  "AI プログラミング": "ai-application",
+  "オープンソースツール": "open-source",
+  "AIエージェント": "ai-agent",
+  "オープンソース哲学": "open-source",
+  "オープンソースフレームワーク": "open-source",
+  "AIツール解析": "ai-tools",
+  "加密通貨": "policy-industry",
+  "技術アーキテクチャ": "software-eng",
+  "AIツール": "ai-tools",
+  "デザインシステム": "dev-efficiency",
+  "製品深部分析": "deep-analysis",
+  "コンテンツマーケティング": "policy-industry",
+  "深掘り": "deep-analysis",
+  "AI 政策": "policy-industry",
+  "オピニオン": "deep-analysis",
+  "Agentスキル": "ai-agent",
+  "マルチモーダルAI": "ai-application",
+  "オープンソースモデル": "open-source",
+  "テンセント": "policy-industry",
+  "研究": "ai-analysis",
+  "自動化テスト": "dev-efficiency",
+  "開発効率ツール": "dev-efficiency",
+  "AIプログラミング": "ai-application",
+  "再帰的自己改善": "ai-application",
+  "入門ガイド": "developer-career",
+  "効率向上": "dev-efficiency",
+  "業界観察": "policy-industry",
+  "開発者ツール": "ai-tools",
+  "ソフトウェアアーキテクチャ": "software-eng",
+  "学術研究": "research-paper",
+  "技術解説": "deep-analysis",
+  "深掘り解説": "deep-analysis",
+  "AI 分析": "ai-analysis",
+  "プログラミング言語": "software-eng",
+  "関数型プログラミング": "software-eng",
+  "スクリプトツール": "ai-tools",
+  "CLIツール": "ai-tools",
+  "Clojureエコシステム": "software-eng",
+  "徹底分析": "deep-analysis",
+  "コード品質": "software-eng",
+  "ベストプラクティス": "software-eng",
+  "開発者体験": "dev-efficiency",
+  "開発効率": "dev-efficiency",
+  "デイリーレポート": "daily-report",
+  "AIフレームワーク": "ai-application",
+  "Agentフレームワーク": "ai-agent",
+  "Vercelオープンソース": "open-source",
+  "ワークフローエンジン": "ai-application",
+  "チームコラボレーション": "dev-efficiency",
+  "ワークフロー": "ai-application",
+  "製品分析": "deep-analysis",
+  "AIデータセット": "ai-analysis",
+  "大規模言語モデル": "ai-analysis",
+  "Webエージェント": "ai-agent",
+  "AI研究": "ai-analysis",
+  "評価": "review",
+  "マルチモーダル学習": "ai-analysis",
+  "LLM評価": "ai-analysis",
+  "AI モデル": "ai-application",
+  "エッジコンピューティング": "ai-application",
+  "ローカル AI": "ai-application",
+  "ツール呼び出し": "ai-application",
+  "モデル圧縮": "ai-application",
+  "技術解析": "deep-analysis",
+  "深層解説": "deep-analysis",
+  "企業デジタル化": "dev-efficiency",
+  "アーキテクチャ設計": "software-eng",
+  "テスト実践": "software-eng",
+  "程序员成長": "developer-career",
+  "動画製作": "web-dev",
+  "モーションデザイン": "web-dev",
+  "音声合成": "ai-application",
+  "オープンソースプロジェクト": "open-source",
+  "ローカルファースト": "software-eng",
+  "評価フレームワーク": "review",
+  "Microsoftオープンソース": "open-source",
+  "Goツール": "ai-tools",
+  "スキル評価": "review",
+  "Phân tích Bài báo": "research-paper",
+  "Kiến Trúc AI": "ai-application",
+  "Hệ Thống Đa Agent": "ai-agent",
+  "Giao Thức Hợp Tác": "software-eng",
+  "Công cụ phát triển AI": "ai-tools",
+  "Phương pháp phát triển": "developer-career",
+  "Phương pháp luận phát triển": "developer-career",
+  "Phân tích dự án nguồn mở": "deep-analysis",
+  "Phân tích chuyên sâu": "deep-analysis",
+  "Mã nguồn mở": "open-source",
+  "Bản phân phối Linux": "web-dev",
+  "Công cụ phát triển": "ai-tools",
+  "Hệ điều hành": "web-dev",
+  "Năng suất": "ai-tools",
+  "Phân tích sách": "review",
+  "Kỹ thuật phần mềm": "software-eng",
+  "Quản lý dự án": "software-eng",
+  "phân tích dự án": "deep-analysis",
+  "công cụ phát triển": "ai-tools",
+  "kỹ thuật phần mềm": "software-eng",
+  "Công cụ AI": "ai-tools",
+  "Tinh chỉnh LLM": "ai-analysis",
+  "Công cụ CLI": "ai-tools",
+  "Máy học": "ai-analysis",
+  "Giải mã sách": "review",
+  "Khởi nghiệp": "policy-industry",
+  "Tăng trưởng": "policy-industry",
+  "Công cụ dòng lệnh": "ai-tools",
+  "Trợ Lý Lập Trình": "ai-tools",
+  "Chuyên sâu kỹ thuật": "deep-analysis",
+  "Phân Tích Sâu": "deep-analysis",
+  "Phan tich chuyen sau": "deep-analysis",
+  "Cong cu nguon mo": "open-source",
+  "Che ten nguon mo": "open-source",
+  "Khung nguon mo": "open-source",
+  "Du an nguon mo": "open-source",
+  "�ánh Giá Công Cụ AI": "ai-tools",
+  "Phân Tích Sản Phẩm Chuyên Sâu": "deep-analysis",
+  "Phân Tích Chuyên Sâu": "deep-analysis",
+  "Chính Sách AI": "policy-industry",
+  "Quan Điểm": "deep-analysis",
+  "Dự án nguồn mở": "open-source",
+  "Kỹ năng Agent": "ai-agent",
+  "AI đa phương thức": "ai-application",
+  "Mô hình mã nguồn mở": "open-source",
+  "Kiểm thử tự động": "software-eng",
+  "Lập trình AI": "ai-application",
+  "Phân tích sâu": "deep-analysis",
+  "Hướng dẫn": "developer-career",
+  "Đánh giá": "review",
+  "Công Cụ AI": "ai-tools",
+  "Nghiên Cứu Học Thuật": "research-paper",
+  "Giải thích kỹ thuật": "deep-analysis",
+  "Phân tích AI": "ai-analysis",
+  "Ngôn Ngữ Lập Trình": "software-eng",
+  "Lập Trình Hàm": "software-eng",
+  "Công Cụ Scripting": "ai-tools",
+  "Công Cụ CLI": "ai-tools",
+  "Hệ Sinh Thái Clojure": "software-eng",
+  "Kỹ Nghệ Phần Mềm": "software-eng",
+  "Lập Trình AI": "ai-application",
+  "Chất Lượng Code": "software-eng",
+  "Thực Hành Tốt Nhất": "software-eng",
+  "Trải Nghiệm Nhà Phát Triển": "dev-efficiency",
+  "Hiệu suất phát triển": "dev-efficiency",
+  "Framework AI": "ai-application",
+  "Công Cụ Phát Triển": "ai-tools",
+  "Khung Agent": "ai-agent",
+  "Đánh Giá": "review",
+  "Công Cụ Cộng Tác Đội Nhóm": "dev-efficiency",
+  "Phân Tích Sản Phẩm": "deep-analysis",
+  "Dự Án Mã Nguồn Mở": "open-source",
+  "AI Dataset": "ai-analysis",
+  "Tập Dữ Liệu AI": "ai-analysis",
+  "Mô Hình Ngôn Ngữ Lớn": "ai-analysis",
+  "Học Đa Phương Thức": "ai-analysis",
+  "Nghiên Cứu AI": "ai-analysis",
+  "Mô Hình AI": "ai-application",
+  "AI Cục Bộ": "ai-application",
+  "Nén Mô Hình": "ai-application",
+  "Phân Tích Kỹ Thuật": "deep-analysis",
+  "Phát triển nhanh": "dev-efficiency",
+  "Số hóa doanh nghiệp": "dev-efficiency",
+  "Thiết Kế Kiến Trúc": "software-eng",
+  "Thực Hành Kiểm Thử": "software-eng",
+  "Phát Triển Lập Trình Viên": "developer-career",
+  "Sản Xuất Video": "web-dev",
+  "Thiết Kế Chuyển Động": "web-dev",
+  "Tổng hợp giọng nói": "ai-application",
+  "Dự án mã nguồn mở": "open-source",
+  "Ưu tiên cục bộ": "software-eng",
+  "Khung đánh giá": "review",
+  "Đánh giá kỹ năng": "review",
+  "技术论文解读": "research-paper",
+  "AI架构": "ai-application",
+  "多代理系统": "ai-agent",
+  "协作协议": "software-eng",
+  "AI 开发工具": "ai-tools",
+  "代码审查": "software-eng",
+  "开发方法论": "developer-career",
+  "开源项目解读": "open-source",
+  "开源项目": "open-source",
+  "Linux 发行版": "web-dev",
+  "开发工具": "ai-tools",
+  "操作系统": "web-dev",
+  "生产力工具": "ai-tools",
+  "书籍解读": "review",
+  "软件工程": "software-eng",
+  "项目管理": "software-eng",
+  "框架评测": "review",
+  "行业分析": "policy-industry",
+  "项目分析": "deep-analysis",
+  "工具评测": "review",
+  "评测": "review",
+  "AI 工具": "ai-tools",
+  "LLM 微调": "ai-analysis",
+  "命令行工具": "ai-tools",
+  "机器学习": "ai-analysis",
+  "创业": "policy-industry",
+  "用户增长": "policy-industry",
+  "营销": "policy-industry",
+  "终端": "ai-tools",
+  "编程助手": "ai-tools",
+  "运行环境": "software-eng",
+  "AI Infra": "ai-application",
+  "推理优化": "ai-application",
+  "AI工具": "ai-tools",
+  "设计系统": "dev-efficiency",
+  "桌面应用": "web-dev",
+  "下载工具": "ai-tools",
+  "云原生": "web-dev",
+  "监控运维": "web-dev",
+  "可观测性": "web-dev",
+  "Agent框架": "ai-agent",
+  "Web 开发": "web-dev",
+  "全栈框架": "web-dev",
+  "AI日报": "developer-career",
+  "AI 编程": "ai-application",
+  "开源工具": "open-source",
+  "开源哲学": "open-source",
+  "开源框架": "open-source",
+  "AI技术": "ai-analysis",
+  "产品分析": "deep-analysis",
+  "加密货币": "policy-industry",
+  "评测系统": "review",
+  "思维方法": "research-paper",
+  "职业发展": "developer-career",
+  "创业智慧": "policy-industry",
+  "产品深度分析": "deep-analysis",
+  "内容营销": "policy-industry",
+  "观点": "deep-analysis",
+  "AI新闻": "policy-industry",
+  "Agent技能": "ai-agent",
+  "多模态AI": "ai-application",
+  "开源模型": "open-source",
+  "腾讯": "policy-industry",
+  "工程实践": "software-eng",
+  "技术框架": "ai-application",
+  "技术教程": "developer-career",
+  "前端开发": "web-dev",
+  "创意项目": "dev-efficiency",
+  "论文解读": "research-paper",
+  "开发效率工具": "dev-efficiency",
+  "AI编程": "ai-application",
+  "数学": "research-paper",
+  "游戏开发": "web-dev",
+  "递归自我改进": "ai-application",
+  "入门教程": "developer-career",
+  "效率提升": "dev-efficiency",
+  "论文解析": "research-paper",
+  "大语言模型": "ai-analysis",
+  "长上下文推理": "ai-application",
+  "内容创作": "policy-industry",
+  "技术解析": "deep-analysis",
+  "浏览器Agent": "ai-agent",
+  "工具测评": "review",
+  "内容运营": "policy-industry",
+  "行业观察": "policy-industry",
+  "技术工具": "ai-tools",
+  "技术研究": "research-paper",
+  "转载": "policy-industry",
+  "学术研究": "research-paper",
+  "编程语言": "software-eng",
+  "函数式编程": "software-eng",
+  "脚本工具": "ai-tools",
+  "Clojure生态": "software-eng",
+  "AI 科研": "ai-analysis",
+  "代码质量": "software-eng",
+  "开发者体验": "dev-efficiency",
+  "开发效率": "dev-efficiency",
+  "每日报告": "daily-report",
+  "AI框架": "ai-application",
+  "开发者工具": "ai-tools",
+  "写作工具": "web-dev",
+  "本地优先": "software-eng",
+  "智能体框架": "ai-agent",
+  "Vercel 开源": "open-source",
+  "工作流引擎": "ai-application",
+  "团队协作工具": "dev-efficiency",
+  "工作流": "ai-application",
+  "AI数据集": "ai-analysis",
+  "Web代理": "ai-agent",
+  "多模态学习": "ai-analysis",
+  "大模型评估": "ai-analysis",
+  "AI 模型": "ai-application",
+  "边缘计算": "ai-application",
+  "本地 AI": "ai-application",
+  "工具调用": "ai-application",
+  "模型压缩": "ai-application",
+  "低代码平台": "ai-tools",
+  "快速开发": "dev-efficiency",
+  "企业数字化": "dev-efficiency",
+  "架构设计": "software-eng",
+  "测试实践": "software-eng",
+  "程序员成长": "developer-career",
+  "视频制作": "web-dev",
+  "运动设计": "web-dev",
+  "语音合成": "ai-application",
+  "评估框架": "review",
+  "微软开源": "open-source",
+  "Go工具": "ai-tools",
+  "技能评估": "review",
+  "技術論文解讀": "research-paper",
+  "AI架構": "ai-application",
+  "多代理系統": "ai-agent",
+  "協作協定": "software-eng",
+  "AI 開發工具": "ai-tools",
+  "開發方法論": "developer-career",
+  "開源專案": "open-source",
+  "Linux 發行版": "web-dev",
+  "開發工具": "ai-tools",
+  "操作系統": "web-dev",
+  "生產力工具": "ai-tools",
+  "書籍解讀": "review",
+  "軟體工程": "software-eng",
+  "專案管理": "software-eng",
+  "專案分析": "deep-analysis",
+  "評測": "review",
+  "LLM 微調": "ai-analysis",
+  "命令列工具": "ai-tools",
+  "機器學習": "ai-analysis",
+  "創業": "policy-industry",
+  "用戶增長": "policy-industry",
+  "行銷": "policy-industry",
+  "終端": "ai-tools",
+  "編程助手": "ai-tools",
+  "技術深度": "deep-analysis",
+  "AI 編程": "ai-application",
+  "開源工具": "open-source",
+  "代碼審查": "software-eng",
+  "開源哲學": "open-source",
+  "開源框架": "open-source",
+  "開源項目": "open-source",
+  "加密貨幣": "policy-industry",
+  "技術架構": "software-eng",
+  "設計系統": "dev-efficiency",
+  "產品深度分析": "deep-analysis",
+  "內容行銷": "policy-industry",
+  "觀點": "deep-analysis",
+  "多模態AI": "ai-application",
+  "開源模型": "open-source",
+  "騰訊": "policy-industry",
+  "開發效率工具": "dev-efficiency",
+  "AI編程": "ai-application",
+  "遞迴自我改進": "ai-application",
+  "入門教程": "developer-career",
+  "行業界觀察": "policy-industry",
+  "開源專案深度解析": "deep-analysis",
+  "產業趨勢": "policy-industry",
+  "深度觀察": "deep-analysis",
+  "開源專案分析": "deep-analysis",
+  "AI應用": "ai-application",
+  "學術研究": "research-paper",
+  "編程語言": "software-eng",
+  "函數式編程": "software-eng",
+  "腳本工具": "ai-tools",
+  "Clojure生態": "software-eng",
+  "代碼品質": "software-eng",
+  "最佳實踐": "software-eng",
+  "開發者體驗": "dev-efficiency",
+  "開發效率": "dev-efficiency",
+  "每日報告": "daily-report",
+  "開發者工具": "ai-tools",
+  "智慧體框架": "ai-agent",
+  "Vercel 開源": "open-source",
+  "團隊協作工具": "dev-efficiency",
+  "產品分析": "deep-analysis",
+  "AI數據集": "ai-analysis",
+  "大語言模型": "ai-analysis",
+  "多模態學習": "ai-analysis",
+  "大模型評估": "ai-analysis",
+  "邊緣計算": "ai-application",
+  "工具調用": "ai-application",
+  "模型壓縮": "ai-application",
+  "低代碼平台": "ai-tools",
+  "快速開發": "dev-efficiency",
+  "企業數位化": "dev-efficiency",
+  "架構設計": "software-eng",
+  "測試實踐": "software-eng",
+  "程式設計師成長": "developer-career",
+  "視頻製作": "web-dev",
+  "運動設計": "web-dev",
+  "語音合成": "ai-application",
+  "本機優先": "software-eng",
+  "評估框架": "review",
+  "Microsoft開源": "open-source",
+  "技能評估": "review",
+  "宏观财经": "policy-industry",
+  "国际贸易": "policy-industry",
+  "生活方式": "policy-industry"
+ },
+ "exact": {
+  "AI": "ai-analysis",
+  "AI & ML": "ai-analysis",
+  "AI技术": "ai-analysis",
+  "观点": "deep-analysis",
+  "觀點": "deep-analysis",
+  "Opinion": "deep-analysis",
+  "オピニオン": "deep-analysis",
+  "Quan Điểm": "deep-analysis",
+  "Agent Systems": "ai-agent",
+  "Artificial Intelligence Agents": "ai-agent",
+  "Multi-Agent Systems": "ai-agent",
+  "浏览器Agent": "ai-agent",
+  "Daily Report": "daily-report",
+  "每日报告": "daily-report",
+  "每日報告": "daily-report",
+  "デイリーレポート": "daily-report",
+  "技术突破": "tech-breakthrough",
+  "内容创作": "policy-industry",
+  "行业观察": "policy-industry",
+  "行業界觀察": "policy-industry",
+  "業界観察": "policy-industry",
+  "Industry Observation": "policy-industry",
+  "技术工具": "ai-tools",
+  "技术研究": "research-paper",
+  "生活方式": "policy-industry",
+  "加密货币": "policy-industry",
+  "加密貨幣": "policy-industry",
+  "宏观财经": "policy-industry",
+  "国际贸易": "policy-industry",
+  "创意项目": "dev-efficiency",
+  "腾讯": "policy-industry",
+  "騰訊": "policy-industry",
+  "テンセント": "policy-industry",
+  "Tencent": "policy-industry",
+  "项目管理": "software-eng",
+  "專案管理": "software-eng",
+  "プロジェクト管理": "software-eng",
+  "Project Management": "software-eng",
+  "Quản lý dự án": "software-eng",
+  "协作协议": "software-eng",
+  "協作協定": "software-eng",
+  "本地优先": "software-eng",
+  "本機優先": "software-eng",
+  "Local-First": "software-eng",
+  "ローカルファースト": "software-eng",
+  "Ưu tiên cục bộ": "software-eng",
+  "运行环境": "software-eng",
+  "工程实践": "software-eng",
+  "ソフトウェアアーキテクチャ": "software-eng",
+  "技术架构": "software-eng",
+  "技術架構": "software-eng",
+  "Tech Architecture": "software-eng",
+  "技术框架": "ai-application",
+  "AI框架": "ai-application",
+  "AIフレームワーク": "ai-application",
+  "AI Framework": "ai-application",
+  "AI架构": "ai-application",
+  "AI架構": "ai-application",
+  "AI Architecture": "ai-application",
+  "AIアーキテクチャ": "ai-application",
+  "技术解析": "deep-analysis",
+  "技術解析": "deep-analysis",
+  "编程助手": "ai-tools",
+  "編程助手": "ai-tools",
+  "Programming Assistant": "ai-tools",
+  "プログラミングアシスタント": "ai-tools",
+  "Trợ Lý Lập Trình": "ai-tools",
+  "研究": "ai-analysis",
+  "Research": "ai-analysis",
+  "AI研究": "ai-analysis"
+ },
+ "keywords": {
+  "ai-tools": [
+   "ai tool",
+   "ai tools",
+   "ai工具",
+   "ai 工具",
+   "aiツール",
+   "ai ツール",
+   "công cụ ai",
+   "developer tool",
+   "developer tools",
+   "开发工具",
+   "開發工具",
+   "開発ツール",
+   "công cụ phát triển",
+   "go tool",
+   "go工具",
+   "生产力工具",
+   "生產力工具",
+   "生産性ツール",
+   "productivity tool",
+   "internal tool",
+   "内部工具",
+   "內部工具",
+   "low-code",
+   "低代码",
+   "低代碼",
+   "scripting tool",
+   "脚本工具",
+   "công cụ script",
+   "cli tool",
+   "cli工具",
+   "cli ツール",
+   "命令行工具",
+   "命令列工具",
+   "コマンドラインツール",
+   "terminal",
+   "终端",
+   "終端",
+   "下载工具",
+   "download tool",
+   "rust",
+   "typescript",
+   "javascript",
+   "python",
+   "编程助手",
+   "編程助手",
+   "programming assistant",
+   "プログラミングアシスタント",
+   "trợ lý lập trình",
+   "ai programming assistant"
+  ],
+  "ai-agent": [
+   "ai agent",
+   "aiagent",
+   "agent skill",
+   "agent技能",
+   "agent スキル",
+   "智能体",
+   "智慧體",
+   "人工智能代理",
+   "aiエージェント",
+   "web agent",
+   "web代理",
+   "多智能体",
+   "多代理系统",
+   "多代理系統",
+   "multi-agent",
+   "multi agent",
+   "マルチエージェント",
+   "hệ thống đa agent",
+   "agent framework",
+   "agent框架",
+   "agentフレームワーク",
+   "agent skill",
+   "khung agent",
+   "orchestration",
+   "编排",
+   "编排",
+   "browser agent",
+   "浏览器agent"
+  ],
+  "ai-application": [
+   "ai应用",
+   "ai應用",
+   "ai 應用",
+   "ai 编程",
+   "ai 編程",
+   "ai programming",
+   "ai编程",
+   "ai框架",
+   "ai框架解析",
+   "ai framework",
+   "aiフレームワーク",
+   "prompt engineering",
+   "提示词",
+   "工作流",
+   "工作流引擎",
+   "workflow engine",
+   "workflow",
+   "递归自我改进",
+   "遞迴自我改進",
+   "recursive self-improving",
+   "tool calling",
+   "工具调用",
+   "工具調用",
+   "ツール呼び出し",
+   "edge computing",
+   "边缘计算",
+   "邊緣計算",
+   "エッジコンピューティング",
+   "ai infra",
+   "推理优化",
+   "长上下文推理",
+   "多模态ai",
+   "多模態ai",
+   "multimodal ai",
+   "マルチモーダルai",
+   "ai đa phương thức",
+   "ai模型",
+   "ai 模型",
+   "aiモデル",
+   "ai mô hình",
+   "本地 ai",
+   "本地ai",
+   "local ai",
+   "ローカル ai",
+   "ai cục bộ",
+   "模型压缩",
+   "模型壓縮",
+   "モデル圧縮",
+   "nén mô hình",
+   "speech synthesis",
+   "语音合成",
+   "語音合成",
+   "音声合成",
+   "tổng hợp giọng nói",
+   "ai编程",
+   "ai 编程"
+  ],
+  "ai-analysis": [
+   "ai analysis",
+   "ai分析",
+   "ai 分析",
+   "ai前沿",
+   "ai frontier",
+   "aiフロンティア",
+   "ai研究",
+   "ai research",
+   "ai 科研",
+   "大语言模型",
+   "大語言模型",
+   "large language model",
+   "llm",
+   "machine learning",
+   "机器学习",
+   "機械学習",
+   "máy học",
+   "多模态学习",
+   "多模態学習",
+   "マルチモーダル学習",
+   "học đa phương thức",
+   "llm evaluation",
+   "llm评估",
+   "llm評価",
+   "大模型评估",
+   "大模型評估",
+   "模型评测",
+   "模型評測",
+   "ai datasets",
+   "ai数据集",
+   "ai數據集",
+   "aiデータセット",
+   "tập dữ liệu ai",
+   "finetuning",
+   "微调",
+   "微調",
+   "ファインチューニング",
+   "fine-tuning",
+   "ai & ml",
+   "人工智能",
+   "人工智慧",
+   "artificial intelligence"
+  ],
+  "deep-analysis": [
+   "深度解析",
+   "深度分析",
+   "深度观察",
+   "深度觀察",
+   "深度",
+   "深層解析",
+   "deep dive",
+   "deep analysis",
+   "phân tích chuyên sâu",
+   "phân tích sâu",
+   "phan tich chuyen sau",
+   "技術深度",
+   "技术深度",
+   "技術深掘り",
+   "chuyên sâu",
+   "phân tích sản phẩm",
+   "产品深度分析",
+   "產品深度分析",
+   "製品深部分析",
+   "chuyên sâu kỹ thuật",
+   "phân tích dự án",
+   "项目分析",
+   "專案分析",
+   "プロジェクト分析",
+   "open source project analysis",
+   "开源项目分析",
+   "開源項目分析",
+   "開源專案分析",
+   "プロジェクト解析",
+   "产品分析",
+   "產品分析",
+   "phân tích dự án nguồn mở",
+   "彻底解説",
+   "徹底解説",
+   "深入",
+   "chuyên sâu",
+   "技术解析",
+   "技術解析",
+   "phân tích kỹ thuật"
+  ],
+  "open-source": [
+   "开源项目",
+   "开源專案",
+   "開源項目",
+   "开源項目",
+   "open source",
+   "オープンソース",
+   "mã nguồn mở",
+   "ma nguon mo",
+   "cong cu nguon mo",
+   "开源模型",
+   "開源模型",
+   "オープンソースモデル",
+   "mô hình mã nguồn mở",
+   "开源框架",
+   "開源框架",
+   "オープンソースフレームワーク",
+   "mã hình mã nguồn mở",
+   "开源工具",
+   "開源工具",
+   "オープンソースツール",
+   "vercel 开源",
+   "vercel 開源",
+   "vercelオープンソース",
+   "微软开源",
+   "microsoft開源",
+   "microsoftオープンソース",
+   "open source philosophy",
+   "开源哲学",
+   "開源哲學",
+   "オープンソース哲学",
+   "open source framework",
+   "open source model"
+  ],
+  "review": [
+   "评测",
+   "評測",
+   "レビュー",
+   "đánh giá",
+   "review",
+   "工具评测",
+   "工具测评",
+   "ai工具评测",
+   "aiツールレビュー",
+   "ai工具評測",
+   "ai工具解析",
+   "ai工具使用",
+   "ai ツール深度解析",
+   "ai 工具深度解析",
+   "ai tool deep dive",
+   "phân tích công cụ ai",
+   "技能评估",
+   "技能評估",
+   "スキル評価",
+   "đánh giá kỹ năng",
+   "evaluation framework",
+   "评估框架",
+   "評估框架",
+   "評価フレームワーク",
+   "khung đánh giá",
+   "framework đánh giá",
+   "模型评测",
+   "ai工具评",
+   "ai 工具評測"
+  ],
+  "software-eng": [
+   "软件工程",
+   "軟體工程",
+   "ソフトウェア工学",
+   "software engineering",
+   "kỹ nghệ phần mềm",
+   "技術架構",
+   "技术架构",
+   "tech architecture",
+   "架构设计",
+   "架構設計",
+   "アーキテクチャ設計",
+   "thiết kế kiến trúc",
+   "programming language",
+   "编程语言",
+   "編程語言",
+   "プログラミング言語",
+   "ngôn ngữ lập trình",
+   "functional programming",
+   "函数式编程",
+   "clojure",
+   "代码审查",
+   "代碼審查",
+   "コードレビュー",
+   "code review",
+   "code quality",
+   "代码质量",
+   "代碼品質",
+   "chất lượng code",
+   "最佳实践",
+   "最佳實踐",
+   "ベストプラクティス",
+   "thực hành tốt nhất",
+   "devops",
+   "测试实践",
+   "測試實踐",
+   "テスト実践",
+   "thực hành",
+   "自动化测试",
+   "自動化測試",
+   "kiểm thử tự động",
+   "技术架构",
+   "technical deep dive",
+   "技术深度",
+   "软件架构",
+   "軟件架構"
+  ],
+  "dev-efficiency": [
+   "降本增效",
+   "开发效率",
+   "開發效率",
+   "開発効率",
+   "development efficiency",
+   "hiệu suất phát triển",
+   "automation",
+   "自动化优化",
+   "自動化優化",
+   "自动化",
+   "自動化",
+   "cost optimization",
+   "成本优化",
+   "效率提升",
+   "效率向上",
+   "cải thiện hiệu suất",
+   "企业数字化",
+   "企業數位化",
+   "số hóa doanh nghiệp",
+   "团队协作",
+   "團隊協作",
+   "チームコラボレーション",
+   "cộng tác đội nhóm",
+   "developer experience",
+   "开发者体验",
+   "開發者體驗",
+   "trải nghiệm nhà phát triển",
+   "low-code",
+   "快速开发",
+   "phát triển nhanh",
+   "rapid development",
+   "design system",
+   "设计系统",
+   "設計系統",
+   "thiết kế hệ thống",
+   "最佳实践",
+   "内部工具",
+   "內部工具"
+  ],
+  "research-paper": [
+   "论文",
+   "論文",
+   "paper",
+   "academic research",
+   "学术研究",
+   "學術研究",
+   "학술 연구",
+   "技術論文解讀",
+   "论文解读",
+   "論文解讀",
+   "论文解析",
+   "論文解析",
+   "paper analysis",
+   "deep paper analysis",
+   "bài báo",
+   "phân tích bài báo",
+   "論文徹底解説",
+   "論文解説",
+   "论文深度解析",
+   "bài báo lý thuyết",
+   "编程语言理论",
+   "編程語言理論",
+   "プログラミング言語理論",
+   "lý thuyết",
+   "数学",
+   "toán học",
+   "thought method",
+   "思维方法"
+  ],
+  "policy-industry": [
+   "政策解读",
+   "政策解讀",
+   "产业趋势",
+   "產業趨勢",
+   "企业合规",
+   "企業合規",
+   "合规",
+   "合規",
+   "监管",
+   "監管",
+   "giám sát",
+   "regulation",
+   "policy",
+   "行业分析",
+   "行業分析",
+   "phân tích ngành",
+   "marketing",
+   "营销",
+   "行銷",
+   "マーケティング",
+   "content marketing",
+   "内容营销",
+   "內容行銷",
+   "コンテンツマーケティング",
+   "内容运营",
+   "內容運營",
+   "user growth",
+   "用户增长",
+   "用戶增長",
+   "创业",
+   "創業",
+   "スタートアップ",
+   "khởi nghiệp",
+   "startup growth",
+   "ai新闻",
+   "ai日報",
+   "ai daily",
+   "转载",
+   "轉載",
+   "内容策略",
+   "content strategy"
+  ],
+  "web-dev": [
+   "web 开发",
+   "web開發",
+   "前端开发",
+   "前端開發",
+   "全栈框架",
+   "全棧框架",
+   "react",
+   "vue",
+   "electron",
+   "桌面应用",
+   "桌面應用",
+   "desktop app",
+   "游戏开发",
+   "遊戲開發",
+   "video production",
+   "视频制作",
+   "視頻製作",
+   "動画製作",
+   "motion design",
+   "运动设计",
+   "運動設計",
+   "sản xuất video",
+   "写作工具",
+   "寫作工具",
+   "cloud native",
+   "云原生",
+   "雲原生",
+   "监控运维",
+   "監控運維",
+   "observability",
+   "可观测性",
+   "可觀測性",
+   "游戏",
+   "遊戲",
+   "linux",
+   "操作系统",
+   "操作系統",
+   "hệ điều hành",
+   "linux distribution",
+   "linux 发行版",
+   "linux 發行版",
+   "bản phân phối linux"
+  ],
+  "developer-career": [
+   "入门教程",
+   "入門教程",
+   "入门指南",
+   "入門ガイド",
+   "hướng dẫn",
+   "getting started",
+   "程序员成长",
+   "程式設計師成長",
+   "lập trình viên phát triển",
+   "职业发展",
+   "職業發展",
+   "キャリア",
+   "developer growth",
+   "chuyên gia",
+   "技术教程",
+   "技術教程",
+   "hướng dẫn phương pháp phát triển",
+   "开发方法论",
+   "開發方法論",
+   "開発方法論",
+   "development methodology",
+   "phương pháp luận phát triển",
+   "ai日报"
+  ]
+ }
+}
