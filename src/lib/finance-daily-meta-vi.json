@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-11-29-finance-daily",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2026-11-29",
+      "description": "Cuối tuần thị trường đóng cửa, giá tham chiếu là phiên 27/11. Vàng tăng 3,36% lên 3.684 USD/oz, bạc tăng mạnh 8,70%, dầu WTI lùi về 83,25 USD. Fed giữ nguyên 3,50%-3,75% và thị trường bắt đầu định giá rủi ro tăng lãi suất trước quyết định ngày 8-9 tháng 12. Thị trường chứng khoán Trung Quốc được định giá lại theo tín hiệu ổn định của Chính phủ, chỉ số ChiNext tăng hơn 11%, STAR 50 tăng hơn 15%.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-28-finance-daily",
       "date": "2026-11-28",
       "author": "瑞哥观势",
@@ -599,26 +619,6 @@
       ],
       "title": "Bản Tin Tài Chính Hàng Ngày | 2026-10-20",
       "description": "Fed giữ nguyên lãi suất, Trump miễn trừng trị Nga gây phản đối lưỡng đảng; tàu chở dầu bị mìn ở Hormuz, giá dầu nhảy vọt; Chỉ số STAR50 Trung Quốc giảm mạnh 2.17%. EUR/USD giảm 0.08%, Vàng giảm 1.27% xuống $4131.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-19-finance-daily",
-      "date": "2026-10-19",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản Tin Tài Chính",
-        "Kinh Tế Vĩ Mô"
-      ],
-      "categories": [
-        "Bản Tin Tài Chính"
-      ],
-      "title": "Bản Tin Tài Chính Hàng Ngày | 2026-10-19",
-      "description": "EUR/USD giảm nhẹ về 1.1225 khi đồng đô la giảm nhu cầu trú ẩn; AAPL tăng 0.43% chống chọi tốt, TSLA giảm 2.13%; Vàng duy trì mạnh tại $4,175.8/oz; Lập trường diều hâu của Fed làm giảm kỳ vọng cắt giảm lãi suất; Cuộc gọi Trump-Xi gửi tín hiệu thuế quan dịu xuống.",
       "source": {
         "original": {
           "name": "瑞哥观势",

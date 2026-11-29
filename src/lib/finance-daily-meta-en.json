@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-11-29-finance-daily",
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-11-29",
+      "description": "Weekend close: markets shut, prices are Friday's 11-27 reference. Gold rose 3.36% to $3,684/oz, silver jumped 8.70%, WTI crude slipped to $83.25. The Fed held 3.50%-3.75%, and the market has started pricing hike tail risk ahead of the December 8-9 decision. China's A-shares were repriced by official stabilization signals, with the ChiNext index up over 11% and STAR 50 up over 15%.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-28-finance-daily",
       "date": "2026-11-28",
       "author": "瑞哥观势",
@@ -599,26 +619,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-10-20",
       "description": "Fed holds rates as Trump Russia sanctions waiver draws bipartisan backlash; Hormuz tankers hit mines, oil jumps; China's STAR50 index plunges 2.17%. EUR/USD down 0.08%, Gold down 1.27% to $4131.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-19-finance-daily",
-      "date": "2026-10-19",
-      "author": "瑞哥观势",
-      "tags": [
-        "Financial Brief",
-        "Macro Economy"
-      ],
-      "categories": [
-        "Financial Brief"
-      ],
-      "title": "Daily Financial Briefing | 2026-10-19",
-      "description": "EUR/USD dipped to 1.1225 as dollar safe-haven demand eased; AAPL rose 0.43% outperforming peers while TSLA fell 2.13%; Gold held firm at $4,175.8/oz; Fed officials' hawkish tone dampened rate-cut expectations; Xi-Biden call signaled trade tension easing.",
       "source": {
         "original": {
           "name": "瑞哥观势",

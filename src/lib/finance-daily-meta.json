@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-11-29-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-11-29",
+        "ja": "デイリー金融ブリーフ | 2026-11-29",
+        "vi": "Bản tin tài chính hằng ngày | 2026-11-29",
+        "zh-Hans": "每日财经简报 | 2026-11-29",
+        "zh-Hant": "每日財經簡報 | 2026-11-29"
+      },
+      "description": {
+        "en": "Weekend close: markets shut, prices are Friday's 11-27 reference. Gold rose 3.36% to $3,684/oz, silver jumped 8.70%, WTI crude slipped to $83.25. The Fed held 3.50%-3.75%, and the market has started pricing hike tail risk ahead of the December 8-9 decision. China's A-shares were repriced by official stabilization signals, with the ChiNext index up over 11% and STAR 50 up over 15%.",
+        "ja": "週末休場で、11月27日の終値を基準に整理。金は3.36%高の3,684ドル、銀は8.70%急騰し、WTI原油は83.25ドルへ回落。Fedは3.50%-3.75%を維持し、12月8-9日の決定を前に利上げの懸念が織り込まれている。中国の株式市場では国務院の安定化シグナルが再評価につながり、創業板指数は11%超、科創50は15%超上昇した。",
+        "vi": "Cuối tuần thị trường đóng cửa, giá tham chiếu là phiên 27/11. Vàng tăng 3,36% lên 3.684 USD/oz, bạc tăng mạnh 8,70%, dầu WTI lùi về 83,25 USD. Fed giữ nguyên 3,50%-3,75% và thị trường bắt đầu định giá rủi ro tăng lãi suất trước quyết định ngày 8-9 tháng 12. Thị trường chứng khoán Trung Quốc được định giá lại theo tín hiệu ổn định của Chính phủ, chỉ số ChiNext tăng hơn 11%, STAR 50 tăng hơn 15%.",
+        "zh-Hans": "周末休市，行情为11月27日收盘参考。黄金涨3.36%至3684美元，白银大涨8.70%，WTI原油回落至83.25美元；美联储维持3.50%-3.75%不变，12月8-9日决议前市场开始给加息尾部风险定价；A股上周五由「国家队」稳市信号驱动全线重估，创业板指涨超11%、科创50涨超15%。",
+        "zh-Hant": "週末休市，行情為11月27日收盤參考。黃金漲3.36%至3684美元，白銀大漲8.70%，WTI原油回落至83.25美元；聯準會維持3.50%-3.75%不變，12月8-9日決議前市場開始為升息尾部風險定價；A股上週五由「國家隊」穩市訊號驅動全線重估，創業板指漲逾11%、科創50漲逾15%。"
+      },
+      "date": "2026-11-29",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "總體經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-28-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-11-28",
