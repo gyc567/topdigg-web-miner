@@ -13,7 +13,7 @@
 - **Skill 路径**: `~/.openclaw/skills/content-distribution/`
 - **触发词**: "总结文章并发布"、"生成文章并分发"、"一站式内容发布"、"写篇文章发公众号和代码仓库"
 - **功能**: 选题研究→撰写文章→公众号发布→多语言翻译→GitHub topdigg-web-miner 发布→Build 验证→Push
-- **GitHub Token**: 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 (workMac)
+- **GitHub Token**: <见 ~/.baoyu-skills/.env 或本机 gh 凭据> (workMac)
 - **目标仓库**: gyc567/topdigg-web-miner
 
 ## 微信公众号发布规则（永久）
@@ -29,7 +29,7 @@
 ### 微信公众号 Credential（永久保存）
 ```
 WECHAT_APP_ID=wx90b0796af4507f4e
-WECHAT_APP_SECRET=8ddee395749ee1f28d9b5c75e5673612
+WECHAT_APP_SECRET=<见 ~/.baoyu-skills/.env>
 ```
 存储位置：`~/.baoyu-skills/.env`（已验证可用）
 
@@ -51,7 +51,7 @@ npx -y bun scripts/wechat-api.ts <markdown文件> --theme <主题> --author <作
 ### 凭证（已配置在 ~/.baoyu-skills/.env）
 ```
 WECHAT_APP_ID=wx90b0796af4507f4e
-WECHAT_APP_SECRET=8ddee395749ee1f28d9b5c75e5673612
+WECHAT_APP_SECRET=<见 ~/.baoyu-skills/.env>
 ```
 
 ---
@@ -398,7 +398,7 @@ Session bridging（实时消息跨 session inject）需要 gateway 深度改造�
 ### 微信公众号 API 凭据
 ```
 APP_ID=wx90b0796af4507f4e
-APP_SECRET=8ddee395749ee1f28d9b5c75e5673612
+APP_SECRET=<见 ~/.baoyu-skills/.env>
 ```
 
 ### 快速发布命令
