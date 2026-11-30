@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-11-30-finance-daily",
+      "date": "2026-11-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-11-30",
+      "description": "Currencies went nowhere and gold cleared 3680: EUR/USD at 1.0928 (-0.06%), gold at $3681.26/oz (+0.74%), silver at $44.20/oz (+1.01%). US equities split on Nov 27, with Tesla up 5.22% to $400 and NVIDIA slipping to $150.49 with RSI at just 38. October Fed minutes show nearly all officials lean toward further hikes, the ECB paused after two hikes, and the US-China tariff truce could double when it expires in January 2027.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-29-finance-daily",
       "date": "2026-11-29",
       "author": "瑞哥观势",
@@ -597,28 +617,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-10-22",
       "description": "On the eve of the October 28 Fed decision, Chair Warsh's remarks pushed rate-hike odds for October from 27% below 15%; the ECB hiked for the first time in three years to 2.50%; Gold holds above $4,116 as A-shares shrink on volume. EUR/USD +0.06% at 1.1233, NVDA +2.54%.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-20-finance-daily",
-      "date": "2026-10-20",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics",
-        "Federal Reserve",
-        "Geopolitics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-10-20",
-      "description": "Fed holds rates as Trump Russia sanctions waiver draws bipartisan backlash; Hormuz tankers hit mines, oil jumps; China's STAR50 index plunges 2.17%. EUR/USD down 0.08%, Gold down 1.27% to $4131.",
       "source": {
         "original": {
           "name": "瑞哥观势",

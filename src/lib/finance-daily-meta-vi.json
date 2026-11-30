@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-11-30-finance-daily",
+      "date": "2026-11-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "Báo cáo tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Báo cáo tài chính"
+      ],
+      "title": "Báo cáo tài chính hằng ngày | 2026-11-30",
+      "description": "Ngoại hối đi ngang, vàng vượt 3680 USD: EUR/USD ở 1.0928 (-0.06%), vàng 3681.26 USD/oz (+0.74%), bạc 44.20 USD/oz (+1.01%). Chứng khoán Mỹ phân hóa trong phiên 27/11, Tesla tăng 5.22% lên 400 USD, NVIDIA giảm về 150.49 USD với RSI chỉ 38. Biên bản FOMC tháng 10 cho thấy gần như toàn bộ thành viên nghiêng về tăng lãi suất thêm, ECB tạm dừng sau hai lần tăng, và thỏa thuận ngừng áp thuế Mỹ-Trung có thể bị nhân đôi khi hết hạn vào tháng 1 năm 2027.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-29-finance-daily",
       "date": "2026-11-29",
       "author": "瑞哥观势",
@@ -597,28 +617,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-10-22",
       "description": "Trước thề quyết định FOMC ngày 28/10, bài phát biểu của Chủ tịch Fed Warsh đẩy xác suất tăng lãi suất tháng 10 từ 27% xuống dưới 15%; ECB tăng lãi suất lần đầu sau ba năm lên 2,50%; Vàng giữ trên 4.116 USD, A-share co hẹp. EUR/USD +0,06% ở 1,1233, NVDA +2,54%.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-20-finance-daily",
-      "date": "2026-10-20",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản Tin Tài Chính",
-        "Kinh Tế Vĩ Mô",
-        "Fed",
-        "Địa Chính Trị"
-      ],
-      "categories": [
-        "Bản Tin Tài Chính"
-      ],
-      "title": "Bản Tin Tài Chính Hàng Ngày | 2026-10-20",
-      "description": "Fed giữ nguyên lãi suất, Trump miễn trừng trị Nga gây phản đối lưỡng đảng; tàu chở dầu bị mìn ở Hormuz, giá dầu nhảy vọt; Chỉ số STAR50 Trung Quốc giảm mạnh 2.17%. EUR/USD giảm 0.08%, Vàng giảm 1.27% xuống $4131.",
       "source": {
         "original": {
           "name": "瑞哥观势",

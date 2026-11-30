@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-11-30-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-11-30",
+        "ja": "デイリー財務ブリーフ | 2026-11-30",
+        "vi": "Báo cáo tài chính hằng ngày | 2026-11-30",
+        "zh-Hans": "每日财经简报 | 2026-11-30",
+        "zh-Hant": "每日財經簡報 | 2026-11-30"
+      },
+      "description": {
+        "en": "Currencies went nowhere and gold cleared 3680: EUR/USD at 1.0928 (-0.06%), gold at $3681.26/oz (+0.74%), silver at $44.20/oz (+1.01%). US equities split on Nov 27, with Tesla up 5.22% to $400 and NVIDIA slipping to $150.49 with RSI at just 38. October Fed minutes show nearly all officials lean toward further hikes, the ECB paused after two hikes, and the US-China tariff truce could double when it expires in January 2027.",
+        "ja": "為替は動かず、ゴールドは3680ドルを突破。EUR/USDは1.0928（-0.06%）、ゴールドは3681.26ドル/オンス（+0.74%）、シルバーは44.20ドル（+1.01%）。米国株は11月27日に上昇と下落が混在し、Teslaは5.22%高の400ドル、NVIDIAは150.49ドルへ下落しRSIは38にとどまる。10月のFOMC議事録は実質すべての参加者が追加利上げに傾いていることを示した。米国と中国の関税休戦は2027年1月の期限後に倍増する可能性がある。",
+        "vi": "Ngoại hối đi ngang, vàng vượt 3680 USD: EUR/USD ở 1.0928 (-0.06%), vàng 3681.26 USD/oz (+0.74%), bạc 44.20 USD/oz (+1.01%). Chứng khoán Mỹ phân hóa trong phiên 27/11, Tesla tăng 5.22% lên 400 USD, NVIDIA giảm về 150.49 USD với RSI chỉ 38. Biên bản FOMC tháng 10 cho thấy gần như toàn bộ thành viên nghiêng về tăng lãi suất thêm, ECB tạm dừng sau hai lần tăng, và thỏa thuận ngừng áp thuế Mỹ-Trung có thể bị nhân đôi khi hết hạn vào tháng 1 năm 2027.",
+        "zh-Hans": "汇率横盘、黄金站上3680：EUR/USD 报 1.0928（-0.06%），黄金 3681.26 美元/盎司（+0.74%），白银 44.20 美元（+1.01%）。美股 11 月 27 日收盘分化，Tesla 单日大涨 5.22% 至 400 美元，NVIDIA 回落至 150.49 美元、RSI 仅 38。美联储 10 月纪要显示几乎所有官员倾向未来数月进一步加息，欧央行连续加息后暂停，中美关税休战明年 1 月到期后可能翻倍。",
+        "zh-Hant": "匯率橫盤、黃金站上3680：EUR/USD 報 1.0928（-0.06%），黃金 3681.26 美元/盎司（+0.74%），白銀 44.20 美元（+1.01%）。美股 11 月 27 日收盤分化，Tesla 單日大漲 5.22% 至 400 美元，NVIDIA 回落至 150.49 美元、RSI 僅 38。聯準會 10 月紀要顯示幾乎所有官員傾向未來數月進一步升息，歐央行連續升息後暫停，中美關稅休戰明年 1 月到期後可能倍增。"
+      },
+      "date": "2026-11-30",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "財務ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Báo cáo tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "總體經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "財務ブリーフ"
+        ],
+        "vi": [
+          "Báo cáo tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-29-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-11-29",
