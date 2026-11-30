@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-11-30-ai-daily",
+      "date": "2026-11-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "AI 業界は静かな一日だった",
+      "description": "北京時間 11 月 29 日 08:00 から 11 月 30 日 08:00 まで、AI 分野で単独のニュースになるような目立った出来事はなかった。今日の話題はすべて Hacker News に集まっており、Tim Bray の AI 倫理論、RSA-2048 解破の未確認情報、Claude と見つけた矮惑星の候補天体、そしてコンパイル時の検証手法がある。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-29-ai-daily",
       "date": "2026-11-29",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Figma、Weave 創作プラットフォームを発表。ノード型ワークフローでクリエイティブ工程を再利用",
       "description": "Figma が継続的なアウトプットを求めるクリエイティブチーム向けに Figma Weave を発表。接続されたノードで画像・動画の生成と編集を行い、分岐探索、マルチモデル比較、色補正、合成などのノードに対応し、ワークフローを Weave tool にパッケージしてチームでワンクリック実行できる。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-30-ai-daily",
-      "date": "2026-10-30",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Mistral Large 4（Le Chonk）、Hugging Face に登陆：1TパラメータのMoEマルチモーダル・オープンウェイトモデル",
-      "description": "Hugging Face は Mistral Large 4（Le Chonk）のリリースブログを公開した。マルチモーダル・多言語MoEアーキテクチャで、総パラメータ約1T、アクティブ49B、コンテキストウィンドウ1Mトークン。オープンウェイト、1T規模、100万トークンのコンテキストが1つのモデルに同居した。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

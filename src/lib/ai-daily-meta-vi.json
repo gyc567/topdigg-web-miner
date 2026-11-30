@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-11-30-ai-daily",
+      "date": "2026-11-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Ngày yên tĩnh, không có chuyện gì đáng kể",
+      "description": "Trong khoảng 08:00 ngày 29/11 đến 08:00 ngày 30/11 theo giờ Bắc Kinh, lĩnh vực AI không có sự kiện nào đủ lớn để tách thành một mục riêng. Chuyện đáng chú ý hôm nay đến từ Hacker News: Tim Bray bàn về đạo đức AI, tin đồn bẻ khóa RSA-2048 chưa được kiểm chứng, tiểu hành tinh tiền nhiệm được tìm ra cùng Claude, và một cách kiểm chứng ngay lúc biên dịch.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-29-ai-daily",
       "date": "2026-11-29",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Figma ra mắt nền tảng Weave: quy trình sáng tạo dạng nút cho phép tái sử dụng",
       "description": "Figma giới thiệu Figma Weave cho các nhóm sáng tạo có nhu cầu đầu ra liên tục, dùng các nút kết nối để xử lý việc tạo và chỉnh sửa ảnh, video, hỗ trợ rẽ nhánh khám phá, so sánh nhiều mô hình, hiệu chỉnh màu, ghép nối, và đóng gói quy trình thành Weave tool để cả nhóm chạy bằng một cú nhấp.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-30-ai-daily",
-      "date": "2026-10-30",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Mistral Large 4 (Le Chonk) đến với Hugging Face: mô hình MoE đa phương thức 1T tham số với trọng số mở",
-      "description": "Hugging Face công bố bài blog ra mắt của Mistral Large 4 (Le Chonk), mô hình MoE đa phương thức đa ngôn ngữ với khoảng 1T tổng tham số, 49B tham số kích hoạt và cửa sổ ngữ cảnh 1M token. Trọng số mở, quy mô nghìn tỷ tham số và ngữ cảnh triệu token cùng xuất hiện trên một mô hình.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

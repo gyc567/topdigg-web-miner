@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-11-30-ai-daily",
+      "date": "2026-11-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "今日安靜，沒有大事發生",
+      "description": "北京時間 11 月 29 日 08:00 至 11 月 30 日 08:00，AI 領域沒有值得單獨成條的重大事件。今天的看點全部來自 Hacker News 社群：Tim Bray 談 AI 倫理、RSA-2048 破解傳聞、Claude 參與發現矮行星候選體，以及編譯期驗證的新思路。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-29-ai-daily",
       "date": "2026-11-29",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Figma 發布 Weave 創作平台，用節點化工作流讓創意流程可複用",
       "description": "Figma 推出面向持續產出型創意團隊的 Figma Weave，用連接的節點承載圖像與影片的生成與編輯，支援分支探索、多模型對比、色彩校正、合成等節點，並能把工作流打包成 Weave tool 給團隊一鍵執行。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-30-ai-daily",
-      "date": "2026-10-30",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Mistral Large 4（Le Chonk）登陸 Hugging Face：1T 參數 MoE 多模態開源權重模型",
-      "description": "Hugging Face 發布 Mistral Large 4（Le Chonk）的上線部落格，模型為多模態多語言 MoE 架構，總參數約 1T、啟用 49B、上下文視窗 1M token。開源權重、1T 規模、百萬上下文同時出現在同一個模型上。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-11-30-ai-daily",
+      "title": {
+        "en": "A Quiet Day in AI: Nothing Major Happened",
+        "ja": "AI 業界は静かな一日だった",
+        "vi": "Ngày yên tĩnh, không có chuyện gì đáng kể",
+        "zh-Hans": "今日安静，无大事发生",
+        "zh-Hant": "今日安靜，沒有大事發生"
+      },
+      "description": {
+        "en": "Between 08:00 on November 29 and 08:00 on November 30 Beijing time, nothing in AI rose to the level of a standalone story. Today's material comes entirely from Hacker News: Tim Bray on AI ethics, unproven claims of an RSA-2048 break, a dwarf planet candidate found with Claude, and a new approach to compile-time verification.",
+        "ja": "北京時間 11 月 29 日 08:00 から 11 月 30 日 08:00 まで、AI 分野で単独のニュースになるような目立った出来事はなかった。今日の話題はすべて Hacker News に集まっており、Tim Bray の AI 倫理論、RSA-2048 解破の未確認情報、Claude と見つけた矮惑星の候補天体、そしてコンパイル時の検証手法がある。",
+        "vi": "Trong khoảng 08:00 ngày 29/11 đến 08:00 ngày 30/11 theo giờ Bắc Kinh, lĩnh vực AI không có sự kiện nào đủ lớn để tách thành một mục riêng. Chuyện đáng chú ý hôm nay đến từ Hacker News: Tim Bray bàn về đạo đức AI, tin đồn bẻ khóa RSA-2048 chưa được kiểm chứng, tiểu hành tinh tiền nhiệm được tìm ra cùng Claude, và một cách kiểm chứng ngay lúc biên dịch.",
+        "zh-Hans": "北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00，AI 领域没有值得单独成条的重大事件。今天的看点全部来自 Hacker News 社区：Tim Bray 谈 AI 伦理、RSA-2048 破解传闻、Claude 参与发现矮行星候选体，以及编译期验证的新思路。",
+        "zh-Hant": "北京時間 11 月 29 日 08:00 至 11 月 30 日 08:00，AI 領域沒有值得單獨成條的重大事件。今天的看點全部來自 Hacker News 社群：Tim Bray 談 AI 倫理、RSA-2048 破解傳聞、Claude 參與發現矮行星候選體，以及編譯期驗證的新思路。"
+      },
+      "date": "2026-11-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-11-29-ai-daily",
       "title": {
         "en": "MiniMax's Internal Report on Its Model's Reverse Engineering Ability: 2 Million Lines of Rust Cloning a Well-Known Binary Analysis Tool",
