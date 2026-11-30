@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-11-30-beginner-cloud-server-guide",
+      "date": "2026-11-30",
+      "author": "ERIC",
+      "tags": [
+        "Cloud Server",
+        "VPS",
+        "RackNerd",
+        "SSH",
+        "Linux",
+        "Beginner Guide",
+        "Tutorial"
+      ],
+      "categories": [
+        "software-eng"
+      ],
+      "title": "Cloud Server for Absolute Beginners: Buy, Connect with SSH, and Get Running",
+      "description": "A plain-English guide to what a cloud server (VPS) is, how to choose one, how to buy it, how to SSH in, and what to do on day one—with a beginner-friendly provider link."
+    },
+    {
       "slug": "2026-11-29-captae-media-library",
       "date": "2026-11-29",
       "author": "瑞哥观势",

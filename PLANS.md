@@ -8,6 +8,7 @@
 
 ## Completed Plans
 
+- [小白向云服务器（VPS）入门教程（5 语言）](plans/beginner-cloud-server-guide.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [aura（gyc567/aura）深度解析博客（5 语言）](plans/aura-blog.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [cc-master（nemori-ai/cc-master）深度解析博客（5 语言）](plans/cc-master-blog.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [ai-daily 模块国际化补全（5 语言）](plans/ai-daily-i18n-repair.md) — 已完成，计划文件已删除，仅靠 git commit log 留档

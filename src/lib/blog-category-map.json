@@ -262,6 +262,9 @@
   "AI应用": [
    "ai-application"
   ],
+  "DevOps Basics": [
+   "software-eng"
+  ],
   "Academic Research": [
    "research-paper"
   ],
@@ -645,6 +648,9 @@
   "ソフトウェアアーキテクチャ": [
    "software-eng"
   ],
+  "運用入門": [
+   "software-eng"
+  ],
   "学術研究": [
    "research-paper"
   ],
@@ -986,6 +992,9 @@
   "phân tích dự án mã nguồn mở": [
    "deep-analysis",
    "open-source"
+  ],
+  "Vận hành cơ bản": [
+   "software-eng"
   ],
   "Đánh giá": [
    "review"
@@ -1432,6 +1441,9 @@
   "转载": [
    "policy-industry"
   ],
+  "运维入门": [
+   "software-eng"
+  ],
   "学术研究": [
    "research-paper"
   ],
@@ -1745,6 +1757,9 @@
   "AI應用": [
    "ai-application"
   ],
+  "維運入門": [
+   "software-eng"
+  ],
   "學術研究": [
    "research-paper"
   ],
@@ -1933,6 +1948,7 @@
   "企业合规": "policy-industry",
   "software architecture": "software-eng",
   "AI应用": "ai-application",
+  "DevOps Basics": "software-eng",
   "Academic Research": "research-paper",
   "Technical Analysis": "deep-analysis",
   "Agent Systems": "ai-agent",
@@ -2047,6 +2063,7 @@
   "業界観察": "policy-industry",
   "開発者ツール": "ai-tools",
   "ソフトウェアアーキテクチャ": "software-eng",
+  "運用入門": "software-eng",
   "学術研究": "research-paper",
   "技術解説": "deep-analysis",
   "深掘り解説": "deep-analysis",
@@ -2145,6 +2162,7 @@
   "Lập trình AI": "ai-application",
   "Phân tích sâu": "deep-analysis",
   "Hướng dẫn": "developer-career",
+  "Vận hành cơ bản": "software-eng",
   "Đánh giá": "review",
   "Công Cụ AI": "ai-tools",
   "Nghiên Cứu Học Thuật": "research-paper",
@@ -2277,6 +2295,7 @@
   "技术工具": "ai-tools",
   "技术研究": "research-paper",
   "转载": "policy-industry",
+  "运维入门": "software-eng",
   "学术研究": "research-paper",
   "编程语言": "software-eng",
   "函数式编程": "software-eng",
@@ -2368,6 +2387,7 @@
   "深度觀察": "deep-analysis",
   "開源專案分析": "deep-analysis",
   "AI應用": "ai-application",
+  "維運入門": "software-eng",
   "學術研究": "research-paper",
   "編程語言": "software-eng",
   "函數式編程": "software-eng",

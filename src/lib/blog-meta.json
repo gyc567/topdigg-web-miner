@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "slug": "2026-11-30-beginner-cloud-server-guide",
+      "title": {
+        "en": "Cloud Server for Absolute Beginners: Buy, Connect with SSH, and Get Running",
+        "ja": "初心者向けクラウドサーバー入門：購入からSSH接続まで",
+        "vi": "Hướng dẫn cloud server cho người mới: mua máy, SSH và thiết lập ngày đầu",
+        "zh-Hans": "小白也能懂：云服务器从零上手教程（含购买与 SSH 连接）",
+        "zh-Hant": "小白也能懂：雲伺服器從零上手教學（含購買與 SSH 連線）"
+      },
+      "description": {
+        "en": "A plain-English guide to what a cloud server (VPS) is, how to choose one, how to buy it, how to SSH in, and what to do on day one—with a beginner-friendly provider link.",
+        "ja": "クラウドサーバー（VPS）とは何か、選び方・買い方・SSH接続・初日の設定までを平易に解説。初心者向けのおすすめ購入リンク付き。",
+        "vi": "Giải thích dễ hiểu cloud server (VPS) là gì, cách chọn, mua, đăng nhập SSH và việc cần làm ngày đầu—kèm liên kết mua phù hợp người mới.",
+        "zh-Hans": "零基础讲清云服务器是什么、怎么选、怎么买、怎么用 SSH 连上并完成首日设置。推荐适合新手的高性价比 VPS，一步步带你跑通。",
+        "zh-Hant": "零基礎講清雲伺服器是什麼、怎麼選、怎麼買、怎麼用 SSH 連上並完成首日設定。推薦適合新手的高性價比 VPS，一步步帶你跑通。"
+      },
+      "date": "2026-11-30",
+      "author": "ERIC",
+      "tags": [
+        "Cloud Server",
+        "VPS",
+        "RackNerd",
+        "SSH",
+        "Linux",
+        "Beginner Guide",
+        "Tutorial"
+      ],
+      "categories": [
+        "software-eng"
+      ]
+    },
+    {
       "slug": "2026-11-29-captae-media-library",
       "title": {
         "en": "A Downloader That Is Three Days Old, Whose Real Value Is Turning Video Into Searchable Company Assets",

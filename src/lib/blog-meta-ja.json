@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-11-30-beginner-cloud-server-guide",
+      "date": "2026-11-30",
+      "author": "ERIC",
+      "tags": [
+        "Cloud Server",
+        "VPS",
+        "RackNerd",
+        "SSH",
+        "Linux",
+        "Beginner Guide",
+        "Tutorial"
+      ],
+      "categories": [
+        "software-eng"
+      ],
+      "title": "初心者向けクラウドサーバー入門：購入からSSH接続まで",
+      "description": "クラウドサーバー（VPS）とは何か、選び方・買い方・SSH接続・初日の設定までを平易に解説。初心者向けのおすすめ購入リンク付き。"
+    },
+    {
       "slug": "2026-11-29-captae-media-library",
       "date": "2026-11-29",
       "author": "瑞哥观势",

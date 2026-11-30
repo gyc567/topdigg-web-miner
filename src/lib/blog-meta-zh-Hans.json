@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-11-30-beginner-cloud-server-guide",
+      "date": "2026-11-30",
+      "author": "ERIC",
+      "tags": [
+        "Cloud Server",
+        "VPS",
+        "RackNerd",
+        "SSH",
+        "Linux",
+        "Beginner Guide",
+        "Tutorial"
+      ],
+      "categories": [
+        "software-eng"
+      ],
+      "title": "小白也能懂：云服务器从零上手教程（含购买与 SSH 连接）",
+      "description": "零基础讲清云服务器是什么、怎么选、怎么买、怎么用 SSH 连上并完成首日设置。推荐适合新手的高性价比 VPS，一步步带你跑通。"
+    },
+    {
       "slug": "2026-11-29-captae-media-library",
       "date": "2026-11-29",
       "author": "瑞哥观势",
