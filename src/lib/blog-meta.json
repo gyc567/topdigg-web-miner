@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
+      "title": {
+        "en": "Compute Hegemony Is Taking Shape: Three Fates for China, the US and Europe, and the Bill Your Boss Should Run",
+        "ja": "演算力の覇権が形作られつつある：米・中・欧の3つの運命と、経営者が勘定すべき数字",
+        "vi": "Hegemon tính toán đang thành hình: ba số phận của Mỹ, Trung Quốc, châu Âu, và bài toán mà lãnh đạo phải tự tính",
+        "zh-Hans": "算力霸权正在成型：中美欧三种命运，和老板该算的那笔账",
+        "zh-Hant": "算力霸權正在成型：中美歐三種命運，和老闆該算的那筆帳"
+      },
+      "description": {
+        "en": "The US holds close to three-quarters of global AI compute, China just over 14%. What it means for inference cost and the next 24-36 months.",
+        "ja": "米国は世界のAI総演算能力の約4分の3を占める。覇権は電力網と投票に阻まれる。中国は需要でなく調達で苦しみ、主権AIは予算形成の窓になる。経営者のための3つの判断。",
+        "vi": "Mỹ chiếm gần ba phần tư sức tính toán AI toàn cầu, nhưng lưới điện và phiếu bầu đang chặn tốc độ mở rộng. Bài viết phân tích ba lựa chọn chiến lược cho lãnh đạo: chi phí suy luận tại Trung Quốc, cơ hội AI chủ quyền, và cửa sổ thị trường hai năm tới.",
+        "zh-Hans": "美国占全球AI算力近四分之三，中国刚过14%。本文纠正常被误引的「新增算力7倍」口径，拆解算力霸权的五层结构，并给出老板未来24到36个月的三条可执行动作。",
+        "zh-Hant": "美國佔全球AI算力近四分之三，中國剛過14%。這對你的推理成本意味著什麼？未來24到36個月的機會窗口到底在哪裡，附老闆該算的三筆帳與三條行動。"
+      },
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Compute",
+        "Sovereign AI",
+        "Semiconductors",
+        "NVIDIA",
+        "China Tech",
+        "Strategy"
+      ],
+      "categories": [
+        "ai-tools",
+        "policy-industry"
+      ]
+    },
+    {
       "slug": "2026-12-01-seedaudio-1-5-content-team-reshuffle",
       "title": {
         "en": "One Prompt, One Complete Audio Track: How Seed Audio 1.5 Reshapes Content Team Structure",
@@ -4474,7 +4505,8 @@
         "Open Source"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ]
     },
     {
@@ -4544,7 +4576,8 @@
         "Machine Learning"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ]
     },
     {
@@ -4711,7 +4744,8 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ]
     },
     {

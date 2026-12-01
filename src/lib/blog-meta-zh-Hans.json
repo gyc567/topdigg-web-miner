@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Compute",
+        "Sovereign AI",
+        "Semiconductors",
+        "NVIDIA",
+        "China Tech",
+        "Strategy"
+      ],
+      "categories": [
+        "ai-tools",
+        "policy-industry"
+      ],
+      "title": "算力霸权正在成型：中美欧三种命运，和老板该算的那笔账",
+      "description": "美国占全球AI算力近四分之三，中国刚过14%。本文纠正常被误引的「新增算力7倍」口径，拆解算力霸权的五层结构，并给出老板未来24到36个月的三条可执行动作。"
+    },
+    {
       "slug": "2026-12-01-seedaudio-1-5-content-team-reshuffle",
       "date": "2026-12-01",
       "author": "瑞哥观势",
@@ -3108,7 +3127,8 @@
         "Open Source"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Claude Code 增强全家桶深度解析：gstack · Superpowers · Compound Engineering · ECC — 把 AI 助手变成你的 20 人虚拟工程团队",
       "description": "全面解析 eric-claude-code-dev 项目集成的四大 Claude Code 增强工具：gstack（YC CEO Garry Tan 的软件工厂，15 个专业角色）、Superpowers（GitHub 前 CTO Jesse Vincent 的自动触发开发工作流）、Compound Engineering（Every 公司的复利工程，每次工作让下次更容易）与 Everything Claude Code（Anthropic Hackathon 获奖的 Token 优化系统）。本文用小学生也能懂的比喻讲透『把 AI 变成虚拟工程团队』的核心思想，提供完整的安装教程、核心命令详解（/office-hours、/ce:brainstorm、/tdd 等）、组合使用四场景指南，归纳四大设计哲学（技能即软件、自动触发、复利思维、子 Agent 编排），并总结『写代码只是最后一步』『知识要沉淀而不是跟着人走』等核心观点。"
@@ -3154,7 +3174,8 @@
         "Machine Learning"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Harbor Framework 深度解析：给 AI 造一个「考试院」— 从 Turing-Bench 到 Harbor 的进化之路",
       "description": "全面解析 Harbor Framework（laude-institute 出品）：一套让 AI Agent 在『容器考场』里被公平测评、深度阅读原文你都能听懂的开源框架。本文用小学生也能懂的比喻讲清 Terminal-Bench 2.0 官方评测工具 Harbor 的核心概念（任务/数据集/Agent/Trial/Job）、提供了详细安装与运行教程（含 Docker 本地跑 + Daytona 云端 32 并发）、归纳六大设计哲学（模块化接口、云沙箱横向扩展、评测数据管道一体化、默认 Linux、防作弊、RewardKit 轻量验证），并总结『评测即基础设施』『先跑通最小端到端』等核心观点，附带 LLM-as-a-Judge 与 MCP 侧车任务两个真实教程的要点。"
@@ -3263,7 +3284,8 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Codex-Orchestration 深度解析：如何用一套插件把 Fable 5、Opus 5、Kimi K3 嵌进 Codex，让每个 AI 扮演不同角色协作开发",
       "description": "全面解析 Cjbuilds/Codex-Orchestration（580+ stars）。这个开源插件如何在 Codex 任务中引入 Planner、Advisor、Designer、Executor 四大角色，让 Claude Fable 5 规划、Opus 5 审查、Kimi K3 设计、GPT-5.6 Luna 实现，并解决「谁来当 architect」、「同提供商不同号模型如何路由」、「外部模型凭证如何安全存取」的三大核心问题。内容包含详细安装教学、工作流程图、设计哲学，以及从 production-readiness audit 总结出的安全边界与工程荣誉。"

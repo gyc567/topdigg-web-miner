@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Compute",
+        "Sovereign AI",
+        "Semiconductors",
+        "NVIDIA",
+        "China Tech",
+        "Strategy"
+      ],
+      "categories": [
+        "ai-tools",
+        "policy-industry"
+      ],
+      "title": "Hegemon tính toán đang thành hình: ba số phận của Mỹ, Trung Quốc, châu Âu, và bài toán mà lãnh đạo phải tự tính",
+      "description": "Mỹ chiếm gần ba phần tư sức tính toán AI toàn cầu, nhưng lưới điện và phiếu bầu đang chặn tốc độ mở rộng. Bài viết phân tích ba lựa chọn chiến lược cho lãnh đạo: chi phí suy luận tại Trung Quốc, cơ hội AI chủ quyền, và cửa sổ thị trường hai năm tới."
+    },
+    {
       "slug": "2026-12-01-seedaudio-1-5-content-team-reshuffle",
       "date": "2026-12-01",
       "author": "瑞哥观势",
@@ -3108,7 +3127,8 @@
         "Open Source"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Phân Tích Chuyên Sâu Bộ Công Cụ Tăng Cường Claude Code: gstack · Superpowers · Compound Engineering · ECC — Biến Trợ Lý AI Thành Đội Ngũ Kỹ Thuật Ảo 20 Người Của Bạn",
       "description": "Phân tích toàn diện bốn công cụ tăng cường Claude Code được tích hợp trong dự án eric-claude-code-dev: gstack (nhà máy phần mềm của CEO YC Garry Tan, 15 vai trò chuyên nghiệp), Superpowers (quy trình phát triển tự động kích hoạt của cựu CTO GitHub Jesse Vincent), Compound Engineering (kỹ thuật lãi kép của công ty Every — mỗi lần làm việc khiến lần sau dễ hơn) và Everything Claude Code (hệ thống tối ưu Token từng đoạt giải tại Anthropic Hackathon). Bài viết dùng những phép so sánh mà học sinh tiểu học cũng hiểu được để giảng rõ ý tưởng cốt lõi 'biến AI thành đội ngũ kỹ thuật ảo', kèm hướng dẫn cài đặt đầy đủ, giải thích chi tiết các lệnh chính (/office-hours, /ce:brainstorm, /tdd...), hướng dẫn kết hợp bốn công cụ trong bốn tình huống, tóm tắt bốn triết lý thiết kế (kỹ năng là phần mềm, tự động kích hoạt, tư duy lãi kép, điều phối sub-agent), và tổng kết các quan điểm cốt lõi như 'viết code chỉ là bước cuối cùng', 'kiến thức phải được tích lũy chứ không đi theo con người'."
@@ -3154,7 +3174,8 @@
         "Machine Learning"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Phân tích chuyên sâu Harbor Framework: Xây cho AI một 'trường thi' — Hành trình tiến hóa từ Turing-Bench đến Harbor",
       "description": "Phân tích toàn diện Harbor Framework (do laude-institute phát hành): một framework mã nguồn mở giúp AI Agent được đánh giá công bằng trong 'phòng thi container', đọc kỹ bài gốc là bạn sẽ hiểu. Bài viết dùng những phép so sánh mà học sinh tiểu học cũng hiểu được để giải thích rõ các khái niệm cốt lõi của Harbor — công cụ đánh giá chính thức của Terminal-Bench 2.0 (Task/Dataset/Agent/Trial/Job), cung cấp hướng dẫn cài đặt và chạy chi tiết (gồm chạy Docker cục bộ + Daytona đám mây 32 luồng song song), tổng kết sáu triết lý thiết kế (giao diện mô-đun, mở rộng ngang với cloud sandbox, đường ống dữ liệu đánh giá hợp nhất, mặc định Linux, chống gian lận, xác minh nhẹ với RewardKit), và tóm tắt các quan điểm cốt lõi như 'đánh giá là hạ tầng' và 'chạy thông tối thiểu end-to-end trước', kèm điểm chính của hai hướng dẫn thực tế LLM-as-a-Judge và MCP sidecar task."
@@ -3263,7 +3284,8 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Codex-Orchestration Phân tích sâu: Cách một plugin đưa Fable 5, Opus 5, Kimi K3 vào Codex để mỗi AI đảm nhận vai trò khác nhau hợp tác phát triển",
       "description": "Phân tích toàn diện Codex-Orchestration (580+ stars). Plugin nguồn mở này giới thiệu 4 vai trò Planner, Advisor, Designer, Executor vào Codex, để Fable 5 lập kế hoạch, Opus 5 review, Kimi K3 thiết kế, GPT-5.6 Luna triển khai. Giải quyết 3 vấn đề cốt lõi, hướng dẫn cài đặt chi tiết, sơ đồ quy trình, triết lý thiết kế, ranh giới bảo mật từ production-readiness audit."

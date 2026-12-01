@@ -265,6 +265,10 @@
   "DevOps Basics": [
    "software-eng"
   ],
+  "Analysis": [
+   "ai-tools",
+   "policy-industry"
+  ],
   "Academic Research": [
    "research-paper"
   ],
@@ -294,9 +298,6 @@
   ],
   "Clojure Ecosystem": [
    "software-eng"
-  ],
-  "Analysis": [
-   "deep-analysis"
   ],
   "Code Quality": [
    "software-eng"
@@ -650,6 +651,10 @@
   ],
   "運用入門": [
    "software-eng"
+  ],
+  "AI戦略": [
+   "ai-tools",
+   "policy-industry"
   ],
   "学術研究": [
    "research-paper"
@@ -1760,6 +1765,10 @@
   "維運入門": [
    "software-eng"
   ],
+  "分析": [
+   "ai-tools",
+   "policy-industry"
+  ],
   "學術研究": [
    "research-paper"
   ],
@@ -1959,7 +1968,6 @@
   "Functional Programming": "software-eng",
   "Scripting Tools": "ai-tools",
   "Clojure Ecosystem": "software-eng",
-  "Analysis": "deep-analysis",
   "Code Quality": "software-eng",
   "Development Efficiency": "dev-efficiency",
   "Daily Report": "daily-report",

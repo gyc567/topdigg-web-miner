@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Compute",
+        "Sovereign AI",
+        "Semiconductors",
+        "NVIDIA",
+        "China Tech",
+        "Strategy"
+      ],
+      "categories": [
+        "ai-tools",
+        "policy-industry"
+      ],
+      "title": "Compute Hegemony Is Taking Shape: Three Fates for China, the US and Europe, and the Bill Your Boss Should Run",
+      "description": "The US holds close to three-quarters of global AI compute, China just over 14%. What it means for inference cost and the next 24-36 months."
+    },
+    {
       "slug": "2026-12-01-seedaudio-1-5-content-team-reshuffle",
       "date": "2026-12-01",
       "author": "瑞哥观势",
@@ -3108,7 +3127,8 @@
         "Open Source"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Claude Code Enhancement Suite Deep Dive: gstack · Superpowers · Compound Engineering · ECC — Turning Your AI Assistant into a 20-Person Virtual Engineering Team",
       "description": "A complete breakdown of the four Claude Code enhancement tools integrated in the eric-claude-code-dev project: gstack (YC CEO Garry Tan's software factory with 15 specialized roles), Superpowers (GitHub ex-CTO Jesse Vincent's auto-triggered development workflow), Compound Engineering (Every's compounding engineering — each session makes the next one easier) and Everything Claude Code (the Anthropic Hackathon-winning token optimization system). This article explains the core idea of 'turning AI into a virtual engineering team' with metaphors simple enough for a child to understand, and provides a full installation tutorial, detailed walkthroughs of core commands (/office-hours, /ce:brainstorm, /tdd, etc.), a four-scenario guide to combining the tools, a summary of the four design philosophies (skills as software, auto-triggering, compounding mindset, sub-agent orchestration), and key takeaways such as 'writing code is only the last step' and 'knowledge must be captured, not carried around in people's heads.'"
@@ -3154,7 +3174,8 @@
         "Machine Learning"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Harbor Framework Deep Dive: Building an 'Exam Hall' for AI — From Terminal-Bench to Agent Evaluation",
       "description": "A comprehensive analysis of Harbor Framework (by laude-institute): an open-source framework that lets AI Agents be fairly evaluated inside 'containerized exam rooms' — explained so clearly that even a beginner can follow along. Using plain-language analogies, this article walks through the core concepts of Harbor, the official evaluation tool for Terminal-Bench 2.0 (Task/Dataset/Agent/Trial/Job), provides a detailed installation and running tutorial (including local Docker + Daytona cloud with 32-way concurrency), distills six design philosophies (modular interfaces, cloud sandbox horizontal scaling, integrated evaluation data pipeline, Linux by default, anti-cheating, RewardKit lightweight verification), and summarizes key takeaways such as 'evaluation as infrastructure' and 'get the smallest end-to-end path working first', plus the essentials of two real tutorials: LLM-as-a-Judge and MCP sidecar tasks."
@@ -3263,7 +3284,8 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Codex-Orchestration Deep Dive: How One Plugin Embeds Fable 5, Opus 5, and Kimi K3 Into Codex So Every AI Plays a Different Role in Collaborative Development",
       "description": "A comprehensive analysis of Cjbuilds/Codex-Orchestration (580+ stars). This open-source plugin introduces Planner, Advisor, Designer, and Executor roles into a Codex task — letting Claude Fable 5 plan, Opus 5 review, Kimi K3 design, and GPT-5.6 Luna implement. Covers the three core problems it solves (single-model limitations, provider lock-in, no independent review), a detailed installation tutorial, the role-based workflow, design philosophy, and security boundaries distilled from the production-readiness audit."

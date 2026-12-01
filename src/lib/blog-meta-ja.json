@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Compute",
+        "Sovereign AI",
+        "Semiconductors",
+        "NVIDIA",
+        "China Tech",
+        "Strategy"
+      ],
+      "categories": [
+        "ai-tools",
+        "policy-industry"
+      ],
+      "title": "演算力の覇権が形作られつつある：米・中・欧の3つの運命と、経営者が勘定すべき数字",
+      "description": "米国は世界のAI総演算能力の約4分の3を占める。覇権は電力網と投票に阻まれる。中国は需要でなく調達で苦しみ、主権AIは予算形成の窓になる。経営者のための3つの判断。"
+    },
+    {
       "slug": "2026-12-01-seedaudio-1-5-content-team-reshuffle",
       "date": "2026-12-01",
       "author": "瑞哥观势",
@@ -3108,7 +3127,8 @@
         "Open Source"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Claude Code 拡張フルセット徹底解説：gstack · Superpowers · Compound Engineering · ECC — AI アシスタントを 20 人分の仮想エンジニアリングチームに変える",
       "description": "eric-claude-code-dev プロジェクトが統合する 4 つの Claude Code 拡張ツールを徹底解説：gstack（YC CEO Garry Tan のソフトウェア工場、15 の専門ロール）、Superpowers（GitHub 元 CTO Jesse Vincent の自動トリガー開発ワークフロー）、Compound Engineering（Every 社の複利エンジニアリング、仕事をするたびに次が楽になる）と Everything Claude Code（Anthropic Hackathon 受賞の Token 最適化システム）。小学生にもわかる比喩で「AI を仮想エンジニアリングチームにする」という核となる考え方を解説し、完全なインストール手順、主要コマンドの詳細（/office-hours、/ce:brainstorm、/tdd など）、4 つのツールを組み合わせる 4 シナリオガイド、4 つの設計哲学（スキルはソフトウェア、自動トリガー、複利思考、サブ Agent オーケストレーション）を整理し、「コードを書くのは最後の一歩」「知識は人と一緒に消えずに蓄積する」などの核心的な考えをまとめます。"
@@ -3154,7 +3174,8 @@
         "Machine Learning"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Harbor Framework 徹底解説：AI に「試験場」をつくる — Turing-Bench から Harbor への進化の道",
       "description": "Harbor Framework（laude-institute 製）を徹底解説：AI Agent を『コンテナ試験室』で公平に評価できる、原文を深く読めば誰でも理解できるオープンソースフレームワーク。本記事は小学生でもわかる比喩で、Terminal-Bench 2.0 公式評価ツール Harbor の核心概念（タスク / データセット / Agent / Trial / Job）を説明し、詳細なインストール・実行チュートリアル（Docker ローカル実行 + Daytona クラウド 32 並列）を提供し、6 つの設計哲学（モジュール化インターフェース、クラウドサンドボックスによる水平拡張、評価データパイプラインの一体化、デフォルト Linux、不正防止、RewardKit 軽量検証）を整理し、『評価はインフラである』『最小のエンドツーエンドを先に動かす』などの核心的見解をまとめ、LLM-as-a-Judge と MCP サイドカー・タスクの 2 つの実践チュートリアルの要点も紹介します。"
@@ -3263,7 +3284,8 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "deep-analysis"
+        "ai-tools",
+        "policy-industry"
       ],
       "title": "Codex-Orchestration 徹底解説：1つのプラグインで Fable 5・Opus 5・Kimi K3 を Codex に組み込み、各 AI に異なる役割を担わせて協業開発を実現する方法",
       "description": "Cjbuilds/Codex-Orchestration（580+ stars）の包括的分析。このオープンソースプラグインは Codex タスクに Planner・Advisor・Designer・Executor の4つの役割を導入し、Claude Fable 5 で計画、Opus 5 でレビュー、Kimi K3 でデザイン、GPT-5.6 Luna で実装を行う。3つの核心問題、インストールチュートリアル、ワークフロー図、設計哲学、production-readiness audit から抽出したセキュリティ境界を解説。"
