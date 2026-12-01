@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-02-ai-daily",
+      "title": {
+        "en": "Amazon ships a 1.1-trillion-parameter open-weight model, and on the same day cryptography and the funding ledger both break",
+        "ja": "Amazon が 1.1 兆パラメータのオープンウェイトモデルを世に出した。同じ日に暗号学も資金調達も同時に動いた",
+        "vi": "Amazon tung mô hình mã nguồn mở 1,1 nghìn tỷ tham số, cùng ngày đó mật mã và bảng tính vốn cùng xảy ra",
+        "zh-Hans": "Amazon 放出 1.1 万亿参数开源模型，同一天密码学和融资账本同时出事",
+        "zh-Hant": "Amazon 放出 1.1 兆參數開源模型，同一天密碼學和融資帳本同時出事"
+      },
+      "description": {
+        "en": "Amazon releases the open-weight model Ergo with 1.1 trillion parameters and a 1M token context, but restricts resellers buying more than 20 million dollars a year; an unreleased Anthropic Claude model finds a theoretical weakness in lattice cryptography; OpenAI's 20 billion dollar raise stalls as its projected cash burn this year reaches 45 billion dollars.",
+        "ja": "Amazon がオープンウェイトモデル Ergo を公開し、1.1 兆パラメータと 100 万トークンのコンテキストを持つ。ただし年間 2000 万ドルを超える再販売業者を制限。Anthropic の未公開 Claude モデルが格子暗号の理論的弱点を発見。OpenAI の 200 億ドルの資金調達は停滞し、今年の現金消費見通しは 450 億ドルに達する。",
+        "vi": "Amazon phát hành mô hình trọng số mở Ergo với 1,1 nghìn tỷ tham số và cửa sổ ngữ cảnh 1 triệu token, nhưng lại hạn chế các đại lý mua lại hơn 20 triệu USD mỗi năm; một mô hình Claude chưa phát hành của Anthropic phát hiện điểm yếu lý thuyết trong mật mã lưới; vòi vốn 200 tỷ USD của OpenAI bị vướng, mức tiêu thụ tiền mặt năm nay dự kiến lên tới 45 tỷ USD.",
+        "zh-Hans": "Amazon 发布开源权重模型 Ergo，1.1 万亿参数、100 万 token 上下文，但限制年采购 2000 万美元以上的转售商；Anthropic 未发布的 Claude 模型发现格密码理论弱点；OpenAI 2000 亿美元融资受阻，今年现金消耗预计 450 亿美元。",
+        "zh-Hant": "Amazon 發布開源權重模型 Ergo，1.1 兆參數、100 萬 token 上下文，但限制年採購 2000 萬美元以上的轉售商；Anthropic 未發布的 Claude 模型發現格密碼理論弱點；OpenAI 2000 億美元融資受阻，今年現金消耗預計 450 億美元。"
+      },
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-11-30-ai-daily",
       "title": {
         "en": "A Quiet Day in AI: Nothing Major Happened",

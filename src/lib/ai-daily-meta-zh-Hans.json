@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-02-ai-daily",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Amazon 放出 1.1 万亿参数开源模型，同一天密码学和融资账本同时出事",
+      "description": "Amazon 发布开源权重模型 Ergo，1.1 万亿参数、100 万 token 上下文，但限制年采购 2000 万美元以上的转售商；Anthropic 未发布的 Claude 模型发现格密码理论弱点；OpenAI 2000 亿美元融资受阻，今年现金消耗预计 450 亿美元。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-30-ai-daily",
       "date": "2026-11-30",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "",
       "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
       "description": "OpenAI 宣布 12 月起将 ChatGPT 聊天与 Codex 用量合并为同一 Token 额度；OpenRouter 发布用 Responses API 在 Linux 沙箱验证 bug 的 AI 代码审查脚本；Claude Code ultrathink 技巧回归。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-01-ai-daily",
-      "date": "2026-11-01",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Figma 发布 Weave 创作平台，用节点化工作流让创意流程可复用",
-      "description": "Figma 推出面向持续产出型创意团队的 Figma Weave，用连接的节点承载图像与视频的生成与编辑，支持分支探索、多模型对比、色彩校正、合成等节点，并能把工作流打包成 Weave tool 给团队一键运行。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

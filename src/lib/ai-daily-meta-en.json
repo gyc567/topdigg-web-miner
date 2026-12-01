@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-02-ai-daily",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Amazon ships a 1.1-trillion-parameter open-weight model, and on the same day cryptography and the funding ledger both break",
+      "description": "Amazon releases the open-weight model Ergo with 1.1 trillion parameters and a 1M token context, but restricts resellers buying more than 20 million dollars a year; an unreleased Anthropic Claude model finds a theoretical weakness in lattice cryptography; OpenAI's 20 billion dollar raise stalls as its projected cash burn this year reaches 45 billion dollars.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-30-ai-daily",
       "date": "2026-11-30",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "",
       "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
       "description": "OpenAI 宣布 12 月起将 ChatGPT 聊天与 Codex 用量合并为同一 Token 额度；OpenRouter 发布用 Responses API 在 Linux 沙箱验证 bug 的 AI 代码审查脚本；Claude Code ultrathink 技巧回归。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-01-ai-daily",
-      "date": "2026-11-01",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Figma Ships Weave, a Creation Platform Where Node-Based Workflows Make Creative Pipelines Reusable",
-      "description": "Figma introduces Figma Weave for creative teams with continuous output needs, using connected nodes to drive image and video generation and editing, with support for branching exploration, multi-model comparison, color correction, compositing, and packaging workflows into one-click Weave tools.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-02-ai-daily",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Amazon が 1.1 兆パラメータのオープンウェイトモデルを世に出した。同じ日に暗号学も資金調達も同時に動いた",
+      "description": "Amazon がオープンウェイトモデル Ergo を公開し、1.1 兆パラメータと 100 万トークンのコンテキストを持つ。ただし年間 2000 万ドルを超える再販売業者を制限。Anthropic の未公開 Claude モデルが格子暗号の理論的弱点を発見。OpenAI の 200 億ドルの資金調達は停滞し、今年の現金消費見通しは 450 億ドルに達する。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-30-ai-daily",
       "date": "2026-11-30",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "",
       "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
       "description": "OpenAI 宣布 12 月起将 ChatGPT 聊天与 Codex 用量合并为同一 Token 额度；OpenRouter 发布用 Responses API 在 Linux 沙箱验证 bug 的 AI 代码审查脚本；Claude Code ultrathink 技巧回归。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-01-ai-daily",
-      "date": "2026-11-01",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Figma、Weave 創作プラットフォームを発表。ノード型ワークフローでクリエイティブ工程を再利用",
-      "description": "Figma が継続的なアウトプットを求めるクリエイティブチーム向けに Figma Weave を発表。接続されたノードで画像・動画の生成と編集を行い、分岐探索、マルチモデル比較、色補正、合成などのノードに対応し、ワークフローを Weave tool にパッケージしてチームでワンクリック実行できる。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

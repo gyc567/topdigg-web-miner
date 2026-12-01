@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-02-ai-daily",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Amazon tung mô hình mã nguồn mở 1,1 nghìn tỷ tham số, cùng ngày đó mật mã và bảng tính vốn cùng xảy ra",
+      "description": "Amazon phát hành mô hình trọng số mở Ergo với 1,1 nghìn tỷ tham số và cửa sổ ngữ cảnh 1 triệu token, nhưng lại hạn chế các đại lý mua lại hơn 20 triệu USD mỗi năm; một mô hình Claude chưa phát hành của Anthropic phát hiện điểm yếu lý thuyết trong mật mã lưới; vòi vốn 200 tỷ USD của OpenAI bị vướng, mức tiêu thụ tiền mặt năm nay dự kiến lên tới 45 tỷ USD.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-30-ai-daily",
       "date": "2026-11-30",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "",
       "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
       "description": "OpenAI 宣布 12 月起将 ChatGPT 聊天与 Codex 用量合并为同一 Token 额度；OpenRouter 发布用 Responses API 在 Linux 沙箱验证 bug 的 AI 代码审查脚本；Claude Code ultrathink 技巧回归。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-01-ai-daily",
-      "date": "2026-11-01",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Figma ra mắt nền tảng Weave: quy trình sáng tạo dạng nút cho phép tái sử dụng",
-      "description": "Figma giới thiệu Figma Weave cho các nhóm sáng tạo có nhu cầu đầu ra liên tục, dùng các nút kết nối để xử lý việc tạo và chỉnh sửa ảnh, video, hỗ trợ rẽ nhánh khám phá, so sánh nhiều mô hình, hiệu chỉnh màu, ghép nối, và đóng gói quy trình thành Weave tool để cả nhóm chạy bằng một cú nhấp.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
