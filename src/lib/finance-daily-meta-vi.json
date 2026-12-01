@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-02-finance-daily",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2026-12-02",
+      "description": "USD/JPY phá vỡ 160,8 (+0,78%), vàng giảm còn 3604,53 USD/ounce (-0,43%), bạc tăng lên 43,13 USD (+0,42%). Cổ phiếu Mỹ phân hóa trong phiên 1/12: Tesla +2,59% lên 424,46 USD, NVIDIA +2,70% lên 156,67 USD với P/E chỉ 16,96, còn Apple giảm 0,79% còn 351,19 USD và giá mục tiêu của giới phân tích đã thấp hơn giá hiện tại. Fed giữ nguyên 3,50%-3,75% và trì hoãn nhịp giảm lãi suất, ECB giữ 2,5% và gợi ý có thể tăng lãi suất vào tháng 12, LPR Trung Quốc giữ nguyên tháng thứ bảy. A-share giảm toàn diện, ChiNext -2,88%, STAR 50 -3,54%.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-11-30-finance-daily",
       "date": "2026-11-30",
       "author": "瑞哥观势",
@@ -594,29 +614,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-10-28",
       "description": "EUR/USD giảm còn 1.1126 sau phát biểu diều hòa từ biên bản ECB, trong khi Fed tối nay công bố quyết định lãi suất dự kiến giữ nguyên 3.75%-4.00%. Thị trường chứng khoán Mỹ hồi phục nhẹ với AAPL, TSLA, NVDA đều tăng giá, còn cổ phiếu A chứng kiến đợt bán tháo mạnh với STAR 50 giảm 4.80%. Địa chính trị, Mỹ-Trung đang chuyển từ thương mại sang an ninh và bảo hộ tài sản trí tuệ.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-22-finance-daily",
-      "date": "2026-10-22",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô",
-        "Fed",
-        "ECB",
-        "Địa chính trị"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-10-22",
-      "description": "Trước thề quyết định FOMC ngày 28/10, bài phát biểu của Chủ tịch Fed Warsh đẩy xác suất tăng lãi suất tháng 10 từ 27% xuống dưới 15%; ECB tăng lãi suất lần đầu sau ba năm lên 2,50%; Vàng giữ trên 4.116 USD, A-share co hẹp. EUR/USD +0,06% ở 1,1233, NVDA +2,54%.",
       "source": {
         "original": {
           "name": "瑞哥观势",
