@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "2026-12-01-seedaudio-1-5-content-team-reshuffle",
+      "title": {
+        "en": "One Prompt, One Complete Audio Track: How Seed Audio 1.5 Reshapes Content Team Structure",
+        "ja": "プロンプト1つで完成度の高い音声トラックを1本：Seed Audio 1.5 が最後のピースを埋め、コンテンツチームの働き方が変わる",
+        "vi": "Một prompt, một bản âm thanh hoàn chỉnh: Seed Audio 1.5 lấp đầy mảnh ghép cuối cùng, đội ngũ content phải chia lại công việc",
+        "zh-Hans": "一条提示词出一条完整音轨：Seed Audio 1.5 补上最后一块拼图后，内容团队要重新分工",
+        "zh-Hant": "一條提示詞出一條完整音軌：Seed Audio 1.5 補上最後一塊拼圖後，內容團隊要重新分工"
+      },
+      "description": {
+        "en": "On Nov 30 ByteDance released Seed Audio 1.5: first video reference support, generation extended from 2 to 6 minutes, stem separation for voice/SFX/ambience, and dubbing into 30+ languages. A breakdown of the three upgrades, three business scenarios, five pitfalls, and four steps for owners in the next 30 days.",
+        "ja": "11月30日、バイトダンスは Seed Audio 1.5 をリリースした。初の映像参照対応、単回生成が2分から6分へ延長、音声のステム分離、30言語超の映像吹き替えに対応した。本稿では3つのアップグレードを分解し、3つのビジネスシーン、5つの落とし穴、そして今後30日で経営者が行うべき4つの行動を提示する。",
+        "vi": "Ngày 30/11, ByteDance phát hành Seed Audio 1.5: lần đầu hỗ trợ tham chiếu video, thời lượng sinh tăng từ 2 lên 6 phút, tách nhóm âm thanh, và lồng tiếng hơn 30 ngôn ngữ. Bài viết bóc lớp ba nâng cấp, ba kịch bản kinh doanh, năm cạm bẫy và bốn bước nên làm trong 30 ngày tới.",
+        "zh-Hans": "11月30日字节跳动发布 Seed Audio 1.5：首次支持视频参考，单次生成从2分钟延长到6分钟，可分轨输出人声音效环境声，支持30多语种视频翻配。本文拆解三大升级、三个生意场景、五个坑，以及老板30天内该做的四步。",
+        "zh-Hant": "11月30日字節跳動發布 Seed Audio 1.5：首次支援影片參考，單次生成從2分鐘延長到6分鐘，可分軌輸出人聲、音效、環境聲，支援30多語種影片翻配。本文拆解三大升級、三個生意場景、五個坑，以及老闆30天內該做的四步。"
+      },
+      "date": "2026-12-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Audio",
+        "Seed Audio",
+        "ByteDance",
+        "Content Production",
+        "Globalization",
+        "Cost Reduction"
+      ],
+      "categories": [
+        "ai-tools"
+      ]
+    },
+    {
       "slug": "2026-11-30-beginner-cloud-server-guide",
       "title": {
         "en": "Cloud Server for Absolute Beginners: Buy, Connect with SSH, and Get Running",

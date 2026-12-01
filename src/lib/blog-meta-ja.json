@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-01-seedaudio-1-5-content-team-reshuffle",
+      "date": "2026-12-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Audio",
+        "Seed Audio",
+        "ByteDance",
+        "Content Production",
+        "Globalization",
+        "Cost Reduction"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "プロンプト1つで完成度の高い音声トラックを1本：Seed Audio 1.5 が最後のピースを埋め、コンテンツチームの働き方が変わる",
+      "description": "11月30日、バイトダンスは Seed Audio 1.5 をリリースした。初の映像参照対応、単回生成が2分から6分へ延長、音声のステム分離、30言語超の映像吹き替えに対応した。本稿では3つのアップグレードを分解し、3つのビジネスシーン、5つの落とし穴、そして今後30日で経営者が行うべき4つの行動を提示する。"
+    },
+    {
       "slug": "2026-11-30-beginner-cloud-server-guide",
       "date": "2026-11-30",
       "author": "ERIC",

@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-01-seedaudio-1-5-content-team-reshuffle",
+      "date": "2026-12-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Audio",
+        "Seed Audio",
+        "ByteDance",
+        "Content Production",
+        "Globalization",
+        "Cost Reduction"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "一条提示词出一条完整音轨：Seed Audio 1.5 补上最后一块拼图后，内容团队要重新分工",
+      "description": "11月30日字节跳动发布 Seed Audio 1.5：首次支持视频参考，单次生成从2分钟延长到6分钟，可分轨输出人声音效环境声，支持30多语种视频翻配。本文拆解三大升级、三个生意场景、五个坑，以及老板30天内该做的四步。"
+    },
+    {
       "slug": "2026-11-30-beginner-cloud-server-guide",
       "date": "2026-11-30",
       "author": "ERIC",

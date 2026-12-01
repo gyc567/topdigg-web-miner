@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-01-seedaudio-1-5-content-team-reshuffle",
+      "date": "2026-12-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Audio",
+        "Seed Audio",
+        "ByteDance",
+        "Content Production",
+        "Globalization",
+        "Cost Reduction"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "One Prompt, One Complete Audio Track: How Seed Audio 1.5 Reshapes Content Team Structure",
+      "description": "On Nov 30 ByteDance released Seed Audio 1.5: first video reference support, generation extended from 2 to 6 minutes, stem separation for voice/SFX/ambience, and dubbing into 30+ languages. A breakdown of the three upgrades, three business scenarios, five pitfalls, and four steps for owners in the next 30 days."
+    },
+    {
       "slug": "2026-11-30-beginner-cloud-server-guide",
       "date": "2026-11-30",
       "author": "ERIC",
