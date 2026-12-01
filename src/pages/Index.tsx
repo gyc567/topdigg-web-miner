@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { TopDiggXPromo } from "@/components/TopDiggXPromo";
 import { SEO } from "@/components/SEO";
 import { siteConfig } from "@/config/site";
 import { useTranslation } from "react-i18next";
@@ -9,8 +8,6 @@ import { aiProductsDataSource } from "@/lib/ai-products-data";
 import {
   makeSearchActionSchema,
   makeWebsiteSchema,
-  makeOrganization,
-  makeWebApplicationSchema,
 } from "@/lib/jsonld";
 
 const Index = () => {
@@ -29,18 +26,8 @@ const Index = () => {
         jsonLd={[
           makeWebsiteSchema(currentLocale),
           makeSearchActionSchema(),
-          makeWebApplicationSchema({
-            name: "TopDiggX — Tweet Scorer",
-            url: "https://x.topdigg.com/",
-            description:
-              "Real-time on-device tweet scoring across 25 signals (engagement, curiosity, dwell, risk). AI Optimize only on demand.",
-            applicationCategory: "UtilitiesApplication",
-            inLanguage: currentLocale,
-            datePublished: "2026-10-06",
-          }),
         ]}
       />
-      <TopDiggXPromo />
 
       <section className="relative overflow-hidden rounded-2xl border bg-gradient-to-b from-accent to-background p-10 md:p-16 shadow-sm">
         <h1 className="text-4xl md:text-5xl font-extrabold leading-tight mb-4">
