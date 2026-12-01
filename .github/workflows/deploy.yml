@@ -16,7 +16,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
 
       - name: Install dependencies
@@ -33,12 +33,30 @@ jobs:
           restore-keys: |
             prerender-v1-
 
-      # 拉取项目设置（.vercel/project.json 未入库，CI 需要显式提供 org/project id）
-      - name: Pull Vercel environment
-        run: npx vercel@latest pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
+      # 用 GitHub Secrets 写入 .vercel/project.json（勿硬编码 ID；硬编码失效会导致
+      # “Could not retrieve Project Settings” 且生产长期停在旧包）。
+      - name: Link Vercel project
+        run: |
+          test -n "$VERCEL_ORG_ID" && test -n "$VERCEL_PROJECT_ID" && test -n "$VERCEL_TOKEN"
+          mkdir -p .vercel
+          printf '%s\n' "{\"orgId\":\"$VERCEL_ORG_ID\",\"projectId\":\"$VERCEL_PROJECT_ID\"}" > .vercel/project.json
+          echo "Linked org=${VERCEL_ORG_ID:0:12}… project=${VERCEL_PROJECT_ID:0:12}…"
         env:
-          VERCEL_ORG_ID: team_CrV6muN0s3QNDJ3vrabttjLR
-          VERCEL_PROJECT_ID: prj_5vnaBgPn0LKiEBPxWzhKSICpWUAS
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+
+      # 拉取生产环境变量；失败时打印可操作提示（token/权限/项目 ID）
+      - name: Pull Vercel environment
+        run: |
+          if ! npx vercel@latest pull --yes --environment=production --token="$VERCEL_TOKEN"; then
+            echo "::error::vercel pull failed — rotate VERCEL_TOKEN and confirm VERCEL_ORG_ID / VERCEL_PROJECT_ID match the www.topdigg.com project"
+            exit 1
+          fi
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
 
       # vercel build 执行 vercel.json 里的 buildCommand（npm run build，含 prerender），
       # 并打包为 .vercel/output 供 --prebuilt 上传，避免 Vercel 端二次构建。
@@ -46,8 +64,8 @@ jobs:
         run: npx vercel@latest build --prod --token=${{ secrets.VERCEL_TOKEN }}
         env:
           NODE_ENV: production
-          VERCEL_ORG_ID: team_CrV6muN0s3QNDJ3vrabttjLR
-          VERCEL_PROJECT_ID: prj_5vnaBgPn0LKiEBPxWzhKSICpWUAS
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
 
       # Fix target mismatch: vercel build generates target:preview but deploy uses --prod.
       # Patching builds.json allows --prebuilt to work correctly.
@@ -63,8 +81,6 @@ jobs:
           # --prebuilt: upload the already-built .vercel/output without triggering
           # a server-side rebuild. This avoids the 20+ min Chromium prerender
           # on Vercel's infrastructure.
-          # The builds.json target=pproduction fix above is required for this to
-          # work correctly with --prod.
           DEPLOYMENT_URL=$(npx vercel@latest deploy --prod --yes --prebuilt --token=${{ secrets.VERCEL_TOKEN }})
           echo "Deployment URL: $DEPLOYMENT_URL"
 
@@ -85,5 +101,5 @@ jobs:
           # Verify aura-workbench is accessible in the deployed output
           curl -s "$DEPLOYMENT_URL/aura-workbench/" | grep -q "Aura" && echo "✅ aura-workbench verified" || echo "⚠️  aura-workbench check skipped (may need SSR)"
         env:
-          VERCEL_ORG_ID: team_CrV6muN0s3QNDJ3vrabttjLR
-          VERCEL_PROJECT_ID: prj_5vnaBgPn0LKiEBPxWzhKSICpWUAS
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
