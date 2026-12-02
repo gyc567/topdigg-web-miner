@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-03-ai-daily",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Gemini 4 Live đưa độ trễ giọng nói thời gian thực xuống 0,39 giây, cùng ngày sổ sách của OpenAI và dữ liệu của Character.AI cùng lên bàn",
+      "description": "Google phát hành Gemini 4 Live và Gemini 4 Live Translate với độ trễ phản hồi đầu tiên 0,39 giây, nhanh hơn Gemini 3.8 Live hơn ba lần; Amazon phát hành mô hình trọng số mở Ergo 1,1 nghìn tỷ tham số; ở chiều khác, tiền mặt OpenAI tiêu năm nay dự kiến 45 tỷ USD và Character.AI phá sản định giá 21 triệu tài khoản người dùng Mỹ.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-02-ai-daily",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI ra mắt chương trình Grid Protectors, bắt đầu từ khuôn viên trường tại Georgia",
       "description": "OpenAI ra mắt chương trình Grid Protectors, phối hợp với các công ty điện, cơ quan quản lý và nhà hoạch định chính sách, để các khuôn viên tính toán trong tương lai giảm mức tiêu thụ điện khi lưới căng thẳng, với điểm khởi đầu là khuôn viên Effingham County.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-02-ai-daily",
-      "date": "2026-11-02",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 0,
-      "hn_keywords": "",
-      "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
-      "description": "OpenAI 宣布 12 月起将 ChatGPT 聊天与 Codex 用量合并为同一 Token 额度；OpenRouter 发布用 Responses API 在 Linux 沙箱验证 bug 的 AI 代码审查脚本；Claude Code ultrathink 技巧回归。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-03-ai-daily",
+      "title": {
+        "en": "Gemini 4 Live Pushes Real-Time Voice Latency to 0.39 Seconds, and on the Same Day OpenAI's Burn and Character.AI's Data Hit the Table",
+        "ja": "Gemini 4 Live がリアルタイム音声の遅延を 0.39 秒まで引き下げる。同じ日に OpenAI の資金繰りと Character.AI のデータが載る",
+        "vi": "Gemini 4 Live đưa độ trễ giọng nói thời gian thực xuống 0,39 giây, cùng ngày sổ sách của OpenAI và dữ liệu của Character.AI cùng lên bàn",
+        "zh-Hans": "Gemini 4 Live 把实时语音延迟压到 0.39 秒，同一天 OpenAI 的账本和 Character.AI 的数据一起上桌",
+        "zh-Hant": "Gemini 4 Live 把即時語音延遲壓到 0.39 秒，同一天 OpenAI 的帳本和 Character.AI 的資料一起上桌"
+      },
+      "description": {
+        "en": "Google releases Gemini 4 Live and Gemini 4 Live Translate with first-token latency down to 0.39 seconds, over three times faster than Gemini 3.8 Live; Amazon releases the 1.1-trillion-parameter open-weight model Ergo; meanwhile OpenAI's cash burn is projected at $45 billion this year and bankrupt Character.AI is auctioning data on 21 million US accounts.",
+        "ja": "Google が Gemini 4 Live と Gemini 4 Live Translate を発表し、初回応答を 0.39 秒、Gemini 3.8 Live 比で 3 倍以上高速化した。Amazon は 1.1 兆パラメータのオープンウェイトモデル Ergo を公開。一方で OpenAI の今年の現金消費は 450 億ドル、破綻した Character.AI は 2100 万件の米国アカウント情報を売る。",
+        "vi": "Google phát hành Gemini 4 Live và Gemini 4 Live Translate với độ trễ phản hồi đầu tiên 0,39 giây, nhanh hơn Gemini 3.8 Live hơn ba lần; Amazon phát hành mô hình trọng số mở Ergo 1,1 nghìn tỷ tham số; ở chiều khác, tiền mặt OpenAI tiêu năm nay dự kiến 45 tỷ USD và Character.AI phá sản định giá 21 triệu tài khoản người dùng Mỹ.",
+        "zh-Hans": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，首字延迟降到 0.39 秒、比 Gemini 3.8 Live 快三倍以上；Amazon 发布 1.1 万亿参数开放权重模型 Ergo；另一头 OpenAI 今年现金消耗预计 450 亿美元，破产的 Character.AI 拟以 1000 万美元卖出 2100 万美国账户数据。",
+        "zh-Hant": "Google 發布 Gemini 4 Live 與 Gemini 4 Live Translate，首字延遲降到 0.39 秒、比 Gemini 3.8 Live 快三倍以上；Amazon 發布 1.1 兆參數開放權重模型 Ergo；另一頭 OpenAI 今年現金消耗預計 450 億美元，破產的 Character.AI 擬以 1000 萬美元賣出 2100 萬美國帳戶資料。"
+      },
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-02-ai-daily",
       "title": {
         "en": "Amazon ships a 1.1-trillion-parameter open-weight model, and on the same day cryptography and the funding ledger both break",

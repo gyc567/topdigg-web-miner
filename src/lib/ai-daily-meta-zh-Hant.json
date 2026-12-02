@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-03-ai-daily",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Gemini 4 Live 把即時語音延遲壓到 0.39 秒，同一天 OpenAI 的帳本和 Character.AI 的資料一起上桌",
+      "description": "Google 發布 Gemini 4 Live 與 Gemini 4 Live Translate，首字延遲降到 0.39 秒、比 Gemini 3.8 Live 快三倍以上；Amazon 發布 1.1 兆參數開放權重模型 Ergo；另一頭 OpenAI 今年現金消耗預計 450 億美元，破產的 Character.AI 擬以 1000 萬美元賣出 2100 萬美國帳戶資料。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-02-ai-daily",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI 推出 Grid Protectors 計畫，從 Georgia 校園開始支援電網削峰",
       "description": "OpenAI 推出 Grid Protectors 計畫，與電力公司、監管機構和政策制定者合作，讓未來算力校園在電網緊張時降低用電需求，首站為 Effingham County 校園。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-02-ai-daily",
-      "date": "2026-11-02",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 0,
-      "hn_keywords": "",
-      "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
-      "description": "OpenAI 宣布 12 月起将 ChatGPT 聊天与 Codex 用量合并为同一 Token 额度；OpenRouter 发布用 Responses API 在 Linux 沙箱验证 bug 的 AI 代码审查脚本；Claude Code ultrathink 技巧回归。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

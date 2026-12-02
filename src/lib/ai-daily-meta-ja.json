@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-03-ai-daily",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Gemini 4 Live がリアルタイム音声の遅延を 0.39 秒まで引き下げる。同じ日に OpenAI の資金繰りと Character.AI のデータが載る",
+      "description": "Google が Gemini 4 Live と Gemini 4 Live Translate を発表し、初回応答を 0.39 秒、Gemini 3.8 Live 比で 3 倍以上高速化した。Amazon は 1.1 兆パラメータのオープンウェイトモデル Ergo を公開。一方で OpenAI の今年の現金消費は 450 億ドル、破綻した Character.AI は 2100 万件の米国アカウント情報を売る。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-02-ai-daily",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI が Grid Protectors プログラムを発表、Georgia キャンパスから電力のピーク抑制へ",
       "description": "OpenAI は Grid Protectors プログラムを発表し、電力会社・規制当局・政策立案者と連携し、系統が逼迫した際に将来の計算キャンパスの電力需要を下げるため Effingham County キャンパスで運用を開始する予定。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-02-ai-daily",
-      "date": "2026-11-02",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 0,
-      "hn_keywords": "",
-      "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
-      "description": "OpenAI 宣布 12 月起将 ChatGPT 聊天与 Codex 用量合并为同一 Token 额度；OpenRouter 发布用 Responses API 在 Linux 沙箱验证 bug 的 AI 代码审查脚本；Claude Code ultrathink 技巧回归。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-03-ai-daily",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Gemini 4 Live Pushes Real-Time Voice Latency to 0.39 Seconds, and on the Same Day OpenAI's Burn and Character.AI's Data Hit the Table",
+      "description": "Google releases Gemini 4 Live and Gemini 4 Live Translate with first-token latency down to 0.39 seconds, over three times faster than Gemini 3.8 Live; Amazon releases the 1.1-trillion-parameter open-weight model Ergo; meanwhile OpenAI's cash burn is projected at $45 billion this year and bankrupt Character.AI is auctioning data on 21 million US accounts.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-02-ai-daily",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI Launches the Grid Protectors Program, Starting with a Georgia Campus",
       "description": "OpenAI launches the Grid Protectors program, working with utilities, regulators, and policymakers so future compute campuses can reduce power draw when the grid is tight, with the first site at the Effingham County campus.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-02-ai-daily",
-      "date": "2026-11-02",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 0,
-      "hn_keywords": "",
-      "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
-      "description": "OpenAI 宣布 12 月起将 ChatGPT 聊天与 Codex 用量合并为同一 Token 额度；OpenRouter 发布用 Responses API 在 Linux 沙箱验证 bug 的 AI 代码审查脚本；Claude Code ultrathink 技巧回归。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
