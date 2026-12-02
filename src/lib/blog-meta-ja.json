@@ -20,6 +20,24 @@
       "description": "DeepSeek が Huawei Ascend 向けのプロダクション級推論コードをオープンソース公開し、実際の稼働データも公開。アセン 950DT は1カード1時間あたり117.9元、キャッシュヒット率97.20%、ピークとオフピークの価格差は2倍。見落とされがちな3つの真実を分解し、経営者が再計算すべき3つの勘定を示します。"
     },
     {
+      "slug": "2026-12-02-george-hotz-ai-safety",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "George Hotz",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "ホッツは降参していない。経営者も待ってはいけない：AIが人間を上回った後、新しい入口が三つ開く",
+      "description": "George Hotzは12月1日にブログを公開し、「完全に折れた」という推測に応えた。核心的な判断は「RSIは無制限に起きない」、今ある红利は「AIですべてのソフトウェアを最適化する」である。経営者向けの三つの結論と、四つの「待つな」。"
+    },
+    {
       "slug": "2026-12-02-short-drama-signal-bandwidth",
       "date": "2026-12-02",
       "author": "瑞哥观势",

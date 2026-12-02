@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-02T10:54:14.673Z
+Generated: 2026-12-02T12:16:47.059Z
 
 ## Site Overview
 
@@ -29,6 +29,12 @@ URL: https://topdigg.com/blog/2026-12-02-ascend-inference-economics | Date: 2026
 Tags: AI Inference, Ascend, NVIDIA, DeepSeek, Domestic Compute, Cost Optimization, Open Source
 
 DeepSeek's open-sourced DeepInfer on Ascend shows ¥117.9 revenue per card-hour versus ¥318.1 for NVIDIA SM100. Here are the three bills a boss should recalculate.
+
+### Hotz Has Not Given Up, and Neither Should Business Owners: Now That AI Is Smarter Than Us, Three New Doors Are Opening
+URL: https://topdigg.com/blog/2026-12-02-george-hotz-ai-safety | Date: 2026-12-02 | Author: 瑞哥观势
+Tags: AI Safety, Artificial Intelligence, George Hotz, AI Trends, Cost Reduction, Tech Strategy
+
+George Hotz published a blog post on December 1 responding to claims he had given up. His core call: RSI does not happen without bounds, and the real dividend is using AI to optimize all software. Three takeaways and four things business owners should not wait for.
 
 ### Short Dramas Don't Lack an Audience, They Lack Things That Haven't Been Filmed Yet
 URL: https://topdigg.com/blog/2026-12-02-short-drama-signal-bandwidth | Date: 2026-12-02 | Author: 瑞哥观势
@@ -77,12 +83,6 @@ URL: https://topdigg.com/blog/2026-11-29-inkworks-skill | Date: 2026-11-29 | Aut
 Tags: open-source-project-analysis, ai-tools, 3d-visualization, technical-explanation, content-production, interactive-demo
 
 inkworks-skill is a 572-star MIT-licensed open source project that looks like a 3D modeling tool but actually delivers a credibility mechanism for content production. Its output is not a model or a video but a machine-checkable explanation: one driver angle controls everything, every phase states wh
-
-### Stop Using AI to Do Stupid Things Faster: An AI Company CEO Breaks Down the 5 Shifts for 2027
-URL: https://topdigg.com/blog/2026-11-24-ai-agent-2027-shifts | Date: 2026-11-24 | Author: 瑞哥观势
-Tags: ai-applications, enterprise-ai, ai-agents, cost-optimization, management-methods
-
-In a 9-minute interview, Every cofounder Dan Shipper walks through five shifts in thinking: find the single constraint, you plus AI beats your team plus AI, role design beats prompt engineering, data equity is the real moat, and no learning loop means it is not an agent.
 
 ## AI Product Analyses (latest 5)
 
@@ -179,4 +179,4 @@ Top Twitter accounts for growth and entrepreneurship:
 - Andrew Chen (@andrewchen): https://x.com/andrewchen
 
 ---
-End of llms.txt | 225 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 226 blog posts | 4 Twitter analyses | 7 AI products

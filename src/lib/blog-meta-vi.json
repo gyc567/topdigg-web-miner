@@ -20,6 +20,24 @@
       "description": "DeepSeek mở mã nguồn mã hoá suy luận mức sản xuất cho Ascend (Huawei) và công bố dữ liệu vận hành thật: Ascend 950DT mang về 117.9 yuan mỗi card mỗi giờ, tỷ lệ trúng cache 97.20%, chênh lệch giá giờ cao điểm gấp đôi. Bài viết bóc ba sự thật bị chôn giấu và đưa ra ba cuốn sổ mà chủ doanh nghiệp cần tính lại."
     },
     {
+      "slug": "2026-12-02-george-hotz-ai-safety",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "George Hotz",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "Hotz chưa đầu hàng, và doanh nhân cũng không nên đứng chờ: Sau khi AI vượt qua con người, ba cửa mới đang mở",
+      "description": "George Hotz đăng blog ngày 1 tháng 12 để đáp lại suy đoán rằng anh đã hoàn toàn cam chịu. Phán đoán cốt lõi: RSI không xảy ra không có giới hạn, và lợi ích thật là dùng AI để tối ưu mọi phần mềm. Ba kết luận và bốn việc doanh nhân không nên chờ."
+    },
+    {
       "slug": "2026-12-02-short-drama-signal-bandwidth",
       "date": "2026-12-02",
       "author": "瑞哥观势",

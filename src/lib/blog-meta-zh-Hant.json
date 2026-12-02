@@ -20,6 +20,24 @@
       "description": "DeepSeek 開源昇騰生產級推理代碼並公布真實線上數據：昇騰 950DT 每卡每小時收入 117.9 元，97.20% 緩存命中率，峰谷價差兩倍。本文拆解三個被埋起來的真相，並給出老闆該重算的三筆帳。"
     },
     {
+      "slug": "2026-12-02-george-hotz-ai-safety",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "George Hotz",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "霍茲沒認輸，老闆更不能等：AI 比人強之後，三個新入口正在打開",
+      "description": "George Hotz 12月1日發文回應「徹底認輸」的猜測，核心判斷是：RSI 不會無邊界發生，眼下的真紅利是用 AI 最佳化所有軟體。本文給老闆三條結論、四件別等的事。"
+    },
+    {
       "slug": "2026-12-02-short-drama-signal-bandwidth",
       "date": "2026-12-02",
       "author": "瑞哥观势",

@@ -32,6 +32,36 @@
       ]
     },
     {
+      "slug": "2026-12-02-george-hotz-ai-safety",
+      "title": {
+        "en": "Hotz Has Not Given Up, and Neither Should Business Owners: Now That AI Is Smarter Than Us, Three New Doors Are Opening",
+        "ja": "ホッツは降参していない。経営者も待ってはいけない：AIが人間を上回った後、新しい入口が三つ開く",
+        "vi": "Hotz chưa đầu hàng, và doanh nhân cũng không nên đứng chờ: Sau khi AI vượt qua con người, ba cửa mới đang mở",
+        "zh-Hans": "霍兹没认输，老板更不能等：AI 比人强之后，三个新入口正在打开",
+        "zh-Hant": "霍茲沒認輸，老闆更不能等：AI 比人強之後，三個新入口正在打開"
+      },
+      "description": {
+        "en": "George Hotz published a blog post on December 1 responding to claims he had given up. His core call: RSI does not happen without bounds, and the real dividend is using AI to optimize all software. Three takeaways and four things business owners should not wait for.",
+        "ja": "George Hotzは12月1日にブログを公開し、「完全に折れた」という推測に応えた。核心的な判断は「RSIは無制限に起きない」、今ある红利は「AIですべてのソフトウェアを最適化する」である。経営者向けの三つの結論と、四つの「待つな」。",
+        "vi": "George Hotz đăng blog ngày 1 tháng 12 để đáp lại suy đoán rằng anh đã hoàn toàn cam chịu. Phán đoán cốt lõi: RSI không xảy ra không có giới hạn, và lợi ích thật là dùng AI để tối ưu mọi phần mềm. Ba kết luận và bốn việc doanh nhân không nên chờ.",
+        "zh-Hans": "George Hotz 12月1日发文回应“彻底认输”的猜测，核心判断是：RSI 不会无边界发生，眼下的真红利是用 AI 优化所有软件。本文给老板三条结论、四件别等的事。",
+        "zh-Hant": "George Hotz 12月1日發文回應「徹底認輸」的猜測，核心判斷是：RSI 不會無邊界發生，眼下的真紅利是用 AI 最佳化所有軟體。本文給老闆三條結論、四件別等的事。"
+      },
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "George Hotz",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ]
+    },
+    {
       "slug": "2026-12-02-short-drama-signal-bandwidth",
       "title": {
         "en": "Short Dramas Don't Lack an Audience, They Lack Things That Haven't Been Filmed Yet",
