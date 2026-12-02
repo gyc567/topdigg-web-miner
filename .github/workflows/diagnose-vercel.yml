@@ -58,23 +58,6 @@ jobs:
           npx vercel@latest domains ls --token="$VERCEL_TOKEN" 2>&1 | head -20
 
       - name: Raw Vercel REST API probe
-      - name: Deployment history via v6 API (is there a working deploy path?)
-        if: ${{ inputs.mode == 'deploys' }}
-        env:
-          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
-          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-        run: |
-          echo "### GET /v6/deployments (no teamId)"
-          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
-            "https://api.vercel.com/v6/deployments?limit=5" | head -c 2500
-          echo ""
-          echo "### GET /v6/deployments?teamId=$VERCEL_ORG_ID"
-          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
-            "https://api.vercel.com/v6/deployments?teamId=$VERCEL_ORG_ID&limit=5" | head -c 2500
-          echo ""
-          echo "### GET /v2/domains"
-          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
-            "https://api.vercel.com/v2/domains" | head -c 1200
         if: ${{ inputs.mode == 'api' }}
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
@@ -104,3 +87,21 @@ jobs:
           echo "### GET /v13/deployments?teamId=\$ORG_ID"
           curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
             "https://api.vercel.com/v13/deployments?teamId=$VERCEL_ORG_ID&limit=3" | head -40
+
+      - name: Deployment history and domains via v6/v2 API
+        if: ${{ inputs.mode == 'deploys' }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+        run: |
+          echo "### GET /v6/deployments (no teamId)"
+          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v6/deployments?limit=5" | head -c 2000
+          echo ""
+          echo "### GET /v6/deployments?teamId=ORG"
+          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v6/deployments?teamId=$VERCEL_ORG_ID&limit=5" | head -c 2000
+          echo ""
+          echo "### GET /v2/domains"
+          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v2/domains" | head -c 1000
