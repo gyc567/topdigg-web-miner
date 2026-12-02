@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-03-finance-daily",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2026-12-03",
+      "description": "USD/JPY tăng lên 160,82 (+0,75%), vàng lên 3657,50 USD/ounce (+1,04%), bạc tăng 44,48 USD (+3,59%). Cổ phiếu Mỹ phân hóa trong phiên 2/12: NVIDIA giảm 3,01% còn 151,72 USD với P/E chỉ 16,42 nhưng giá mục tiêu của giới phân tích là 239 USD, Apple giảm 0,07% còn 350,95 USD khi mục tiêu 347 USD đã thấp hơn giá hiện tại, Tesla tăng 0,03% lên 424,59 USD với P/E 466 lần. Fed giảm 25 điểm cơ bản với tỷ lệ 9-3 ngày 10/12 và khởi động lại việc mua 40 tỷ USD trái phiếu kho bạc Mỹ hằng tháng, ECB giữ nguyên lãi suất tiền gửi 2,50% dù đã thảo luận tăng lãi suất, LPR Trung Quốc giữ nguyên tháng thứ 18 trong khi Trung Quốc bắt đầu chuyển cơ sở tính lãi suất vay từ LPR sang DR001. A-share bật tăng đồng loạt, STAR 50 tăng 1,90%, ChiNext tăng 0,62%.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-02-finance-daily",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -591,29 +611,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-03",
       "description": "Fed giữ nguyên lãi suất 3.75%-4.00% ngày 28/10, ECB tạm dừng sau hai lần tăng, dầu thảm trên 5.05% về 96.23 USD. EUR/USD ở 1.1195, NVDA giảm về 202.06 USD với RSI chỉ 26.9, STAR 50 của Trung Quốc giảm mạnh 4.35%. Mỹ và Trung Quốc đạt thỏa thuận giảm thuế đối ứng 30 tỷ USD.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-28-finance-daily",
-      "date": "2026-10-28",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô",
-        "Fed",
-        "ECB",
-        "Địa chính trị"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-10-28",
-      "description": "EUR/USD giảm còn 1.1126 sau phát biểu diều hòa từ biên bản ECB, trong khi Fed tối nay công bố quyết định lãi suất dự kiến giữ nguyên 3.75%-4.00%. Thị trường chứng khoán Mỹ hồi phục nhẹ với AAPL, TSLA, NVDA đều tăng giá, còn cổ phiếu A chứng kiến đợt bán tháo mạnh với STAR 50 giảm 4.80%. Địa chính trị, Mỹ-Trung đang chuyển từ thương mại sang an ninh và bảo hộ tài sản trí tuệ.",
       "source": {
         "original": {
           "name": "瑞哥观势",

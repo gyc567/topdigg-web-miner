@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-03-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-03",
+        "ja": "デイリー金融ブリーフ | 2026-12-03",
+        "vi": "Bản tin tài chính hằng ngày | 2026-12-03",
+        "zh-Hans": "每日财经简报 | 2026-12-03",
+        "zh-Hant": "每日財經簡報 | 2026-12-03"
+      },
+      "description": {
+        "en": "USD/JPY pushed up to 160.82 (+0.75%), gold rose to $3657.50/oz (+1.04%), silver jumped to $44.48/oz (+3.59%). US equities split on Dec 2: NVIDIA fell 3.01% to $151.72 on just a 16.42 P/E while analyst targets sit at $239, Apple slipped 0.07% to $350.95 with the $347 consensus target now below the share price, and Tesla edged up 0.03% to $424.59 on a 466 P/E. The Fed cut 25 basis points 9-3 on Dec 10 and restarted $40bn of monthly bill purchases, the ECB held the deposit rate at 2.50% despite discussing a hike, and China's LPR stayed flat for an 18th month while the central bank began shifting loan pricing from LPR to DR001. Chinese A-shares rebounded across the board, with the STAR 50 up 1.90% and the ChiNext index up 0.62%.",
+        "ja": "ドル円は160.82まで上昇して+0.75%、ゴールドは3657.50ドル/オンスで+1.04%、シルバーは44.48ドルで+3.59%。米国株式は12月2日に方向が分かれ、NVIDIAは-3.01%で151.72ドルとなったがPERは16.42に過ぎずアナリストの目標株価は239ドル、Appleは-0.07%で350.95ドルで目標株価347ドルはすでに現在値を下回った、Teslaは+0.03%で424.59ドルだがPERは466倍に達する。FRBは12月10日に9対3で25ベーシスポイントの利下げを行い、同時に毎月400億ドルの国庫証券購入を再開した。ECBは預金利率2.50%を据え置いたまま利上げを協議した。中国のLPRは18か月連続で据え置き、貸出金利の基準をLPRからDR001へ移行する作業が始まった。A株は全面反転し、科創ボードは+1.90%、創業板指数は+0.62%となった。",
+        "vi": "USD/JPY tăng lên 160,82 (+0,75%), vàng lên 3657,50 USD/ounce (+1,04%), bạc tăng 44,48 USD (+3,59%). Cổ phiếu Mỹ phân hóa trong phiên 2/12: NVIDIA giảm 3,01% còn 151,72 USD với P/E chỉ 16,42 nhưng giá mục tiêu của giới phân tích là 239 USD, Apple giảm 0,07% còn 350,95 USD khi mục tiêu 347 USD đã thấp hơn giá hiện tại, Tesla tăng 0,03% lên 424,59 USD với P/E 466 lần. Fed giảm 25 điểm cơ bản với tỷ lệ 9-3 ngày 10/12 và khởi động lại việc mua 40 tỷ USD trái phiếu kho bạc Mỹ hằng tháng, ECB giữ nguyên lãi suất tiền gửi 2,50% dù đã thảo luận tăng lãi suất, LPR Trung Quốc giữ nguyên tháng thứ 18 trong khi Trung Quốc bắt đầu chuyển cơ sở tính lãi suất vay từ LPR sang DR001. A-share bật tăng đồng loạt, STAR 50 tăng 1,90%, ChiNext tăng 0,62%.",
+        "zh-Hans": "美元兑日元冲上 160.82（+0.75%），黄金 3657.50 美元/盎司（+1.04%），白银 44.48 美元（+3.59%）。美股 12 月 2 日收盘分化：NVIDIA -3.01% 至 151.72 美元、市盈率仅 16.42 但分析师目标价高达 239 美元，Apple -0.07% 至 350.95 美元、目标价 347 美元已低于现价，Tesla +0.03% 至 424.59 美元、市盈率 466 倍。美联储 12 月 10 日以 9 比 3 降息 25 个基点并重启每月 400 亿美元短债购买，欧央行维持存款利率 2.50% 不变但会上讨论过加息，中国 LPR 连续 18 个月持平并启动定价基准从 LPR 向 DR001 转型。A 股 12 月 2 日全线反弹，科创 50 +1.90%、创业板指 +0.62%。",
+        "zh-Hant": "美元兌日圓衝上 160.82（+0.75%），黃金 3657.50 美元/盎司（+1.04%），白銀 44.48 美元（+3.59%）。美股 12 月 2 日收盤分化：NVIDIA -3.01% 至 151.72 美元、本益比僅 16.42 但分析師目標價高達 239 美元，Apple -0.07% 至 350.95 美元、目標價 347 美元已低於現價，Tesla +0.03% 至 424.59 美元、本益比 466 倍。聯準會 12 月 10 日以 9 比 3 降息 25 個基點並重啟每月 400 億美元短債購買，歐洲央行維持存款利率 2.50% 不變但會上討論過升息，中國 LPR 連續 18 個月持平並啟動定價基準從 LPR 向 DR001 轉型。A 股 12 月 2 日全線反彈，科創 50 +1.90%、創業板指 +0.62%。"
+      },
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "總體經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥観勢",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-02-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-02",

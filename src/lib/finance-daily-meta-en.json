@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-03-finance-daily",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-03",
+      "description": "USD/JPY pushed up to 160.82 (+0.75%), gold rose to $3657.50/oz (+1.04%), silver jumped to $44.48/oz (+3.59%). US equities split on Dec 2: NVIDIA fell 3.01% to $151.72 on just a 16.42 P/E while analyst targets sit at $239, Apple slipped 0.07% to $350.95 with the $347 consensus target now below the share price, and Tesla edged up 0.03% to $424.59 on a 466 P/E. The Fed cut 25 basis points 9-3 on Dec 10 and restarted $40bn of monthly bill purchases, the ECB held the deposit rate at 2.50% despite discussing a hike, and China's LPR stayed flat for an 18th month while the central bank began shifting loan pricing from LPR to DR001. Chinese A-shares rebounded across the board, with the STAR 50 up 1.90% and the ChiNext index up 0.62%.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-02-finance-daily",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -591,29 +611,6 @@
       ],
       "title": "Daily Financial Briefing | 2026-11-03",
       "description": "The Fed held rates at 3.75%-4.00% on Oct 28, the ECB paused after two hikes, and crude oil plunged 5.05% to $96.23. EUR/USD sits at 1.1195, NVDA slipped to $202.06 with RSI at just 26.9, and China's STAR 50 tumbled 4.35%. The US and China reached a $30 billion reciprocal tariff arrangement.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-10-28-finance-daily",
-      "date": "2026-10-28",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics",
-        "Federal Reserve",
-        "ECB",
-        "Geopolitics"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-10-28",
-      "description": "EUR/USD slipped below 1.1130 to 1.1126 after hawkish ECB minutes, while the Fed decision tonight is expected to hold the federal funds target range at 3.75%-4.00% with the December path hinging on Chair Warsh's wording. US tech stocks remain split, with AAPL near its 52-week high on a 39.8x TTM P/E and analyst targets below spot, NVDA offering the best risk-reward at 27.6x, and gold back above $4,000. The most important geopolitical event is the US Senate's 2027 defense bill with over $1 trillion in China-targeted provisions, signaling that the US-China contest is shifting from trade to security.",
       "source": {
         "original": {
           "name": "瑞哥观势",
