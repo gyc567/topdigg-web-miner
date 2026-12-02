@@ -105,3 +105,18 @@ jobs:
           echo "### GET /v2/domains"
           curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
             "https://api.vercel.com/v2/domains" | head -c 1000
+
+      - name: Try pull with explicit scope flags
+        if: ${{ inputs.mode == 'scopepull' }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: |
+          mkdir -p /tmp/vp && cd /tmp/vp && rm -rf .vercel
+          echo "### pull --scope gyc567s-projects"
+          npx vercel@latest pull --yes --environment=production --scope gyc567s-projects --token="$VERCEL_TOKEN" 2>&1 | tail -12
+          echo "### pull --scope gyc567"
+          npx vercel@latest pull --yes --environment=production --scope gyc567 --token="$VERCEL_TOKEN" 2>&1 | tail -12
+          echo "### whoami --scope gyc567s-projects"
+          npx vercel@latest whoami --token="$VERCEL_TOKEN" --scope gyc567s-projects 2>&1 | head -5
