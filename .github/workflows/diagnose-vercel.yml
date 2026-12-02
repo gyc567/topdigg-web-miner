@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "teams = list teams the token can see; pull = try vercel pull"
+        description: "teams = list teams; pull = vercel pull with explicit scope; scope = what can THIS token actually access (no .vercel link)"
         required: true
         default: "teams"
 
@@ -38,9 +38,29 @@ jobs:
         run: |
           mkdir -p .vercel
           printf '%s\n' "{\"orgId\":\"$VERCEL_ORG_ID\",\"projectId\":\"$VERCEL_PROJECT_ID\"}" > .vercel/project.json
-          echo "--- project.json written ---"
-          cat .vercel/project.json
-          echo "--- vercel pull ---"
           npx vercel@latest pull --yes --environment=production --token="$VERCEL_TOKEN" 2>&1 | tail -20
           echo "--- vercel project ls ---"
           npx vercel@latest project ls --token="$VERCEL_TOKEN" 2>&1 | head -30
+
+      - name: Discover what this token CAN access (no .vercel link)
+        if: ${{ inputs.mode == 'scope' }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          echo "=== whoami ==="
+          npx vercel@latest whoami --token="$VERCEL_TOKEN" 2>&1 | head -10
+          echo ""
+          echo "=== teams list ==="
+          npx vercel@latest teams list --token="$VERCEL_TOKEN" 2>&1 | head -20
+          echo ""
+          echo "=== project ls (from UNLINKED dir, so token's own scope) ==="
+          mkdir -p /tmp/vercel-probe
+          cd /tmp/vercel-probe
+          rm -rf .vercel
+          npx vercel@latest project ls --token="$VERCEL_TOKEN" 2>&1 | head -40
+          echo ""
+          echo "=== ls (deployments in token's own scope) ==="
+          npx vercel@latest ls --token="$VERCEL_TOKEN" 2>&1 | head -40
+          echo ""
+          echo "=== domains ==="
+          npx vercel@latest domains ls --token="$VERCEL_TOKEN" 2>&1 | head -20
