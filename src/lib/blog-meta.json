@@ -1,6 +1,67 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-ascend-inference-economics",
+      "title": {
+        "en": "¥118 per Card per Hour: Domestic Compute Passes the Math for the First Time, and the Three Bills Your Business Should Recalculate",
+        "ja": "1カード1時間あたり118元：国産演算力で初めて帳尻が合う、経営者が再計算すべき3つの勘定",
+        "vi": "118 yuan mỗi card mỗi giờ: lần đầu tiên sức tính toán nội địa có lãi, ba cuốn sổ mà chủ doanh nghiệp cần tính lại",
+        "zh-Hans": "每卡每小时 118 元：国产算力第一次算得过账，老板该重算的三笔账",
+        "zh-Hant": "每卡每小時 118 元：國產算力第一次算得過帳，老闆該重算的三筆帳"
+      },
+      "description": {
+        "en": "DeepSeek's open-sourced DeepInfer on Ascend shows ¥117.9 revenue per card-hour versus ¥318.1 for NVIDIA SM100. Here are the three bills a boss should recalculate.",
+        "ja": "DeepSeek が Huawei Ascend 向けのプロダクション級推論コードをオープンソース公開し、実際の稼働データも公開。アセン 950DT は1カード1時間あたり117.9元、キャッシュヒット率97.20%、ピークとオフピークの価格差は2倍。見落とされがちな3つの真実を分解し、経営者が再計算すべき3つの勘定を示します。",
+        "vi": "DeepSeek mở mã nguồn mã hoá suy luận mức sản xuất cho Ascend (Huawei) và công bố dữ liệu vận hành thật: Ascend 950DT mang về 117.9 yuan mỗi card mỗi giờ, tỷ lệ trúng cache 97.20%, chênh lệch giá giờ cao điểm gấp đôi. Bài viết bóc ba sự thật bị chôn giấu và đưa ra ba cuốn sổ mà chủ doanh nghiệp cần tính lại.",
+        "zh-Hans": "DeepSeek 开源昇腾生产级推理代码并公布真实线上数据：昇腾 950DT 每卡每小时收入 117.9 元，97.20% 缓存命中率，峰谷价差两倍。本文拆解三个被埋起来的真相，并给出老板该重算的三笔账。",
+        "zh-Hant": "DeepSeek 開源昇騰生產級推理代碼並公布真實線上數據：昇騰 950DT 每卡每小時收入 117.9 元，97.20% 緩存命中率，峰谷價差兩倍。本文拆解三個被埋起來的真相，並給出老闆該重算的三筆帳。"
+      },
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Inference",
+        "Ascend",
+        "NVIDIA",
+        "DeepSeek",
+        "Domestic Compute",
+        "Cost Optimization",
+        "Open Source"
+      ],
+      "categories": [
+        "policy-industry"
+      ]
+    },
+    {
+      "slug": "2026-12-02-short-drama-signal-bandwidth",
+      "title": {
+        "en": "Short Dramas Don't Lack an Audience, They Lack Things That Haven't Been Filmed Yet",
+        "ja": "ショートドラマに観客は足りない。足りないのは、まだ誰も撮っていないものだ",
+        "vi": "Phim ngắn không thiếu khán giả, thiếu là những gì còn chưa được quay",
+        "zh-Hans": "短剧不缺观众，缺的是还没被拍出来的东西",
+        "zh-Hant": "短劇不缺觀眾，缺的是還沒被拍出來的東西"
+      },
+      "description": {
+        "en": "On December 1, China's broadcast regulator ordered platforms to sharply cut the share of CEO, rebirth, comeback, sweet romance and time-travel dramas. Short drama is a final consumption good, and its demand signal is being compressed. Here is where the signal bandwidth went.",
+        "ja": "国家放送総局は12月1日、マイクロドラマ专项治理推進会議を開催し、「霸道社長」「再誕」「巻き返し」「甘々宠溺」「タイムスリップ」の比率大幅削減を指示した。ショートドラマは最終消費財であり、その需要信号は圧縮されつつある。信号の帯域はどこへ消えたのか、経営者のための解説。",
+        "vi": "Ngày 1 tháng 12, cơ quan quản lý radio truyền hình Trung Quốc yêu cầu giảm mạnh tỷ trọng các thể loại tổng tài, tái sinh, phản công, ngọt ngào và xuyên không gian. Phim ngắn là hàng tiêu dùng cuối, tín hiệu nhu cầu đang bị nén. Băng thông tín hiệu đã đi đâu?",
+        "zh-Hans": "广电总局 12 月 1 日召开微短剧专项治理推进会，要求大幅降低霸总、重生、逆袭、甜宠、穿越占比。短剧是最终消费品，它的需求信号正在被压缩。给老板讲清楚信号带宽去哪了。",
+        "zh-Hant": "廣電總局 12 月 1 日召開微短劇專項治理推進會，要求大幅降低霸總、重生、逆襲、甜寵、穿越占比。短劇是最終消費品，它的需求信號正在被壓縮。這篇給老闆講清楚信號帶寬去哪了。"
+      },
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "Micro Drama",
+        "Short Drama",
+        "Content Industry",
+        "Regulation",
+        "AI Content",
+        "Market Signals"
+      ],
+      "categories": [
+        "policy-industry"
+      ]
+    },
+    {
       "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
       "title": {
         "en": "Compute Hegemony Is Taking Shape: Three Fates for China, the US and Europe, and the Bill Your Boss Should Run",
@@ -27,7 +88,6 @@
         "Strategy"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ]
     },
@@ -4505,7 +4565,6 @@
         "Open Source"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ]
     },
@@ -4576,7 +4635,6 @@
         "Machine Learning"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ]
     },
@@ -4744,7 +4802,6 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ]
     },

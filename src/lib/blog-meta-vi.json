@@ -1,6 +1,43 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-ascend-inference-economics",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Inference",
+        "Ascend",
+        "NVIDIA",
+        "DeepSeek",
+        "Domestic Compute",
+        "Cost Optimization",
+        "Open Source"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "118 yuan mỗi card mỗi giờ: lần đầu tiên sức tính toán nội địa có lãi, ba cuốn sổ mà chủ doanh nghiệp cần tính lại",
+      "description": "DeepSeek mở mã nguồn mã hoá suy luận mức sản xuất cho Ascend (Huawei) và công bố dữ liệu vận hành thật: Ascend 950DT mang về 117.9 yuan mỗi card mỗi giờ, tỷ lệ trúng cache 97.20%, chênh lệch giá giờ cao điểm gấp đôi. Bài viết bóc ba sự thật bị chôn giấu và đưa ra ba cuốn sổ mà chủ doanh nghiệp cần tính lại."
+    },
+    {
+      "slug": "2026-12-02-short-drama-signal-bandwidth",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "Micro Drama",
+        "Short Drama",
+        "Content Industry",
+        "Regulation",
+        "AI Content",
+        "Market Signals"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "Phim ngắn không thiếu khán giả, thiếu là những gì còn chưa được quay",
+      "description": "Ngày 1 tháng 12, cơ quan quản lý radio truyền hình Trung Quốc yêu cầu giảm mạnh tỷ trọng các thể loại tổng tài, tái sinh, phản công, ngọt ngào và xuyên không gian. Phim ngắn là hàng tiêu dùng cuối, tín hiệu nhu cầu đang bị nén. Băng thông tín hiệu đã đi đâu?"
+    },
+    {
       "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -13,7 +50,6 @@
         "Strategy"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Hegemon tính toán đang thành hình: ba số phận của Mỹ, Trung Quốc, châu Âu, và bài toán mà lãnh đạo phải tự tính",
@@ -3127,7 +3163,6 @@
         "Open Source"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Phân Tích Chuyên Sâu Bộ Công Cụ Tăng Cường Claude Code: gstack · Superpowers · Compound Engineering · ECC — Biến Trợ Lý AI Thành Đội Ngũ Kỹ Thuật Ảo 20 Người Của Bạn",
@@ -3174,7 +3209,6 @@
         "Machine Learning"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Phân tích chuyên sâu Harbor Framework: Xây cho AI một 'trường thi' — Hành trình tiến hóa từ Turing-Bench đến Harbor",
@@ -3284,7 +3318,6 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Codex-Orchestration Phân tích sâu: Cách một plugin đưa Fable 5, Opus 5, Kimi K3 vào Codex để mỗi AI đảm nhận vai trò khác nhau hợp tác phát triển",

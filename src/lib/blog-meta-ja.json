@@ -1,6 +1,43 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-ascend-inference-economics",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Inference",
+        "Ascend",
+        "NVIDIA",
+        "DeepSeek",
+        "Domestic Compute",
+        "Cost Optimization",
+        "Open Source"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "1カード1時間あたり118元：国産演算力で初めて帳尻が合う、経営者が再計算すべき3つの勘定",
+      "description": "DeepSeek が Huawei Ascend 向けのプロダクション級推論コードをオープンソース公開し、実際の稼働データも公開。アセン 950DT は1カード1時間あたり117.9元、キャッシュヒット率97.20%、ピークとオフピークの価格差は2倍。見落とされがちな3つの真実を分解し、経営者が再計算すべき3つの勘定を示します。"
+    },
+    {
+      "slug": "2026-12-02-short-drama-signal-bandwidth",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "Micro Drama",
+        "Short Drama",
+        "Content Industry",
+        "Regulation",
+        "AI Content",
+        "Market Signals"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "ショートドラマに観客は足りない。足りないのは、まだ誰も撮っていないものだ",
+      "description": "国家放送総局は12月1日、マイクロドラマ专项治理推進会議を開催し、「霸道社長」「再誕」「巻き返し」「甘々宠溺」「タイムスリップ」の比率大幅削減を指示した。ショートドラマは最終消費財であり、その需要信号は圧縮されつつある。信号の帯域はどこへ消えたのか、経営者のための解説。"
+    },
+    {
       "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -13,7 +50,6 @@
         "Strategy"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "演算力の覇権が形作られつつある：米・中・欧の3つの運命と、経営者が勘定すべき数字",
@@ -3127,7 +3163,6 @@
         "Open Source"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Claude Code 拡張フルセット徹底解説：gstack · Superpowers · Compound Engineering · ECC — AI アシスタントを 20 人分の仮想エンジニアリングチームに変える",
@@ -3174,7 +3209,6 @@
         "Machine Learning"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Harbor Framework 徹底解説：AI に「試験場」をつくる — Turing-Bench から Harbor への進化の道",
@@ -3284,7 +3318,6 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Codex-Orchestration 徹底解説：1つのプラグインで Fable 5・Opus 5・Kimi K3 を Codex に組み込み、各 AI に異なる役割を担わせて協業開発を実現する方法",

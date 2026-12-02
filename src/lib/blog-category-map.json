@@ -266,7 +266,9 @@
    "software-eng"
   ],
   "Analysis": [
-   "ai-tools",
+   "policy-industry"
+  ],
+  "Industry Trends": [
    "policy-industry"
   ],
   "Academic Research": [
@@ -652,6 +654,12 @@
   "運用入門": [
    "software-eng"
   ],
+  "産業トレンド": [
+   "policy-industry"
+  ],
+  "業界動向": [
+   "policy-industry"
+  ],
   "AI戦略": [
    "ai-tools",
    "policy-industry"
@@ -1000,6 +1008,9 @@
   ],
   "Vận hành cơ bản": [
    "software-eng"
+  ],
+  "Xu hướng ngành": [
+   "policy-industry"
   ],
   "Đánh giá": [
    "review"
@@ -1958,6 +1969,8 @@
   "software architecture": "software-eng",
   "AI应用": "ai-application",
   "DevOps Basics": "software-eng",
+  "Analysis": "policy-industry",
+  "Industry Trends": "policy-industry",
   "Academic Research": "research-paper",
   "Technical Analysis": "deep-analysis",
   "Agent Systems": "ai-agent",
@@ -2072,6 +2085,8 @@
   "開発者ツール": "ai-tools",
   "ソフトウェアアーキテクチャ": "software-eng",
   "運用入門": "software-eng",
+  "産業トレンド": "policy-industry",
+  "業界動向": "policy-industry",
   "学術研究": "research-paper",
   "技術解説": "deep-analysis",
   "深掘り解説": "deep-analysis",
@@ -2171,6 +2186,7 @@
   "Phân tích sâu": "deep-analysis",
   "Hướng dẫn": "developer-career",
   "Vận hành cơ bản": "software-eng",
+  "Xu hướng ngành": "policy-industry",
   "Đánh giá": "review",
   "Công Cụ AI": "ai-tools",
   "Nghiên Cứu Học Thuật": "research-paper",

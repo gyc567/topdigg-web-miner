@@ -1,6 +1,43 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-ascend-inference-economics",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Inference",
+        "Ascend",
+        "NVIDIA",
+        "DeepSeek",
+        "Domestic Compute",
+        "Cost Optimization",
+        "Open Source"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "¥118 per Card per Hour: Domestic Compute Passes the Math for the First Time, and the Three Bills Your Business Should Recalculate",
+      "description": "DeepSeek's open-sourced DeepInfer on Ascend shows ¥117.9 revenue per card-hour versus ¥318.1 for NVIDIA SM100. Here are the three bills a boss should recalculate."
+    },
+    {
+      "slug": "2026-12-02-short-drama-signal-bandwidth",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "Micro Drama",
+        "Short Drama",
+        "Content Industry",
+        "Regulation",
+        "AI Content",
+        "Market Signals"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "Short Dramas Don't Lack an Audience, They Lack Things That Haven't Been Filmed Yet",
+      "description": "On December 1, China's broadcast regulator ordered platforms to sharply cut the share of CEO, rebirth, comeback, sweet romance and time-travel dramas. Short drama is a final consumption good, and its demand signal is being compressed. Here is where the signal bandwidth went."
+    },
+    {
       "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -13,7 +50,6 @@
         "Strategy"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Compute Hegemony Is Taking Shape: Three Fates for China, the US and Europe, and the Bill Your Boss Should Run",
@@ -3127,7 +3163,6 @@
         "Open Source"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Claude Code Enhancement Suite Deep Dive: gstack · Superpowers · Compound Engineering · ECC — Turning Your AI Assistant into a 20-Person Virtual Engineering Team",
@@ -3174,7 +3209,6 @@
         "Machine Learning"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Harbor Framework Deep Dive: Building an 'Exam Hall' for AI — From Terminal-Bench to Agent Evaluation",
@@ -3284,7 +3318,6 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Codex-Orchestration Deep Dive: How One Plugin Embeds Fable 5, Opus 5, and Kimi K3 Into Codex So Every AI Plays a Different Role in Collaborative Development",

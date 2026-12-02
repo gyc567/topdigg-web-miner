@@ -1,6 +1,43 @@
 {
   "posts": [
     {
+      "slug": "2026-12-02-ascend-inference-economics",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Inference",
+        "Ascend",
+        "NVIDIA",
+        "DeepSeek",
+        "Domestic Compute",
+        "Cost Optimization",
+        "Open Source"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "每卡每小时 118 元：国产算力第一次算得过账，老板该重算的三笔账",
+      "description": "DeepSeek 开源昇腾生产级推理代码并公布真实线上数据：昇腾 950DT 每卡每小时收入 117.9 元，97.20% 缓存命中率，峰谷价差两倍。本文拆解三个被埋起来的真相，并给出老板该重算的三笔账。"
+    },
+    {
+      "slug": "2026-12-02-short-drama-signal-bandwidth",
+      "date": "2026-12-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "Micro Drama",
+        "Short Drama",
+        "Content Industry",
+        "Regulation",
+        "AI Content",
+        "Market Signals"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "短剧不缺观众，缺的是还没被拍出来的东西",
+      "description": "广电总局 12 月 1 日召开微短剧专项治理推进会，要求大幅降低霸总、重生、逆袭、甜宠、穿越占比。短剧是最终消费品，它的需求信号正在被压缩。给老板讲清楚信号带宽去哪了。"
+    },
+    {
       "slug": "2026-12-02-us-compute-hegemony-sovereign-ai",
       "date": "2026-12-02",
       "author": "瑞哥观势",
@@ -13,7 +50,6 @@
         "Strategy"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "算力霸权正在成型：中美欧三种命运，和老板该算的那笔账",
@@ -3127,7 +3163,6 @@
         "Open Source"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Claude Code 增强全家桶深度解析：gstack · Superpowers · Compound Engineering · ECC — 把 AI 助手变成你的 20 人虚拟工程团队",
@@ -3174,7 +3209,6 @@
         "Machine Learning"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Harbor Framework 深度解析：给 AI 造一个「考试院」— 从 Turing-Bench 到 Harbor 的进化之路",
@@ -3284,7 +3318,6 @@
         "Role-Based Agent"
       ],
       "categories": [
-        "ai-tools",
         "policy-industry"
       ],
       "title": "Codex-Orchestration 深度解析：如何用一套插件把 Fable 5、Opus 5、Kimi K3 嵌进 Codex，让每个 AI 扮演不同角色协作开发",

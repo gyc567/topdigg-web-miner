@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-11-23T02:13:52.923Z
+Generated: 2026-12-02T10:54:14.673Z
 
 ## Site Overview
 
@@ -24,65 +24,65 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 
 ## Latest Blog Posts (10 most recent)
 
-### ChatGPT Beginner's Guide: Don't Rush to Pay, Boss, Learn the Free Tier First
-URL: https://topdigg.com/blog/2026-11-23-chatgpt-beginner-guide | Date: 2026-11-23 | Author: 瑞哥观势
-Tags: ai-tools, tutorial, cost-optimization, enterprise-ai, account-management
+### ¥118 per Card per Hour: Domestic Compute Passes the Math for the First Time, and the Three Bills Your Business Should Recalculate
+URL: https://topdigg.com/blog/2026-12-02-ascend-inference-economics | Date: 2026-12-02 | Author: 瑞哥观势
+Tags: AI Inference, Ascend, NVIDIA, DeepSeek, Domestic Compute, Cost Optimization, Open Source
 
-The free ChatGPT tier now supports web search, file analysis, image generation and GPTs. Here are signup steps, real free-tier limits, whether Plus is worth it, and three ways to subscribe from China.
+DeepSeek's open-sourced DeepInfer on Ascend shows ¥117.9 revenue per card-hour versus ¥318.1 for NVIDIA SM100. Here are the three bills a boss should recalculate.
 
-### 40,000-star magpie: Stop Configuring API Keys Tool by Tool, This Gateway Connects Every Model to Every AI Tool
-URL: https://topdigg.com/blog/2026-11-23-magpie-beginner-guide | Date: 2026-11-23 | Author: 瑞哥观势
-Tags: open-source-project-analysis, ai-tools, model-gateway, cost-optimization, tutorial
+### Short Dramas Don't Lack an Audience, They Lack Things That Haven't Been Filmed Yet
+URL: https://topdigg.com/blog/2026-12-02-short-drama-signal-bandwidth | Date: 2026-12-02 | Author: 瑞哥观势
+Tags: Micro Drama, Short Drama, Content Industry, Regulation, AI Content, Market Signals
 
-magpie gathers scattered API keys, subscriptions and local models into one list, then writes it into any AI tool via a unified gateway.
+On December 1, China's broadcast regulator ordered platforms to sharply cut the share of CEO, rebirth, comeback, sweet romance and time-travel dramas. Short drama is a final consumption good, and its demand signal is being compressed. Here is where the signal bandwidth went.
 
-### 16500 Stars, One Iron Rule: The More AI Writes Your Code, the More You Should Worry About Who Signs Off
-URL: https://topdigg.com/blog/2026-11-22-pr-agent-analysis | Date: 2026-11-22 | Author: 瑞哥观势
-Tags: open-source-project-analysis, ai-coding, code-review, engineering, ai-governance
+### Compute Hegemony Is Taking Shape: Three Fates for China, the US and Europe, and the Bill Your Boss Should Run
+URL: https://topdigg.com/blog/2026-12-02-us-compute-hegemony-sovereign-ai | Date: 2026-12-02 | Author: 瑞哥观势
+Tags: AI Compute, Sovereign AI, Semiconductors, NVIDIA, China Tech, Strategy
 
-PR-Agent turned AI code review into a regression-testable, auditable, deny-by-default system. The real value: models can veto, never approve.
+The US holds close to three-quarters of global AI compute, China just over 14%. What it means for inference cost and the next 24-36 months.
 
-### shuohao-skills with 6800 Stars: The Real Barrier to AI Short Dramas Is Not Generation, but Who Dares to Write Quality Gates as Code
-URL: https://topdigg.com/blog/2026-11-19-shuohao-skills-analysis | Date: 2026-11-19 | Author: 瑞哥观势
-Tags: Open Source Project Analysis, AI Video, Agent Skill, Automated Acceptance
+### One Prompt, One Complete Audio Track: How Seed Audio 1.5 Reshapes Content Team Structure
+URL: https://topdigg.com/blog/2026-12-01-seedaudio-1-5-content-team-reshuffle | Date: 2026-12-01 | Author: 瑞哥观势
+Tags: AI Audio, Seed Audio, ByteDance, Content Production, Globalization, Cost Reduction
 
-shuohao-skills, an open-source project with 6800 stars, turns a novel into an AI short-drama production pack that can be ordered directly: 7 skills, 60 quality gates, and more than 1600 self-test assertions. Its real value lies in driving the checklist out of the prompt and into deterministic code.
+On Nov 30 ByteDance released Seed Audio 1.5: first video reference support, generation extended from 2 to 6 minutes, stem separation for voice/SFX/ambience, and dubbing into 30+ languages. A breakdown of the three upgrades, three business scenarios, five pitfalls, and four steps for owners in the ne
 
-### article2media With 435 Stars: What It Is Actually Worth Is Not That AI Can Write, But That It Turns 'Something Feels Off' Into Metrics a Script Can Block
-URL: https://topdigg.com/blog/2026-11-18-article2media-skill-analysis | Date: 2026-11-18 | Author: 瑞哥观势
-Tags: open source project analysis, AI content production, Claude Code Skill, automated acceptance
+### Cloud Server for Absolute Beginners: Buy, Connect with SSH, and Get Running
+URL: https://topdigg.com/blog/2026-11-30-beginner-cloud-server-guide | Date: 2026-11-30 | Author: ERIC
+Tags: Cloud Server, VPS, RackNerd, SSH, Linux, Beginner Guide, Tutorial
 
-article2media is an open source project with 435 stars and 65 forks that turns one article or one video into Xiaohongshu image posts, magazine long images, WeChat layouts and AI voiceover videos. Its real value is not the 10 capabilities but the acceptance discipline turning vague feedback like 'too
+A plain-English guide to what a cloud server (VPS) is, how to choose one, how to buy it, how to SSH in, and what to do on day one—with a beginner-friendly provider link.
 
-### 验证码正在失效，你的客户正在变成 AI
-URL: https://topdigg.com/blog/2026-11-13-b2a-economy | Date: 2026-11-13 | Author: 瑞哥观势
-Tags: B2A, AI Agent, 电商, 商业模式, Agent基础设施
+### A Downloader That Is Three Days Old, Whose Real Value Is Turning Video Into Searchable Company Assets
+URL: https://topdigg.com/blog/2026-11-29-captae-media-library | Date: 2026-11-29 | Author: 瑞哥观势
+Tags: open-source-project-analysis, ai-tools, local-first, content-production, mcp, cost-efficiency
 
-a16z 合伙人 Olivia Moore 与 Justine Moore 的《Welcome to the B2A Economy》深度拆解：AI Agent 已是互联网多数流量，AI 导流转化率高出近 50%。附全部数字一手来源核对与三个立刻可做的动作。
+Captae is an AGPL-3.0 open source local downloader that crossed 600 stars in three days, but its real value is not downloading. It takes content scattered across YouTube, Bilibili and Douyin and turns it into a fully searchable local media library, then lets AI assistants call that library directly 
 
-### 代码拍电影：2313星项目 cinecode 的5条反AI铁律
-URL: https://topdigg.com/blog/2026-11-13-cinecode-code-film | Date: 2026-11-13 | Author: 瑞哥观势
-Tags: AI视频, 代码生成视频, Agent Skill, three.js, 工作流, 内容生产
+### Turning Talking-Head Videos into a Pipeline: Three Design Philosophies Hidden in This Open Source Skill
+URL: https://topdigg.com/blog/2026-11-29-chaojifeng-video-skill | Date: 2026-11-29 | Author: 瑞哥观势
+Tags: open-source-project-analysis, ai-tools, video-production, content-production, quality-control, cost-optimization
 
-cinecode 不用生成模型，而是用代码渲染每一帧。拆解它的5条反AI铁律、4条设计哲学、6步实操教程，以及6条可以直接搬进自己公司的观点。
+chaojifeng-video-content-creator is a 111-star open source Skill that turns talking-head video production into a gated pipeline: 9 stages, 26 files that must exist, and a dozen machine checks. It generates no video and no cover, but it delivers a gate system for video production. For a boss, that is
 
-### 东南亚算力灰通道被堵死了：老板该看清哪条路还能走
-URL: https://topdigg.com/blog/2026-11-13-sea-asia-compute-grey-channel | Date: 2026-11-13 | Author: 瑞哥观势
-Tags: 出口管制, AI芯片, 数据中心, 东南亚, 合规
+### Google Open-Sourced Its Internal AI Review Method: Put an AI That Never Heard Your Explanation to Work Tearing Your Plan Apart
+URL: https://topdigg.com/blog/2026-11-29-egm-fresh-review | Date: 2026-11-29 | Author: 瑞哥观势
+Tags: Open Source Analysis, AI Tools, Team Collaboration, Cost Efficiency, Methodology
 
-马来西亚MITI联手海关彻查数据中心租户SpeedMatrix转口AI芯片，新加坡起诉第5名涉案人，美国参议院定下12月作证。拆解这条灰通道怎么被封死，以及老板该自查的三件事。
+Google open-sourced the AI coding assistant methodology it uses internally, and the method is simple: have an AI that never heard your conversation review your plan. This post gives measured repository data (23,664 stars, 1,740 forks, 223 commits, 39 contributors, Apache-2.0, 8 skills, 10 reviewer p
 
-### Claude code/Codex+Seedance AI视频：从一个想法到成片的全流程
-URL: https://topdigg.com/blog/2026-11-07-eian-seedance-ai-video | Date: 2026-11-07 | Author: Eian（@EianLu）
-Tags: AI视频, Seedance, Claude Code, Codex, 提示词工程, 工作流, 转载
+### A 572-Star Open Source Project That Turned "Explaining a Machine" Into Reproducible Code
+URL: https://topdigg.com/blog/2026-11-29-inkworks-skill | Date: 2026-11-29 | Author: 瑞哥观势
+Tags: open-source-project-analysis, ai-tools, 3d-visualization, technical-explanation, content-production, interactive-demo
 
-Eian 的 AI 视频全流程实战原文转载：Claude code 当总导演、Codex 出图、Seedance 出片。覆盖剧情构思、分镜构图、首尾帧控抽卡率、七段式视频提示词与四线程 agent 工作模式，附完整可复制提示词与成本对比。
+inkworks-skill is a 572-star MIT-licensed open source project that looks like a 3D modeling tool but actually delivers a credibility mechanism for content production. Its output is not a model or a video but a machine-checkable explanation: one driver angle controls everything, every phase states wh
 
-### Someone Turned 1,407 AI Clothing Images Into a Website and Wired Up Virtual Try-On: A Complete Teardown of the Photo-Shoot Bro's Women's Clothing Project
-URL: https://topdigg.com/blog/2026-11-05-nvzhuang-virtual-tryon-open-source | Date: 2026-11-05 | Author: 瑞哥观势
-Tags: open source project analysis, AI clothing try-on, virtual try-on, GoFrame, ComfyUI, multi-model adaptation, security design
+### Stop Using AI to Do Stupid Things Faster: An AI Company CEO Breaks Down the 5 Shifts for 2027
+URL: https://topdigg.com/blog/2026-11-24-ai-agent-2027-shifts | Date: 2026-11-24 | Author: 瑞哥观势
+Tags: ai-applications, enterprise-ai, ai-agents, cost-optimization, management-methods
 
-A deep teardown of paipiange/nvzhuang: a zero-build, purely static clothing image library plus a GoFrame AI try-on backend. Includes a complete deployment tutorial, multi-model integration config, an analysis of the API security design, and six design philosophies.
+In a 9-minute interview, Every cofounder Dan Shipper walks through five shifts in thinking: find the single constraint, you plus AI beats your team plus AI, role design beats prompt engineering, data equity is the real moat, and no learning loop means it is not an agent.
 
 ## AI Product Analyses (latest 5)
 
@@ -179,4 +179,4 @@ Top Twitter accounts for growth and entrepreneurship:
 - Andrew Chen (@andrewchen): https://x.com/andrewchen
 
 ---
-End of llms.txt | 214 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 225 blog posts | 4 Twitter analyses | 7 AI products
