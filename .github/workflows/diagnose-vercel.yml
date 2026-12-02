@@ -1,0 +1,46 @@
+name: Diagnose Vercel credentials
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "teams = list teams the token can see; pull = try vercel pull"
+        required: true
+        default: "teams"
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show secret fingerprints (non-reversible)
+        env:
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          echo "ORG_ID len=${#VERCEL_ORG_ID} prefix=${VERCEL_ORG_ID:0:8}"
+          echo "PROJECT_ID len=${#VERCEL_PROJECT_ID} prefix=${VERCEL_PROJECT_ID:0:8}"
+          echo "TOKEN len=${#VERCEL_TOKEN} prefix=${VERCEL_TOKEN:0:4}"
+
+      - name: List teams visible to token
+        if: ${{ inputs.mode == 'teams' }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: |
+          npx vercel@latest teams list --token="$VERCEL_TOKEN" 2>&1 | head -30
+
+      - name: Try vercel pull with explicit scope
+        if: ${{ inputs.mode == 'pull' }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: |
+          mkdir -p .vercel
+          printf '%s\n' "{\"orgId\":\"$VERCEL_ORG_ID\",\"projectId\":\"$VERCEL_PROJECT_ID\"}" > .vercel/project.json
+          echo "--- project.json written ---"
+          cat .vercel/project.json
+          echo "--- vercel pull ---"
+          npx vercel@latest pull --yes --environment=production --token="$VERCEL_TOKEN" 2>&1 | tail -20
+          echo "--- vercel project ls ---"
+          npx vercel@latest project ls --token="$VERCEL_TOKEN" 2>&1 | head -30
