@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "teams = list teams; pull = vercel pull with explicit scope; scope = what can THIS token actually access (no .vercel link)"
+        description: "teams | pull | scope | api"
         required: true
         default: "teams"
 
@@ -49,18 +49,41 @@ jobs:
         run: |
           echo "=== whoami ==="
           npx vercel@latest whoami --token="$VERCEL_TOKEN" 2>&1 | head -10
-          echo ""
           echo "=== teams list ==="
           npx vercel@latest teams list --token="$VERCEL_TOKEN" 2>&1 | head -20
-          echo ""
-          echo "=== project ls (from UNLINKED dir, so token's own scope) ==="
-          mkdir -p /tmp/vercel-probe
-          cd /tmp/vercel-probe
-          rm -rf .vercel
+          mkdir -p /tmp/vercel-probe && cd /tmp/vercel-probe && rm -rf .vercel
+          echo "=== project ls ==="
           npx vercel@latest project ls --token="$VERCEL_TOKEN" 2>&1 | head -40
-          echo ""
-          echo "=== ls (deployments in token's own scope) ==="
-          npx vercel@latest ls --token="$VERCEL_TOKEN" 2>&1 | head -40
-          echo ""
-          echo "=== domains ==="
+          echo "=== domains ls ==="
           npx vercel@latest domains ls --token="$VERCEL_TOKEN" 2>&1 | head -20
+
+      - name: Raw Vercel REST API probe
+        if: ${{ inputs.mode == 'api' }}
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: |
+          echo "### GET /v2/user"
+          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v2/user" | head -20
+          echo ""
+          echo "### GET /v2/teams"
+          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v2/teams" | head -30
+          echo ""
+          echo "### GET /v9/projects/\$PROJECT_ID (no scope)"
+          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v9/projects/$VERCEL_PROJECT_ID" | head -30
+          echo ""
+          echo "### GET /v9/projects/\$PROJECT_ID?teamId=\$ORG_ID"
+          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v9/projects/$VERCEL_PROJECT_ID?teamId=$VERCEL_ORG_ID" | head -30
+          echo ""
+          echo "### GET /v9/projects?teamId=\$ORG_ID (list)"
+          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v9/projects?teamId=$VERCEL_ORG_ID&limit=10" | head -40
+          echo ""
+          echo "### GET /v13/deployments?teamId=\$ORG_ID"
+          curl -s -w "\nHTTP=%{http_code}\n" -H "Authorization: Bearer $VERCEL_TOKEN" \
+            "https://api.vercel.com/v13/deployments?teamId=$VERCEL_ORG_ID&limit=3" | head -40
