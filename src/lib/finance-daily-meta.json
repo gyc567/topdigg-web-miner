@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-04-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-04",
+        "ja": "デイリー金融ブリーフ | 2026-12-04",
+        "vi": "Bản tin tài chính hằng ngày | 2026-12-04",
+        "zh-Hans": "每日财经简报 | 2026-12-04",
+        "zh-Hant": "每日財經簡報 | 2026-12-04"
+      },
+      "description": {
+        "en": "Gold surged 4.02% to $3,739.69 an ounce and silver jumped 7.13% to $45.997 as safe-haven money piled in. In FX, EUR/USD slipped to 1.0817 (-0.37%) while USD/JPY held above 160.86. US equities split on Dec 3: Apple fell 1.17% to $346.85 on a 38.62 P/E with the $347.36 consensus target now sitting almost on top of the share price, NVIDIA slipped 0.76% to $150.57 on just a 16.17 P/E while analyst targets sit at $239.11, and Tesla edged up 0.04% to $424.76 on a 466 times earnings. The Fed held the federal funds rate at 3.5%-3.75% with Powell staying on as a governor after his chairmanship ended, the ECB moved to a watchful hold, and China's central bank pledged continued moderately loose policy for 2026. Chinese A-shares fell across the board, with the STAR 50 down 1.04% and the ChiNext index down 0.80%.",
+        "ja": "ゴールドが1日で4.02%上昇の3739.69ドル/オンス、シルバーは7.13%高の45.997ドルと急伸し、資金が安全資産へ逃げ込んだ。為替ではユーロ対ドルが1.0817（-0.37%）まで下落し、ドル円は160.86で高止まり。米国株式は12月3日に方向が分かれ、Appleは-1.17%で346.85ドル、PERは38.62だがアナリストの目標株価347.36ドルはすでに現在値とほぼ同じ水準、NVIDIAは-0.76%で150.57ドル、PERは16.17に過ぎない一方で目標株価は239.11ドル、Teslaは+0.04%で424.76ドル、PERは466倍に達する。FRBは3.5%から3.75%に政策金利を据え置き、Powellは議長退任後も理事として続投。ECBは据え置きの観測局面へ入り、中国人民银行は2026年も緩やかな金融政策を維持する方針。A株は全面下落し、科創ボードは-1.04%、創業板指数は-0.80%となった。",
+        "vi": "Vàng tăng 4,02% lên 3739,69 USD/ounce và bạc tăng 7,13% lên 45,997 USD khi dòng tiền chạy vào tài sản an toàn. Trên sàn ngoại hối, EUR/USD giảm về 1,0817 (-0,37%), còn USD/JPY giữ trên 160,86. Cổ phiếu Mỹ phân hóa trong phiên 3/12: Apple giảm 1,17% còn 346,85 USD với P/E 38,62 nhưng giá mục tiêu trung bình 347,36 USD đã gần bằng giá hiện tại, NVIDIA giảm 0,76% còn 150,57 USD với P/E chỉ 16,17 trong khi giá mục tiêu lên tới 239,11 USD, Tesla tăng 0,04% lên 424,76 USD với P/E 466 lần. Fed giữ nguyên lãi suất ở 3,5%-3,75%, Powell ở lại vị trí thành viên sau khi rời ghế chủ tịch, ECB chuyển sang thế giữ nguyên, và Ngân hàng Nhân dân Trung Quốc cam kết tiếp tục chính sách tiền tệ dễ dàng trong năm 2026. A-share giảm đồng loạt, STAR 50 mất 1,04% và ChiNext mất 0,80%.",
+        "zh-Hans": "黄金一天暴涨 4.02% 至 3739.69 美元/盎司，白银涨 7.13% 至 45.997 美元，避险资金集中进场。外汇方面欧元兑美元回落至 1.0817（-0.37%），美元兑日元卡在 160.86。美股 12 月 3 日收盘分化：Apple -1.17% 至 346.85 美元、市盈率 38.62 但分析师目标价 347.36 已贴近现价，NVIDIA -0.76% 至 150.57 美元、市盈率仅 16.17 而目标价高达 239.11 美元，Tesla +0.04% 至 424.76 美元、市盈率高达 466 倍。美联储维持联邦基金利率 3.5%-3.75% 不变，鲍威尔卸任主席后留任理事；欧洲央行转入稳利率观望，中国央行定调 2026 年继续适度宽松。A 股 12 月 3 日全线下跌，科创 50 -1.04%、创业板指 -0.80%。",
+        "zh-Hant": "黃金一天暴漲 4.02% 至 3739.69 美元/盎司，白銀漲 7.13% 至 45.997 美元，避險資金集中進場。外匯方面歐元兌美元回落至 1.0817（-0.37%），美元兌日圓卡在 160.86。美股 12 月 3 日收盤分化：Apple -1.17% 至 346.85 美元、本益比 38.62 但分析師目標價 347.36 已貼近現價，NVIDIA -0.76% 至 150.57 美元、本益比僅 16.17 而目標價高達 239.11 美元，Tesla +0.04% 至 424.76 美元、本益比高達 466 倍。聯準會維持聯邦基金利率 3.5%-3.75% 不變，鮑威爾卸任主席後留任理事；歐洲央行轉入穩利率觀望，中國央行定調 2026 年繼續適度寬鬆。A 股 12 月 3 日全線下跌，科創 50 -1.04%、創業板指 -0.80%。"
+      },
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "總體經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥観勢",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-03-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-03",

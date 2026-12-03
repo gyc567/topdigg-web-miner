@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-04-finance-daily",
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-04",
+      "description": "Gold surged 4.02% to $3,739.69 an ounce and silver jumped 7.13% to $45.997 as safe-haven money piled in. In FX, EUR/USD slipped to 1.0817 (-0.37%) while USD/JPY held above 160.86. US equities split on Dec 3: Apple fell 1.17% to $346.85 on a 38.62 P/E with the $347.36 consensus target now sitting almost on top of the share price, NVIDIA slipped 0.76% to $150.57 on just a 16.17 P/E while analyst targets sit at $239.11, and Tesla edged up 0.04% to $424.76 on a 466 times earnings. The Fed held the federal funds rate at 3.5%-3.75% with Powell staying on as a governor after his chairmanship ended, the ECB moved to a watchful hold, and China's central bank pledged continued moderately loose policy for 2026. Chinese A-shares fell across the board, with the STAR 50 down 1.04% and the ChiNext index down 0.80%.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-03-finance-daily",
       "date": "2026-12-03",
       "author": "瑞哥观势",
@@ -588,29 +608,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-04",
       "description": "The Fed held rates at 3.75%-4.00% on October 28, with new chair Warsh leaning hawkish and signaling hikes may come. US September PPI jumped 6.3% year-on-year, the biggest gain since 2022. EUR/USD stands at 1.1221, NVDA bucked the trend to gain 2.29% to $206.69, and the STAR 50 index in China slumped 3.81%. US forces struck Iranian targets in the Strait of Hormuz, pushing oil lower for a second straight day.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-03-finance-daily",
-      "date": "2026-11-03",
-      "author": "瑞哥观势",
-      "tags": [
-        "Financial Briefing",
-        "Macroeconomics",
-        "Federal Reserve",
-        "European Central Bank",
-        "Geopolitics"
-      ],
-      "categories": [
-        "Financial Briefing"
-      ],
-      "title": "Daily Financial Briefing | 2026-11-03",
-      "description": "The Fed held rates at 3.75%-4.00% on Oct 28, the ECB paused after two hikes, and crude oil plunged 5.05% to $96.23. EUR/USD sits at 1.1195, NVDA slipped to $202.06 with RSI at just 26.9, and China's STAR 50 tumbled 4.35%. The US and China reached a $30 billion reciprocal tariff arrangement.",
       "source": {
         "original": {
           "name": "瑞哥观势",
