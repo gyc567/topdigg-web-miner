@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-04-copy-from-china-innovation",
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "Globalization",
+        "Business Trends",
+        "Going Global Strategy",
+        "Innovation Economy",
+        "Tech Strategy",
+        "Supply Chain"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "Foreign Companies Are Now Copying China's Innovation: 3 Signals",
+      "description": "At AWS re:Invent 2026, the head of AWS Greater China's foreign enterprise business said multinationals increasingly view China as a source of innovation, shifting from Copy to China to Copy from China. This piece verifies that trend with WIPO innovation index data, NEV export figures and cloud growth, then gives founders four actionable judgments."
+    },
+    {
       "slug": "2026-12-03-ai-outsmarts-you-three-accounts",
       "date": "2026-12-03",
       "author": "瑞哥观势",

@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "2026-12-04-copy-from-china-innovation",
+      "title": {
+        "en": "Foreign Companies Are Now Copying China's Innovation: 3 Signals",
+        "ja": "外資が中国からイノベーションを模倣し始めた：3つのシグナル",
+        "vi": "Doanh nghiệp nước ngoài bắt đầu sao chép đổi mới của Trung Quốc: 3 tín hiệu",
+        "zh-Hans": "外企开始向中国抄创新：3 个信号",
+        "zh-Hant": "外企開始向中國抄創新：3 個信號"
+      },
+      "description": {
+        "en": "At AWS re:Invent 2026, the head of AWS Greater China's foreign enterprise business said multinationals increasingly view China as a source of innovation, shifting from Copy to China to Copy from China. This piece verifies that trend with WIPO innovation index data, NEV export figures and cloud growth, then gives founders four actionable judgments.",
+        "ja": "AWS re:Invent 2026 の期間中、アマゾウェブサービス大中華区の責任者が、外資の中国への見方が Copy to China から Copy from China へ変わったと述べた。本稿では WIPO グローバルイノベーション指数、新エネルギー車の輸出、クラウド事業のデータでこの潮流を検証し、経営者が実行可能な4つの判断を提示する。",
+        "vi": "Trong khuôn khổ AWS re:Invent 2026, người phụ trách khu vực Greater China của Amazon Web Services cho biết cách các doanh nghiệp nước ngoài nhìn Trung Quốc đang chuyển từ Copy to China sang Copy from China. Bài viết dùng Chỉ số Đổi mới Toàn cầu của WIPO, số liệu xuất khẩu xe điện và doanh thu dịch vụ đám mây để kiểm chứng xu hướng này, đồng thời đưa ra bốn kết luận có thể hành động dành cho người lãnh đạo.",
+        "zh-Hans": "AWS re:Invent 2026 期间，亚马逊云科技大中华区负责人提出外企看中国正从 Copy to China 变成 Copy from China。本文用 WIPO 创新指数、新能源车出口与云业务数据验证这一趋势，并给出老板可执行的四条判断。",
+        "zh-Hant": "AWS re:Invent 2026 期間，亞馬遜雲科技大中華區負責人指出，外企看中國正從 Copy to China 轉為 Copy from China。本文用 WIPO 創新指數、新能源車出口與雲業務數據驗證這一趨勢，並給出老闆可執行的四條判斷。"
+      },
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "Globalization",
+        "Business Trends",
+        "Going Global Strategy",
+        "Innovation Economy",
+        "Tech Strategy",
+        "Supply Chain"
+      ],
+      "categories": [
+        "policy-industry"
+      ]
+    },
+    {
       "slug": "2026-12-03-ai-outsmarts-you-three-accounts",
       "title": {
         "en": "AI Is Smarter Than You Now: The 15-Year-Old Who Wanted to Drop Out of School Waited 22 Years and Said 'Get In'",
@@ -34,12 +64,14 @@
       "slug": "2026-12-03-hindsight-agent-memory",
       "title": {
         "en": "Hindsight with 64K Stars: Your AI Employee No Longer Has to Meet You from Scratch Every Day",
+        "ja": "6.4万スターの Hindsight：あなたの AI 従業員が毎朝あなたを覚え直す必要がなくなった",
         "vi": "Hindsight với 64K sao: Nhân viên AI của bạn cuối cùng không phải làm quen lại bạn mỗi ngày",
         "zh-Hans": "64K 星的 Hindsight：你的 AI 员工终于不用每天重新认识你了",
         "zh-Hant": "64K 星的 Hindsight：你的 AI 員工終於不用每天重新認識你了"
       },
       "description": {
         "en": "Hindsight open-sourced an agent memory system with 64K stars, splitting memory into four layers and separating evidence from inference, and using a 0.8B decision model to cut LLM calls by 40%. This piece covers the project overview, core ideas, design philosophy, a full tutorial, six takeaways, and the pitfalls you must know.",
+        "ja": "Hindsight は 6.4 万スターのスマートエージェント記憶システムをオープンソースで公開した。記憶を4層に分け、証拠と推論を区別し、0.8B の判断モデルで大モデルの呼び出しを 40% 削減する。本稿にはプロジェクト解説、コア思想、設計哲学、動くチュートリアル、6つの視点、そして必ず知るべき落とし穴を収録する。",
         "vi": "Hindsight đã mở mã nguồn hệ thống bộ nhớ agent với 64K sao, chia bộ nhớ thành bốn tầng và phân biệt rõ bằng chứng với suy luận, dùng mô hình quyết định 0.8B để tiết kiệm 40% lượt gọi LLM. Bài viết gồm giới thiệu dự án, tư tưởng cốt lõi, triết lý thiết kế, hướng dẫn chi tiết đầy đủ, sáu nhận định và những cái bẫy bạn bắt buộc phải biết.",
         "zh-Hans": "Hindsight 开源了 6.4 万星的智能体记忆系统，把记忆拆成四层并区分证据与推断，用 0.8B 判断模型省下 40% 大模型调用。本文含项目说明、核心思想、设计哲学、完整教程、六个观点和必须知道的坑。",
         "zh-Hant": "Hindsight 開源了 6.4 萬星的智能體記憶系統，把記憶拆成四層並區分證據與推斷，用 0.8B 判斷模型省下 40% 大模型調用。本文含項目說明、核心思想、設計哲學、完整教程、六個觀點和必須知道的坑。"

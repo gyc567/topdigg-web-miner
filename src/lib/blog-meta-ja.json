@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-04-copy-from-china-innovation",
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "Globalization",
+        "Business Trends",
+        "Going Global Strategy",
+        "Innovation Economy",
+        "Tech Strategy",
+        "Supply Chain"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "外資が中国からイノベーションを模倣し始めた：3つのシグナル",
+      "description": "AWS re:Invent 2026 の期間中、アマゾウェブサービス大中華区の責任者が、外資の中国への見方が Copy to China から Copy from China へ変わったと述べた。本稿では WIPO グローバルイノベーション指数、新エネルギー車の輸出、クラウド事業のデータでこの潮流を検証し、経営者が実行可能な4つの判断を提示する。"
+    },
+    {
       "slug": "2026-12-03-ai-outsmarts-you-three-accounts",
       "date": "2026-12-03",
       "author": "瑞哥观势",
@@ -33,8 +51,8 @@
       "categories": [
         "policy-industry"
       ],
-      "title": "64K 星的 Hindsight：你的 AI 员工终于不用每天重新认识你了",
-      "description": "Hindsight 开源了 6.4 万星的智能体记忆系统，把记忆拆成四层并区分证据与推断，用 0.8B 判断模型省下 40% 大模型调用。本文含项目说明、核心思想、设计哲学、完整教程、六个观点和必须知道的坑。"
+      "title": "6.4万スターの Hindsight：あなたの AI 従業員が毎朝あなたを覚え直す必要がなくなった",
+      "description": "Hindsight は 6.4 万スターのスマートエージェント記憶システムをオープンソースで公開した。記憶を4層に分け、証拠と推論を区別し、0.8B の判断モデルで大モデルの呼び出しを 40% 削減する。本稿にはプロジェクト解説、コア思想、設計哲学、動くチュートリアル、6つの視点、そして必ず知るべき落とし穴を収録する。"
     },
     {
       "slug": "2026-12-02-ascend-inference-economics",

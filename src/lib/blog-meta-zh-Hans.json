@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-04-copy-from-china-innovation",
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "Globalization",
+        "Business Trends",
+        "Going Global Strategy",
+        "Innovation Economy",
+        "Tech Strategy",
+        "Supply Chain"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "外企开始向中国抄创新：3 个信号",
+      "description": "AWS re:Invent 2026 期间，亚马逊云科技大中华区负责人提出外企看中国正从 Copy to China 变成 Copy from China。本文用 WIPO 创新指数、新能源车出口与云业务数据验证这一趋势，并给出老板可执行的四条判断。"
+    },
+    {
       "slug": "2026-12-03-ai-outsmarts-you-three-accounts",
       "date": "2026-12-03",
       "author": "瑞哥观势",
