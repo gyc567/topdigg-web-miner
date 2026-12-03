@@ -44,6 +44,7 @@ const CACHE_DIR =
 const {
   computeChromeHash,
   computeDataHash,
+  computeAssetHash,
   cacheKeyForRoute,
   readCache,
   writeCache,
@@ -304,7 +305,13 @@ async function main() {
   log(`static server: ${BASE_URL}`);
 
   const hashes = CACHE_ENABLED
-    ? { chrome: computeChromeHash(projectRoot), data: computeDataHash(projectRoot) }
+    ? {
+        chrome: computeChromeHash(projectRoot),
+        data: computeDataHash(projectRoot),
+        // 构建产物的 chunk 文件名进了缓存键：产物 hash 变了，
+        // 旧的预渲染 HTML 指向的 chunk 就已被删除，必须重新渲染。
+        asset: computeAssetHash(projectRoot),
+      }
     : null;
   if (CACHE_ENABLED) log(`cache: ${CACHE_DIR}`);
 

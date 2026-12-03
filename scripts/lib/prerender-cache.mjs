@@ -129,13 +129,57 @@ export function contentFilesForRoute(projectRoot, route) {
 }
 
 /**
- * 计算单个路由的缓存 key。hashes = { chrome, data }（由调用方一次性算好）。
- * detail 路由：chrome + 自身内容（列表数据变化不影响）。
- * 列表/静态路由：chrome + dataHash（新增文章 → 列表页重渲染，detail 页缓存仍命中）。
+ * 构建产物层 hash：dist/index.html 里引用的资源文件名（chunk 的 hash 部分）。
+ *
+ * 为什么必须进缓存键：预渲染出来的 HTML 里写死了 `/assets/index-<hash>.js`
+ * 这类文件名。文件名里的 hash 由整个构建过程决定（依赖版本、vite 配置、
+ * rollup 分包、环境变量……），**不一定**会改动 src/**。
+ * 一旦构建产物的 hash 变了而 src 没变，旧缓存里的 HTML 就会指向
+ * 新部署里已经不存在的 chunk → 线上 404 → 浏览器触发 vite:preloadError
+ * → 兜底逻辑无限刷新（2026-12-03 线上事故的根因之一）。
+ *
+ * 只取 shell（dist/index.html）里引用的资源名，不取整个 dist/assets 目录：
+ * 新增一篇文章会新增一个路由 chunk，若把整个目录纳入 hash，
+ * 每加一篇文章就会让全部 ~210 个路由的缓存失效，增量缓存就没意义了。
+ */
+export function computeAssetHash(projectRoot) {
+  const shell = path.join(projectRoot, "dist", "index.html");
+  if (!fs.existsSync(shell)) return "";
+  let html;
+  try {
+    html = fs.readFileSync(shell, "utf8");
+  } catch {
+    return "";
+  }
+  // 只取「入口脚本」和「样式表」：
+  // 预渲染产物比 shell 多了 Vite 注入的 modulepreload 链接，
+  // 把它们算进来会导致同一个构建算出的 hash 不一致（缓存键抖动）。
+  const refs = new Set();
+  for (const tag of html.match(/<(script|link)\b[^>]*>/g) || []) {
+    if (/^<script\b/i.test(tag)) {
+      const m = tag.match(/\bsrc="(\/assets\/[^"]+)"/);
+      if (m) refs.add(m[1]);
+    } else if (/rel="stylesheet"/i.test(tag)) {
+      const m = tag.match(/\bhref="(\/assets\/[^"]+)"/);
+      if (m) refs.add(m[1]);
+    }
+  }
+  if (refs.size === 0) return "";
+  const h = crypto.createHash("sha256");
+  [...refs].sort().forEach((r) => h.update(r));
+  return h.digest("hex");
+}
+
+/**
+ * 计算单个路由的缓存 key。hashes = { chrome, data, asset }（由调用方一次性算好）。
+ * detail 路由：chrome + asset + 自身内容（列表数据变化不影响）。
+ * 列表/静态路由：chrome + asset + dataHash（新增文章 → 列表页重渲染，detail 页缓存仍命中）。
  */
 export function cacheKeyForRoute(projectRoot, route, hashes) {
   const h = crypto.createHash("sha256");
   h.update(hashes.chrome);
+  // 构建产物变了 → 旧的预渲染 HTML 会指向已删除的 chunk，必须失效
+  h.update(hashes.asset ?? "");
   const contentFiles = contentFilesForRoute(projectRoot, route);
   if (contentFiles.length > 0) {
     h.update(hashFiles(contentFiles));

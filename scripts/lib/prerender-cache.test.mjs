@@ -14,6 +14,7 @@ import {
   hashFiles,
   computeChromeHash,
   computeDataHash,
+  computeAssetHash,
   contentFilesForRoute,
   cacheKeyForRoute,
   readCache,
@@ -158,5 +159,74 @@ describe("readCache / writeCache", () => {
     expect(readCache(dir, "k")).toBeNull();
     writeCache(dir, "k", "<html>hi</html>");
     expect(readCache(dir, "k")).toBe("<html>hi</html>");
+  });
+});
+
+// ---------------------------------------------------------------------------
+// 构建产物层 hash（2026-12-03 线上事故修复）
+//
+// 预渲染 HTML 里写死了 /assets/index-<hash>.js。构建产物的 hash 变了、
+// src 却没变时，旧缓存的 HTML 会指向新部署里已删除的 chunk → 404 →
+// 浏览器无限刷新。所以 asset hash 必须进缓存键。
+// ---------------------------------------------------------------------------
+
+describe("computeAssetHash", () => {
+  it("dist/index.html 不存在时返回空串", () => {
+    expect(computeAssetHash(root)).toBe("");
+  });
+
+  it("shell 引用的资源名变化 → hash 变化", () => {
+    write("dist/index.html", '<script src="/assets/index-AAA.js"></script>');
+    const a = computeAssetHash(root);
+    write("dist/index.html", '<script src="/assets/index-BBB.js"></script>');
+    const b = computeAssetHash(root);
+    expect(a).not.toBe(b);
+    expect(a.length).toBe(64);
+  });
+
+  it("shell 没变、只是新增了别的 chunk（新增文章）→ hash 不变（保住增量缓存）", () => {
+    write("dist/index.html", '<script src="/assets/index-AAA.js"></script>');
+    const before = computeAssetHash(root);
+    write("dist/assets/2026-12-04-new-post-CCC.js", "// new chunk");
+    expect(computeAssetHash(root)).toBe(before);
+  });
+
+  it("引用顺序不同但集合相同 → hash 不变", () => {
+    write("dist/index.html", '<script type="module" src="/assets/index-AAA.js"></script><link rel="stylesheet" href="/assets/index-AAA.css">');
+    const a = computeAssetHash(root);
+    write("dist/index.html", '<link rel="stylesheet" href="/assets/index-AAA.css"><script type="module" src="/assets/index-AAA.js"></script>');
+    expect(computeAssetHash(root)).toBe(a);
+  });
+
+  it("modulepreload 链接（预渲染产物会多出来的）不算进来 → hash 稳定不抖动", () => {
+    write("dist/index.html", '<script type="module" src="/assets/index-AAA.js"></script>');
+    const shell = computeAssetHash(root);
+    // 预渲染后的 HTML 多了 Vite 注入的 modulepreload
+    write(
+      "dist/index.html",
+      '<script type="module" src="/assets/index-AAA.js"></script><link rel="modulepreload" href="/assets/Index-BBB.js">',
+    );
+    expect(computeAssetHash(root)).toBe(shell);
+  });
+});
+
+describe("cacheKeyForRoute: asset hash 参与缓存键", () => {
+  it("产物 hash 变了 → 所有路由的 key 都变（src 没变也必须失效）", () => {
+    write("dist/index.html", '<script src="/assets/index-AAA.js"></script>');
+    const h1 = { ...hashes, asset: computeAssetHash(root) };
+    const beforeStatic = cacheKeyForRoute(root, "/", h1);
+    const beforeDetail = cacheKeyForRoute(root, "/blog/post-a", h1);
+
+    // 只换构建产物，src 一个字都不动
+    write("dist/index.html", '<script src="/assets/index-ZZZ.js"></script>');
+    const h2 = { ...hashes, asset: computeAssetHash(root) };
+
+    expect(cacheKeyForRoute(root, "/", h2)).not.toBe(beforeStatic);
+    expect(cacheKeyForRoute(root, "/blog/post-a", h2)).not.toBe(beforeDetail);
+  });
+
+  it("没有 asset 字段时（老调用方）缓存键仍可用", () => {
+    expect(typeof cacheKeyForRoute(root, "/", hashes)).toBe("string");
+    expect(cacheKeyForRoute(root, "/", hashes)).toHaveLength(64);
   });
 });
