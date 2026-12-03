@@ -1,29 +1,58 @@
 /**
  * Tests for chunk-load error recovery logic.
  *
- * Pure-logic tests for `shouldReload` guard and error-message regex.
- * One integration test using a private EventTarget (avoids window-global
- * listener pollution across tests).
+ * Pure-logic tests for the retry-budget guard (`reloadOnce` counter) and
+ * error-message regex. One integration test using a private EventTarget
+ * (avoids window-global listener pollution across tests).
+ *
+ * Regression context: the old guard cleared its lock whenever the URL
+ * contained `_v` — i.e. on every post-reload landing — so a persistent
+ * chunk 404 caused an INFINITE reload loop (URL `_v` timestamp kept
+ * changing). The counter must survive across reloads.
  */
 import { describe, it, expect, beforeEach, vi } from "vitest";
 
 // =====================================================================
-// Pure functions (mirror of production logic)
+// Pure functions (mirror of production logic in src/main.tsx)
 // =====================================================================
 
-function shouldReload(): boolean {
-  if (sessionStorage.getItem("__chunk_reload__") === "1") return false;
-  sessionStorage.setItem("__chunk_reload__", "1");
+const RELOAD_LOCK_KEY = "__chunk_reload__";
+const MAX_RELOADS = 2;
+const RELOAD_WINDOW_MS = 60_000;
+
+function readReloadState(now: number): { count: number; first: number } {
+  try {
+    const raw = sessionStorage.getItem(RELOAD_LOCK_KEY);
+    if (raw) {
+      const s = JSON.parse(raw);
+      if (typeof s?.count === "number" && typeof s?.first === "number") return s;
+    }
+  } catch {
+    /* ignore corrupt state */
+  }
+  return { count: 0, first: now };
+}
+
+function shouldReload(now = Date.now()): boolean {
+  let state = readReloadState(now);
+  if (now - state.first > RELOAD_WINDOW_MS) {
+    state = { count: 0, first: now };
+  }
+  if (state.count >= MAX_RELOADS) return false;
+  sessionStorage.setItem(
+    RELOAD_LOCK_KEY,
+    JSON.stringify({ count: state.count + 1, first: state.first }),
+  );
   return true;
 }
 
 const CHUNK_ERR_RE = /Failed to fetch dynamically imported module|Loading chunk|Importing a module script failed/i;
 
 // =====================================================================
-// Unit: shouldReload()
+// Unit: retry-budget guard
 // =====================================================================
 
-describe("chunk-load recovery: shouldReload() guard", () => {
+describe("chunk-load recovery: retry budget guard", () => {
   beforeEach(() => {
     sessionStorage.clear();
   });
@@ -32,17 +61,37 @@ describe("chunk-load recovery: shouldReload() guard", () => {
     expect(shouldReload()).toBe(true);
   });
 
-  it("second call returns false (loop guard)", () => {
+  it("allows up to MAX_RELOADS, then gives up (no infinite loop)", () => {
+    expect(shouldReload()).toBe(true);
     expect(shouldReload()).toBe(true);
     expect(shouldReload()).toBe(false);
     expect(shouldReload()).toBe(false);
   });
 
-  it("lock can be cleared explicitly (post-reload cleanup)", () => {
-    sessionStorage.setItem("__chunk_reload__", "1");
-    expect(sessionStorage.getItem("__chunk_reload__")).toBe("1");
-    sessionStorage.removeItem("__chunk_reload__");
-    expect(sessionStorage.getItem("__chunk_reload__")).toBeNull();
+  it("counter survives a simulated reload (lock NOT cleared by _v in URL)", () => {
+    // simulate: reload #1 happened, page lands with ?_v=... in URL
+    expect(shouldReload()).toBe(true);
+    // old bug: `if (location.search.includes("_v")) removeItem(...)` cleared
+    // the lock here. New logic must NOT clear it — budget keeps counting.
+    expect(sessionStorage.getItem(RELOAD_LOCK_KEY)).not.toBeNull();
+    expect(shouldReload()).toBe(true);
+    expect(shouldReload()).toBe(false);
+  });
+
+  it("budget resets after the time window", () => {
+    const t0 = 1_000_000;
+    expect(shouldReload(t0)).toBe(true);
+    expect(shouldReload(t0 + 1_000)).toBe(true);
+    expect(shouldReload(t0 + 2_000)).toBe(false);
+    // 61s later → window expired, fresh budget
+    expect(shouldReload(t0 + 61_000)).toBe(true);
+  });
+
+  it("corrupt lock state is tolerated", () => {
+    sessionStorage.setItem(RELOAD_LOCK_KEY, "not-json{");
+    expect(shouldReload()).toBe(true);
+    sessionStorage.setItem(RELOAD_LOCK_KEY, JSON.stringify({ count: "x" }));
+    expect(shouldReload()).toBe(true);
   });
 });
 
@@ -114,13 +163,19 @@ describe("chunk-load recovery: full handler integration", () => {
     expect(evt.defaultPrevented).toBe(true);
   });
 
-  it("2nd vite:preloadError is blocked by sessionStorage lock", () => {
-    const evt1 = new Event("vite:preloadError", { cancelable: true });
-    target.dispatchEvent(evt1);
-    const evt2 = new Event("vite:preloadError", { cancelable: true });
-    target.dispatchEvent(evt2);
-    expect(replace).toHaveBeenCalledTimes(1);
-    expect(evt2.defaultPrevented).toBe(false);
+  it("persistent failure: reloads stop after budget, errors surface again", () => {
+    const fire = () => {
+      const evt = new Event("vite:preloadError", { cancelable: true });
+      target.dispatchEvent(evt);
+      return evt;
+    };
+    fire();
+    fire();
+    const third = fire();
+    const fourth = fire();
+    expect(replace).toHaveBeenCalledTimes(MAX_RELOADS);
+    expect(third.defaultPrevented).toBe(false);
+    expect(fourth.defaultPrevented).toBe(false);
   });
 
   it("unhandledrejection with chunk error triggers reload", () => {

@@ -15,21 +15,54 @@ root.render(<App />);
 //
 //          同时兜底 unhandledrejection：覆盖非 Vite 路径 (e.g. asset 加载错)。
 
-function reloadOnce(reason: string) {
-  // 防递归：已经在 reload 就别再触发
-  if (sessionStorage.getItem("__chunk_reload__") === "1") return;
-  sessionStorage.setItem("__chunk_reload__", "1");
+const RELOAD_LOCK_KEY = "__chunk_reload__";
+// 60 秒窗口内最多自动刷新 2 次；仍失败说明是服务端/缓存问题，刷新无用，停止。
+const MAX_RELOADS = 2;
+const RELOAD_WINDOW_MS = 60_000;
+
+function readReloadState(): { count: number; first: number } {
+  try {
+    const raw = sessionStorage.getItem(RELOAD_LOCK_KEY);
+    if (raw) {
+      const s = JSON.parse(raw);
+      if (typeof s?.count === "number" && typeof s?.first === "number") return s;
+    }
+  } catch {
+    /* ignore corrupt state */
+  }
+  return { count: 0, first: Date.now() };
+}
+
+// 返回 true = 将执行 reload；false = 已达上限，放弃（让错误正常暴露）。
+// 计数器必须跨 reload 存活——绝不能在「URL 带 _v」时清除它，
+// 否则刷新后锁立即失效，chunk 持续 404 时就是无限刷新循环。
+function reloadOnce(reason: string): boolean {
+  let state = readReloadState();
+  if (Date.now() - state.first > RELOAD_WINDOW_MS) {
+    state = { count: 0, first: Date.now() };
+  }
+  if (state.count >= MAX_RELOADS) {
+    console.error(
+      `[chunk-error] giving up after ${state.count} reloads within ${RELOAD_WINDOW_MS / 1000}s: ${reason}`,
+    );
+    return false;
+  }
+  sessionStorage.setItem(
+    RELOAD_LOCK_KEY,
+    JSON.stringify({ count: state.count + 1, first: state.first }),
+  );
   // 用 query 戳破 HTTP cache（即使有 max-age=0 + must-revalidate 也兜底）
   const url = new URL(window.location.href);
   url.searchParams.set("_v", String(Date.now()));
-  console.warn(`[chunk-error] reload: ${reason}`);
+  console.warn(`[chunk-error] reload #${state.count + 1}/${MAX_RELOADS}: ${reason}`);
   window.location.replace(url.toString());
+  return true;
 }
 
 window.addEventListener("vite:preloadError", (event: Event) => {
   // Only suppress Vite's default error if we're going to recover;
-  // for the 2nd+ event the sessionStorage lock short-circuits, so Vite
-  // still surfaces the original error (helpful for dev-mode debugging).
+  // once the retry budget is exhausted we let Vite surface the original
+  // error (helpful for debugging instead of a silent dead page).
   if (!reloadOnce("vite:preloadError")) return;
   event.preventDefault();
 });
@@ -43,10 +76,11 @@ window.addEventListener("unhandledrejection", (event: PromiseRejectionEvent) => 
   }
 });
 
-// 标记首次访问（reload 后清除，2 次失败不再 reload → 防止死循环）
-if (window.location.search.includes("_v")) {
-  sessionStorage.removeItem("__chunk_reload__");
-}
+// 只有在页面真正健康加载后才清除重试计数（给未来的真实故障留恢复余量）。
+// 注意：不能在「URL 带 _v」时清——那是刷新后的落地点，清了等于没有锁。
+window.addEventListener("load", () => {
+  setTimeout(() => sessionStorage.removeItem(RELOAD_LOCK_KEY), 5_000);
+});
 // ---------- End chunk-load recovery ----------
 
 // 通知 prerender 抓取完成：兼容 vite-plugin-prerender renderAfterDocumentEvent
