@@ -76,19 +76,25 @@ Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-trick
 
 ## Deploying to Vercel with prerendered SEO
 
-This project uses a custom puppeteer-based prerender step (`scripts/prerender.mjs`) that produces a fully-rendered HTML page per route in `dist/`. On Vercel, this step is **automatically skipped** because Chromium downloads don't fit Vercel's build-container time/memory budget.
+This project uses a custom prerender step (`scripts/prerender.mjs`) that produces a fully-rendered HTML page per route in `dist/`.
 
-To deploy with prerendered SEO pages, use the prebuilt workflow:
+**Deployment path: Vercel's native Git integration.** The `gyc567/topdigg-web-miner` repository is connected to the Vercel project, so **every push to `main` triggers a build and a production deploy automatically**. There is no GitHub Actions workflow and no API token involved — the Vercel GitHub App performs the build.
+
+To deploy: push to `main`.
 
 ```sh
-# 1. Build (vite only) + prerender (locally, via puppeteer + Chromium)
-VERCEL=0 npm run build
-
-# 2. Deploy the prebuilt dist/ to Vercel
-npx vercel deploy --prebuilt --prod
+git push origin main
+# Vercel GitHub App picks it up → build → production deploy
 ```
 
-If you only `git push` (no `--prebuilt`), Vercel will run `npm run build` itself and skip prerender. The site will deploy as an SPA fallback (rewrites in `vercel.json`), which is fine for users but loses SEO benefit of static HTML pages.
+`vercel.json` sets `buildCommand: npm run build` and `outputDirectory: dist`. The prerender step runs inside Vercel's build container using `@sparticuz/chromium` (see the `IS_VERCEL` branch in `scripts/prerender.mjs`), so prerendered SEO pages are produced on Vercel — no local `--prebuilt` step is needed.
 
-To enable prerender on Vercel: set `CI_SKIP_PRERENDER=0` in the Vercel build env and remove the `VERCEL` check from `scripts/prerender.mjs`. Then add `@sparticuz/chromium` to the deps and replace `puppeteer.launch` with `@sparticuz/chromium`. See `scripts/prerender.mjs` for inline notes.
+> Note: only the default locale is prerendered; other locales are served by the SPA client. See the comment in `scripts/build-routes.mjs`.
+
+To deploy manually from a local checkout instead (rare — prefer the Git integration):
+
+```sh
+VERCEL=0 npm run build          # build + prerender locally
+npx vercel deploy --prebuilt --prod
+```
 Wed Sep 16 02:46:54 PM CST 2026
