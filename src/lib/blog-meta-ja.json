@@ -19,6 +19,24 @@
       "description": "2026-11-30と2026-12-01、George Hotzは二本の記事を連続で公開し、AIが自分の三つの専門領域で自分を超えたと認めた。能力の勘定、演算力の勘定、時間の勘定、安全の勘定という四つの帳簿から、経営者はどう堀を定義し直すべきか、そして今週できる四つのアクションを分解する。"
     },
     {
+      "slug": "2026-12-03-hindsight-agent-memory",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "Open Source Project",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "64K 星的 Hindsight：你的 AI 员工终于不用每天重新认识你了",
+      "description": "Hindsight 开源了 6.4 万星的智能体记忆系统，把记忆拆成四层并区分证据与推断，用 0.8B 判断模型省下 40% 大模型调用。本文含项目说明、核心思想、设计哲学、完整教程、六个观点和必须知道的坑。"
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "date": "2026-12-02",
       "author": "瑞哥观势",

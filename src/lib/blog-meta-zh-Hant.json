@@ -19,6 +19,24 @@
       "description": "11 月 30 日和 12 月 1 日，George Hotz 連發兩篇文章承認 AI 在三個專業領域超過自己。本文從能力帳、算力帳、時間帳、安全帳四筆帳，拆解老闆該怎麼重新定義護城河，以及這週就能做的四個動作。"
     },
     {
+      "slug": "2026-12-03-hindsight-agent-memory",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "Open Source Project",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "64K 星的 Hindsight：你的 AI 員工終於不用每天重新認識你了",
+      "description": "Hindsight 開源了 6.4 萬星的智能體記憶系統，把記憶拆成四層並區分證據與推斷，用 0.8B 判斷模型省下 40% 大模型調用。本文含項目說明、核心思想、設計哲學、完整教程、六個觀點和必須知道的坑。"
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "date": "2026-12-02",
       "author": "瑞哥观势",

@@ -19,6 +19,24 @@
       "description": "On November 30 and December 1, George Hotz published two back-to-back articles admitting that AI has surpassed him in three areas of expertise. This piece breaks down the capability account, the compute account, the time account, and the safety account, to show how business owners should redefine their moat, plus four actions you can take this week."
     },
     {
+      "slug": "2026-12-03-hindsight-agent-memory",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "Open Source Project",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "Hindsight with 64K Stars: Your AI Employee No Longer Has to Meet You from Scratch Every Day",
+      "description": "Hindsight open-sourced an agent memory system with 64K stars, splitting memory into four layers and separating evidence from inference, and using a 0.8B decision model to cut LLM calls by 40%. This piece covers the project overview, core ideas, design philosophy, a full tutorial, six takeaways, and the pitfalls you must know."
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "date": "2026-12-02",
       "author": "瑞哥观势",

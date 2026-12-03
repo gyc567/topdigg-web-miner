@@ -19,6 +19,24 @@
       "description": "Ngày 30 tháng 11 và ngày 1 tháng 12, George Hotz liên tiếp đăng hai bài viết thừa nhận AI đã vượt qua mình trong ba lĩnh vực chuyên môn. Bài viết mổ xẻ qua bốn sổ sách: năng lực, tính toán, thời gian và an toàn, để xem chủ doanh nghiệp nên định nghĩa lại hào phòng thủ ra sao, cùng bốn việc có thể làm ngay trong tuần này."
     },
     {
+      "slug": "2026-12-03-hindsight-agent-memory",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "Open Source Project",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "Hindsight với 64K sao: Nhân viên AI của bạn cuối cùng không phải làm quen lại bạn mỗi ngày",
+      "description": "Hindsight đã mở mã nguồn hệ thống bộ nhớ agent với 64K sao, chia bộ nhớ thành bốn tầng và phân biệt rõ bằng chứng với suy luận, dùng mô hình quyết định 0.8B để tiết kiệm 40% lượt gọi LLM. Bài viết gồm giới thiệu dự án, tư tưởng cốt lõi, triết lý thiết kế, hướng dẫn chi tiết đầy đủ, sáu nhận định và những cái bẫy bạn bắt buộc phải biết."
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "date": "2026-12-02",
       "author": "瑞哥观势",

@@ -31,6 +31,34 @@
       ]
     },
     {
+      "slug": "2026-12-03-hindsight-agent-memory",
+      "title": {
+        "en": "Hindsight with 64K Stars: Your AI Employee No Longer Has to Meet You from Scratch Every Day",
+        "vi": "Hindsight với 64K sao: Nhân viên AI của bạn cuối cùng không phải làm quen lại bạn mỗi ngày",
+        "zh-Hans": "64K 星的 Hindsight：你的 AI 员工终于不用每天重新认识你了",
+        "zh-Hant": "64K 星的 Hindsight：你的 AI 員工終於不用每天重新認識你了"
+      },
+      "description": {
+        "en": "Hindsight open-sourced an agent memory system with 64K stars, splitting memory into four layers and separating evidence from inference, and using a 0.8B decision model to cut LLM calls by 40%. This piece covers the project overview, core ideas, design philosophy, a full tutorial, six takeaways, and the pitfalls you must know.",
+        "vi": "Hindsight đã mở mã nguồn hệ thống bộ nhớ agent với 64K sao, chia bộ nhớ thành bốn tầng và phân biệt rõ bằng chứng với suy luận, dùng mô hình quyết định 0.8B để tiết kiệm 40% lượt gọi LLM. Bài viết gồm giới thiệu dự án, tư tưởng cốt lõi, triết lý thiết kế, hướng dẫn chi tiết đầy đủ, sáu nhận định và những cái bẫy bạn bắt buộc phải biết.",
+        "zh-Hans": "Hindsight 开源了 6.4 万星的智能体记忆系统，把记忆拆成四层并区分证据与推断，用 0.8B 判断模型省下 40% 大模型调用。本文含项目说明、核心思想、设计哲学、完整教程、六个观点和必须知道的坑。",
+        "zh-Hant": "Hindsight 開源了 6.4 萬星的智能體記憶系統，把記憶拆成四層並區分證據與推斷，用 0.8B 判斷模型省下 40% 大模型調用。本文含項目說明、核心思想、設計哲學、完整教程、六個觀點和必須知道的坑。"
+      },
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "Open Source Project",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ]
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "title": {
         "en": "¥118 per Card per Hour: Domestic Compute Passes the Math for the First Time, and the Three Bills Your Business Should Recalculate",
