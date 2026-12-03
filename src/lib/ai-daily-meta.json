@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-04-ai-daily",
+      "title": {
+        "en": "NSA orders national security systems to migrate to post-quantum cryptography now, and eight tech giants publicly back the move",
+        "ja": "NSA、国家セキュリティシステムの即時な耐量子暗号への移行を指示、8社のテック大手が同日公開で支持",
+        "vi": "NSA yêu cầu hệ thống an ninh quốc gia chuyển sang mật mã hậu lượng tử ngay lập tức, tám gã khổng lồ công nghệ cùng ngày công khai ủng hộ",
+        "zh-Hans": "NSA 下令安全系统立即迁移后量子密码，八家科技巨头同日公开站队",
+        "zh-Hant": "NSA 下令安全系統立即遷移後量子密碼，八家科技巨頭同日公開站隊"
+      },
+      "description": {
+        "en": "MiniMax releases M4, a native multimodal model with 2.74 trillion parameters, 66 billion activated per token and a million-token context window; Google ships Gemini 4 Live and Gemini 4 Live Translate real-time voice models with first-audio latency down to 0.39 seconds. On the other side, the NSA demands immediate migration to post-quantum cryptography, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly back the guidance.",
+        "ja": "MiniMax は総パラメータ 2.74 兆、単一トークンあたり 660 億を活性化するネイティブマルチモーダルモデル M4 を発表し、100万トークンのコンテキストに対応。Google は Gemini 4 Live と Gemini 4 Live Translate を公開し、音声の応答速度を 0.39 秒まで短縮。一方で米 NSA は国家セキュリティシステムに耐量子暗号への即時移行を求め、Amazon や Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の8社が連名で支持を表明した。",
+        "vi": "MiniMax phát hành M4: mô hình đa phương thức gốc với 2,74 nghìn tỷ tham số, kích hoạt 66 tỷ tham số mỗi token, hỗ trợ cửa sổ ngữ cảnh một triệu token; Google phát hành Gemini 4 Live và Gemini 4 Live Translate với độ trễ âm thanh đầu tiên xuống 0,39 giây. Ở chiều khác, NSA đòi chuyển sang mật mã hậu lượng tử ngay lập tức, và Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle cùng ủng hộ chung.",
+        "zh-Hans": "MiniMax 发布 M4：2.74 万亿参数原生多模态模型，单 token 激活 660 亿，支持百万 Token 上下文；Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate 实时语音模型，首字延迟降至 0.39 秒。另一边，美国 NSA 要求国家安全系统立即迁移后量子密码，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家公司联合公开支持该指引。",
+        "zh-Hant": "MiniMax 發布 M4：2.74 兆參數原生多模態模型，單 token 啟動 660 億，支援百萬 Token 上下文；Google 發布 Gemini 4 Live 與 Gemini 4 Live Translate 即時語音模型，首字延遲降至 0.39 秒。另一邊，美國 NSA 要求國家安全系統立即遷移後量子密碼，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家公司聯合公開支持該指引。"
+      },
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-03-ai-daily",
       "title": {
         "en": "Gemini 4 Live Pushes Real-Time Voice Latency to 0.39 Seconds, and on the Same Day OpenAI's Burn and Character.AI's Data Hit the Table",

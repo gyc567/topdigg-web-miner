@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-04-ai-daily",
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "NSA orders national security systems to migrate to post-quantum cryptography now, and eight tech giants publicly back the move",
+      "description": "MiniMax releases M4, a native multimodal model with 2.74 trillion parameters, 66 billion activated per token and a million-token context window; Google ships Gemini 4 Live and Gemini 4 Live Translate real-time voice models with first-audio latency down to 0.39 seconds. On the other side, the NSA demands immediate migration to post-quantum cryptography, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly back the guidance.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-03-ai-daily",
       "date": "2026-12-03",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "AMD Reports Q3 2026 Earnings, Projects Over 80% Revenue Growth in 2027",
       "description": "AMD reported Q3 2026 results and expects revenue growth above 80% in 2027, beating the 77% analysts modeled, with CEO Lisa Su saying data center chips will make up 80% of next year's sales. Mistral Large 4 is released with open weights plus a technical report.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-03-ai-daily",
-      "date": "2026-11-03",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI Launches the Grid Protectors Program, Starting with a Georgia Campus",
-      "description": "OpenAI launches the Grid Protectors program, working with utilities, regulators, and policymakers so future compute campuses can reduce power draw when the grid is tight, with the first site at the Effingham County campus.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

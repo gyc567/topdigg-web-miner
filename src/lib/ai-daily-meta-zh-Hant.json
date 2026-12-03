@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-04-ai-daily",
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "NSA 下令安全系統立即遷移後量子密碼，八家科技巨頭同日公開站隊",
+      "description": "MiniMax 發布 M4：2.74 兆參數原生多模態模型，單 token 啟動 660 億，支援百萬 Token 上下文；Google 發布 Gemini 4 Live 與 Gemini 4 Live Translate 即時語音模型，首字延遲降至 0.39 秒。另一邊，美國 NSA 要求國家安全系統立即遷移後量子密碼，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 八家公司聯合公開支持該指引。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-03-ai-daily",
       "date": "2026-12-03",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "AMD 發布 2026 年第三季財報，預計 2027 年營收成長超過 80%",
       "description": "AMD 公布 2026 年第三季財報，預計 2027 年營收成長超過 80%，高於分析師建模的 77%，CEO Lisa Su 表示資料中心晶片將占明年銷售額的 80%。Mistral Large 4 以開放權重發布並附上技術報告。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-03-ai-daily",
-      "date": "2026-11-03",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI 推出 Grid Protectors 計畫，從 Georgia 校園開始支援電網削峰",
-      "description": "OpenAI 推出 Grid Protectors 計畫，與電力公司、監管機構和政策制定者合作，讓未來算力校園在電網緊張時降低用電需求，首站為 Effingham County 校園。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

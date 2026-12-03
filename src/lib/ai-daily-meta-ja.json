@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-04-ai-daily",
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "NSA、国家セキュリティシステムの即時な耐量子暗号への移行を指示、8社のテック大手が同日公開で支持",
+      "description": "MiniMax は総パラメータ 2.74 兆、単一トークンあたり 660 億を活性化するネイティブマルチモーダルモデル M4 を発表し、100万トークンのコンテキストに対応。Google は Gemini 4 Live と Gemini 4 Live Translate を公開し、音声の応答速度を 0.39 秒まで短縮。一方で米 NSA は国家セキュリティシステムに耐量子暗号への即時移行を求め、Amazon や Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の8社が連名で支持を表明した。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-03-ai-daily",
       "date": "2026-12-03",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "AMD、2026年第3四半期決算を発表、2027年の売上成長率は80%超の見込み",
       "description": "AMDは2026年第3四半期決算を発表し、2027年の売上成長率が80%超（アナリストの予想77%を上回る）と見通し。Lisa Su CEOはデータセンター向けチップが翌年売上の80%を占めると述べた。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-03-ai-daily",
-      "date": "2026-11-03",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI が Grid Protectors プログラムを発表、Georgia キャンパスから電力のピーク抑制へ",
-      "description": "OpenAI は Grid Protectors プログラムを発表し、電力会社・規制当局・政策立案者と連携し、系統が逼迫した際に将来の計算キャンパスの電力需要を下げるため Effingham County キャンパスで運用を開始する予定。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

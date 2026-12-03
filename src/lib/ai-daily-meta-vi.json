@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-04-ai-daily",
+      "date": "2026-12-04",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "NSA yêu cầu hệ thống an ninh quốc gia chuyển sang mật mã hậu lượng tử ngay lập tức, tám gã khổng lồ công nghệ cùng ngày công khai ủng hộ",
+      "description": "MiniMax phát hành M4: mô hình đa phương thức gốc với 2,74 nghìn tỷ tham số, kích hoạt 66 tỷ tham số mỗi token, hỗ trợ cửa sổ ngữ cảnh một triệu token; Google phát hành Gemini 4 Live và Gemini 4 Live Translate với độ trễ âm thanh đầu tiên xuống 0,39 giây. Ở chiều khác, NSA đòi chuyển sang mật mã hậu lượng tử ngay lập tức, và Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle cùng ủng hộ chung.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-03-ai-daily",
       "date": "2026-12-03",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "AMD công bố kết quả kinh doanh quý 3/2026, dự báo tăng trưởng doanh thu trên 80% trong năm 2027",
       "description": "AMD công bố kết quả quý 3/2026 và dự báo doanh thu tăng trên 80% trong năm 2027, vượt mức 77% mà các chuyên gia phân tích dự báo. CEO Lisa Su cho biết chip trung tâm dữ liệu sẽ chiếm 80% doanh thu trong năm tới. Mistral Large 4 được phát hành với trọng số mở kèm báo cáo kỹ thuật.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-03-ai-daily",
-      "date": "2026-11-03",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI ra mắt chương trình Grid Protectors, bắt đầu từ khuôn viên trường tại Georgia",
-      "description": "OpenAI ra mắt chương trình Grid Protectors, phối hợp với các công ty điện, cơ quan quản lý và nhà hoạch định chính sách, để các khuôn viên tính toán trong tương lai giảm mức tiêu thụ điện khi lưới căng thẳng, với điểm khởi đầu là khuôn viên Effingham County.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
