@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-02T12:16:47.059Z
+Generated: 2026-12-03T07:59:24.783Z
 
 ## Site Overview
 
@@ -23,6 +23,12 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### AI Is Smarter Than You Now: The 15-Year-Old Who Wanted to Drop Out of School Waited 22 Years and Said 'Get In'
+URL: https://topdigg.com/blog/2026-12-03-ai-outsmarts-you-three-accounts | Date: 2026-12-03 | Author: 瑞哥观势
+Tags: AI Safety, Artificial Intelligence, George Hotz, AI Trends, Cost Reduction, Tech Strategy
+
+On November 30 and December 1, George Hotz published two back-to-back articles admitting that AI has surpassed him in three areas of expertise. This piece breaks down the capability account, the compute account, the time account, and the safety account, to show how business owners should redefine th
 
 ### ¥118 per Card per Hour: Domestic Compute Passes the Math for the First Time, and the Three Bills Your Business Should Recalculate
 URL: https://topdigg.com/blog/2026-12-02-ascend-inference-economics | Date: 2026-12-02 | Author: 瑞哥观势
@@ -77,12 +83,6 @@ URL: https://topdigg.com/blog/2026-11-29-egm-fresh-review | Date: 2026-11-29 | A
 Tags: Open Source Analysis, AI Tools, Team Collaboration, Cost Efficiency, Methodology
 
 Google open-sourced the AI coding assistant methodology it uses internally, and the method is simple: have an AI that never heard your conversation review your plan. This post gives measured repository data (23,664 stars, 1,740 forks, 223 commits, 39 contributors, Apache-2.0, 8 skills, 10 reviewer p
-
-### A 572-Star Open Source Project That Turned "Explaining a Machine" Into Reproducible Code
-URL: https://topdigg.com/blog/2026-11-29-inkworks-skill | Date: 2026-11-29 | Author: 瑞哥观势
-Tags: open-source-project-analysis, ai-tools, 3d-visualization, technical-explanation, content-production, interactive-demo
-
-inkworks-skill is a 572-star MIT-licensed open source project that looks like a 3D modeling tool but actually delivers a credibility mechanism for content production. Its output is not a model or a video but a machine-checkable explanation: one driver angle controls everything, every phase states wh
 
 ## AI Product Analyses (latest 5)
 
@@ -179,4 +179,4 @@ Top Twitter accounts for growth and entrepreneurship:
 - Andrew Chen (@andrewchen): https://x.com/andrewchen
 
 ---
-End of llms.txt | 226 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 227 blog posts | 4 Twitter analyses | 7 AI products

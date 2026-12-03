@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-03-ai-outsmarts-you-three-accounts",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "George Hotz",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "AIはあなたより賢くなった：15歳で退学しようとした少年が、22年後に「みんな入れ」と言った",
+      "description": "2026-11-30と2026-12-01、George Hotzは二本の記事を連続で公開し、AIが自分の三つの専門領域で自分を超えたと認めた。能力の勘定、演算力の勘定、時間の勘定、安全の勘定という四つの帳簿から、経営者はどう堀を定義し直すべきか、そして今週できる四つのアクションを分解する。"
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "date": "2026-12-02",
       "author": "瑞哥观势",

@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-03-ai-outsmarts-you-three-accounts",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "George Hotz",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "AI Is Smarter Than You Now: The 15-Year-Old Who Wanted to Drop Out of School Waited 22 Years and Said 'Get In'",
+      "description": "On November 30 and December 1, George Hotz published two back-to-back articles admitting that AI has surpassed him in three areas of expertise. This piece breaks down the capability account, the compute account, the time account, and the safety account, to show how business owners should redefine their moat, plus four actions you can take this week."
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "date": "2026-12-02",
       "author": "瑞哥观势",

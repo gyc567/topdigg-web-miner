@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-03-ai-outsmarts-you-three-accounts",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "George Hotz",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "AI thông minh hơn bạn: cậu thiếu niên 15 tuổi từng muốn bỏ học, 22 năm sau nói \"mọi người cùng vào\"",
+      "description": "Ngày 30 tháng 11 và ngày 1 tháng 12, George Hotz liên tiếp đăng hai bài viết thừa nhận AI đã vượt qua mình trong ba lĩnh vực chuyên môn. Bài viết mổ xẻ qua bốn sổ sách: năng lực, tính toán, thời gian và an toàn, để xem chủ doanh nghiệp nên định nghĩa lại hào phòng thủ ra sao, cùng bốn việc có thể làm ngay trong tuần này."
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "date": "2026-12-02",
       "author": "瑞哥观势",

@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-03-ai-outsmarts-you-three-accounts",
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "George Hotz",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ],
+      "title": "AI 比你聰明了：15歲想退學的少年，等了22年後說「都進來」",
+      "description": "11 月 30 日和 12 月 1 日，George Hotz 連發兩篇文章承認 AI 在三個專業領域超過自己。本文從能力帳、算力帳、時間帳、安全帳四筆帳，拆解老闆該怎麼重新定義護城河，以及這週就能做的四個動作。"
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "date": "2026-12-02",
       "author": "瑞哥观势",

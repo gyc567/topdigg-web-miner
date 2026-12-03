@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "2026-12-03-ai-outsmarts-you-three-accounts",
+      "title": {
+        "en": "AI Is Smarter Than You Now: The 15-Year-Old Who Wanted to Drop Out of School Waited 22 Years and Said 'Get In'",
+        "ja": "AIはあなたより賢くなった：15歳で退学しようとした少年が、22年後に「みんな入れ」と言った",
+        "vi": "AI thông minh hơn bạn: cậu thiếu niên 15 tuổi từng muốn bỏ học, 22 năm sau nói \"mọi người cùng vào\"",
+        "zh-Hans": "AI 比你聪明了：15岁想退学的少年，等了22年后说\"都进来\"",
+        "zh-Hant": "AI 比你聰明了：15歲想退學的少年，等了22年後說「都進來」"
+      },
+      "description": {
+        "en": "On November 30 and December 1, George Hotz published two back-to-back articles admitting that AI has surpassed him in three areas of expertise. This piece breaks down the capability account, the compute account, the time account, and the safety account, to show how business owners should redefine their moat, plus four actions you can take this week.",
+        "ja": "2026-11-30と2026-12-01、George Hotzは二本の記事を連続で公開し、AIが自分の三つの専門領域で自分を超えたと認めた。能力の勘定、演算力の勘定、時間の勘定、安全の勘定という四つの帳簿から、経営者はどう堀を定義し直すべきか、そして今週できる四つのアクションを分解する。",
+        "vi": "Ngày 30 tháng 11 và ngày 1 tháng 12, George Hotz liên tiếp đăng hai bài viết thừa nhận AI đã vượt qua mình trong ba lĩnh vực chuyên môn. Bài viết mổ xẻ qua bốn sổ sách: năng lực, tính toán, thời gian và an toàn, để xem chủ doanh nghiệp nên định nghĩa lại hào phòng thủ ra sao, cùng bốn việc có thể làm ngay trong tuần này.",
+        "zh-Hans": "11月30日和12月1日，George Hotz 连发两篇文章承认 AI 在三个专业领域超过自己。本文从能力账、算力账、时间账、安全账四笔账，拆解老板该怎么重新定义护城河，以及这周就能做的四个动作。",
+        "zh-Hant": "11 月 30 日和 12 月 1 日，George Hotz 連發兩篇文章承認 AI 在三個專業領域超過自己。本文從能力帳、算力帳、時間帳、安全帳四筆帳，拆解老闆該怎麼重新定義護城河，以及這週就能做的四個動作。"
+      },
+      "date": "2026-12-03",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Safety",
+        "Artificial Intelligence",
+        "George Hotz",
+        "AI Trends",
+        "Cost Reduction",
+        "Tech Strategy"
+      ],
+      "categories": [
+        "policy-industry"
+      ]
+    },
+    {
       "slug": "2026-12-02-ascend-inference-economics",
       "title": {
         "en": "¥118 per Card per Hour: Domestic Compute Passes the Math for the First Time, and the Three Bills Your Business Should Recalculate",
