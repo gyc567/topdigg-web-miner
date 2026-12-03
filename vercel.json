@@ -13,6 +13,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "topdigg.com"
+        }
+      ],
+      "destination": "https://www.topdigg.com/",
+      "statusCode": 301
+    },
+    {
       "source": "/:path*",
       "has": [
         {
