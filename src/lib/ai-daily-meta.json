@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-05-ai-daily",
+      "title": {
+        "en": "Qwen4-35B-A3B lands on Hugging Face: a multimodal MoE with 1M context",
+        "ja": "Qwen4-35B-A3B が Hugging Face に登場：マルチモーダル MoE と 1M コンテキスト",
+        "vi": "Qwen4-35B-A3B xuất hiện trên Hugging Face: MoE đa phương thức với 1M ngữ cảnh",
+        "zh-Hans": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+        "zh-Hant": "千問 Qwen4-35B-A3B 登陸 Hugging Face：多模態 MoE 架構與 1M 上下文"
+      },
+      "description": {
+        "en": "Alibaba Qwen releases Qwen4-35B-A3B, a natively multimodal MoE open-sourced under Apache-2.0 with native 1M token context. On the same day MiniMax ships the 2.74-trillion-parameter M4.",
+        "ja": "Alibaba Qwen が Qwen4-35B-A3B をリリース。ネイティブマルチモーダル MoE、Apache-2.0 でオープンソース、1M トークンのコンテキストに対応。同じ日に MiniMax が 2.74 兆パラメータの M4 を発表。",
+        "vi": "Alibaba Qwen tung Qwen4-35B-A3B: MoE đa phương thức gốc, mã nguồn mở theo Apache-2.0, ngữ cảnh gốc 1M token. Cùng ngày MiniMax công bố M4 với 2,74 nghìn tỷ tham số.",
+        "zh-Hans": "阿里千问发布 Qwen4-35B-A3B，原生多模态 MoE，Apache-2.0 开源，原生 1M token 上下文；同日 MiniMax 发布 2.74 万亿参数的 M4 开源模型。",
+        "zh-Hant": "阿里千問發布 Qwen4-35B-A3B，原生多模態 MoE，Apache-2.0 開源，原生 1M token 上下文；同日 MiniMax 發布 2.74 兆參數的 M4 開源模型。"
+      },
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-04-ai-daily",
       "title": {
         "en": "NSA orders national security systems to migrate to post-quantum cryptography now, and eight tech giants publicly back the move",

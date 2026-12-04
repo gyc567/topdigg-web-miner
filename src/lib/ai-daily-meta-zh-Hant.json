@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-05-ai-daily",
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "千問 Qwen4-35B-A3B 登陸 Hugging Face：多模態 MoE 架構與 1M 上下文",
+      "description": "阿里千問發布 Qwen4-35B-A3B，原生多模態 MoE，Apache-2.0 開源，原生 1M token 上下文；同日 MiniMax 發布 2.74 兆參數的 M4 開源模型。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-04-ai-daily",
       "date": "2026-12-04",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "騰訊混元 Hy4 正式發布，首次引入視覺與電腦操作能力",
       "description": "騰訊混元發布 Hy4 正式版，相比 Hy4 preview 擴展預訓練與後訓練規模，首次引入視覺能力和電腦操作支持，GameDev 與 GameLogic 評測分別提升 19.1% 和 9.8%。Moonshot AI 在 HuggingFace 開放 2.8T 參數 Kimi K3.1 Pro 權重。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-04-ai-daily",
-      "date": "2026-11-04",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "AMD 發布 2026 年第三季財報，預計 2027 年營收成長超過 80%",
-      "description": "AMD 公布 2026 年第三季財報，預計 2027 年營收成長超過 80%，高於分析師建模的 77%，CEO Lisa Su 表示資料中心晶片將占明年銷售額的 80%。Mistral Large 4 以開放權重發布並附上技術報告。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

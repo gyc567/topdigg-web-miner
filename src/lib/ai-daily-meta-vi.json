@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-05-ai-daily",
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Qwen4-35B-A3B xuất hiện trên Hugging Face: MoE đa phương thức với 1M ngữ cảnh",
+      "description": "Alibaba Qwen tung Qwen4-35B-A3B: MoE đa phương thức gốc, mã nguồn mở theo Apache-2.0, ngữ cảnh gốc 1M token. Cùng ngày MiniMax công bố M4 với 2,74 nghìn tỷ tham số.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-04-ai-daily",
       "date": "2026-12-04",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Tencent Hunyuan Hy4 chính thức ra mắt, lần đầu bổ sung khả năng thị giác và điều khiển máy tính",
       "description": "Tencent Hunyuan phát hành bản chính thức của Hy4, mở rộng quy mô huấn luyện trước và sau so với Hy4 preview, lần đầu đưa vào khả năng thị giác và hỗ trợ thao tác máy tính, điểm GameDev và GameLogic tăng lần lượt 19,1% và 9,8%. Moonshot AI công bố trọng số Kimi K3.1 Pro 2.8T tham số trên HuggingFace.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-04-ai-daily",
-      "date": "2026-11-04",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "AMD công bố kết quả kinh doanh quý 3/2026, dự báo tăng trưởng doanh thu trên 80% trong năm 2027",
-      "description": "AMD công bố kết quả quý 3/2026 và dự báo doanh thu tăng trên 80% trong năm 2027, vượt mức 77% mà các chuyên gia phân tích dự báo. CEO Lisa Su cho biết chip trung tâm dữ liệu sẽ chiếm 80% doanh thu trong năm tới. Mistral Large 4 được phát hành với trọng số mở kèm báo cáo kỹ thuật.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
