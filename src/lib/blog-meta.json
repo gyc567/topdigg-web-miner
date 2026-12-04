@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "slug": "2026-12-05-short-drama-topics-downweighted",
+      "title": {
+        "en": "Five Hit-Making Themes Named and Downweighted: Short Drama Is Changing the Logic of How Money Is Made",
+        "ja": "5つのヒット題材に名指しで降格：ショートドラマのビジネスは収益のあり方を変えようとしている",
+        "vi": "Năm chủ đề hit bị chính thức hạ trọng số: ngành phim ngắn nhiều tập đang đổi logic kiếm tiền",
+        "zh-Hans": "五大爆款题材被点名降权：短剧这门生意，正在换赚钱逻辑",
+        "zh-Hant": "五大爆款題材被點名降權：短劇這門生意，正在換賺錢邏輯"
+      },
+      "description": {
+        "en": "NRTA's Dec 1 meeting cut CEO-domance, rebirth, underdog, sweet-romance and time-travel themes. The data, and three bets for operators.",
+        "ja": "12月1日、広電総局（国家广播电视总局）のマイクロショートドラマ特別対策推進会議は、「霸总」「重生」「逆袭」「甜宠」「穿越」といった題材の比率を大幅に引き下げるよう求め、推薦アルゴリズムと検索アルゴリズムの重み付け経路も封鎖した。本稿では公式原文の数値から、供給側の過剰、補助金の廃止、コンプライアンス費用を読み解くとともに、オーナーが実行できる3つの見立てと3つの機会を提示する。",
+        "vi": "Ngày 1/12, hội nghị chuyên đề quản lý phim ngắn nhiều tập của Cục Quản lý Phát thanh và Truyền hình Nhà nước đã yêu cầu giảm mạnh tỷ lệ các chủ đề như tổng tài quyền lực, tái sinh, phản công, ngôn ngang ngọt ngào, xuyên không gian, đồng thời bịt các kênh tăng trọng số của thuật toán đề xuất và tìm kiếm. Bài viết dùng số liệu từ văn bản gốc chính thức để phân tích dư thừa phía cung, việc hủy trợ cấp và chi phí tuân thủ, đồng thời đưa ra ba phán đoán và ba cơ hội mà chủ doanh nghiệp có thể hành động.",
+        "zh-Hans": "12月1日广电总局微短剧专项治理推进会点名要求大幅降低霸总、重生、逆袭、甜宠、穿越等题材占比，并封堵推荐与搜索算法加权通道。本文用官方原文数据拆解供给侧过剩、补贴取消与合规成本，给出老板可执行的三条判断与三条机会。",
+        "zh-Hant": "12月1日廣電總局微短劇專項治理推進會點名要求大幅降低霸總、重生、逆襲、甜寵、穿越等題材佔比，並封堵推薦與搜索算法加權通道。本文用官方原文數據拆解供給側過剩、補貼取消與合規成本，給出老闆可執行的三條判斷與三條機會。"
+      },
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "micro-short dramas",
+        "content regulation",
+        "algorithmic distribution",
+        "going global",
+        "IP operations",
+        "business models"
+      ],
+      "categories": []
+    },
+    {
       "slug": "2026-12-04-copy-from-china-innovation",
       "title": {
         "en": "Foreign Companies Are Now Copying China's Innovation: 3 Signals",

@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-04T00:46:03.341Z
+Generated: 2026-12-04T21:52:48.013Z
 
 ## Site Overview
 
@@ -23,6 +23,12 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### Five Hit-Making Themes Named and Downweighted: Short Drama Is Changing the Logic of How Money Is Made
+URL: https://topdigg.com/blog/2026-12-05-short-drama-topics-downweighted | Date: 2026-12-05 | Author: 瑞哥观势
+Tags: micro-short dramas, content regulation, algorithmic distribution, going global, IP operations, business models
+
+NRTA's Dec 1 meeting cut CEO-domance, rebirth, underdog, sweet-romance and time-travel themes. The data, and three bets for operators.
 
 ### Foreign Companies Are Now Copying China's Innovation: 3 Signals
 URL: https://topdigg.com/blog/2026-12-04-copy-from-china-innovation | Date: 2026-12-04 | Author: 瑞哥观势
@@ -77,12 +83,6 @@ URL: https://topdigg.com/blog/2026-11-30-beginner-cloud-server-guide | Date: 202
 Tags: Cloud Server, VPS, RackNerd, SSH, Linux, Beginner Guide, Tutorial
 
 A plain-English guide to what a cloud server (VPS) is, how to choose one, how to buy it, how to SSH in, and what to do on day one—with a beginner-friendly provider link.
-
-### A Downloader That Is Three Days Old, Whose Real Value Is Turning Video Into Searchable Company Assets
-URL: https://topdigg.com/blog/2026-11-29-captae-media-library | Date: 2026-11-29 | Author: 瑞哥观势
-Tags: open-source-project-analysis, ai-tools, local-first, content-production, mcp, cost-efficiency
-
-Captae is an AGPL-3.0 open source local downloader that crossed 600 stars in three days, but its real value is not downloading. It takes content scattered across YouTube, Bilibili and Douyin and turns it into a fully searchable local media library, then lets AI assistants call that library directly 
 
 ## AI Product Analyses (latest 5)
 
@@ -179,4 +179,4 @@ Top Twitter accounts for growth and entrepreneurship:
 - Andrew Chen (@andrewchen): https://x.com/andrewchen
 
 ---
-End of llms.txt | 229 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 230 blog posts | 4 Twitter analyses | 7 AI products
