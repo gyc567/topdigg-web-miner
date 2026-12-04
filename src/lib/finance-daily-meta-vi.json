@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-05-finance-daily",
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bảo tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bảo tin tài chính"
+      ],
+      "title": "Bảo tin tài chính hàng ngày | 2026-12-05",
+      "description": "Vàng tăng mạnh 3,90% lên 3.784,41 USD/ounce, bạc tăng 4,35% lên 46,163 USD khi tiền chạy vào cả tài sản an toàn lẫn phòng hư lạm phát. Chứng khoán Mỹ phân hóa trong phiên 4/12: NVIDIA giảm 7,81% về 138,81 USD với PE chỉ 14,89 nhưng giá mục tiêu của giới phân tích lên tới 239,11 USD; Tesla giảm 3,32% về 410,65 USD với PE 451,64; Apple giảm 0,28% về 345,87 USD. Thị trường ngoại hối đi ngang, EUR/USD ở 1,0829, USD/JPY ở 160,69, nhân dân tệ trong nước giữ quanh 6,6640. Cổ phiếu Trung Quốc giảm đồng loạt, ChiNext mất 4,48%, Thâm Quyến Chỉ số mất 3,03%. Phe diều trong Fed mạnh lên, ECB giảm tốc, LPR Trung Quốc giữ nguyên suốt 7 tháng liên tiếp.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-04-finance-daily",
       "date": "2026-12-04",
       "author": "瑞哥观势",
@@ -585,29 +605,6 @@
       ],
       "title": "Bản tin tài chính hằng ngày | 2026-11-05",
       "description": "Đô la nhẹ yếu, vàng tăng 3,9% lên 4.091 USD/oz và bạc tăng 5,3%, tín hiệu chạy tránh rủi ro rõ rệt. Fed giữ nguyên lãi suất với tỷ lệ 10:2 ngày 28/10, chủ tịch mới Warsh đang mở đường cho một đợt hạ lãi trong năm. Dân chủ chiếm cả hai viện Quốc hội Mỹ trong bầu cử giữa kỳ, làm tốc độ thay đổi thuế Mỹ-Trung có thể chậm lại; A-share cũng bật tăng mạnh với STAR 50 tăng gần 10%.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-04-finance-daily",
-      "date": "2026-11-04",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô",
-        "Fed",
-        "ECB",
-        "Địa chính trị"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-04",
-      "description": "Fed giữ nguyên lãi suất 3,75%-4,00% ngày 28/10, chủ tịch mới Warsh nghiêng về hawkish và báo hiệu khả năng tăng lãi suất. PPI tháng 9 của Mỹ tăng 6,3% so với cùng kỳ, mức tăng lớn nhất kể từ 2022. EUR/USD ở 1,1221, NVDA tăng 2,29% lên 206,69 USD, chỉ số STAR 50 của A-share giảm 3,81%. Quân đội Mỹ tấn công mục tiêu Iran ở eo Hormuz, dầu giảm phiên thứ hai liên tiếp.",
       "source": {
         "original": {
           "name": "瑞哥观势",

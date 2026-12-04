@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-05-finance-daily",
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-05",
+      "description": "Gold jumped 3.90% to $3,784.41/oz while silver rose 4.35% to $46.163/oz as hedging money piled into both safe havens and inflation protection. US equities diverged on Dec 4: NVIDIA plunged 7.81% to $138.81 with a strikingly low PE of 14.89 against a $239.11 analyst target, Tesla fell 3.32% to $410.65 on a 451x PE, and Apple slipped 0.28% to $345.87. Forex was quiet, EUR/USD at 1.0829 and USD/JPY at 160.69, with onshore yuan holding near 6.6640. Chinese stocks fell broadly, the ChiNext index down 4.48% and the Shenzhen Component down 3.03%. Hawkish voices inside the Fed are getting louder, the ECB has hit the brakes, and China's LPR has been unchanged for seven straight months.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-04-finance-daily",
       "date": "2026-12-04",
       "author": "瑞哥观势",
@@ -585,29 +605,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-05",
       "description": "The dollar softened as gold jumped 3.9% to $4,091/oz and silver rallied 5.3%, a clear risk-off signal. The Fed held rates 10-2 on Oct 28, with new chair Warsh laying the groundwork for a cut this year. Democrats swept both chambers of Congress in the US midterms, slowing the pace of China-US tariff changes, while A-shares surged with the STAR 50 up nearly 10%.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-04-finance-daily",
-      "date": "2026-11-04",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics",
-        "Federal Reserve",
-        "ECB",
-        "Geopolitics"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-11-04",
-      "description": "The Fed held rates at 3.75%-4.00% on October 28, with new chair Warsh leaning hawkish and signaling hikes may come. US September PPI jumped 6.3% year-on-year, the biggest gain since 2022. EUR/USD stands at 1.1221, NVDA bucked the trend to gain 2.29% to $206.69, and the STAR 50 index in China slumped 3.81%. US forces struck Iranian targets in the Strait of Hormuz, pushing oil lower for a second straight day.",
       "source": {
         "original": {
           "name": "瑞哥观势",
