@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI audio",
+        "Seed Audio",
+        "ByteDance",
+        "content cost",
+        "localization",
+        "cost reduction"
+      ],
+      "categories": [
+        "ai-application"
+      ],
+      "title": "Âm thanh chỉ chiếm 6% chi phí: Thứ chủ doanh nghiệp nên tiết kiệm không phải hóa đơn lồng tiếng",
+      "description": "Ngày 30/11, ByteDance phát hành Seed Audio 1.5. Bài viết dùng bảng giá chính thức của Volcengine Ark để tính: video 30 giây 720p tốn 29,82 yuan cho hình ảnh và 2,00 yuan cho âm thanh, tức âm thanh chỉ chiếm 6,3%. Đồng thời chỉ ra lợi thế thật sự là chi phí biên 2 yuan cho mỗi thị trường thứ 30, và 5 cái bẫy mà mọi chủ doanh nghiệp cần tính vào ngân sách."
+    },
+    {
       "slug": "2026-12-05-short-drama-topics-downweighted",
       "date": "2026-12-05",
       "author": "瑞哥观势",

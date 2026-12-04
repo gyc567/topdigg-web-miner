@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-04T23:01:20.815Z
+Generated: 2026-12-04T23:24:23.084Z
 
 ## Site Overview
 
@@ -23,6 +23,12 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### Sound Is Only 6% of Your Cost: The Money to Save Is Not the Voiceover Bill
+URL: https://topdigg.com/blog/2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck | Date: 2026-12-05 | Author: 瑞哥观势
+Tags: AI audio, Seed Audio, ByteDance, content cost, localization, cost reduction
+
+ByteDance released Seed Audio 1.5 on November 30. This article prices it against the official Volcengine Ark rate card: a 30-second 720p clip costs 29.82 yuan for picture and 2.00 yuan for sound, so sound is 6.3% of the total. It then shows where the real money is, the 2-yuan marginal cost of servin
 
 ### Five Hit-Making Themes Named and Downweighted: Short Drama Is Changing the Logic of How Money Is Made
 URL: https://topdigg.com/blog/2026-12-05-short-drama-topics-downweighted | Date: 2026-12-05 | Author: 瑞哥观势
@@ -77,12 +83,6 @@ URL: https://topdigg.com/blog/2026-12-02-us-compute-hegemony-sovereign-ai | Date
 Tags: AI Compute, Sovereign AI, Semiconductors, NVIDIA, China Tech, Strategy
 
 The US holds close to three-quarters of global AI compute, China just over 14%. What it means for inference cost and the next 24-36 months.
-
-### One Prompt, One Complete Audio Track: How Seed Audio 1.5 Reshapes Content Team Structure
-URL: https://topdigg.com/blog/2026-12-01-seedaudio-1-5-content-team-reshuffle | Date: 2026-12-01 | Author: 瑞哥观势
-Tags: AI Audio, Seed Audio, ByteDance, Content Production, Globalization, Cost Reduction
-
-On Nov 30 ByteDance released Seed Audio 1.5: first video reference support, generation extended from 2 to 6 minutes, stem separation for voice/SFX/ambience, and dubbing into 30+ languages. A breakdown of the three upgrades, three business scenarios, five pitfalls, and four steps for owners in the ne
 
 ## AI Product Analyses (latest 5)
 
@@ -179,4 +179,4 @@ Top Twitter accounts for growth and entrepreneurship:
 - Andrew Chen (@andrewchen): https://x.com/andrewchen
 
 ---
-End of llms.txt | 231 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 232 blog posts | 4 Twitter analyses | 7 AI products

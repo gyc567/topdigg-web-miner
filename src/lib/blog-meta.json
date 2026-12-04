@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
+      "title": {
+        "en": "Sound Is Only 6% of Your Cost: The Money to Save Is Not the Voiceover Bill",
+        "ja": "音声はコストの6%だけ。経営者が削るべきはナレーションの費用ではない",
+        "vi": "Âm thanh chỉ chiếm 6% chi phí: Thứ chủ doanh nghiệp nên tiết kiệm không phải hóa đơn lồng tiếng",
+        "zh-Hans": "声音只占成本6%，老板该省的不是配音钱",
+        "zh-Hant": "聲音只佔成本6%，老闆該省的不是配音錢"
+      },
+      "description": {
+        "en": "ByteDance released Seed Audio 1.5 on November 30. This article prices it against the official Volcengine Ark rate card: a 30-second 720p clip costs 29.82 yuan for picture and 2.00 yuan for sound, so sound is 6.3% of the total. It then shows where the real money is, the 2-yuan marginal cost of serving the 30th market, and the five traps every boss should budget for.",
+        "ja": "11月30日にByteDanceが Seed Audio 1.5 をリリース。火山方舟の公式料金表をもとに、30秒の720p映像で映像29.82元、音声2.00元、音声は全体の6.3%にすぎない。30言語対応時の限界費用2元という真の利益と、経営者が押さえるべき5つの罠を整理します。",
+        "vi": "Ngày 30/11, ByteDance phát hành Seed Audio 1.5. Bài viết dùng bảng giá chính thức của Volcengine Ark để tính: video 30 giây 720p tốn 29,82 yuan cho hình ảnh và 2,00 yuan cho âm thanh, tức âm thanh chỉ chiếm 6,3%. Đồng thời chỉ ra lợi thế thật sự là chi phí biên 2 yuan cho mỗi thị trường thứ 30, và 5 cái bẫy mà mọi chủ doanh nghiệp cần tính vào ngân sách.",
+        "zh-Hans": "11月30日字节跳动发布 Seed Audio 1.5。本文用火山方舟官方定价逐项计算：30秒720p片子画面29.82元、声音2.00元，声音只占6.3%；一条片子配30个语种边际成本仅2元/市场。并给出老板该省的三笔账与五个必须认下来的坑。",
+        "zh-Hant": "11月30日字節跳動發布 Seed Audio 1.5。本文用火山方舟官方定價逐項計算：30秒720p影片畫面29.82元、聲音2.00元，聲音只佔6.3%；一條影片配30個語種邊際成本僅2元/市場。並給出老闆該省的三筆帳與五個必須認下來的坑。"
+      },
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI audio",
+        "Seed Audio",
+        "ByteDance",
+        "content cost",
+        "localization",
+        "cost reduction"
+      ],
+      "categories": [
+        "ai-application"
+      ]
+    },
+    {
       "slug": "2026-12-05-short-drama-topics-downweighted",
       "title": {
         "en": "Five Hit-Making Themes Named and Downweighted: Short Drama Is Changing the Logic of How Money Is Made",

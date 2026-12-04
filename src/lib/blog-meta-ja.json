@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI audio",
+        "Seed Audio",
+        "ByteDance",
+        "content cost",
+        "localization",
+        "cost reduction"
+      ],
+      "categories": [
+        "ai-application"
+      ],
+      "title": "音声はコストの6%だけ。経営者が削るべきはナレーションの費用ではない",
+      "description": "11月30日にByteDanceが Seed Audio 1.5 をリリース。火山方舟の公式料金表をもとに、30秒の720p映像で映像29.82元、音声2.00元、音声は全体の6.3%にすぎない。30言語対応時の限界費用2元という真の利益と、経営者が押さえるべき5つの罠を整理します。"
+    },
+    {
       "slug": "2026-12-05-short-drama-topics-downweighted",
       "date": "2026-12-05",
       "author": "瑞哥观势",

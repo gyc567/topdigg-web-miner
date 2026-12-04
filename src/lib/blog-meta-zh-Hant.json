@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI audio",
+        "Seed Audio",
+        "ByteDance",
+        "content cost",
+        "localization",
+        "cost reduction"
+      ],
+      "categories": [
+        "ai-application"
+      ],
+      "title": "聲音只佔成本6%，老闆該省的不是配音錢",
+      "description": "11月30日字節跳動發布 Seed Audio 1.5。本文用火山方舟官方定價逐項計算：30秒720p影片畫面29.82元、聲音2.00元，聲音只佔6.3%；一條影片配30個語種邊際成本僅2元/市場。並給出老闆該省的三筆帳與五個必須認下來的坑。"
+    },
+    {
       "slug": "2026-12-05-short-drama-topics-downweighted",
       "date": "2026-12-05",
       "author": "瑞哥观势",

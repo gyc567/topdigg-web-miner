@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI audio",
+        "Seed Audio",
+        "ByteDance",
+        "content cost",
+        "localization",
+        "cost reduction"
+      ],
+      "categories": [
+        "ai-application"
+      ],
+      "title": "Sound Is Only 6% of Your Cost: The Money to Save Is Not the Voiceover Bill",
+      "description": "ByteDance released Seed Audio 1.5 on November 30. This article prices it against the official Volcengine Ark rate card: a 30-second 720p clip costs 29.82 yuan for picture and 2.00 yuan for sound, so sound is 6.3% of the total. It then shows where the real money is, the 2-yuan marginal cost of serving the 30th market, and the five traps every boss should budget for."
+    },
+    {
       "slug": "2026-12-05-short-drama-topics-downweighted",
       "date": "2026-12-05",
       "author": "瑞哥观势",
