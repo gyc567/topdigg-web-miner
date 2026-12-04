@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-04T21:52:48.013Z
+Generated: 2026-12-04T23:01:20.815Z
 
 ## Site Overview
 
@@ -29,6 +29,12 @@ URL: https://topdigg.com/blog/2026-12-05-short-drama-topics-downweighted | Date:
 Tags: micro-short dramas, content regulation, algorithmic distribution, going global, IP operations, business models
 
 NRTA's Dec 1 meeting cut CEO-domance, rebirth, underdog, sweet-romance and time-travel themes. The data, and three bets for operators.
+
+### Starlink Just Scrapped 1,000 Satellites: What Bosses Should Price Is Replacement Cost, Not Constellation Size
+URL: https://topdigg.com/blog/2026-12-05-starlink-retire-1000-replacement-cost | Date: 2026-12-05 | Author: 瑞哥观势
+Tags: satellite internet, commercial space, cost structure, supply chain risk, space economy, business models
+
+On December 1 Starlink began commanding about 1,000 satellites into controlled deorbit under a new rule requiring every operational satellite to maintain continuous ground contact. Using the official announcement and per-generation fleet data, this article shows what those 1,000 satellites are actua
 
 ### Foreign Companies Are Now Copying China's Innovation: 3 Signals
 URL: https://topdigg.com/blog/2026-12-04-copy-from-china-innovation | Date: 2026-12-04 | Author: 瑞哥观势
@@ -77,12 +83,6 @@ URL: https://topdigg.com/blog/2026-12-01-seedaudio-1-5-content-team-reshuffle | 
 Tags: AI Audio, Seed Audio, ByteDance, Content Production, Globalization, Cost Reduction
 
 On Nov 30 ByteDance released Seed Audio 1.5: first video reference support, generation extended from 2 to 6 minutes, stem separation for voice/SFX/ambience, and dubbing into 30+ languages. A breakdown of the three upgrades, three business scenarios, five pitfalls, and four steps for owners in the ne
-
-### Cloud Server for Absolute Beginners: Buy, Connect with SSH, and Get Running
-URL: https://topdigg.com/blog/2026-11-30-beginner-cloud-server-guide | Date: 2026-11-30 | Author: ERIC
-Tags: Cloud Server, VPS, RackNerd, SSH, Linux, Beginner Guide, Tutorial
-
-A plain-English guide to what a cloud server (VPS) is, how to choose one, how to buy it, how to SSH in, and what to do on day one—with a beginner-friendly provider link.
 
 ## AI Product Analyses (latest 5)
 
@@ -179,4 +179,4 @@ Top Twitter accounts for growth and entrepreneurship:
 - Andrew Chen (@andrewchen): https://x.com/andrewchen
 
 ---
-End of llms.txt | 230 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 231 blog posts | 4 Twitter analyses | 7 AI products
