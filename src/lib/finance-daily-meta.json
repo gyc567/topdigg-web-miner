@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-06-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-06",
+        "ja": "デイリー金融ブリーフ | 2026-12-06",
+        "vi": "Bảo tin tài chính hàng ngày | 2026-12-06",
+        "zh-Hans": "每日财经简报 | 2026-12-06",
+        "zh-Hant": "每日財經簡報 | 2026-12-06"
+      },
+      "description": {
+        "en": "Gold jumped 4.19% to $3,795.08/oz and silver rose 4.75% to $46.34/oz as hedging money piled into both safe havens and inflation protection. US equities diverged on Dec 4: NVIDIA plunged 7.81% to $138.81 with a strikingly low PE of 14.79 against a $239.11 analyst target, Tesla fell 3.32% to $410.65 on a 504x PE, and Apple slipped 0.28% to $345.87. Forex was quiet, EUR/USD at 1.0828 and USD/JPY at 160.71, with the offshore yuan at 6.6664. The Fed publishes a dot-plot rate decision in the early hours of Dec 10, the ECB stands still, and China's LPR has been unchanged for months.",
+        "ja": "金は1オンス3795.08ドルで4.19%急騰、銀は4.75%高の46.34ドル。安全資産とインフレヘッジの資金が同時に流入した。米国株は12月4日に方向が分かれ、NVIDIAは7.81%安の138.81ドル、PERは14.79倍という低水準でありつつもアナリストの目標株価は239.11ドル。Teslaは3.32%安の410.65ドルでPER504倍、Appleは0.28%安の345.87ドル。為替は静かで、EUR/USDは1.0828、USD/JPYは160.71、オフショア人民元は6.6664。FRBは12月10日未明にドットチャート付きの利払い決定を公表、ECBは据え置き、中国のLPRは数か月連続で不変。",
+        "vi": "Vàng tăng mạnh 4,19% lên 3.795,08 USD/ounce, bạc tăng 4,75% lên 46,34 USD khi tiền chạy vào cả tài sản an toàn lẫn phòng hư lạm phát. Chứng khoán Mỹ phân hóa trong phiên 4/12: NVIDIA giảm 7,81% về 138,81 USD với PE chỉ 14,79 nhưng giá mục tiêu của giới phân tích lên tới 239,11 USD; Tesla giảm 3,32% về 410,65 USD với PE 504; Apple giảm 0,28% về 345,87 USD. Thị trường ngoại hối đi ngang, EUR/USD ở 1,0828, USD/JPY ở 160,71, nhân dân tệ ngoại hối ở 6,6664. Fed công bố quyết định lãi suất kèm biểu đồ dấu chấm vào rạng sáng ngày 10/12, ECB giữ nguyên, LPR Trung Quốc không đổi trong nhiều tháng.",
+        "zh-Hans": "黄金一日暴涨 4.19% 至 3795.08 美元/盎司，白银涨 4.75% 至 46.34 美元，避险与抗通胀资金同时涌入。隔夜美股分化，NVIDIA 暴跌 7.81% 至 138.81 美元、市盈率仅 14.79 但分析师目标价高达 239.11 美元，Tesla 跌 3.32%，Apple 跌 0.28%。汇率窄幅震荡，EUR/USD 报 1.0828，USD/JPY 报 160.71，离岸人民币 6.6664。美联储 12 月 10 日凌晨公布带点阵图的利率决议，欧洲央行按兵不动，中国 LPR 连续多月不变。",
+        "zh-Hant": "金價單日暴漲 4.19% 至 3795.08 美元/盎司，白銀漲 4.75% 至 46.34 美元，避險與抗通脹資金同時湧入。隔夜美股分化，NVIDIA 暴跌 7.81% 至 138.81 美元、市盈率僅 14.79 但分析師目標價高達 239.11 美元，Tesla 跌 3.32%，Apple 跌 0.28%。匯率窄幅震盪，EUR/USD 報 1.0828，USD/JPY 報 160.71，離岸人民幣 6.6664。聯準會 12 月 10 日凌晨公佈帶點陣圖的利率決議，歐洲央行按兵不動，中國 LPR 連續多月不變。"
+      },
+      "date": "2026-12-06",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bảo tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bảo tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-05-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-05",

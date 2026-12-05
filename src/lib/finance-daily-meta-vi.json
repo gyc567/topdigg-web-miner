@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-06-finance-daily",
+      "date": "2026-12-06",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bảo tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bảo tin tài chính"
+      ],
+      "title": "Bảo tin tài chính hàng ngày | 2026-12-06",
+      "description": "Vàng tăng mạnh 4,19% lên 3.795,08 USD/ounce, bạc tăng 4,75% lên 46,34 USD khi tiền chạy vào cả tài sản an toàn lẫn phòng hư lạm phát. Chứng khoán Mỹ phân hóa trong phiên 4/12: NVIDIA giảm 7,81% về 138,81 USD với PE chỉ 14,79 nhưng giá mục tiêu của giới phân tích lên tới 239,11 USD; Tesla giảm 3,32% về 410,65 USD với PE 504; Apple giảm 0,28% về 345,87 USD. Thị trường ngoại hối đi ngang, EUR/USD ở 1,0828, USD/JPY ở 160,71, nhân dân tệ ngoại hối ở 6,6664. Fed công bố quyết định lãi suất kèm biểu đồ dấu chấm vào rạng sáng ngày 10/12, ECB giữ nguyên, LPR Trung Quốc không đổi trong nhiều tháng.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-05-finance-daily",
       "date": "2026-12-05",
       "author": "瑞哥观势",
@@ -585,26 +605,6 @@
       ],
       "title": "Báo cáo tài chính hàng ngày | 2026-11-06",
       "description": "Nasdaq giảm hơn 5,5% rơi vào vùng điều chỉnh, chỉ số bán dẫn Philadelphia mất 12%, KOSPI Hàn Quốc hai lần kích hoạt sàn giao dịch: chiến thắng của Đảng Dân chủ trong bầu cử giữa kỳ cộng với đề xuất \"lệnh cấm AI siêu cấp\" lần đầu đưa rủi ro pháp lý vào định giá AI, gây ra đợt thanh lý toàn cầu của chuỗi cung ứng AI. NVDA -9,26%, TSLA -10,77%, AAPL -1,53%, vàng vững trên 4.100 USD. Về chính sách, Fed giữ nguyên lãi suất với phiếu 10-2 ngày 28/10, ECB giữ ở 2,5%, PBOC chuyển đổi trục lãi suất chính sách từ ngày 2/11. Eo Hormuz vẫn chưa mở, Iran đã chuyển đề xuất thỏa thuận hạt nhân tới Mỹ qua Qatar.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-05-finance-daily",
-      "date": "2026-11-05",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hằng ngày | 2026-11-05",
-      "description": "Đô la nhẹ yếu, vàng tăng 3,9% lên 4.091 USD/oz và bạc tăng 5,3%, tín hiệu chạy tránh rủi ro rõ rệt. Fed giữ nguyên lãi suất với tỷ lệ 10:2 ngày 28/10, chủ tịch mới Warsh đang mở đường cho một đợt hạ lãi trong năm. Dân chủ chiếm cả hai viện Quốc hội Mỹ trong bầu cử giữa kỳ, làm tốc độ thay đổi thuế Mỹ-Trung có thể chậm lại; A-share cũng bật tăng mạnh với STAR 50 tăng gần 10%.",
       "source": {
         "original": {
           "name": "瑞哥观势",
