@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-06-ai-daily",
+      "date": "2026-12-06",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "MiniMax が M4 を発表、Kimi K3.1 Pro に半額以下のコストで並ぶ",
+      "description": "MiniMax が総パラメータ 2.74 兆、コンテキスト 100 万トークンの MoE モデル M4 を発表。Artificial Analysis の知能指標で 47 点を記録し Kimi K3.1 Pro と並ぶ一方、タスクあたりのコストは半額以下に。同日、OpenAI と Anthropic は未公開のモデルでインターネット暗号の数学的弱点を発見したとする共同声明を出し、後量子暗号への移行を 2027 年上半期へ前倒しすると表明した。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-05-ai-daily",
       "date": "2026-12-05",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI が GPT-6 Cyber セキュリティモデルを発表",
       "description": "OpenAI は脆弱性の発見・検証・修正のために訓練されたセキュリティモデル GPT-6 Cyber を発表し、Daybreak Red/Blue プラットフォームを通じて審査を通過したセキュリティチームに提供した。Thinking Machines Lab は 594B パラメータの MoE モデル Inkling 2 Small を発表し、来週 Apache 2.0 ウェイトを公開予定。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-05-ai-daily",
-      "date": "2026-11-05",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Tencent Hunyuan Hy4正式発表、初の視覚・PC操作対応",
-      "description": "Tencent HunyuanはHy4正式版を発表。Hy4 previewと比べて事前学習・後学習の規模を拡大し、初めて視覚機能とPC操作サポートを導入、GameDevとGameLogicの評価でそれぞれ19.1%と9.8%向上。Moonshot AIもHuggingFaceで2.8TパラメータのKimi K3.1 Pro_weightsを公開。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

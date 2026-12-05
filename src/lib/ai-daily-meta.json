@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-06-ai-daily",
+      "title": {
+        "en": "MiniMax releases M4: ties Kimi K3.1 Pro at less than half the cost",
+        "ja": "MiniMax が M4 を発表、Kimi K3.1 Pro に半額以下のコストで並ぶ",
+        "vi": "MiniMax phát hành M4: ngang ngửa Kimi K3.1 Pro với chi phí chưa tới một nửa",
+        "zh-Hans": "MiniMax 发布 M4：以不到一半成本追平 Kimi K3.1 Pro",
+        "zh-Hant": "MiniMax 發布 M4：以不到一半成本追平 Kimi K3.1 Pro"
+      },
+      "description": {
+        "en": "MiniMax ships M4, a 2.74-trillion-parameter MoE with a 1M token context window, scoring 47 on the Artificial Analysis intelligence index, level with Kimi K3.1 Pro at less than half the per-task cost. The same day, OpenAI and Anthropic issue a joint statement confirming that unreleased models surfaced mathematical weaknesses in internet cryptography, pulling post-quantum migration forward to the first half of 2027.",
+        "ja": "MiniMax が総パラメータ 2.74 兆、コンテキスト 100 万トークンの MoE モデル M4 を発表。Artificial Analysis の知能指標で 47 点を記録し Kimi K3.1 Pro と並ぶ一方、タスクあたりのコストは半額以下に。同日、OpenAI と Anthropic は未公開のモデルでインターネット暗号の数学的弱点を発見したとする共同声明を出し、後量子暗号への移行を 2027 年上半期へ前倒しすると表明した。",
+        "vi": "MiniMax trình làng M4, mô hình MoE 2,74 nghìn tỷ tham số với cửa sổ ngữ cảnh 1 triệu token, đạt 47 điểm trên chỉ số trí tuệ của Artificial Analysis, ngang với Kimi K3.1 Pro nhưng chi phí mỗi tác vụ chưa tới một nửa. Cùng ngày, OpenAI và Anthropic đưa ra tuyên bố chung xác nhận các mô hình chưa phát hành đã phát hiện điểm yếu toán học trong mật mã bảo vệ Internet, kéo lịch chuyển đổi sang mật mã hậu lượng tử về sớm nửa đầu năm 2027.",
+        "zh-Hans": "MiniMax 发布 2.74 万亿参数的 MoE 模型 M4，100 万 token 上下文，智能指数 47 分与 Kimi K3.1 Pro 并列，单任务成本只有对手一半。同日 OpenAI 与 Anthropic 联合声明，确认两家用未发布模型发现了互联网密码学的数学弱点，并把后量子迁移提前到 2027 年上半年。",
+        "zh-Hant": "MiniMax 發布 2.74 兆參數的 MoE 模型 M4，100 萬 token 上下文，智慧指數 47 分與 Kimi K3.1 Pro 並列，單任務成本只有對手一半。同日 OpenAI 與 Anthropic 聯合聲明，確認兩家用未發布模型發現了網際網路密碼學的數學弱點，並把後量子遷移提前到 2027 年上半年。"
+      },
+      "date": "2026-12-06",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-05-ai-daily",
       "title": {
         "en": "Qwen4-35B-A3B lands on Hugging Face: a multimodal MoE with 1M context",

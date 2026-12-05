@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-06-ai-daily",
+      "date": "2026-12-06",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "MiniMax phát hành M4: ngang ngửa Kimi K3.1 Pro với chi phí chưa tới một nửa",
+      "description": "MiniMax trình làng M4, mô hình MoE 2,74 nghìn tỷ tham số với cửa sổ ngữ cảnh 1 triệu token, đạt 47 điểm trên chỉ số trí tuệ của Artificial Analysis, ngang với Kimi K3.1 Pro nhưng chi phí mỗi tác vụ chưa tới một nửa. Cùng ngày, OpenAI và Anthropic đưa ra tuyên bố chung xác nhận các mô hình chưa phát hành đã phát hiện điểm yếu toán học trong mật mã bảo vệ Internet, kéo lịch chuyển đổi sang mật mã hậu lượng tử về sớm nửa đầu năm 2027.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-05-ai-daily",
       "date": "2026-12-05",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI ra mắt mô hình an ninh mạng GPT-6 Cyber",
       "description": "OpenAI ra mắt mô hình an ninh mạng GPT-6 Cyber, được huấn luyện cho việc phát hiện, xác minh và vá lỗ hổng, mở cho các đội ngũ bảo mật đã qua duyệt qua nền tảng Daybreak Red/Blue. Thinking Machines Lab phát hành mô hình MoE 594B tham số Inkling 2 Small, tuần sau mở trọng số Apache 2.0.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-05-ai-daily",
-      "date": "2026-11-05",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Tencent Hunyuan Hy4 chính thức ra mắt, lần đầu bổ sung khả năng thị giác và điều khiển máy tính",
-      "description": "Tencent Hunyuan phát hành bản chính thức của Hy4, mở rộng quy mô huấn luyện trước và sau so với Hy4 preview, lần đầu đưa vào khả năng thị giác và hỗ trợ thao tác máy tính, điểm GameDev và GameLogic tăng lần lượt 19,1% và 9,8%. Moonshot AI công bố trọng số Kimi K3.1 Pro 2.8T tham số trên HuggingFace.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

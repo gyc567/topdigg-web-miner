@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-06-ai-daily",
+      "date": "2026-12-06",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "MiniMax 發布 M4：以不到一半成本追平 Kimi K3.1 Pro",
+      "description": "MiniMax 發布 2.74 兆參數的 MoE 模型 M4，100 萬 token 上下文，智慧指數 47 分與 Kimi K3.1 Pro 並列，單任務成本只有對手一半。同日 OpenAI 與 Anthropic 聯合聲明，確認兩家用未發布模型發現了網際網路密碼學的數學弱點，並把後量子遷移提前到 2027 年上半年。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-05-ai-daily",
       "date": "2026-12-05",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI 發布 GPT-6 Cyber 網路安全模型",
       "description": "OpenAI 發布網路安全模型 GPT-6 Cyber，針對漏洞發現、驗證與修補訓練，並透過 Daybreak Red/Blue 平台向審核通過的安全團隊開放。Thinking Machines Lab 發布 594B 參數 MoE 模型 Inkling 2 Small，下週開放 Apache 2.0 權重。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-05-ai-daily",
-      "date": "2026-11-05",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "騰訊混元 Hy4 正式發布，首次引入視覺與電腦操作能力",
-      "description": "騰訊混元發布 Hy4 正式版，相比 Hy4 preview 擴展預訓練與後訓練規模，首次引入視覺能力和電腦操作支持，GameDev 與 GameLogic 評測分別提升 19.1% 和 9.8%。Moonshot AI 在 HuggingFace 開放 2.8T 參數 Kimi K3.1 Pro 權重。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
