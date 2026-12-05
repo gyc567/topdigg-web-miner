@@ -59,6 +59,35 @@
       "categories": []
     },
     {
+      "slug": "2026-12-05-software-ate-the-world-boss-view",
+      "title": {
+        "en": "Software Is Becoming Aluminum Foil: What a Boss Should Actually Defend",
+        "ja": "ソフトウェアはアルミ箔になりつつある、経営者が守るべきもの",
+        "vi": "Phần mềm đang trở thành lá nhôm: Chủ doanh nghiệp nên giữ gì",
+        "zh-Hans": "软件正在变成铝箔，老板该守的不是代码",
+        "zh-Hant": "軟體正在變成鋁箔，老闆該守的不是程式碼"
+      },
+      "description": {
+        "en": "Tiny co-founder Andrew Wilkinson argued on November 30, 2026 that software as a category is essentially over. This article independently verifies his numbers: Stack Overflow monthly questions fell from 153,815 to 791 (-99.5%), Chegg lost 99.6% of its market value, and one engineer rebuilt seven Adobe applications with Claude in ten days. It then breaks down the three moves a boss should make: stop treating features as a moat, price the fragility of per-seat revenue, and move budget from buying tools to keeping customers.",
+        "ja": "Tiny の共同創業者 Andrew Wilkinson は2026年11月30日、ソフトウェアという品目は終わった、と論じた。この稿では原文の主張を一つずつ独立に確認する。Stack Overflow の月間質問は153815件から791件へ（-99.5%）、Chegg のマーケットキャップは99.6%消失。ひとりのエンジニアが Claude で10日に Adobe の主要アプリ7種を再実装した。経営者が今すぐ見直すべき3つの行動。機能を堀とみなすことをやめ、1席あたりの収入の脆さを洗い出し、予算をツール購入から顧客防衛へ移す。",
+        "vi": "Đồng sáng lập Tiny Andrew Wilkinson đã viết ngày 30/11/2026 rằng phần mềm về cơ bản đã kết thúc. Bài viết kiểm chứng độc lập từng con số trong bài gốc: số câu hỏi hàng tháng trên Stack Overflow giảm từ 153.815 xuống 791 (-99,5%), giá trị vốn hóa của Chegg bốc hơi 99,6%, và một kỹ sư dựng lại bảy ứng dụng Adobe trong mười ngày bằng Claude. Bài viết bóc tác ba việc chủ doanh nghiệp nên làm: thôi coi tính năng là hào hào, tính rõ điểm yếu của doanh thu theo chỗ ngồi, và chuyển ngân sách từ mua công cụ sang giữ chân khách hàng.",
+        "zh-Hans": "Tiny联合创始人Andrew Wilkinson在2026年11月30日发文称软件作为一个品类基本结束了。本文逐条独立核查原文数据：Stack Overflow月提问量从153815跌到791（-99.5%）、Chegg市值蒸发99.6%、一个人用Claude十天重造七个Adobe应用。并拆出老板该做的三件事：停把功能当护城河、算清每席位收入的脆弱性、把预算从买工具挪到守住客户。",
+        "zh-Hant": "Tiny聯合創始人Andrew Wilkinson在2026年11月30日發文稱軟體作為一個品類基本結束了。本文逐條獨立核查原文數據：Stack Overflow月提問量從153815跌到791（-99.5%）、Chegg市值蒸發99.6%、一個人用Claude十天重造七個Adobe應用。並拆出老闆該做的三件事：停把功能當護城河、算清每席位收入的脆弱性、把預算從買工具挪到守住客戶。"
+      },
+      "date": "2026-12-05",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI business",
+        "SaaS",
+        "moat",
+        "business model",
+        "cost reduction"
+      ],
+      "categories": [
+        "policy-industry"
+      ]
+    },
+    {
       "slug": "2026-12-05-starlink-retire-1000-replacement-cost",
       "title": {
         "en": "Starlink Just Scrapped 1,000 Satellites: What Bosses Should Price Is Replacement Cost, Not Constellation Size",
