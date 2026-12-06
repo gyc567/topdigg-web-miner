@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "slug": "2026-12-07-forma-3d-engine-design-philosophy",
+      "title": {
+        "en": "3D Modeling Just Got Rewritten: A 2.6 MB Pure-Rust Engine With 11,112 Stars in 11 Days",
+        "ja": "3Dモデリングが書き換わられた：2.6 MBの純Rustエンジン、11日で1.1万スター",
+        "vi": "Mô hình 3D vừa bị viết lại: Một engine Rust thuần 2,6 MB, 11.112 sao trong 11 ngày",
+        "zh-Hans": "3D 建模被重写了：2.6 MB 的纯 Rust 引擎，5 天 1.1 万星",
+        "zh-Hant": "3D 建模被重寫了：2.6 MB 的純 Rust 引擎，5 天 1.1 萬星"
+      },
+      "description": {
+        "en": "wrong-nebula/forma replaces a 953 MB headless Blender stack with a 2.6 MB pure-Rust static binary and hit 11,112 GitHub stars in eleven days. This article runs the engine end to end and fact-checks three numbers the README gets wrong: the real binary is 2,671,464 bytes, not 1.7 MB; the measured MCP schema is 2,755 characters, not 900 tokens; and the forma inspect subcommand the README advertises does not exist in the current release. Then it breaks down four design decisions: semantic selectors, watertightness as a default invariant, transactional rollback, and ~100-token structured observations.",
+        "ja": "wrong-nebula/forma は953 MBのヘッドレスBlenderスタックを2.6 MBの純Rust静的バイナリに置き換え、11日でGitHubスター1万1112個に到達した。本稿はこのエンジンを実際に動かし、READMEの数字3つの不一致を実測で突く：実バイナリは1.7 MBではなく2,671,464バイト、MCPスキーマは900トークンではなく実測2,755文字、READMEが一再掲載する forma inspect サブコマンドは現行リリースには存在しない。さらに設計判断4つ（セマンティックセレクタ、デフォルトの不変条件、トランザクションロールバック、約100 tokenの構造化観測）を分解する。",
+        "vi": "wrong-nebula/forma thay thế cụm headless Blender 953 MB bằng một binary Rust thuần tĩnh 2,6 MB và đạt 11.112 sao GitHub trong mười một ngày. Bài viết này chạy thử engine từ đầu đến cuối và đối chiếu ba con số sai trong README: binary thật là 2.671.464 byte chứ không phải 1,7 MB; schema MCP đo được là 2.755 ký tự chứ không phải 900 token; và subcommand forma inspect mà README quảng bá không tồn tại trong bản release hiện tại. Sau đó bóc tách bốn quyết định thiết kế: bộ chọn ngữ nghĩa, tính bất biến kín mặc định, rollback giao dịch, và quan sát có cấu trúc khoảng 100 token.",
+        "zh-Hans": "wrong-nebula/forma 用一个 2.6 MB 的纯 Rust 静态二进制替掉了 953 MB 的 headless Blender，11 天冲到 11112 星。本文实测跑通这个引擎，并逐条核出 README 里三处对不上的数字：真实二进制是 2,671,464 字节不是 1.7 MB，MCP schema 实测 2755 字符不是 900 token，README 反复宣传的 forma inspect 子命令在当前 release 里根本不存在。然后拆出四个设计决定：语义选择器、默认水密不变量、事务回滚、约 100 token 的结构化观测。",
+        "zh-Hant": "wrong-nebula/forma 用一個 2.6 MB 的純 Rust 靜態二進位檔取代了 953 MB 的 headless Blender，11 天衝到 11112 星。本文實測跑通這個引擎，並逐條核出 README 裡三處對不上的數字：真實二進位檔是 2,671,464 位元組不是 1.7 MB，MCP schema 實測 2755 字元不是 900 token，README 反覆宣傳的 forma inspect 子命令在現行 release 裡根本不存在。接著拆出四個設計決定：語意選擇器、預設水密不變量、交易回滾、約 100 token 的結構化觀測。"
+      },
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "3D modeling",
+        "CAD",
+        "Rust",
+        "cost reduction"
+      ],
+      "categories": []
+    },
+    {
       "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
       "title": {
         "en": "Sound Is Only 6% of Your Cost: The Money to Save Is Not the Voiceover Bill",

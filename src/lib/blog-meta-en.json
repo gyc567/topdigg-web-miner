@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-07-forma-3d-engine-design-philosophy",
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "3D modeling",
+        "CAD",
+        "Rust",
+        "cost reduction"
+      ],
+      "categories": [],
+      "title": "3D Modeling Just Got Rewritten: A 2.6 MB Pure-Rust Engine With 11,112 Stars in 11 Days",
+      "description": "wrong-nebula/forma replaces a 953 MB headless Blender stack with a 2.6 MB pure-Rust static binary and hit 11,112 GitHub stars in eleven days. This article runs the engine end to end and fact-checks three numbers the README gets wrong: the real binary is 2,671,464 bytes, not 1.7 MB; the measured MCP schema is 2,755 characters, not 900 tokens; and the forma inspect subcommand the README advertises does not exist in the current release. Then it breaks down four design decisions: semantic selectors, watertightness as a default invariant, transactional rollback, and ~100-token structured observations."
+    },
+    {
       "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
       "date": "2026-12-05",
       "author": "瑞哥观势",

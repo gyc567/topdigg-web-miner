@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-07-forma-3d-engine-design-philosophy",
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "3D modeling",
+        "CAD",
+        "Rust",
+        "cost reduction"
+      ],
+      "categories": [],
+      "title": "3D 建模被重写了：2.6 MB 的纯 Rust 引擎，5 天 1.1 万星",
+      "description": "wrong-nebula/forma 用一个 2.6 MB 的纯 Rust 静态二进制替掉了 953 MB 的 headless Blender，11 天冲到 11112 星。本文实测跑通这个引擎，并逐条核出 README 里三处对不上的数字：真实二进制是 2,671,464 字节不是 1.7 MB，MCP schema 实测 2755 字符不是 900 token，README 反复宣传的 forma inspect 子命令在当前 release 里根本不存在。然后拆出四个设计决定：语义选择器、默认水密不变量、事务回滚、约 100 token 的结构化观测。"
+    },
+    {
       "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
       "date": "2026-12-05",
       "author": "瑞哥观势",

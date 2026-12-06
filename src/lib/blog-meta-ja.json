@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-07-forma-3d-engine-design-philosophy",
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "3D modeling",
+        "CAD",
+        "Rust",
+        "cost reduction"
+      ],
+      "categories": [],
+      "title": "3Dモデリングが書き換わられた：2.6 MBの純Rustエンジン、11日で1.1万スター",
+      "description": "wrong-nebula/forma は953 MBのヘッドレスBlenderスタックを2.6 MBの純Rust静的バイナリに置き換え、11日でGitHubスター1万1112個に到達した。本稿はこのエンジンを実際に動かし、READMEの数字3つの不一致を実測で突く：実バイナリは1.7 MBではなく2,671,464バイト、MCPスキーマは900トークンではなく実測2,755文字、READMEが一再掲載する forma inspect サブコマンドは現行リリースには存在しない。さらに設計判断4つ（セマンティックセレクタ、デフォルトの不変条件、トランザクションロールバック、約100 tokenの構造化観測）を分解する。"
+    },
+    {
       "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
       "date": "2026-12-05",
       "author": "瑞哥观势",

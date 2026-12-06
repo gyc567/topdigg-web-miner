@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-07-forma-3d-engine-design-philosophy",
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "3D modeling",
+        "CAD",
+        "Rust",
+        "cost reduction"
+      ],
+      "categories": [],
+      "title": "Mô hình 3D vừa bị viết lại: Một engine Rust thuần 2,6 MB, 11.112 sao trong 11 ngày",
+      "description": "wrong-nebula/forma thay thế cụm headless Blender 953 MB bằng một binary Rust thuần tĩnh 2,6 MB và đạt 11.112 sao GitHub trong mười một ngày. Bài viết này chạy thử engine từ đầu đến cuối và đối chiếu ba con số sai trong README: binary thật là 2.671.464 byte chứ không phải 1,7 MB; schema MCP đo được là 2.755 ký tự chứ không phải 900 token; và subcommand forma inspect mà README quảng bá không tồn tại trong bản release hiện tại. Sau đó bóc tách bốn quyết định thiết kế: bộ chọn ngữ nghĩa, tính bất biến kín mặc định, rollback giao dịch, và quan sát có cấu trúc khoảng 100 token."
+    },
+    {
       "slug": "2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck",
       "date": "2026-12-05",
       "author": "瑞哥观势",
