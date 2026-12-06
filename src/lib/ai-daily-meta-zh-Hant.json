@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-07-ai-daily",
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Amazon 開源 Chronos-3 時序基礎模型，支援文字引導預測",
+      "description": "Amazon 發布第三代開源時序基礎模型 Chronos-3，權重以 Apache 2.0 提供 5 個規格，上下文達 32,768 步。同日 Qwen 發布 Search-ASR，讓語音辨識學會連線查證實體拼寫，英文 WER 降低 53.1%。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-06-ai-daily",
       "date": "2026-12-06",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "百度發布 ERNIE-5.5-Flash-Base 開源 Base 模型，280B 總參數每 token 啟動 14B",
       "description": "百度文心團隊發布 ERNIE-5.5-Flash-Base，在 Hugging Face 開放預訓練終點 Base 權重，提供 FP8 與 BF16 兩種 safetensors。螞蟻百靈發布原生多模態模型 Ling-3.2-flash，總參數 560B、單步啟動 25B，支援 1M 原生長上下文。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-06-ai-daily",
-      "date": "2026-11-06",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI 發布 GPT-6 Cyber 網路安全模型",
-      "description": "OpenAI 發布網路安全模型 GPT-6 Cyber，針對漏洞發現、驗證與修補訓練，並透過 Daybreak Red/Blue 平台向審核通過的安全團隊開放。Thinking Machines Lab 發布 594B 參數 MoE 模型 Inkling 2 Small，下週開放 Apache 2.0 權重。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-07-ai-daily",
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Amazon が時系列基盤モデル Chronos-3 をオープンソース化、テキストによる予測誘導に対応",
+      "description": "Amazon が第3世代 時系列基盤モデル Chronos-3 を公開し、Apache 2.0 で5種類のサイズと最大32,768ステップのコンテキストを提供。同じ日に Qwen は Search-ASR を発表し、音声認識が固有名詞の綴りをウェブ上で確かめられるようになり、英語の WER を53.1%削減した。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-06-ai-daily",
       "date": "2026-12-06",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "百度が ERNIE-5.5-Flash-Base オープンソース Base モデルを発表、280B 総パラメータで 1 トークンあたり 14B を有効化",
       "description": "百度文心チームが ERNIE-5.5-Flash-Base を発表し、Hugging Face で事前学習終端の Base ウェイトを公開。FP8 と BF16 の 2 種類の safetensors を提供。アントの百霊はネイティブマルチモーダルモデル Ling-3.2-flash を発表し、総パラメータ 560B、単ステップ 25B 有効化、1M ネイティブロングコンテキストに対応。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-06-ai-daily",
-      "date": "2026-11-06",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI が GPT-6 Cyber セキュリティモデルを発表",
-      "description": "OpenAI は脆弱性の発見・検証・修正のために訓練されたセキュリティモデル GPT-6 Cyber を発表し、Daybreak Red/Blue プラットフォームを通じて審査を通過したセキュリティチームに提供した。Thinking Machines Lab は 594B パラメータの MoE モデル Inkling 2 Small を発表し、来週 Apache 2.0 ウェイトを公開予定。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-07-ai-daily",
+      "title": {
+        "en": "Amazon open-sources Chronos-3 time-series foundation model with text-guided forecasting",
+        "ja": "Amazon が時系列基盤モデル Chronos-3 をオープンソース化、テキストによる予測誘導に対応",
+        "vi": "Amazon mở nguồn mô hình nền tảng chuỗi thời gian Chronos-3, hỗ trợ dự đoán có điều khiển bằng văn bản",
+        "zh-Hans": "Amazon 开源 Chronos-3 时序基础模型，支持文本引导预测",
+        "zh-Hant": "Amazon 開源 Chronos-3 時序基礎模型，支援文字引導預測"
+      },
+      "description": {
+        "en": "Amazon released the third generation of its open-source time-series foundation model Chronos-3, shipping five sizes under Apache 2.0 with a 32,768-step context. The same day Qwen released Search-ASR, which lets speech recognition look things up online to verify entity spellings, cutting English WER by 53.1%.",
+        "ja": "Amazon が第3世代 時系列基盤モデル Chronos-3 を公開し、Apache 2.0 で5種類のサイズと最大32,768ステップのコンテキストを提供。同じ日に Qwen は Search-ASR を発表し、音声認識が固有名詞の綴りをウェブ上で確かめられるようになり、英語の WER を53.1%削減した。",
+        "vi": "Amazon công bố thế hệ thứ ba của mô hình nền tảng chuỗi thời gian mã nguồn mở Chronos-3, cung cấp 5 phiên bản theo giấy phép Apache 2.0 với ngữ cảnh tối đa 32.768 bước. Cùng ngày, Qwen ra mắt Search-ASR, cho phép nhận dạng giọng nói tự tra cứu chính tả của thực thể, giảm WER tiếng Anh 53,1%.",
+        "zh-Hans": "Amazon 发布第三代开源时序基础模型 Chronos-3，权重以 Apache 2.0 提供 5 个规格，上下文达 32,768 步。同日 Qwen 发布 Search-ASR，让语音识别学会联网核验实体拼写，英文 WER 降低 53.1%。",
+        "zh-Hant": "Amazon 發布第三代開源時序基礎模型 Chronos-3，權重以 Apache 2.0 提供 5 個規格，上下文達 32,768 步。同日 Qwen 發布 Search-ASR，讓語音辨識學會連線查證實體拼寫，英文 WER 降低 53.1%。"
+      },
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-06-ai-daily",
       "title": {
         "en": "MiniMax releases M4: ties Kimi K3.1 Pro at less than half the cost",

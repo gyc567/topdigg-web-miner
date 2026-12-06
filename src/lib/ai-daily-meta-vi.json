@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-07-ai-daily",
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Amazon mở nguồn mô hình nền tảng chuỗi thời gian Chronos-3, hỗ trợ dự đoán có điều khiển bằng văn bản",
+      "description": "Amazon công bố thế hệ thứ ba của mô hình nền tảng chuỗi thời gian mã nguồn mở Chronos-3, cung cấp 5 phiên bản theo giấy phép Apache 2.0 với ngữ cảnh tối đa 32.768 bước. Cùng ngày, Qwen ra mắt Search-ASR, cho phép nhận dạng giọng nói tự tra cứu chính tả của thực thể, giảm WER tiếng Anh 53,1%.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-06-ai-daily",
       "date": "2026-12-06",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Baidu phát hành mô hình mở nguồn ERNIE-5.5-Flash-Base: 280B tổng tham số, kích hoạt 14B mỗi token",
       "description": "Nhóm ERNIE của Baidu phát hành ERNIE-5.5-Flash-Base, mở trọng số Base tại điểm cuối tiền huấn luyện trên Hugging Face với hai định dạng safetensors FP8 và BF16. Ant Group ra mắt Ling-3.2-flash đa phương thức gốc với 560B tổng tham số, kích hoạt 25B mỗi bước và ngữ cảnh dài 1M.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-06-ai-daily",
-      "date": "2026-11-06",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI ra mắt mô hình an ninh mạng GPT-6 Cyber",
-      "description": "OpenAI ra mắt mô hình an ninh mạng GPT-6 Cyber, được huấn luyện cho việc phát hiện, xác minh và vá lỗ hổng, mở cho các đội ngũ bảo mật đã qua duyệt qua nền tảng Daybreak Red/Blue. Thinking Machines Lab phát hành mô hình MoE 594B tham số Inkling 2 Small, tuần sau mở trọng số Apache 2.0.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
