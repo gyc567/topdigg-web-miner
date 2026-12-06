@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-07-finance-daily",
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hàng ngày | 2026-12-07",
+      "description": "Vàng tăng 4,19% lên 3.795,08 USD/oz, bạc tăng 4,75% lên 46,34 USD khi dòng tiền tìm nơi trú ẩn và chống lạm phát cùng lúc. Chứng khoán Trung Quốc giảm mạnh trong phiên 4/12, ChiNext mất 4,48%, Shenzhen Component mất 3,03% trên kim ngạch khoảng 2,02 nghìn tỷ yuan. Trên thị trường Mỹ, NVIDIA giảm 7,81% còn 138,81 USD với PE chỉ 14,91 lần trong khi giá mục tiêu trung bình của giới phân tích là 239,11 USD, Tesla giảm 3,32%, Apple giảm 0,28%. EUR/USD ở 1,0828, USD/JPY ở 160,71, nhân dân tệ ngoại hối ở 6,6650. Fed công bố quyết định lãi suất kèm dot plot vào rạng sáng ngày 10/12.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-06-finance-daily",
       "date": "2026-12-06",
       "author": "瑞哥观势",
@@ -585,26 +605,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-07",
       "description": "Vàng $4,071, bạc $51.98, dầu thô giảm 12% trong tuần: cửa sổ đàm phán thỏa thuận hạt nhân Mỹ-Iran đã mở nhưng điều kiện trao đổi không có lối thoát trong ngắn hạn, số vụ tấn công tàu thuyền ở eo Hormuz đang ở gần mức kỷ lục. Chứng khoán Mỹ: NVDA $186.64 (+2.78%, RSI 30.76), TSLA $358.22 (+4.23%), AAPL $342.37 (-0.52%, đã cao hơn giá mục tiêu trung bình của bên bán $332.68). Chứng khoán Trung Quốc giảm đồng loạt thứ Sáu, Shanghai Composite 3,649.18 (-1.10%), ChiNext giảm 3.96%. Về chính sách: Fed giữ nguyên 3.75%-4.00% dù hai quan chức bỏ phiếu tăng lãi suất, ECB đi ngang và bà Lagarde có thể từ chức sớm, PBoC giữ LPR lần thứ 17 liên tiếp và chuyển trục chính sách sang lãi suất repo 7 ngày. Sau khi Đảng Dân chộc thắng áp đảo trong bầu cử giữa kỳ Mỹ, \"lệnh cấm AI siêu lớn\" đã có lộ trình lập pháp, và đó mới là nguồn tổn thương thực sự của chuỗi cung ứng AI.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-06-finance-daily",
-      "date": "2026-11-06",
-      "author": "瑞哥观势",
-      "tags": [
-        "Báo cáo tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Báo cáo tài chính"
-      ],
-      "title": "Báo cáo tài chính hàng ngày | 2026-11-06",
-      "description": "Nasdaq giảm hơn 5,5% rơi vào vùng điều chỉnh, chỉ số bán dẫn Philadelphia mất 12%, KOSPI Hàn Quốc hai lần kích hoạt sàn giao dịch: chiến thắng của Đảng Dân chủ trong bầu cử giữa kỳ cộng với đề xuất \"lệnh cấm AI siêu cấp\" lần đầu đưa rủi ro pháp lý vào định giá AI, gây ra đợt thanh lý toàn cầu của chuỗi cung ứng AI. NVDA -9,26%, TSLA -10,77%, AAPL -1,53%, vàng vững trên 4.100 USD. Về chính sách, Fed giữ nguyên lãi suất với phiếu 10-2 ngày 28/10, ECB giữ ở 2,5%, PBOC chuyển đổi trục lãi suất chính sách từ ngày 2/11. Eo Hormuz vẫn chưa mở, Iran đã chuyển đề xuất thỏa thuận hạt nhân tới Mỹ qua Qatar.",
       "source": {
         "original": {
           "name": "瑞哥观势",

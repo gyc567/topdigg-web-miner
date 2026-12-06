@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-07-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-07",
+        "ja": "デイリー金融ブリーフ | 2026-12-07",
+        "vi": "Bản tin tài chính hàng ngày | 2026-12-07",
+        "zh-Hans": "每日财经简报 | 2026-12-07",
+        "zh-Hant": "每日財經簡報 | 2026-12-07"
+      },
+      "description": {
+        "en": "Gold jumped 4.19% to $3,795.08/oz and silver rose 4.75% to $46.34 as safe-haven and anti-inflation money moved together. China's A-shares saw a growth-stock valuation selloff on Dec 4, with the ChiNext index down 4.48% and the Shenzhen Component down 3.03% on turnover of about RMB 2.02 trillion. Overnight, NVIDIA plunged 7.81% to $138.81 with a trailing P/E of just 14.91 against an analyst target of $239.11; Tesla fell 3.32% and Apple slipped 0.28%. EUR/USD sits at 1.0828, USD/JPY at 160.71, and offshore yuan at 6.6650. The Fed publishes a dot-plot rate decision in the early hours of Dec 10.",
+        "ja": "金は1オンス3795.08ドルで4.19%上昇、銀は4.75%高の46.34ドル。中国A株は12月4日に成長株売りが目立ち、創業板指数は4.48%安、深圳成指は3.03%安、売買代金は2.02兆人民元。米国株ではNVIDIAが7.81%安の138.81ドル、PERは14.91倍と低い一方でアナリストの目標株価は239.11ドル。Teslaは3.32%安の410.65ドル、Appleは0.28%安の345.87ドル。為替は静かで、EUR/USDは1.0828、USD/JPYは160.71、オフショア人民元は6.6650。FRBは12月10日未明にドットチャート付きの金利決定を公表する。",
+        "vi": "Vàng tăng 4,19% lên 3.795,08 USD/oz, bạc tăng 4,75% lên 46,34 USD khi dòng tiền tìm nơi trú ẩn và chống lạm phát cùng lúc. Chứng khoán Trung Quốc giảm mạnh trong phiên 4/12, ChiNext mất 4,48%, Shenzhen Component mất 3,03% trên kim ngạch khoảng 2,02 nghìn tỷ yuan. Trên thị trường Mỹ, NVIDIA giảm 7,81% còn 138,81 USD với PE chỉ 14,91 lần trong khi giá mục tiêu trung bình của giới phân tích là 239,11 USD, Tesla giảm 3,32%, Apple giảm 0,28%. EUR/USD ở 1,0828, USD/JPY ở 160,71, nhân dân tệ ngoại hối ở 6,6650. Fed công bố quyết định lãi suất kèm dot plot vào rạng sáng ngày 10/12.",
+        "zh-Hans": "黄金一日暴涨 4.19% 至 3795.08 美元/盎司，白银涨 4.75% 至 46.34 美元，避险与抗通胀资金同时涌入。A股 12 月 4 日成长股杀估值，创业板指跌 4.48%、深证成指跌 3.03%，成交额 2.02 万亿。隔夜美股 NVIDIA 暴跌 7.81% 至 138.81 美元、市盈率仅 14.91 但分析师目标价高达 239.11 美元，Tesla 跌 3.32%，Apple 跌 0.28%。EUR/USD 报 1.0828，USD/JPY 报 160.71，离岸人民币 6.6650。美联储 12 月 10 日凌晨公布带点阵图的利率决议，市场定价偏鸽但 SEP 可能偏鹰。",
+        "zh-Hant": "黃金一日暴漲 4.19% 至 3795.08 美元/盎司，白銀漲 4.75% 至 46.34 美元，避險與抗通脹資金同時湧入。A股 12 月 4 日成長股殺估值，創業板指跌 4.48%、深證成指跌 3.03%，成交額 2.02 萬億。隔夜美股 NVIDIA 暴跌 7.81% 至 138.81 美元、市盈率僅 14.91 但分析師目標價高達 239.11 美元，Tesla 跌 3.32%，Apple 跌 0.28%。EUR/USD 報 1.0828，USD/JPY 報 160.71，離岸人民幣 6.6650。美聯儲 12 月 10 日凌晨公佈帶點陣圖的利率決議，市場定價偏鴿但 SEP 可能偏鷹。"
+      },
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-06-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-06",

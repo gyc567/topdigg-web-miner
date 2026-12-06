@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-07-finance-daily",
+      "date": "2026-12-07",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-07",
+      "description": "Gold jumped 4.19% to $3,795.08/oz and silver rose 4.75% to $46.34 as safe-haven and anti-inflation money moved together. China's A-shares saw a growth-stock valuation selloff on Dec 4, with the ChiNext index down 4.48% and the Shenzhen Component down 3.03% on turnover of about RMB 2.02 trillion. Overnight, NVIDIA plunged 7.81% to $138.81 with a trailing P/E of just 14.91 against an analyst target of $239.11; Tesla fell 3.32% and Apple slipped 0.28%. EUR/USD sits at 1.0828, USD/JPY at 160.71, and offshore yuan at 6.6650. The Fed publishes a dot-plot rate decision in the early hours of Dec 10.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-06-finance-daily",
       "date": "2026-12-06",
       "author": "瑞哥观势",
@@ -585,26 +605,6 @@
       ],
       "title": "Daily Financial Brief | 2026-11-07",
       "description": "Gold at $4,071 and silver at $51.98, with crude down 12% for the week: the US-Iran nuclear deal window is open but the terms of exchange have no near-term solution, and vessel attacks in the Strait of Hormuz are running near record highs. In US equities NVDA closed at $186.64 (+2.78%, RSI 30.76), TSLA at $358.22 (+4.23%), and AAPL at $342.37 (-0.52%), now trading above the sell-side average target of $332.68. Chinese equities fell broadly on Friday, with the Shanghai Composite at 3,649.18 (-1.10%) and the ChiNext Index down 3.96%. On the policy side, the Fed held at 3.75%-4.00% though two officials voted to hike, the ECB stayed put with Lagarde possibly stepping down early, and the PBOC left the LPR unchanged for a 17th straight month while moving to re-anchor the policy rate to the 7-day reverse repo. After the Democratic blue sweep in the US midterms, the \"super AI ban\" now has a legislative path, and that is the real source of damage to the AI supply chain.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-06-finance-daily",
-      "date": "2026-11-06",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-11-06",
-      "description": "The Nasdaq plunged over 5.5% into correction territory and the Philadelphia Semiconductor Index tumbled 12%, triggering two circuit breakers in South Korea: the Democratic midterm victory combined with the proposed \"super AI ban\" pushed regulatory risk into AI valuations for the first time, triggering a global liquidation of the AI supply chain. NVDA fell 9.26%, TSLA 10.77% and AAPL 1.53%, while gold held above $4,100. On central banks, the Fed held rates at a 10-2 vote on Oct 28, the ECB kept its policy rate at 2.5%, and the PBoC shifted its policy rate anchor on Nov 2. The Strait of Hormuz remains closed, with Iran submitting a nuclear deal proposal to Washington via Qatar.",
       "source": {
         "original": {
           "name": "瑞哥观势",
