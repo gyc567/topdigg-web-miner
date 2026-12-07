@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-08-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-08",
+        "ja": "デイリー金融ブリーフ | 2026-12-08",
+        "vi": "Bản tin tài chính hàng ngày | 2026-12-08",
+        "zh-Hans": "每日财经简报 | 2026-12-08",
+        "zh-Hant": "每日財經簡報 | 2026-12-08"
+      },
+      "description": {
+        "en": "US tech sold off hard overnight: Tesla plunged 10.36% to $368.12 after merger talks with SpaceX collapsed, and NVIDIA fell 5.72% to $130.87 despite a trailing P/E of just 14.06 and an analyst target of $236.59. Apple edged up 1.04% to $349.46. Gold rose 1.34% to $3,778.51/oz while silver slipped 0.75% to $45.37. China's A-shares extended their growth-stock selloff on Dec 7, with the ChiNext index down 2.25% and the STAR 50 down 2.40%. EUR/USD sits at 1.0868 and USD/JPY at 160.39. The Fed meets Dec 8-9 and publishes its rate decision in the early hours of Dec 10 Beijing time.",
+        "ja": "米国テック株が大幅に下落。Tesla は SpaceX との合併交渉の破綻で 10.36% 安の 368.12 ドル、NVIDIA は PER 14.06 倍と割安なにもかかわらず 5.72% 安の 130.87 ドルとなった。Apple は 1.04% 高の 349.46 ドル。金は 1.34% 高の 3778.51 ドル、銀は 0.75% 安の 45.37 ドル。中国 A 株は 12 月 7 日も成長株売りとなり、創業板指数は 2.25% 安、科創 50 は 2.40% 安。為替は EUR/USD 1.0868、USD/JPY 160.39。FRB は 12 月 8 日から 9 日まで会合し、12 月 10 日未明に金利決定を公表する。",
+        "vi": "Cổ phiếu công nghệ Mỹ giảm mạnh trong phiên 07/12: Tesla mất 10,36% còn 368,12 USD do đàm phán sáp nhập với SpaceX thất bại, NVIDIA giảm 5,72% còn 130,87 USD dù PE chỉ 14,06 lần và giá mục tiêu trung bình của giới phân tích lên tới 236,59 USD, Apple tăng nhẹ 1,04% lên 349,46 USD. Vàng tăng 1,34% lên 3778,51 USD/oz, bạc giảm 0,75% còn 45,37 USD. Chứng khoán Trung Quốc tiếp tục bị bán tháo cổ phiếu tăng trưởng trong phiên 07/12, ChiNext mất 2,25%, STAR 50 mất 2,40%. EUR/USD ở 1,0868, USD/JPY ở 160,39. Fed họp ngày 8-9/12 và công bố quyết định lãi suất vào rạng sáng ngày 10/12 theo giờ Bắc Kinh.",
+        "zh-Hans": "隔夜美股科技股重挫：Tesla 因与 SpaceX 合并谈判破裂暴跌 10.36% 至 368.12 美元，NVIDIA 跌 5.72% 至 130.87 美元而市盈率仅 14.06 倍、分析师目标价高达 236.59 美元，Apple 微涨 1.04% 至 349.46 美元。黄金 3778.51 美元/盎司涨 1.34%，白银 45.37 美元跌 0.75%。A 股 12 月 7 日成长股延续杀估值，创业板指跌 2.25%、科创50 跌 2.40%。EUR/USD 报 1.0868，USD/JPY 报 160.39。美联储 12 月 8 日至 9 日议息，利率决议将于北京时间 12 月 10 日凌晨公布。",
+        "zh-Hant": "隔夜美股科技股重挫：Tesla 因與 SpaceX 合併談判破裂暴跌 10.36% 至 368.12 美元，NVIDIA 跌 5.72% 至 130.87 美元而本益比僅 14.06 倍、分析師目標價高達 236.59 美元，Apple 微漲 1.04% 至 349.46 美元。黃金 3778.51 美元/盎司漲 1.34%，白銀 45.37 美元跌 0.75%。A 股 12 月 7 日成長股延續殺估值，創業板指跌 2.25%、科創50 跌 2.40%。EUR/USD 報 1.0868，USD/JPY 報 160.39。聯準會 12 月 8 日至 9 日議息，利率決議將於北京時間 12 月 10 日凌晨公布。"
+      },
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-07-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-07",

@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-08-finance-daily",
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-08",
+      "description": "US tech sold off hard overnight: Tesla plunged 10.36% to $368.12 after merger talks with SpaceX collapsed, and NVIDIA fell 5.72% to $130.87 despite a trailing P/E of just 14.06 and an analyst target of $236.59. Apple edged up 1.04% to $349.46. Gold rose 1.34% to $3,778.51/oz while silver slipped 0.75% to $45.37. China's A-shares extended their growth-stock selloff on Dec 7, with the ChiNext index down 2.25% and the STAR 50 down 2.40%. EUR/USD sits at 1.0868 and USD/JPY at 160.39. The Fed meets Dec 8-9 and publishes its rate decision in the early hours of Dec 10 Beijing time.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-07-finance-daily",
       "date": "2026-12-07",
       "author": "瑞哥观势",
@@ -585,26 +605,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-08",
       "description": "The Fed held rates at 3.75%-4.00% on Oct 28 in a 10-2 vote with two dissents calling for a hike, eurozone inflation hit 4.0% (a three-year high), and China's LPR stayed flat for a 12th straight month. Democrats swept the midterms, about 600,000 NVIDIA H200 chips are stuck in Hong Kong, and the S&P 500 lost a record $2.9T in one session.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-07-finance-daily",
-      "date": "2026-11-07",
-      "author": "瑞哥观势",
-      "tags": [
-        "Financial Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Financial Brief"
-      ],
-      "title": "Daily Financial Brief | 2026-11-07",
-      "description": "Gold at $4,071 and silver at $51.98, with crude down 12% for the week: the US-Iran nuclear deal window is open but the terms of exchange have no near-term solution, and vessel attacks in the Strait of Hormuz are running near record highs. In US equities NVDA closed at $186.64 (+2.78%, RSI 30.76), TSLA at $358.22 (+4.23%), and AAPL at $342.37 (-0.52%), now trading above the sell-side average target of $332.68. Chinese equities fell broadly on Friday, with the Shanghai Composite at 3,649.18 (-1.10%) and the ChiNext Index down 3.96%. On the policy side, the Fed held at 3.75%-4.00% though two officials voted to hike, the ECB stayed put with Lagarde possibly stepping down early, and the PBOC left the LPR unchanged for a 17th straight month while moving to re-anchor the policy rate to the 7-day reverse repo. After the Democratic blue sweep in the US midterms, the \"super AI ban\" now has a legislative path, and that is the real source of damage to the AI supply chain.",
       "source": {
         "original": {
           "name": "瑞哥观势",

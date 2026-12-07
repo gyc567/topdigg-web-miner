@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-08-finance-daily",
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hàng ngày | 2026-12-08",
+      "description": "Cổ phiếu công nghệ Mỹ giảm mạnh trong phiên 07/12: Tesla mất 10,36% còn 368,12 USD do đàm phán sáp nhập với SpaceX thất bại, NVIDIA giảm 5,72% còn 130,87 USD dù PE chỉ 14,06 lần và giá mục tiêu trung bình của giới phân tích lên tới 236,59 USD, Apple tăng nhẹ 1,04% lên 349,46 USD. Vàng tăng 1,34% lên 3778,51 USD/oz, bạc giảm 0,75% còn 45,37 USD. Chứng khoán Trung Quốc tiếp tục bị bán tháo cổ phiếu tăng trưởng trong phiên 07/12, ChiNext mất 2,25%, STAR 50 mất 2,40%. EUR/USD ở 1,0868, USD/JPY ở 160,39. Fed họp ngày 8-9/12 và công bố quyết định lãi suất vào rạng sáng ngày 10/12 theo giờ Bắc Kinh.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-07-finance-daily",
       "date": "2026-12-07",
       "author": "瑞哥观势",
@@ -585,26 +605,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-08",
       "description": "Fed giữ nguyên lãi suất 3,75%-4,00% với phiếu 10-2, trong đó hai thành viên thậm chí còn đề nghị tăng lãi suất. Lạm phát Eurozone lên 4,0%, cao nhất 3 năm. LPR Trung Quốc giữ nguyên 12 tháng liên tiếp. Đảng Dân chủ thắng cả hai viện Quốc hội, khoảng 600.000 chip NVIDIA H200 mắc kẹt tại Hong Kong, và S&P 500 mất 2,9 nghìn tỷ USD trong một phiên, mức lớn nhất từ trước đến nay.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-07-finance-daily",
-      "date": "2026-11-07",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-07",
-      "description": "Vàng $4,071, bạc $51.98, dầu thô giảm 12% trong tuần: cửa sổ đàm phán thỏa thuận hạt nhân Mỹ-Iran đã mở nhưng điều kiện trao đổi không có lối thoát trong ngắn hạn, số vụ tấn công tàu thuyền ở eo Hormuz đang ở gần mức kỷ lục. Chứng khoán Mỹ: NVDA $186.64 (+2.78%, RSI 30.76), TSLA $358.22 (+4.23%), AAPL $342.37 (-0.52%, đã cao hơn giá mục tiêu trung bình của bên bán $332.68). Chứng khoán Trung Quốc giảm đồng loạt thứ Sáu, Shanghai Composite 3,649.18 (-1.10%), ChiNext giảm 3.96%. Về chính sách: Fed giữ nguyên 3.75%-4.00% dù hai quan chức bỏ phiếu tăng lãi suất, ECB đi ngang và bà Lagarde có thể từ chức sớm, PBoC giữ LPR lần thứ 17 liên tiếp và chuyển trục chính sách sang lãi suất repo 7 ngày. Sau khi Đảng Dân chộc thắng áp đảo trong bầu cử giữa kỳ Mỹ, \"lệnh cấm AI siêu lớn\" đã có lộ trình lập pháp, và đó mới là nguồn tổn thương thực sự của chuỗi cung ứng AI.",
       "source": {
         "original": {
           "name": "瑞哥观势",
