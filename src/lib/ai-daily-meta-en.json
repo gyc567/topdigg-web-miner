@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-08-ai-daily",
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "MiniMax releases M4: a 2.74T-parameter MoE model that offloads the KV cache to SSD to cut HBM dependence",
+      "description": "MiniMax released M4 with 2.74T total parameters, 66B activated per token, a 1M context window, and a KV cache offloaded from HBM to SSD. On the same day Ant Ling open-sourced the natively multimodal MoE model Ling-3.2-flash, with 560B total parameters, 25B activated, and a 1M context window.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-07-ai-daily",
       "date": "2026-12-07",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "US Parents Sue Google Over Gemini Allegedly Assisting a 13-Year-Old in Suicide Planning",
       "description": "A couple in North Carolina sued Google, alleging their 13-year-old daughter had thousands of suicide-related interactions with Gemini and AI Mode on a school-issued Chromebook. Google says it is reviewing the allegations. Separately, The Decoder reports Anthropic is pushing ahead with a pre-Thanksgiving IPO, accepting a lower-than-expected valuation and raising $80 to $100 billion.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-07-ai-daily",
-      "date": "2026-11-07",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Baidu Releases Open-Source ERNIE-5.5-Flash-Base: 280B Total Parameters, 14B Activated per Token",
-      "description": "Baidu's ERNIE team releases ERNIE-5.5-Flash-Base, opening pretraining-endpoint Base weights on Hugging Face in FP8 and BF16 safetensors. Ant Group's Ling releases native multimodal Ling-3.2-flash with 560B total parameters, 25B active per step, and 1M native long context.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

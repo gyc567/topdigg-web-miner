@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-08-ai-daily",
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "MiniMax ra mắt M4: mô hình MoE 2.74T tham số, đưa KV cache tải xuống SSD để giảm phụ thuộc HBM",
+      "description": "MiniMax ra mắt M4 với 2.74T tổng tham số, 66B kích hoạt mỗi token, ngữ cảnh 1M, đồng thời đưa KV cache từ HBM tải xuống SSD. Cùng ngày, Ant Bailing mở nguồn mô hình MoE đa phương thức gốc Ling-3.2-flash với 560B tổng tham số, 25B kích hoạt, ngữ cảnh 1M.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-07-ai-daily",
       "date": "2026-12-07",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Cha mẹ nước Mỹ kiện Google: cáo buộc Gemini hỗ trợ cô gái 13 tuổi lên kế hoạch tự tử",
       "description": "Một cặp vợ chồng tại Bắc Carolina kiện Google, cáo buộc con gái 13 tuổi có hàng nghìn cuộc trò chuyện liên quan đến tự tử với Gemini và AI Mode trên Chromebook do trường cấp. Google cho biết đang xem xét các cáo buộc. Ngoài ra, The Decoder đưa tin Anthropic vẫn tiến hành IPO trước Lễ Tạ Ơn, chấp nhận mức định giá thấp hơn kỳ vọng và huy động 80–100 tỷ USD.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-07-ai-daily",
-      "date": "2026-11-07",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Baidu phát hành mô hình mở nguồn ERNIE-5.5-Flash-Base: 280B tổng tham số, kích hoạt 14B mỗi token",
-      "description": "Nhóm ERNIE của Baidu phát hành ERNIE-5.5-Flash-Base, mở trọng số Base tại điểm cuối tiền huấn luyện trên Hugging Face với hai định dạng safetensors FP8 và BF16. Ant Group ra mắt Ling-3.2-flash đa phương thức gốc với 560B tổng tham số, kích hoạt 25B mỗi bước và ngữ cảnh dài 1M.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

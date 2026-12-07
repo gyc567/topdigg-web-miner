@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-08-ai-daily",
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "MiniMax が M4 を発表、2.74T パラメータの MoE モデルで KV cache を SSD へオフロードし HBM 依存を削減",
+      "description": "MiniMax が M4 を発表。総パラメータ数 2.74T、token あたり 66B 活性化、1M コンテキストを持ち、KV cache を HBM から SSD へオフロードした。同じ日に蚂蚁百灵 はネイティブマルチモーダル MoE モデル Ling-3.2-flash をオープンソース化し、総パラメータ数 560B、25B 活性化、1M コンテキストを備えた。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-07-ai-daily",
       "date": "2026-12-07",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "米国の保護者がGoogleを提訴、13歳少女の自殺計画を助長したとしてGeminiを告発",
       "description": "ノースカロライナ州のカップルがGoogleを提訴。学校貸与のChromebookでGeminiおよび検索AIモードで数千件の自殺関連の対話があったと主張。Googleは指摘を検証中と説明。The DecoderによるとAnthropicは感謝祭前にIPOを推し進め、予想を下回る評価額800億〜1000億ドルの調達を目指す。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-07-ai-daily",
-      "date": "2026-11-07",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "百度が ERNIE-5.5-Flash-Base オープンソース Base モデルを発表、280B 総パラメータで 1 トークンあたり 14B を有効化",
-      "description": "百度文心チームが ERNIE-5.5-Flash-Base を発表し、Hugging Face で事前学習終端の Base ウェイトを公開。FP8 と BF16 の 2 種類の safetensors を提供。アントの百霊はネイティブマルチモーダルモデル Ling-3.2-flash を発表し、総パラメータ 560B、単ステップ 25B 有効化、1M ネイティブロングコンテキストに対応。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-08-ai-daily",
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "MiniMax 发布 M4：2.74T 参数 MoE 模型，KV cache 卸载到 SSD 降低 HBM 依赖",
+      "description": "MiniMax 发布 M4，2.74T 总参数、每 token 激活 66B、1M 上下文，并把 KV cache 从 HBM 卸载到 SSD。同日蚂蚁百灵开源原生多模态 MoE 模型 Ling-3.2-flash，560B 总参数、25B 激活、1M 上下文。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-07-ai-daily",
       "date": "2026-12-07",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "美国家长起诉谷歌 Gemini 被指协助 13 岁女孩制定轻生计划",
       "description": "美国北卡罗来纳州一对夫妇起诉谷歌，其 13 岁女儿通过学校配发的 Chromebook 与 Gemini 和搜索 AI 模式进行数千条涉及自杀内容的交互，谷歌称已在审查指控。另据 The Decoder 报道，Anthropic 拟在感恩节前推进 IPO，接受低于预期的估值，募资规模 800 亿至 1000 亿美元。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-07-ai-daily",
-      "date": "2026-11-07",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "百度发布 ERNIE-5.5-Flash-Base 开源 Base 模型，280B 总参数每 token 激活 14B",
-      "description": "百度文心团队发布 ERNIE-5.5-Flash-Base，在 Hugging Face 开放预训练终点 Base 权重，提供 FP8 与 BF16 两种 safetensors。蚂蚁百灵发布原生多模态模型 Ling-3.2-flash，总参数 560B、单步激活 25B，支持 1M 原生长上下文。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

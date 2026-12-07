@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-08-ai-daily",
+      "title": {
+        "en": "MiniMax releases M4: a 2.74T-parameter MoE model that offloads the KV cache to SSD to cut HBM dependence",
+        "ja": "MiniMax が M4 を発表、2.74T パラメータの MoE モデルで KV cache を SSD へオフロードし HBM 依存を削減",
+        "vi": "MiniMax ra mắt M4: mô hình MoE 2.74T tham số, đưa KV cache tải xuống SSD để giảm phụ thuộc HBM",
+        "zh-Hans": "MiniMax 发布 M4：2.74T 参数 MoE 模型，KV cache 卸载到 SSD 降低 HBM 依赖",
+        "zh-Hant": "MiniMax 發布 M4：2.74T 參數 MoE 模型，KV cache 卸載到 SSD 降低 HBM 依賴"
+      },
+      "description": {
+        "en": "MiniMax released M4 with 2.74T total parameters, 66B activated per token, a 1M context window, and a KV cache offloaded from HBM to SSD. On the same day Ant Ling open-sourced the natively multimodal MoE model Ling-3.2-flash, with 560B total parameters, 25B activated, and a 1M context window.",
+        "ja": "MiniMax が M4 を発表。総パラメータ数 2.74T、token あたり 66B 活性化、1M コンテキストを持ち、KV cache を HBM から SSD へオフロードした。同じ日に蚂蚁百灵 はネイティブマルチモーダル MoE モデル Ling-3.2-flash をオープンソース化し、総パラメータ数 560B、25B 活性化、1M コンテキストを備えた。",
+        "vi": "MiniMax ra mắt M4 với 2.74T tổng tham số, 66B kích hoạt mỗi token, ngữ cảnh 1M, đồng thời đưa KV cache từ HBM tải xuống SSD. Cùng ngày, Ant Bailing mở nguồn mô hình MoE đa phương thức gốc Ling-3.2-flash với 560B tổng tham số, 25B kích hoạt, ngữ cảnh 1M.",
+        "zh-Hans": "MiniMax 发布 M4，2.74T 总参数、每 token 激活 66B、1M 上下文，并把 KV cache 从 HBM 卸载到 SSD。同日蚂蚁百灵开源原生多模态 MoE 模型 Ling-3.2-flash，560B 总参数、25B 激活、1M 上下文。",
+        "zh-Hant": "MiniMax 發布 M4，2.74T 總參數、每個 token 啟用 66B、1M 上下文，並把 KV cache 從 HBM 卸載到 SSD。同日螞蟻百靈開源原生多模態 MoE 模型 Ling-3.2-flash，560B 總參數、25B 啟用、1M 上下文。"
+      },
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-07-ai-daily",
       "title": {
         "en": "Amazon open-sources Chronos-3 time-series foundation model with text-guided forecasting",
