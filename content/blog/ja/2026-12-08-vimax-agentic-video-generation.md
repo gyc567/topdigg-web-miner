@@ -12,15 +12,15 @@ tags:
 categories:
   - 技術トレンド
 keywords:
-  "ViMax"
-  "HKUDS ViMax"
-  "agentic video generation"
-  "マルチショット一貫性"
-  "ショット依存グラフ"
-  "RAG ナラティブ計画"
-  "VLM 選撮 best-of-k"
-  "AI ショートドラマ パイプライン"
-  "Veo Seedance H3 Max"
+  - "ViMax"
+  - "HKUDS ViMax"
+  - "agentic video generation"
+  - "マルチショット一貫性"
+  - "ショット依存グラフ"
+  - "RAG ナラティブ計画"
+  - "VLM 選撮 best-of-k"
+  - "AI ショートドラマ パイプライン"
+  - "Veo Seedance H3 Max"
 source:
   original:
     name: "瑞哥观势"
