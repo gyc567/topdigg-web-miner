@@ -10,6 +10,7 @@ import MarkdownContent from "@/components/MarkdownContent";
 import { makeBlogPostingSchema, makeFAQPageSchema } from "@/lib/jsonld";
 import type { BlogPost } from "@/config/site";
 import { AuthorBio } from "@/components/AuthorBio";
+import { AdUnit } from "@/components/ads/AdUnit";
 
 // Related posts: up to 3 posts sharing at least one tag, excluding current post
 function RelatedPosts({ currentSlug, tags }: { currentSlug: string; tags: string[] }) {
@@ -143,6 +144,7 @@ const BlogPost = () => {
           content={localizeText(fullPost.content, currentLocale)}
           className="mb-8"
         />
+        <AdUnit />
         <section className="border-t mt-8 pt-8">
           <h2 className="text-xl font-semibold mb-4">Frequently Asked Questions</h2>
           <div className="space-y-4">

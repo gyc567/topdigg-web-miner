@@ -3,6 +3,9 @@
     "viewAll": "查看全部 →",
     "visit": "访问 →"
   },
+  "ads": {
+    "label": "广告"
+  },
   "home": {
     "seoTitle": "Discover Web Traffic & Business Opportunities",
     "seoDesc": "TopDigg 专注于 SEO 与增长，提供优质博客内容和 Twitter 深度分析专栏。",
@@ -86,11 +89,11 @@
       "title": "隐私政策",
       "seoDesc": "TopDigg 隐私政策说明：我们如何收集、使用和保护您的信息。",
       "h1": "隐私政策",
-      "lastUpdated": "最后更新：2026年7月",
+      "lastUpdated": "最后更新：2026年12月",
       "collectTitle": "我们收集什么信息",
       "collectDesc": "TopDigg 是一个内容聚合平台，主要展示公开可获取的信息。我们不要求用户注册账号，也不主动收集个人信息。当您访问我们的网站时，我们可能会收集基本的浏览信息，如 IP 地址、浏览器类型和访问页面，这些信息仅用于网站分析和改进。",
       "cookieTitle": "Cookie 使用",
-      "cookieDesc": "我们使用 Cookie 来记住您的语言偏好设置（如您选择的站点语言）。我们不使用跟踪性 Cookie 进行广告定位或跨网站追踪。",
+      "cookieDesc": "我们使用 Cookie 来记住您的语言偏好设置（如您选择的站点语言）。Google AdSense 展示广告脚本仅在配置了发布商 ID 后加载；启用后，Google 可能按其广告技术政策（https://policies.google.com/technologies/ads）设置 Cookie。未配置发布商 ID 时，本站不加载广告脚本。",
       "thirdTitle": "第三方链接",
       "thirdDesc": "我们的网站包含指向上第三方网站（如 Twitter、YouTube、Reddit）的链接。我们对这些第三方网站的隐私行为不承担责任。",
       "contactTitle": "联系我们",

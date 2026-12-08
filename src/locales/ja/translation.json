@@ -3,6 +3,9 @@
     "viewAll": "すべて見る →",
     "visit": "訪問 →"
   },
+  "ads": {
+    "label": "広告"
+  },
   "home": {
     "seoTitle": "Webトラフィックとビジネス機会を発掘",
     "seoDesc": "TopDigg は SEO と成長に特化し、高品質なブログコンテンツと Twitter 詳細分析を提供します。",
@@ -69,11 +72,11 @@
       "title": "プライバシーポリシー",
       "seoDesc": "TopDiggのプライバシーポリシー。",
       "h1": "プライバシーポリシー",
-      "lastUpdated": "最終更新：2026年7月",
+      "lastUpdated": "最終更新：2026年12月",
       "collectTitle": "収集する情報",
       "collectDesc": "TopDiggはコンテンツプラットフォームであり、主に公開情報を表示します。ユーザーの登録を必要とせず、個人情報を能動的に収集することもありません。サイト訪問時にIPアドレス、ブラウザタイプ、訪問ページなどの基本的な閲覧情報を収集する場合がありますが、サイト分析と改善のみに使用します。",
       "cookieTitle": "Cookieの使用",
-      "cookieDesc": "Cookieを使用して言語設定を記憶します。トラッキングCookieは使用しません。",
+      "cookieDesc": "言語設定を記憶するために Cookie を使用します。Google AdSense のディスプレイ広告スクリプトは、パブリッシャー ID を設定した場合にのみ読み込まれます。有効にすると、Google は自社の広告技術ポリシー（https://policies.google.com/technologies/ads）に従って Cookie を設定する場合があります。パブリッシャー ID が空のときは、広告スクリプトを読み込みません。",
       "thirdTitle": "第三方リンク",
       "thirdDesc": "サイトにはTwitter、YouTube、Redditなどの第三方サイトへのリンクが含まれています。",
       "contactTitle": "お問い合わせ",

@@ -1,6 +1,8 @@
 # Analytics & Search Console Setup
 
 > TopDigg — `src/components/Analytics.tsx`
+>
+> 展示广告（AdSense）是另一套开关，见 [adsense-setup.md](adsense-setup.md)。
 
 3 项全局 site-tag，env 驱动：
 

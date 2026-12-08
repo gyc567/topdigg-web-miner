@@ -13,6 +13,7 @@ import MarkdownContent from "@/components/MarkdownContent";
 import { Badge } from "@/components/ui/badge";
 import { makeBlogPostingSchema, makeBreadcrumbList } from "@/lib/jsonld";
 import { AuthorBio } from "@/components/AuthorBio";
+import { AdUnit } from "@/components/ads/AdUnit";
 
 // Related Finance Daily reports: up to 3 sharing at least one tag, excluding current
 function RelatedReports({ currentSlug, tags }: { currentSlug: string; tags: string[] }) {
@@ -205,6 +206,7 @@ const FinanceDailyPost = () => {
         </header>
 
         <MarkdownContent content={localizeText(fullPost.content || "", currentLocale)} className="mb-8" />
+        <AdUnit />
 
         <RelatedReports currentSlug={fullPost.slug} tags={tags} />
 
