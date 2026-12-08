@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-09-ai-daily",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google releases Nano Banana 3 with native transparency, layers, 8K and dense visual perception",
+      "description": "Google released the image model Nano Banana 3, now live on Google AI Studio and the Gemini API at the same price as the previous generation, about $0.034 per 1K image and $0.34 for 8K. On the same day Anthropic banned using Claude to research vulnerabilities in mainstream cryptographic algorithms, the New York Times sued SpaceX, accusing Grok of scraping news content in real time.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-08-ai-daily",
       "date": "2026-12-08",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "NVIDIA Board of Directors Launches Independent Investigation Into Reports That CEO Jensen Huang Was Targeted by a Foreign Intelligence Operation",
       "description": "NVIDIA's board has opened an independent investigation into reports that founder and CEO Jensen Huang was targeted by a foreign intelligence operation, saying there is no reason to believe national security or company secrets were compromised. Separately, the FT reports Anthropic spent $3.4 billion on 1.7GW of Caterpillar gas generators, the largest power-equipment purchase known for any AI lab.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-08-ai-daily",
-      "date": "2026-11-08",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "US Parents Sue Google Over Gemini Allegedly Assisting a 13-Year-Old in Suicide Planning",
-      "description": "A couple in North Carolina sued Google, alleging their 13-year-old daughter had thousands of suicide-related interactions with Gemini and AI Mode on a school-issued Chromebook. Google says it is reviewing the allegations. Separately, The Decoder reports Anthropic is pushing ahead with a pre-Thanksgiving IPO, accepting a lower-than-expected valuation and raising $80 to $100 billion.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

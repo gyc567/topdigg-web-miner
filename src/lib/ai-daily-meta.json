@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-09-ai-daily",
+      "title": {
+        "en": "Google releases Nano Banana 3 with native transparency, layers, 8K and dense visual perception",
+        "ja": "Google、Nano Banana 3 を発表。ネイティブ透明、レイヤー、8K、高密度の視覚認識に対応",
+        "vi": "Google ra mắt Nano Banana 3, hỗ trợ nền trong suốt gốc, tách lớp, 8K và nhận thức thị giác dày đặc",
+        "zh-Hans": "Google 发布 Nano Banana 3，支持原生透明、图层、8K 与密集视觉感知",
+        "zh-Hant": "Google 發布 Nano Banana 3，支援原生透明、圖層、8K 與密集視覺感知"
+      },
+      "description": {
+        "en": "Google released the image model Nano Banana 3, now live on Google AI Studio and the Gemini API at the same price as the previous generation, about $0.034 per 1K image and $0.34 for 8K. On the same day Anthropic banned using Claude to research vulnerabilities in mainstream cryptographic algorithms, the New York Times sued SpaceX, accusing Grok of scraping news content in real time.",
+        "ja": "Google が画像モデル Nano Banana 3 を発表。Google AI Studio と Gemini API で提供開始し、価格は前世代と同水準。1K 画像で約 0.034 ドル、8K で約 0.34 ドル。同日、Anthropic は Claude を暗号アルゴリズムの脆弱性研究に使うことを禁止し、ニューヨーク・タイムズは SpaceX を提訴。Grok によるニュース記事の逐語流用を問題提起した。",
+        "vi": "Google ra mắt mô hình ảnh Nano Banana 3, đã có trên Google AI Studio và Gemini API, giá giữ nguyên so với thế hệ trước, khoảng 0,034 USD cho ảnh 1K và khoảng 0,34 USD cho ảnh 8K. Cùng ngày, Anthropic cấm dùng Claude để nghiên cứu lỗ hổng của các thuật toán mã hóa phổ biến, New York Times kiện SpaceX, cáo buộc Grok đánh cắp nội dung tin tức theo thời gian thực.",
+        "zh-Hans": "Google 发布图像模型 Nano Banana 3，已在 Google AI Studio 和 Gemini API 上线，价格与上一代持平，1K 图约 0.034 美元、8K 约 0.34 美元。同日 Anthropic 禁止用 Claude 研究主流加密算法漏洞，纽约时报起诉 SpaceX，指控 Grok 实时盗用新闻内容。",
+        "zh-Hant": "Google 發布影像模型 Nano Banana 3，已在 Google AI Studio 和 Gemini API 上線，價格與上一代持平，1K 圖約 0.034 美元、8K 約 0.34 美元。同日 Anthropic 禁止用 Claude 研究主流加密演算法漏洞，紐約時報起訴 SpaceX，指控 Grok 即時盜用新聞內容。"
+      },
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-08-ai-daily",
       "title": {
         "en": "MiniMax releases M4: a 2.74T-parameter MoE model that offloads the KV cache to SSD to cut HBM dependence",

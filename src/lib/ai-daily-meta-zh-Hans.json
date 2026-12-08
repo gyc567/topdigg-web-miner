@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-09-ai-daily",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google 发布 Nano Banana 3，支持原生透明、图层、8K 与密集视觉感知",
+      "description": "Google 发布图像模型 Nano Banana 3，已在 Google AI Studio 和 Gemini API 上线，价格与上一代持平，1K 图约 0.034 美元、8K 约 0.34 美元。同日 Anthropic 禁止用 Claude 研究主流加密算法漏洞，纽约时报起诉 SpaceX，指控 Grok 实时盗用新闻内容。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-08-ai-daily",
       "date": "2026-12-08",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "NVIDIA 董事会宣布就 CEO 黄仁勋遭外国情报行动瞄准一事启动独立调查",
       "description": "NVIDIA 董事会就黄仁勋成为外国情报行动目标的报道启动独立调查，称目前没有理由认为国家安全或公司机密受损。另据 FT 报道，Anthropic 以 34 亿美元购入 1.7GW Caterpillar 燃气发电机，为已知 AI 实验室最大规模电力设备采购。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-08-ai-daily",
-      "date": "2026-11-08",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "美国家长起诉谷歌 Gemini 被指协助 13 岁女孩制定轻生计划",
-      "description": "美国北卡罗来纳州一对夫妇起诉谷歌，其 13 岁女儿通过学校配发的 Chromebook 与 Gemini 和搜索 AI 模式进行数千条涉及自杀内容的交互，谷歌称已在审查指控。另据 The Decoder 报道，Anthropic 拟在感恩节前推进 IPO，接受低于预期的估值，募资规模 800 亿至 1000 亿美元。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

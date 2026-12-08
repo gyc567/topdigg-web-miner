@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-09-ai-daily",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google、Nano Banana 3 を発表。ネイティブ透明、レイヤー、8K、高密度の視覚認識に対応",
+      "description": "Google が画像モデル Nano Banana 3 を発表。Google AI Studio と Gemini API で提供開始し、価格は前世代と同水準。1K 画像で約 0.034 ドル、8K で約 0.34 ドル。同日、Anthropic は Claude を暗号アルゴリズムの脆弱性研究に使うことを禁止し、ニューヨーク・タイムズは SpaceX を提訴。Grok によるニュース記事の逐語流用を問題提起した。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-08-ai-daily",
       "date": "2026-12-08",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "NVIDIA取締役会、CEOジェンソン・ファングの外国情報機関による標的報道で独立調査を開始",
       "description": "NVIDIAの取締役会は、創業者兼CEOジェンソン・ファングが外国の情報機関に標的とされたとの報道を受けて独立調査を開始。国家安全保障や社秘が損なわれたとする根拠はないと述べた。FTによるとAnthropicはCaterpillar製ガス発電機1.7GWを34億ドルで購入し、AI研究機関として史上最大の電力設備調達となった。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-08-ai-daily",
-      "date": "2026-11-08",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "米国の保護者がGoogleを提訴、13歳少女の自殺計画を助長したとしてGeminiを告発",
-      "description": "ノースカロライナ州のカップルがGoogleを提訴。学校貸与のChromebookでGeminiおよび検索AIモードで数千件の自殺関連の対話があったと主張。Googleは指摘を検証中と説明。The DecoderによるとAnthropicは感謝祭前にIPOを推し進め、予想を下回る評価額800億〜1000億ドルの調達を目指す。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

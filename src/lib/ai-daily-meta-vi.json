@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-09-ai-daily",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google ra mắt Nano Banana 3, hỗ trợ nền trong suốt gốc, tách lớp, 8K và nhận thức thị giác dày đặc",
+      "description": "Google ra mắt mô hình ảnh Nano Banana 3, đã có trên Google AI Studio và Gemini API, giá giữ nguyên so với thế hệ trước, khoảng 0,034 USD cho ảnh 1K và khoảng 0,34 USD cho ảnh 8K. Cùng ngày, Anthropic cấm dùng Claude để nghiên cứu lỗ hổng của các thuật toán mã hóa phổ biến, New York Times kiện SpaceX, cáo buộc Grok đánh cắp nội dung tin tức theo thời gian thực.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-08-ai-daily",
       "date": "2026-12-08",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Hội đồng quản trị NVIDIA mở cuộc điều tra độc lập về việc CEO Jensen Huang bị nhắm đến bởi hoạt động tình báo nước ngoài",
       "description": "Hội đồng quản trị NVIDIA mở cuộc điều tra độc lập sau các báo cáo cho rằng nhà sáng lập kiêm CEO Jensen Huang là mục tiêu của một hoạt động tình báo nước ngoài, và cho biết không có lý do để tin rằng an ninh quốc gia hay bí mật công ty đã bị tổn hại. Ngoài ra, FT đưa tin Anthropic đã chi 3,4 tỷ USD mua 1,7GW máy phát điện khí Caterpillar, giao dịch thiết bị điện lớn nhất từng được biết của một phòng thí nghiệm AI.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-08-ai-daily",
-      "date": "2026-11-08",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Cha mẹ nước Mỹ kiện Google: cáo buộc Gemini hỗ trợ cô gái 13 tuổi lên kế hoạch tự tử",
-      "description": "Một cặp vợ chồng tại Bắc Carolina kiện Google, cáo buộc con gái 13 tuổi có hàng nghìn cuộc trò chuyện liên quan đến tự tử với Gemini và AI Mode trên Chromebook do trường cấp. Google cho biết đang xem xét các cáo buộc. Ngoài ra, The Decoder đưa tin Anthropic vẫn tiến hành IPO trước Lễ Tạ Ơn, chấp nhận mức định giá thấp hơn kỳ vọng và huy động 80–100 tỷ USD.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
