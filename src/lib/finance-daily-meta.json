@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-09-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-09",
+        "ja": "デイリー金融ブリーフ | 2026-12-09",
+        "vi": "Bản tin tài chính hàng ngày | 2026-12-09",
+        "zh-Hans": "每日财经简报 | 2026-12-09",
+        "zh-Hant": "每日財經簡報 | 2026-12-09"
+      },
+      "description": {
+        "en": "Currencies consolidate in a narrow range, EUR/USD at 1.0863, USD/JPY stuck at 160.77, offshore yuan at 6.6755. US equities are mixed, Apple gains 1.31% to 354.05 USD with a P/E of 39.43x; Tesla falls 0.93% at a 400x P/E; NVIDIA falls 0.77% with a forward P/E of only 9.02x. Gold drops 1.40%, silver plunges 4.01% in a single day. The Fed holds rates at 3.5%-3.75%, and the European Central Bank's December 17 decision is the key risk event this week.",
+        "ja": "為替は小幅なレンジで整理し、EUR/USD は 1.0863、USD/JPY は 160.77 で膠着、的人民元オフショアは 6.6755。米国株式は騰落まちまちで、Apple は 1.31% 高の 354.05ドル、PER は 39.43 倍。Tesla は 0.93% 安で PER 400 倍、NVIDIA は 0.77% 安だが予想PERはわずか 9.02 倍。金は 1.40% 下、白銀は 1 日で 4.01% も急落。FRB は 3.5%-3.75% を据え置き、欧州中央銀行の 12 月 17 日の決定が今週の主要なリスクポイント。",
+        "vi": "Ngoại hối đi ngang trong biên hẹp, EUR/USD ở 1.0863, USD/JPY vướng ở 160.77, nhân dân tệ ngoại hối 6.6755. Cổ phiếu Mỹ tăng giảm xen kẽ, Apple tăng 1.31% lên 354.05 USD, PE 39.43 lần; Tesla giảm 0.93%, PE 400 lần; NVIDIA giảm 0.77%, PE kỳ vọng chỉ 9.02 lần. Vàng giảm 1.40%, bạc lao dốc 4.01% trong phiên. Fed giữ nguyên 3.5%-3.75%, quyết định của ECB ngày 17/12 là điểm rủi ro trọng yếu trong tuần này.",
+        "zh-Hans": "外汇窄幅整理，EUR/USD 报 1.0863，USD/JPY 卡在 160.77，离岸人民币 6.6755。美股涨跌互现，Apple 涨 1.31% 至 354.05 美元，市盈率 39.43 倍；Tesla 跌 0.93%，400 倍市盈率；NVIDIA 跌 0.77%，远期市盈率仅 9.02 倍。黄金跌 1.40%，白银单日重挫 4.01%。美联储维持 3.5%-3.75% 不变，欧洲央行 12 月 17 日决议是本周关键风险点。",
+        "zh-Hant": "外匯窄幅整理，EUR/USD 報 1.0863，USD/JPY 卡在 160.77，離岸人民幣 6.6755。美股漲跌互現，Apple 漲 1.31% 至 354.05 美元，市盈率 39.43 倍；Tesla 跌 0.93%，400 倍市盈率；NVIDIA 跌 0.77%，遠期市盈率僅 9.02 倍。黃金跌 1.40%，白銀單日重挫 4.01%。聯準會維持 3.5%-3.75% 不變，歐洲央行 12 月 17 日決議是本週關鍵風險點。"
+      },
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-08-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-08",

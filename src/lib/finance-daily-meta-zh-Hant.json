@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-09-finance-daily",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "財經簡報",
+        "宏觀經濟"
+      ],
+      "categories": [
+        "財經簡報"
+      ],
+      "title": "每日財經簡報 | 2026-12-09",
+      "description": "外匯窄幅整理，EUR/USD 報 1.0863，USD/JPY 卡在 160.77，離岸人民幣 6.6755。美股漲跌互現，Apple 漲 1.31% 至 354.05 美元，市盈率 39.43 倍；Tesla 跌 0.93%，400 倍市盈率；NVIDIA 跌 0.77%，遠期市盈率僅 9.02 倍。黃金跌 1.40%，白銀單日重挫 4.01%。聯準會維持 3.5%-3.75% 不變，歐洲央行 12 月 17 日決議是本週關鍵風險點。",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-08-finance-daily",
       "date": "2026-12-08",
       "author": "瑞哥观势",
@@ -585,29 +605,6 @@
       "source": {
         "original": {
           "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-08-finance-daily",
-      "date": "2026-11-08",
-      "author": "瑞哥观势",
-      "tags": [
-        "財經快報",
-        "巨觀經濟",
-        "美聯儲",
-        "中美關係",
-        "大宗商品"
-      ],
-      "categories": [
-        "財經快報"
-      ],
-      "title": "每日財經快報 | 2026-11-08",
-      "description": "美聯儲10月以10:2維持利率3.75%-4.00%並出現兩票主張加息，歐元區通脹升至4.0%創三年新高，中國LPR連續12個月不變。民主黨中期選舉橫掃國會，約60萬顆NVIDIA H200晶片滯留香港，標普單日蒸發2.9萬億美元創歷史紀錄。",
-      "source": {
-        "original": {
-          "name": "瑞哥觀勢",
           "url": "https://mp.weixin.qq.com/s/xxxxx"
         }
       }

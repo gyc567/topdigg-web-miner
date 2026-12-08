@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-09-finance-daily",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hàng ngày | 2026-12-09",
+      "description": "Ngoại hối đi ngang trong biên hẹp, EUR/USD ở 1.0863, USD/JPY vướng ở 160.77, nhân dân tệ ngoại hối 6.6755. Cổ phiếu Mỹ tăng giảm xen kẽ, Apple tăng 1.31% lên 354.05 USD, PE 39.43 lần; Tesla giảm 0.93%, PE 400 lần; NVIDIA giảm 0.77%, PE kỳ vọng chỉ 9.02 lần. Vàng giảm 1.40%, bạc lao dốc 4.01% trong phiên. Fed giữ nguyên 3.5%-3.75%, quyết định của ECB ngày 17/12 là điểm rủi ro trọng yếu trong tuần này.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-08-finance-daily",
       "date": "2026-12-08",
       "author": "瑞哥观势",
@@ -582,29 +602,6 @@
       ],
       "title": "Bản tin Tài chính Hàng ngày | 2026-11-09",
       "description": "Fed giữ nguyên lãi suất 3,75%-4,00% trong phiên họp tháng 10 với tỷ lệ 10:2, chỉ hai tuần sau đợt tăng 25 điểm cơ bản, và Chủ tịch Warsh đã loại bỏ định hướng trước. ECB giữ tỷ lệ tiền gửi ở 2,50% sau khi bàn về khả năng tăng, còn Lagarde thông báo sớm rời ghế. LPR Trung Quốc đi ngang lần thứ 17 liên tiếp với GDP quý III đạt 4,5%. NVDA tăng 2,78% nhưng RSI chỉ 30,76 trước báo cáo lợi nhuận ngày 17/11. Xung đột Mỹ-Iran đã bước vào tháng thứ tám, Hormuz và Qeshm đều đã bị tấn công.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-08-finance-daily",
-      "date": "2026-11-08",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô",
-        "Federal Reserve",
-        "Quan hệ Mỹ-Trung",
-        "Hàng hóa cơ bản"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-08",
-      "description": "Fed giữ nguyên lãi suất 3,75%-4,00% với phiếu 10-2, trong đó hai thành viên thậm chí còn đề nghị tăng lãi suất. Lạm phát Eurozone lên 4,0%, cao nhất 3 năm. LPR Trung Quốc giữ nguyên 12 tháng liên tiếp. Đảng Dân chủ thắng cả hai viện Quốc hội, khoảng 600.000 chip NVIDIA H200 mắc kẹt tại Hong Kong, và S&P 500 mất 2,9 nghìn tỷ USD trong một phiên, mức lớn nhất từ trước đến nay.",
       "source": {
         "original": {
           "name": "瑞哥观势",

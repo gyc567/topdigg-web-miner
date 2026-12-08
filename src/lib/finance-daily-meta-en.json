@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-09-finance-daily",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-09",
+      "description": "Currencies consolidate in a narrow range, EUR/USD at 1.0863, USD/JPY stuck at 160.77, offshore yuan at 6.6755. US equities are mixed, Apple gains 1.31% to 354.05 USD with a P/E of 39.43x; Tesla falls 0.93% at a 400x P/E; NVIDIA falls 0.77% with a forward P/E of only 9.02x. Gold drops 1.40%, silver plunges 4.01% in a single day. The Fed holds rates at 3.5%-3.75%, and the European Central Bank's December 17 decision is the key risk event this week.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-08-finance-daily",
       "date": "2026-12-08",
       "author": "瑞哥观势",
@@ -582,29 +602,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-09",
       "description": "The Fed held the federal funds rate at 3.75%-4.00% on Oct 28 in a 10-2 vote, two weeks after a 25bp hike, and Chair Warsh killed forward guidance. The ECB kept the deposit rate at 2.50% after debating a hike, while Lagarde announced her early departure. China's LPR stayed flat for a 17th straight month with Q3 GDP at 4.5%. NVDA rose 2.78% but RSI sits at just 30.76 ahead of the Nov 17 earnings, and the US-Iran conflict has entered its eighth month with Hormuz and Qeshm already hit.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-08-finance-daily",
-      "date": "2026-11-08",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics",
-        "Federal Reserve",
-        "US-China Relations",
-        "Commodities"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-11-08",
-      "description": "The Fed held rates at 3.75%-4.00% on Oct 28 in a 10-2 vote with two dissents calling for a hike, eurozone inflation hit 4.0% (a three-year high), and China's LPR stayed flat for a 12th straight month. Democrats swept the midterms, about 600,000 NVIDIA H200 chips are stuck in Hong Kong, and the S&P 500 lost a record $2.9T in one session.",
       "source": {
         "original": {
           "name": "瑞哥观势",
