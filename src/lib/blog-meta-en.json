@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-08-vimax-agentic-video-generation",
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "video generation",
+        "multi-agent",
+        "open source projects",
+        "cost reduction"
+      ],
+      "categories": [],
+      "title": "The Moat in AI Video Is Not the Model, It Is Wiring 13 Jobs Into One Pipeline",
+      "description": "HKUDS's open-source ViMax breaks video production into 13 specialist agents handing off to each other: 13k stars, 2009 forks, MIT license, with the paper on arXiv 2606.07649. It generates not a single frame itself, and everything goes through the paid APIs you configure. This article verifies the key numbers from the paper and the repo: cross-scene consistency GC 0.5571 beats HoloCine 0.5272 and AniMaker 0.5167, the dependency-graph hybrid parallel run reaches the best consistency in 405 seconds (full parallel takes 310 seconds but consistency drops to 0.5085, full serial takes 835 seconds), and novel-to-video narrative planning Avg. 4.107 against AniMaker 3.827. Three traps to know upfront: it does not generate video so all cost lands on you, generation is fragile (a character running on a treadmill runs out of the treadmill) with cascading errors, and audio, dialogue rhythm, and interactive revision are all missing. Three design decisions worth copying: the workflow must be explicitly confirmed, planning confirmation is not render confirmation, and no claiming something happened without a tool result."
+    },
+    {
       "slug": "2026-12-07-forma-3d-engine-design-philosophy",
       "date": "2026-12-07",
       "author": "瑞哥观势",

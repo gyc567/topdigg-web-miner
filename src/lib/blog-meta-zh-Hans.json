@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-08-vimax-agentic-video-generation",
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "video generation",
+        "multi-agent",
+        "open source projects",
+        "cost reduction"
+      ],
+      "categories": [],
+      "title": "AI 拍视频的护城河不在模型，在你把 13 个岗位串成一条流水线",
+      "description": "港大 HKUDS 开源的 ViMax 把拍视频拆成 13 个专职 agent 接力：1.3 万星、2009 fork、MIT 协议，论文发在 arXiv 2606.07649。它自己一帧画面都不生成，全部走你配的付费 API。本文核出论文与仓库的关键数据：跨场景一致性 GC 0.5571 领先 HoloCine 0.5272 与 AniMaker 0.5167，依赖图混合并行 405 秒拿到最好一致性（纯并行 310 秒一致性掉到 0.5085，纯串行 835 秒），小说转视频叙事规划 Avg. 4.107 对 AniMaker 3.827。三个必须提前知道的坑：不生成视频所以成本全在你身上、生成环节脆（跑步机上跑步跑出机器）且错误级联、音频对白节奏交互式修改全没做。还有三个设计决定值得抄：workflow 必须显式确认、规划确认不等于渲染确认、没有工具结果不许声称做过。"
+    },
+    {
       "slug": "2026-12-07-forma-3d-engine-design-philosophy",
       "date": "2026-12-07",
       "author": "瑞哥观势",

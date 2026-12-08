@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-08-vimax-agentic-video-generation",
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "video generation",
+        "multi-agent",
+        "open source projects",
+        "cost reduction"
+      ],
+      "categories": [],
+      "title": "Hào phòng thủ của AI làm video không nằm ở model, mà nằm ở chỗ bạn nối 13 vị trí thành một dây chuyền",
+      "description": "ViMax do HKUDS (Đại học Hồng Kông) mã nguồn mở chia việc làm video thành 13 agent chuyên trách nối tiếp: 13 nghìn sao, 2009 fork, giấy phép MIT, bài báo đăng trên arXiv 2606.07649. Bản thân nó không tạo ra một khung hình nào, toàn bộ đi qua các API trả phí mà bạn tự cấu hình. Bài viết này đối chiếu các con số then chốt giữa bài báo và kho mã: tính nhất quán xuyên cảnh GC 0.5571 vượt HoloCine 0.5272 và AniMaker 0.5167, đồ thị phụ thuộc chạy song song hỗn hợp 405 giây cho độ nhất quán tốt nhất (song song hoàn toàn 310 giây nhưng nhất quán rớt xuống 0.5085, tuần tự hoàn toàn 835 giây), quy hoạch kể chuyện từ tiểu thuyết Avg. 4.107 so với AniMaker 3.827. Ba cái hố phải biết trước: không tạo video nên chi phí đổ hết lên vai bạn, khâu sinh video rất dễ vỡ (chạy trên máy chạy bộ mà chạy ra ngoài máy) và lỗi lan truyền dây chuyền, còn phần âm thanh, đối thoại, nhịp độ và sửa tương tác thì hoàn toàn chưa làm. Ba quyết định thiết kế đáng để học: workflow bắt buộc xác nhận tường minh, xác nhận quy hoạch không đồng nghĩa với xác nhận kết xuất, không có kết quả công cụ thì không được nói là đã làm."
+    },
+    {
       "slug": "2026-12-07-forma-3d-engine-design-philosophy",
       "date": "2026-12-07",
       "author": "瑞哥观势",

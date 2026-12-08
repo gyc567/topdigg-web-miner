@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "slug": "2026-12-08-vimax-agentic-video-generation",
+      "title": {
+        "en": "The Moat in AI Video Is Not the Model, It Is Wiring 13 Jobs Into One Pipeline",
+        "ja": "AIで動画を撮る堀はモデルではなく、13のポジションを一本のパイプラインにつなぐところにある",
+        "vi": "Hào phòng thủ của AI làm video không nằm ở model, mà nằm ở chỗ bạn nối 13 vị trí thành một dây chuyền",
+        "zh-Hans": "AI 拍视频的护城河不在模型，在你把 13 个岗位串成一条流水线",
+        "zh-Hant": "AI 拍影片的護城河不在模型，在你把 13 個職位串成一條流水線"
+      },
+      "description": {
+        "en": "HKUDS's open-source ViMax breaks video production into 13 specialist agents handing off to each other: 13k stars, 2009 forks, MIT license, with the paper on arXiv 2606.07649. It generates not a single frame itself, and everything goes through the paid APIs you configure. This article verifies the key numbers from the paper and the repo: cross-scene consistency GC 0.5571 beats HoloCine 0.5272 and AniMaker 0.5167, the dependency-graph hybrid parallel run reaches the best consistency in 405 seconds (full parallel takes 310 seconds but consistency drops to 0.5085, full serial takes 835 seconds), and novel-to-video narrative planning Avg. 4.107 against AniMaker 3.827. Three traps to know upfront: it does not generate video so all cost lands on you, generation is fragile (a character running on a treadmill runs out of the treadmill) with cascading errors, and audio, dialogue rhythm, and interactive revision are all missing. Three design decisions worth copying: the workflow must be explicitly confirmed, planning confirmation is not render confirmation, and no claiming something happened without a tool result.",
+        "ja": "香港大学 HKUDS が公開した ViMax は、動画制作を13人の専任エージェントによるリレー作業に分解します。スター1.3万、fork 2009件、MITライセンス、論文は arXiv 2606.07649。ViMax 自身はフレームを一枚も生成せず、すべて利用者が設定した有料APIを通ります。本稿では論文とリポジトリの重要データを照合します。シーン横断一貫性 GC 0.5571 で HoloCine 0.5272、AniMaker 0.5167 を上回り、依存グラフによるハイブリッド並列は405秒で最良の一貫性（完全並列の310秒では一貫性が0.5085、完全直列は835秒）、小説から動画への物語設計は Avg. 4.107 で AniMaker 3.827 を上回る。事前に把握しておくべき3つの落とし穴は、動画を生成しないためコストが全て自分の負担になること、生成工程が脆いこと（走行機で走ると走行機の外まで出てしまう）、そして音声・セリフ・リズム・対話型の修正が一切実装されていないことです。真似する価値のある3つの設計判断もあります。ワークフローの明示的確認、計画確認とレンダリング確認の分離、そしてツール結果がないまま実行済みと主張することが禁止されていることです。",
+        "vi": "ViMax do HKUDS (Đại học Hồng Kông) mã nguồn mở chia việc làm video thành 13 agent chuyên trách nối tiếp: 13 nghìn sao, 2009 fork, giấy phép MIT, bài báo đăng trên arXiv 2606.07649. Bản thân nó không tạo ra một khung hình nào, toàn bộ đi qua các API trả phí mà bạn tự cấu hình. Bài viết này đối chiếu các con số then chốt giữa bài báo và kho mã: tính nhất quán xuyên cảnh GC 0.5571 vượt HoloCine 0.5272 và AniMaker 0.5167, đồ thị phụ thuộc chạy song song hỗn hợp 405 giây cho độ nhất quán tốt nhất (song song hoàn toàn 310 giây nhưng nhất quán rớt xuống 0.5085, tuần tự hoàn toàn 835 giây), quy hoạch kể chuyện từ tiểu thuyết Avg. 4.107 so với AniMaker 3.827. Ba cái hố phải biết trước: không tạo video nên chi phí đổ hết lên vai bạn, khâu sinh video rất dễ vỡ (chạy trên máy chạy bộ mà chạy ra ngoài máy) và lỗi lan truyền dây chuyền, còn phần âm thanh, đối thoại, nhịp độ và sửa tương tác thì hoàn toàn chưa làm. Ba quyết định thiết kế đáng để học: workflow bắt buộc xác nhận tường minh, xác nhận quy hoạch không đồng nghĩa với xác nhận kết xuất, không có kết quả công cụ thì không được nói là đã làm.",
+        "zh-Hans": "港大 HKUDS 开源的 ViMax 把拍视频拆成 13 个专职 agent 接力：1.3 万星、2009 fork、MIT 协议，论文发在 arXiv 2606.07649。它自己一帧画面都不生成，全部走你配的付费 API。本文核出论文与仓库的关键数据：跨场景一致性 GC 0.5571 领先 HoloCine 0.5272 与 AniMaker 0.5167，依赖图混合并行 405 秒拿到最好一致性（纯并行 310 秒一致性掉到 0.5085，纯串行 835 秒），小说转视频叙事规划 Avg. 4.107 对 AniMaker 3.827。三个必须提前知道的坑：不生成视频所以成本全在你身上、生成环节脆（跑步机上跑步跑出机器）且错误级联、音频对白节奏交互式修改全没做。还有三个设计决定值得抄：workflow 必须显式确认、规划确认不等于渲染确认、没有工具结果不许声称做过。",
+        "zh-Hant": "港大 HKUDS 開源的 ViMax 把拍影片拆成 13 個專職 agent 接力：1.3 萬星、2009 fork、MIT 授權，論文發在 arXiv 2606.07649。它自己一格畫面都不生成，全部走你配的付費 API。本文核出論文與倉庫的關鍵數據：跨場景一致性 GC 0.5571 領先 HoloCine 0.5272 與 AniMaker 0.5167，依賴圖混合並行 405 秒拿到最好一致性（純並行 310 秒一致性掉到 0.5085，純串行 835 秒），小說轉影片敘事規劃 Avg. 4.107 對 AniMaker 3.827。三個必須提前知道的坑：不生成影片所以成本全在你身上、生成環節脆（跑步機上跑步跑出機器）且錯誤級聯、音訊對白節奏互動式修改全沒做。還有三個設計決定值得抄：workflow 必須顯式確認、規劃確認不等於渲染確認、沒有工具結果不許聲稱做過。"
+      },
+      "date": "2026-12-08",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "video generation",
+        "multi-agent",
+        "open source projects",
+        "cost reduction"
+      ],
+      "categories": []
+    },
+    {
       "slug": "2026-12-07-forma-3d-engine-design-philosophy",
       "title": {
         "en": "3D Modeling Just Got Rewritten: A 2.6 MB Pure-Rust Engine With 11,112 Stars in 11 Days",
