@@ -36,6 +36,8 @@ Bài này không phải bản dịch, mà là phân tích để sau khi đọc x
 
 ViMax là khung agentic video generation do Phòng thí nghiệm Khoa học Dữ liệu của HKUDS mở mã nguồn, bài báo đi kèm đăng trên arXiv (2606.07649, bản đầu 2 tháng 6 năm 2026, bản v2 ngày 21 tháng 7, 20 trang 13 hình).
 
+Dự án: https://github.com/HKUDS/ViMax | Bài báo: https://arxiv.org/abs/2606.07649
+
 Trước hết nói rõ điểm dễ hiểu sai nhất: **ViMax không phải là một model sinh video, mà là một "hệ thống điều phối đạo diễn".**
 
 Nó không tự sinh ra một pixel nào. Mọi hình ảnh đều đến từ các model bên ngoài mà bạn tự cấu hình:

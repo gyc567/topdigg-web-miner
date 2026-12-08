@@ -36,6 +36,8 @@ source:
 
 ViMax 是港大數據科學實驗室（HKUDS）開源的 agentic video generation 框架，配套論文發在 arXiv（2606.07649，2026 年 6 月 2 日首版，7 月 21 日 v2，20 頁 13 圖）。
 
+專案地址：https://github.com/HKUDS/ViMax ｜ 論文地址：https://arxiv.org/abs/2606.07649
+
 先把最容易誤解的一點說清楚：**ViMax 不是一個影片生成模型，是一個"導演調度系統"。**
 
 它自己一行畫素都不生成。所有畫面都來自你設定的外部模型：

@@ -36,6 +36,8 @@ This is not a translation. It is an analysis that lets a boss decide "is this wo
 
 ViMax is an agentic video generation framework open sourced by the HKU Data Science Lab (HKUDS), with the companion paper on arXiv (2606.07649, first version June 2, 2026, v2 on July 21, 20 pages, 13 figures).
 
+Project: https://github.com/HKUDS/ViMax | Paper: https://arxiv.org/abs/2606.07649
+
 Let me clear up the most misunderstood point first: **ViMax is not a video generation model, it is a "director dispatch system".**
 
 It does not generate a single pixel of its own. Every frame comes from external models you configure:
