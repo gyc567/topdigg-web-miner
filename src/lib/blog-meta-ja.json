@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "image generation",
+        "brand system",
+        "cross-border e-commerce",
+        "cost reduction"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "Nano Banana 3 で得られるのは画質ではなく、手戻りコストの低下だ",
+      "description": "Google は 12 月 8 日に Nano Banana 3 を公開した。レイヤー分割、文字編集、SVG 出力が可能で、同じ日に Google Ads、Docs、Slides、Antigravity へ入ってきた。本稿で掘り出す 3 つの情報差がある。公式評価セクションは図を 4 点置くだけで、引用できる数値はゼロ。数字出てくるのはパートナー側だけで、しかもすべてコスト面の数字である。Pixelcut は 4K レンダリング時間を 30% 短縮し、ComfyUI は真の 8K を約 1 分で出すと述べている。本当に変わったのは解像度ではなく手戻りコストだった。経営者がすぐ動ける 4 つの機会は、越境 EC の商品ショットとパッケージ、広告素材の工業化、ゲームとステッカーのアセット、そして納品物を一枚の画像から編集可能なソースファイルへ変えること。事前に把握しておくべき境界は 2 つある。レイヤー分離は隠れた部分を勝手に補完し、二重の透かしは邪魔ではなく資産である。やるべき 3 つのこと。手戻りコストを計算すること、ブランドビジュアルのガイドラインを機械が読める形にすること、そして契約で画像とソースファイルを分けておくこと。"
+    },
+    {
       "slug": "2026-12-08-vimax-agentic-video-generation",
       "date": "2026-12-08",
       "author": "瑞哥观势",

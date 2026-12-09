@@ -49,12 +49,32 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://topdigg.com/blog/2026-12-09-nano-banana-3-image-editing-arbitrage</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/blog/2026-12-08-vimax-agentic-video-generation</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/blog/2026-12-07-forma-3d-engine-design-philosophy</loc>
+    <lastmod>2026-12-07</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://topdigg.com/blog/2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://topdigg.com/blog/2026-12-05-short-drama-topics-downweighted</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/blog/2026-12-05-software-ate-the-world-boss-view</loc>
     <lastmod>2026-12-05</lastmod>
     <priority>0.8</priority>
   </url>
@@ -1223,6 +1243,22 @@
   <url>
     <loc>https://topdigg.com/twitter/yangyi-twitter-analysis-2026-04-16</loc>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/ai-daily/2026-12-09-ai-daily</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/ai-daily/2026-12-08-ai-daily</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/ai-daily/2026-12-07-ai-daily</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/ai-daily/2026-12-06-ai-daily</loc>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://topdigg.com/ai-daily/2026-12-05-ai-daily</loc>

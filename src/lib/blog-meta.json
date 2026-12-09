@@ -1,6 +1,35 @@
 {
   "posts": [
     {
+      "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
+      "title": {
+        "en": "The Moat in AI Images Is Not Resolution, It Is the Cost of Rework",
+        "ja": "Nano Banana 3 で得られるのは画質ではなく、手戻りコストの低下だ",
+        "vi": "Cơ hội của Nano Banana 3 không nằm ở độ phân giải, mà nằm ở chi phí làm lại",
+        "zh-Hans": "Nano Banana 3 的套利不在画质，在返工成本",
+        "zh-Hant": "Nano Banana 3 的套利不在畫質，在返工成本"
+      },
+      "description": {
+        "en": "Google released Nano Banana 3 on December 8. It can split layers, edit text, and output SVG, and it landed in Google Ads, Docs, Slides, and Antigravity on the same day. This article digs out three information gaps: the official evaluation section ships four charts with zero citable scores; the only numbers come from partners, and they are all cost numbers (Pixelcut cuts 4K render time by 30%, ComfyUI gets true 8K in about a minute); and what actually changed is not resolution but rework cost. Four opportunities a boss can act on now: cross-border e-commerce product shots and packaging, industrialized ad creative, game and sticker assets, and turning the deliverable from a flat image into an editable source file. Two boundaries to know upfront: layering hallucinates the hidden parts, and the dual watermark is an asset rather than a nuisance. Three things to do: compute the rework bill, turn brand visual guidelines into something a machine can read, and separate images from source files in the contract.",
+        "ja": "Google は 12 月 8 日に Nano Banana 3 を公開した。レイヤー分割、文字編集、SVG 出力が可能で、同じ日に Google Ads、Docs、Slides、Antigravity へ入ってきた。本稿で掘り出す 3 つの情報差がある。公式評価セクションは図を 4 点置くだけで、引用できる数値はゼロ。数字出てくるのはパートナー側だけで、しかもすべてコスト面の数字である。Pixelcut は 4K レンダリング時間を 30% 短縮し、ComfyUI は真の 8K を約 1 分で出すと述べている。本当に変わったのは解像度ではなく手戻りコストだった。経営者がすぐ動ける 4 つの機会は、越境 EC の商品ショットとパッケージ、広告素材の工業化、ゲームとステッカーのアセット、そして納品物を一枚の画像から編集可能なソースファイルへ変えること。事前に把握しておくべき境界は 2 つある。レイヤー分離は隠れた部分を勝手に補完し、二重の透かしは邪魔ではなく資産である。やるべき 3 つのこと。手戻りコストを計算すること、ブランドビジュアルのガイドラインを機械が読める形にすること、そして契約で画像とソースファイルを分けておくこと。",
+        "vi": "Google phát hành Nano Banana 3 ngày 8 tháng 12. Nó tách được lớp, sửa được chữ trong ảnh, xuất được SVG, và cùng ngày đó đã xuất hiện trong Google Ads, Docs, Slides, Antigravity. Bài viết này chỉ ra ba khoảng trống thông tin: mục đánh giá chính thức chỉ đặt bốn biểu đồ mà không có con số nào trích dẫn được; những con số thật sự có đến từ đối tác và đều là con số về chi phí (Pixelcut rút ngắn 30% thời gian render 4K, ComfyUI cho ảnh 8K thật trong khoảng một phút); và điều thực sự đổi không phải độ phân giải mà là chi phí làm lại. Bốn cơ hội chủ doanh nghiệp có thể bắt tay ngay: ảnh sản phẩm và bao bì cho thương mại xuyên biên giới, sản xuất quảng cáo theo công nghiệp, tài nguyên game và sticker, và biến sản phẩm bàn giao từ một tấm ảnh thành tệp nguồn chỉnh sửa được. Hai ranh giới cần biết trước: tách lớp sẽ tự bịa phần bị che, và dấu mốc kép là tài sản chứ không phải phiền toái. Ba việc cần làm: tính hóa đơn làm lại, biến bộ quy chuẩn hình ảnh thương hiệu thành thứ máy đọc được, và tách ảnh khỏi tệp nguồn trong hợp đồng.",
+        "zh-Hans": "Google 12 月 8 日发布 Nano Banana 3，能拆层、能改字、能出 SVG，同一天进了 Google Ads、Docs、Slides、Antigravity。本文核出三个信息差：官方评测一节只放了四张图，可引用的分数是零；真正带数字的是合作伙伴，而且全是成本数字（Pixelcut 4K 渲染时间减 30%、ComfyUI 真 8K 约一分钟出图）；真正变的不是分辨率而是返工成本。老板该套的四块利：出海电商商品图与包装图、广告素材工业化、游戏与贴纸资产、把交付物从一张图变成可编辑源文件。两条边界：分层会补画、双水印是资产不是麻烦。三件该做的事：算出返工账、把品牌视觉规范变成机器能吃的配置、在合同层把图和源文件分开。",
+        "zh-Hant": "Google 12 月 8 日發布 Nano Banana 3，能拆層、能改字、能出 SVG，同一天進了 Google Ads、Docs、Slides、Antigravity。本文核出三個信息差：官方評測一節只放了四張圖，可引用的分數是零；真正帶數字的是合作夥伴，而且全是成本數字（Pixelcut 4K 渲染時間減 30%、ComfyUI 真 8K 約一分鐘出圖）；真正變的不是解析度而是返工成本。老板該套的四塊利：出海電商商品圖與包裝圖、廣告素材工業化、遊戲與貼紙資產、把交付物從一張圖變成可編輯源文件。兩條邊界：分層會補畫、雙浮水印是資產不是麻煩。三件該做的事：算出返工帳、把品牌視覺規範變成機器能吃的設定、在合約層把圖和源檔案分開。"
+      },
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "image generation",
+        "brand system",
+        "cross-border e-commerce",
+        "cost reduction"
+      ],
+      "categories": [
+        "deep-analysis"
+      ]
+    },
+    {
       "slug": "2026-12-08-vimax-agentic-video-generation",
       "title": {
         "en": "The Moat in AI Video Is Not the Model, It Is Wiring 13 Jobs Into One Pipeline",

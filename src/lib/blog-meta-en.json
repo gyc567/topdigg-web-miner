@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "image generation",
+        "brand system",
+        "cross-border e-commerce",
+        "cost reduction"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "The Moat in AI Images Is Not Resolution, It Is the Cost of Rework",
+      "description": "Google released Nano Banana 3 on December 8. It can split layers, edit text, and output SVG, and it landed in Google Ads, Docs, Slides, and Antigravity on the same day. This article digs out three information gaps: the official evaluation section ships four charts with zero citable scores; the only numbers come from partners, and they are all cost numbers (Pixelcut cuts 4K render time by 30%, ComfyUI gets true 8K in about a minute); and what actually changed is not resolution but rework cost. Four opportunities a boss can act on now: cross-border e-commerce product shots and packaging, industrialized ad creative, game and sticker assets, and turning the deliverable from a flat image into an editable source file. Two boundaries to know upfront: layering hallucinates the hidden parts, and the dual watermark is an asset rather than a nuisance. Three things to do: compute the rework bill, turn brand visual guidelines into something a machine can read, and separate images from source files in the contract."
+    },
+    {
       "slug": "2026-12-08-vimax-agentic-video-generation",
       "date": "2026-12-08",
       "author": "瑞哥观势",

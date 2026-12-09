@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "image generation",
+        "brand system",
+        "cross-border e-commerce",
+        "cost reduction"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "Nano Banana 3 的套利不在畫質，在返工成本",
+      "description": "Google 12 月 8 日發布 Nano Banana 3，能拆層、能改字、能出 SVG，同一天進了 Google Ads、Docs、Slides、Antigravity。本文核出三個信息差：官方評測一節只放了四張圖，可引用的分數是零；真正帶數字的是合作夥伴，而且全是成本數字（Pixelcut 4K 渲染時間減 30%、ComfyUI 真 8K 約一分鐘出圖）；真正變的不是解析度而是返工成本。老板該套的四塊利：出海電商商品圖與包裝圖、廣告素材工業化、遊戲與貼紙資產、把交付物從一張圖變成可編輯源文件。兩條邊界：分層會補畫、雙浮水印是資產不是麻煩。三件該做的事：算出返工帳、把品牌視覺規範變成機器能吃的設定、在合約層把圖和源檔案分開。"
+    },
+    {
       "slug": "2026-12-08-vimax-agentic-video-generation",
       "date": "2026-12-08",
       "author": "瑞哥观势",

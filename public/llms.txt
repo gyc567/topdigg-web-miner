@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-04T23:24:23.084Z
+Generated: 2026-12-09T03:19:12.947Z
 
 ## Site Overview
 
@@ -24,6 +24,24 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 
 ## Latest Blog Posts (10 most recent)
 
+### The Moat in AI Images Is Not Resolution, It Is the Cost of Rework
+URL: https://topdigg.com/blog/2026-12-09-nano-banana-3-image-editing-arbitrage | Date: 2026-12-09 | Author: 瑞哥观势
+Tags: AI-native tooling, image generation, brand system, cross-border e-commerce, cost reduction
+
+Google released Nano Banana 3 on December 8. It can split layers, edit text, and output SVG, and it landed in Google Ads, Docs, Slides, and Antigravity on the same day. This article digs out three information gaps: the official evaluation section ships four charts with zero citable scores; the only 
+
+### The Moat in AI Video Is Not the Model, It Is Wiring 13 Jobs Into One Pipeline
+URL: https://topdigg.com/blog/2026-12-08-vimax-agentic-video-generation | Date: 2026-12-08 | Author: 瑞哥观势
+Tags: AI-native tooling, video generation, multi-agent, open source projects, cost reduction
+
+HKUDS's open-source ViMax breaks video production into 13 specialist agents handing off to each other: 13k stars, 2009 forks, MIT license, with the paper on arXiv 2606.07649. It generates not a single frame itself, and everything goes through the paid APIs you configure. This article verifies the ke
+
+### 3D Modeling Just Got Rewritten: A 2.6 MB Pure-Rust Engine With 11,112 Stars in 11 Days
+URL: https://topdigg.com/blog/2026-12-07-forma-3d-engine-design-philosophy | Date: 2026-12-07 | Author: 瑞哥观势
+Tags: AI-native tooling, 3D modeling, CAD, Rust, cost reduction
+
+wrong-nebula/forma replaces a 953 MB headless Blender stack with a 2.6 MB pure-Rust static binary and hit 11,112 GitHub stars in eleven days. This article runs the engine end to end and fact-checks three numbers the README gets wrong: the real binary is 2,671,464 bytes, not 1.7 MB; the measured MCP 
+
 ### Sound Is Only 6% of Your Cost: The Money to Save Is Not the Voiceover Bill
 URL: https://topdigg.com/blog/2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck | Date: 2026-12-05 | Author: 瑞哥观势
 Tags: AI audio, Seed Audio, ByteDance, content cost, localization, cost reduction
@@ -35,6 +53,12 @@ URL: https://topdigg.com/blog/2026-12-05-short-drama-topics-downweighted | Date:
 Tags: micro-short dramas, content regulation, algorithmic distribution, going global, IP operations, business models
 
 NRTA's Dec 1 meeting cut CEO-domance, rebirth, underdog, sweet-romance and time-travel themes. The data, and three bets for operators.
+
+### Software Is Becoming Aluminum Foil: What a Boss Should Actually Defend
+URL: https://topdigg.com/blog/2026-12-05-software-ate-the-world-boss-view | Date: 2026-12-05 | Author: 瑞哥观势
+Tags: AI business, SaaS, moat, business model, cost reduction
+
+Tiny co-founder Andrew Wilkinson argued on November 30, 2026 that software as a category is essentially over. This article independently verifies his numbers: Stack Overflow monthly questions fell from 153,815 to 791 (-99.5%), Chegg lost 99.6% of its market value, and one engineer rebuilt seven Adob
 
 ### Starlink Just Scrapped 1,000 Satellites: What Bosses Should Price Is Replacement Cost, Not Constellation Size
 URL: https://topdigg.com/blog/2026-12-05-starlink-retire-1000-replacement-cost | Date: 2026-12-05 | Author: 瑞哥观势
@@ -59,30 +83,6 @@ URL: https://topdigg.com/blog/2026-12-03-hindsight-agent-memory | Date: 2026-12-
 Tags: AI Safety, Artificial Intelligence, Open Source Project, AI Trends, Cost Reduction, Tech Strategy
 
 Hindsight open-sourced an agent memory system with 64K stars, splitting memory into four layers and separating evidence from inference, and using a 0.8B decision model to cut LLM calls by 40%. This piece covers the project overview, core ideas, design philosophy, a full tutorial, six takeaways, and 
-
-### ¥118 per Card per Hour: Domestic Compute Passes the Math for the First Time, and the Three Bills Your Business Should Recalculate
-URL: https://topdigg.com/blog/2026-12-02-ascend-inference-economics | Date: 2026-12-02 | Author: 瑞哥观势
-Tags: AI Inference, Ascend, NVIDIA, DeepSeek, Domestic Compute, Cost Optimization, Open Source
-
-DeepSeek's open-sourced DeepInfer on Ascend shows ¥117.9 revenue per card-hour versus ¥318.1 for NVIDIA SM100. Here are the three bills a boss should recalculate.
-
-### Hotz Has Not Given Up, and Neither Should Business Owners: Now That AI Is Smarter Than Us, Three New Doors Are Opening
-URL: https://topdigg.com/blog/2026-12-02-george-hotz-ai-safety | Date: 2026-12-02 | Author: 瑞哥观势
-Tags: AI Safety, Artificial Intelligence, George Hotz, AI Trends, Cost Reduction, Tech Strategy
-
-George Hotz published a blog post on December 1 responding to claims he had given up. His core call: RSI does not happen without bounds, and the real dividend is using AI to optimize all software. Three takeaways and four things business owners should not wait for.
-
-### Short Dramas Don't Lack an Audience, They Lack Things That Haven't Been Filmed Yet
-URL: https://topdigg.com/blog/2026-12-02-short-drama-signal-bandwidth | Date: 2026-12-02 | Author: 瑞哥观势
-Tags: Micro Drama, Short Drama, Content Industry, Regulation, AI Content, Market Signals
-
-On December 1, China's broadcast regulator ordered platforms to sharply cut the share of CEO, rebirth, comeback, sweet romance and time-travel dramas. Short drama is a final consumption good, and its demand signal is being compressed. Here is where the signal bandwidth went.
-
-### Compute Hegemony Is Taking Shape: Three Fates for China, the US and Europe, and the Bill Your Boss Should Run
-URL: https://topdigg.com/blog/2026-12-02-us-compute-hegemony-sovereign-ai | Date: 2026-12-02 | Author: 瑞哥观势
-Tags: AI Compute, Sovereign AI, Semiconductors, NVIDIA, China Tech, Strategy
-
-The US holds close to three-quarters of global AI compute, China just over 14%. What it means for inference cost and the next 24-36 months.
 
 ## AI Product Analyses (latest 5)
 
@@ -179,4 +179,4 @@ Top Twitter accounts for growth and entrepreneurship:
 - Andrew Chen (@andrewchen): https://x.com/andrewchen
 
 ---
-End of llms.txt | 232 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 236 blog posts | 4 Twitter analyses | 7 AI products

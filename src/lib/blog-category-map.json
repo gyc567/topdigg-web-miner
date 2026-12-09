@@ -664,6 +664,9 @@
    "ai-tools",
    "policy-industry"
   ],
+  "技術解析": [
+   "deep-analysis"
+  ],
   "学術研究": [
    "research-paper"
   ],
@@ -769,9 +772,6 @@
   ],
   "モデル圧縮": [
    "ai-application"
-  ],
-  "技術解析": [
-   "deep-analysis"
   ],
   "深層解説": [
    "deep-analysis"
@@ -2087,6 +2087,7 @@
   "運用入門": "software-eng",
   "産業トレンド": "policy-industry",
   "業界動向": "policy-industry",
+  "技術解析": "deep-analysis",
   "学術研究": "research-paper",
   "技術解説": "deep-analysis",
   "深掘り解説": "deep-analysis",
@@ -2121,7 +2122,6 @@
   "ローカル AI": "ai-application",
   "ツール呼び出し": "ai-application",
   "モデル圧縮": "ai-application",
-  "技術解析": "deep-analysis",
   "深層解説": "deep-analysis",
   "企業デジタル化": "dev-efficiency",
   "アーキテクチャ設計": "software-eng",

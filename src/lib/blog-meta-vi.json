@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
+      "date": "2026-12-09",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tooling",
+        "image generation",
+        "brand system",
+        "cross-border e-commerce",
+        "cost reduction"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "Cơ hội của Nano Banana 3 không nằm ở độ phân giải, mà nằm ở chi phí làm lại",
+      "description": "Google phát hành Nano Banana 3 ngày 8 tháng 12. Nó tách được lớp, sửa được chữ trong ảnh, xuất được SVG, và cùng ngày đó đã xuất hiện trong Google Ads, Docs, Slides, Antigravity. Bài viết này chỉ ra ba khoảng trống thông tin: mục đánh giá chính thức chỉ đặt bốn biểu đồ mà không có con số nào trích dẫn được; những con số thật sự có đến từ đối tác và đều là con số về chi phí (Pixelcut rút ngắn 30% thời gian render 4K, ComfyUI cho ảnh 8K thật trong khoảng một phút); và điều thực sự đổi không phải độ phân giải mà là chi phí làm lại. Bốn cơ hội chủ doanh nghiệp có thể bắt tay ngay: ảnh sản phẩm và bao bì cho thương mại xuyên biên giới, sản xuất quảng cáo theo công nghiệp, tài nguyên game và sticker, và biến sản phẩm bàn giao từ một tấm ảnh thành tệp nguồn chỉnh sửa được. Hai ranh giới cần biết trước: tách lớp sẽ tự bịa phần bị che, và dấu mốc kép là tài sản chứ không phải phiền toái. Ba việc cần làm: tính hóa đơn làm lại, biến bộ quy chuẩn hình ảnh thương hiệu thành thứ máy đọc được, và tách ảnh khỏi tệp nguồn trong hợp đồng."
+    },
+    {
       "slug": "2026-12-08-vimax-agentic-video-generation",
       "date": "2026-12-08",
       "author": "瑞哥观势",
