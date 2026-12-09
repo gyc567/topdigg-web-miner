@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-10-ai-daily",
+      "title": {
+        "en": "Google Releases Nano Banana 3 Image Model: Layered Editing and Precise Creative Control",
+        "ja": "Google、Nano Banana 3 画像モデルを発表。レイヤー編集と精密な制作管理に対応",
+        "vi": "Google ra mắt mô hình ảnh Nano Banana 3: hỗ trợ chỉnh sửa theo lớp và kiểm soát sáng tạo chính xác",
+        "zh-Hans": "谷歌发布 Nano Banana 3 图像模型：支持分层编辑与精准创作控制",
+        "zh-Hant": "谷歌發布 Nano Banana 3 影像模型：支援分層編輯與精準創作控制"
+      },
+      "description": {
+        "en": "Google releases its next-generation image model Nano Banana 3, focused on layered editing, transparent background export, SVG text output, and 8K upscaling. Google DeepMind released the Gemini 4 Live real-time voice model the same day, with a first-response latency of 0.39 seconds.",
+        "ja": "Google は新世代の画像モデル Nano Banana 3 を発表し、レイヤー編集、透明背景の書き出し、SVG テキスト出力、8K アップスケールを売りにした。同日 Google DeepMind はリアルタイム音声モデル Gemini 4 Live を発表し、初回応答レイテンシは 0.39 秒。",
+        "vi": "Google ra mắt mô hình ảnh thế hệ mới Nano Banana 3, trọng tâm là chỉnh sửa theo lớp, xuất nền trong suốt, xuất văn bản SVG và nâng cấp 8K. Cùng ngày, Google DeepMind ra mắt mô hình giọng nói thời gian thực Gemini 4 Live với độ trễ phản hồi đầu tiên 0,39 giây.",
+        "zh-Hans": "谷歌发布新一代图像模型 Nano Banana 3，主打分层编辑、透明背景导出、SVG 文本输出与 8K 放大。Google DeepMind 同日发布 Gemini 4 Live 实时语音模型，首响延迟 0.39 秒。",
+        "zh-Hant": "谷歌發布新一代影像模型 Nano Banana 3，主打分層編輯、透明背景匯出、SVG 文字輸出與 8K 放大。Google DeepMind 同日發布 Gemini 4 Live 即時語音模型，首響延遲 0.39 秒。"
+      },
+      "date": "2026-12-10",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-09-ai-daily",
       "title": {
         "en": "Google releases Nano Banana 3 with native transparency, layers, 8K and dense visual perception",
