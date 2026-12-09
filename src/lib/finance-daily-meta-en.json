@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-10-finance-daily",
+      "date": "2026-12-10",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Briefing",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Briefing"
+      ],
+      "title": "Daily Finance Briefing | 2026-12-10",
+      "description": "The Fed unanimously raised rates by 25 basis points to 4.00%-4.25% on December 9, the second hike of 2026. EUR/USD at 1.0891, USD/JPY broke through 161, offshore yuan at 6.6750. US equities were mixed: Apple fell 0.50% to 352.27 dollars, Tesla slumped 4.30%, NVIDIA rose 2.28% against the trend with a forward P/E of only 9.19x. Gold up 1.45%, silver surged 3.60%.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-09-finance-daily",
       "date": "2026-12-09",
       "author": "瑞哥观势",
@@ -579,29 +599,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-10",
       "description": "Brent crude plunged 6.78% in a single day after Trump said the Iran war is 'effectively over' and that he is willing to negotiate with Tehran, with security in the Strait of Hormuz expected to recover and global risk appetite warming fast; the Nikkei rose 3% back above 60,000 and the KOSPI jumped 5.1%, triggering a circuit breaker. Gold rose against the trend by 1.68% to $4123.84, while NVDA fell 4.27% but with RSI at just 27.4 in oversold territory and the Nov 17 earnings report approaching. The Fed held 3.75%-4.00% unchanged and scrapped forward guidance, while China's October PPI rose 5.7% year on year against CPI of only +0.7%, leaving the room for policy easing locked.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-09-finance-daily",
-      "date": "2026-11-09",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics",
-        "Federal Reserve",
-        "US-China Relations",
-        "Commodities"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-11-09",
-      "description": "The Fed held the federal funds rate at 3.75%-4.00% on Oct 28 in a 10-2 vote, two weeks after a 25bp hike, and Chair Warsh killed forward guidance. The ECB kept the deposit rate at 2.50% after debating a hike, while Lagarde announced her early departure. China's LPR stayed flat for a 17th straight month with Q3 GDP at 4.5%. NVDA rose 2.78% but RSI sits at just 30.76 ahead of the Nov 17 earnings, and the US-Iran conflict has entered its eighth month with Hormuz and Qeshm already hit.",
       "source": {
         "original": {
           "name": "瑞哥观势",

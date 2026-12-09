@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-10-finance-daily",
+      "date": "2026-12-10",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin kinh tế",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin kinh tế"
+      ],
+      "title": "Bản tin kinh tế hằng ngày | 2026-12-10",
+      "description": "Fed ngày 9 tháng 12 tăng lãi suất 25 điểm cơ bản đến 4.00%-4.25% với tỷ lệ 12-0 thuận lợi, là lần tăng lãi suất thứ hai trong năm 2026. EUR/USD ở 1.0891, USD/JPY phá vỡ mốc 161, nhân dân tệ ngoại hối ở 6.6750. Chứng khoán Mỹ tăng giảm xen kẽ, Apple giảm 0.50% xuống 352.27 USD, Tesla giảm mạnh 4.30%, NVIDIA tăng ngược 2.28% và định giá P/E tiền tương lai chỉ 9.19 lần. Vàng tăng 1.45%, bạc tăng 3.60%.",
+      "source": {
+        "original": {
+          "name": "Ruige Guanshi",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-09-finance-daily",
       "date": "2026-12-09",
       "author": "瑞哥观势",
@@ -579,29 +599,6 @@
       ],
       "title": "Bản tin Tài chính Hàng ngày | 2026-11-10",
       "description": "Dầu Brent sụt 6.78% trong một ngày sau khi Trump nói cuộc chiến với Iran 'thực tế đã kết thúc' và sẵn sàng đàm phán với Tehran, an ninh ở eo Hormuz có thể hồi phục, tâm lý rủi ro toàn cầu ấm nhanh; Nikkei tăng 3% lấy lại 60000 điểm, KOSPI tăng 5.1% kích hoạt giới hạn biến động. Vàng tăng 1.68% lên $4123.84, NVDA giảm 4.27% nhưng RSI chỉ 27.4 đã vào vùng quá bán, báo cáo lợi nhuận ngày 17/11 đang đến gần. Fed giữ nguyên 3.75%-4.00% và hủy bỏ định hướng trước, PPI tháng 10 của Trung Quốc tăng 5.7% so với cùng kỳ trong khi CPI chỉ +0.7%, không gian nới lỏng vẫn bị khóa.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-09-finance-daily",
-      "date": "2026-11-09",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin Tài chính",
-        "Kinh tế vĩ mô",
-        "Cục Dự trữ Liên bang",
-        "Quan hệ Mỹ-Trung",
-        "Hàng hóa"
-      ],
-      "categories": [
-        "Bản tin Tài chính"
-      ],
-      "title": "Bản tin Tài chính Hàng ngày | 2026-11-09",
-      "description": "Fed giữ nguyên lãi suất 3,75%-4,00% trong phiên họp tháng 10 với tỷ lệ 10:2, chỉ hai tuần sau đợt tăng 25 điểm cơ bản, và Chủ tịch Warsh đã loại bỏ định hướng trước. ECB giữ tỷ lệ tiền gửi ở 2,50% sau khi bàn về khả năng tăng, còn Lagarde thông báo sớm rời ghế. LPR Trung Quốc đi ngang lần thứ 17 liên tiếp với GDP quý III đạt 4,5%. NVDA tăng 2,78% nhưng RSI chỉ 30,76 trước báo cáo lợi nhuận ngày 17/11. Xung đột Mỹ-Iran đã bước vào tháng thứ tám, Hormuz và Qeshm đều đã bị tấn công.",
       "source": {
         "original": {
           "name": "瑞哥观势",

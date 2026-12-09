@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-10-finance-daily",
+      "title": {
+        "en": "Daily Finance Briefing | 2026-12-10",
+        "ja": "デイリー金融ブリーフ | 2026-12-10",
+        "vi": "Bản tin kinh tế hằng ngày | 2026-12-10",
+        "zh-Hans": "每日财经简报 | 2026-12-10",
+        "zh-Hant": "每日財經簡報 | 2026-12-10"
+      },
+      "description": {
+        "en": "The Fed unanimously raised rates by 25 basis points to 4.00%-4.25% on December 9, the second hike of 2026. EUR/USD at 1.0891, USD/JPY broke through 161, offshore yuan at 6.6750. US equities were mixed: Apple fell 0.50% to 352.27 dollars, Tesla slumped 4.30%, NVIDIA rose 2.28% against the trend with a forward P/E of only 9.19x. Gold up 1.45%, silver surged 3.60%.",
+        "ja": "Fed は 12 月 9 日に 12 対 0 の全会一致で 25bp を利上げ、4.00%-4.25% へ。2026 年内 2 度目の利上げ。EUR/USD は 1.0891、USD/JPY は 161 の関門を突破、CNH オフショアは 6.6750。米国株式は騰落まちまち、Apple は 0.50% 安の 352.27ドル、Tesla は 4.30% 大幅安、NVIDIA は 2.28% 高で予想PER はわずか 9.19 倍。金は 1.45% 高、銀は 3.60% 大高。",
+        "vi": "Fed ngày 9 tháng 12 tăng lãi suất 25 điểm cơ bản đến 4.00%-4.25% với tỷ lệ 12-0 thuận lợi, là lần tăng lãi suất thứ hai trong năm 2026. EUR/USD ở 1.0891, USD/JPY phá vỡ mốc 161, nhân dân tệ ngoại hối ở 6.6750. Chứng khoán Mỹ tăng giảm xen kẽ, Apple giảm 0.50% xuống 352.27 USD, Tesla giảm mạnh 4.30%, NVIDIA tăng ngược 2.28% và định giá P/E tiền tương lai chỉ 9.19 lần. Vàng tăng 1.45%, bạc tăng 3.60%.",
+        "zh-Hans": "美联储 12 月 9 日以 12 比 0 全票加息 25 个基点至 4.00%-4.25%，为 2026 年内第二次加息。EUR/USD 报 1.0891，USD/JPY 升破 161 关口，离岸人民币 6.6750。美股涨跌互现，Apple 跌 0.50% 至 352.27 美元，Tesla 重挫 4.30%，NVIDIA 逆势涨 2.28% 且远期市盈率仅 9.19 倍。黄金涨 1.45%，白银大涨 3.60%。",
+        "zh-Hant": "美聯儲 12 月 9 日以 12 比 0 全票加息 25 個基點至 4.00%-4.25%，爲 2026 年內第二次加息。EUR/USD 報 1.0891，USD/JPY 升破 161 關口，離岸人民幣 6.6750。美股漲跌互現，Apple 跌 0.50% 至 352.27 美元，Tesla 重挫 4.30%，NVIDIA 逆勢漲 2.28% 且遠期市盈率僅 9.19 倍。黃金漲 1.45%，白銀大漲 3.60%。"
+      },
+      "date": "2026-12-10",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Briefing",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin kinh tế",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Briefing"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin kinh tế"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "Ruige Guanshi",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-09-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-09",
