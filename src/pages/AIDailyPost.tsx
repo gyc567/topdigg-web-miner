@@ -14,6 +14,7 @@ import type { AIDailyMeta } from "@/lib/ai-daily-data";
 import MarkdownContent from "@/components/MarkdownContent";
 import { makeBlogPostingSchema, makeBreadcrumbList, makeFAQPageSchema } from "@/lib/jsonld";
 import { AuthorBio } from "@/components/AuthorBio";
+import { AdUnit } from "@/components/ads/AdUnit";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink as ExternalLinkIcon } from "lucide-react";
 import { qrImageUrlWebp, qrImageUrlJpg } from "@/assets/qr";
@@ -283,7 +284,10 @@ const AIDailyPost = () => {
             )}
           </div>
         ) : (
-          <MarkdownContent content={resolved.content || ""} className="mb-8" />
+          <>
+            <MarkdownContent content={resolved.content || ""} className="mb-8" />
+            <AdUnit />
+          </>
         )}
         <div className="mt-8 pt-6 border-t">
           <Link to="/ai-daily">

@@ -21,6 +21,7 @@
 ## 集成
 
 - [Analytics & Search Console 配置](docs/analytics-setup.md) — GA4 / Clarity / GSC 三件套 env 驱动接入
+- [Google AdSense 展示广告](docs/adsense-setup.md) — 文章页广告位；发布商 ID 为空时不加载脚本
 
 ## 进度与测试报告
 
@@ -36,4 +37,4 @@
 - [SEO/GEO 优化规范](docs/guidelines/seo-geo-optimization.md) — 数据反馈迭代
 
 ---
-_Last updated: 2026-09-27_
+_Last updated: 2026-12-08_

@@ -14,6 +14,7 @@ import { Button } from "@/components/ui/button";
 import MarkdownContent from "@/components/MarkdownContent";
 import { ProductCard } from "@/components/ProductCard";
 import { AuthorBio } from "@/components/AuthorBio";
+import { AdUnit } from "@/components/ads/AdUnit";
 import { siteConfig } from "@/config/site";
 import {
   normalizeLang,
@@ -226,6 +227,7 @@ const AIProductsPost = () => {
         />}
 
         <MarkdownContent content={contentStr} className="mb-8" />
+        <AdUnit />
 
         <AuthorBio />
 

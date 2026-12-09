@@ -3,6 +3,9 @@
     "viewAll": "View all →",
     "visit": "Visit →"
   },
+  "ads": {
+    "label": "Advertisement"
+  },
   "home": {
     "seoTitle": "Discover Web Traffic & Business Opportunities",
     "seoDesc": "TopDigg focuses on SEO and growth, providing high-quality blog content and in-depth Twitter analytics.",
@@ -69,11 +72,11 @@
       "title": "Privacy Policy",
       "seoDesc": "TopDigg Privacy Policy — how we collect, use, and protect your information.",
       "h1": "Privacy Policy",
-      "lastUpdated": "Last updated: July 2026",
+      "lastUpdated": "Last updated: December 2026",
       "collectTitle": "What Information We Collect",
       "collectDesc": "TopDigg is a content aggregation platform that surfaces publicly available information. We do not require user registration or actively collect personal information. When you visit our site, we may collect basic browsing information such as IP address, browser type, and pages visited, used solely for site analytics and improvement.",
       "cookieTitle": "Cookie Usage",
-      "cookieDesc": "We use cookies to remember your language preference setting. We do not use tracking cookies for ad targeting or cross-site tracking.",
+      "cookieDesc": "We use cookies to remember your language preference. The Google AdSense display-ad script loads only after a publisher ID is configured. When ads are enabled, Google may set cookies under its advertising policies (https://policies.google.com/technologies/ads). When the publisher ID is empty, this site does not load an ad script.",
       "thirdTitle": "Third-Party Links",
       "thirdDesc": "Our site contains links to third-party websites such as Twitter, YouTube, and Reddit. We are not responsible for the privacy practices of these third-party sites.",
       "contactTitle": "Contact Us",

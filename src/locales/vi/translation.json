@@ -3,6 +3,9 @@
     "viewAll": "Xem tất cả →",
     "visit": "Truy cập →"
   },
+  "ads": {
+    "label": "Quảng cáo"
+  },
   "home": {
     "seoTitle": "Khám phá cơ hội lưu lượng web và kinh doanh",
     "seoDesc": "TopDigg tập trung vào SEO và tăng trưởng, cung cấp nội dung blog chất lượng cao và phân tích chuyên sâu Twitter.",
@@ -69,11 +72,11 @@
       "title": "Chính sách quyền riêng tư",
       "seoDesc": "Chính sách quyền riêng tư của TopDigg — cách chúng tôi thu thập, sử dụng và bảo vệ thông tin của bạn.",
       "h1": "Chính sách quyền riêng tư",
-      "lastUpdated": "Cập nhật lần cuối: tháng 7 năm 2026",
+      "lastUpdated": "Cập nhật lần cuối: tháng 12 năm 2026",
       "collectTitle": "Thông tin chúng tôi thu thập",
       "collectDesc": "TopDigg là nền tảng tổng hợp nội dung hiển thị thông tin công khai. Chúng tôi không yêu cầu đăng ký tài khoản và không chủ động thu thập thông tin cá nhân. Khi bạn truy cập trang web, chúng tôi có thể thu thập thông tin duyệt web cơ bản như địa chỉ IP, loại trình duyệt và trang đã truy cập, chỉ dùng cho phân tích và cải thiện trang web.",
       "cookieTitle": "Sử dụng Cookie",
-      "cookieDesc": "Chúng tôi sử dụng cookie để ghi nhớ tùy chọn ngôn ngữ của bạn. Chúng tôi không sử dụng cookie theo dõi để nhắm mục tiêu quảng cáo hoặc theo dõi xuyên trang web.",
+      "cookieDesc": "Chúng tôi sử dụng cookie để ghi nhớ tùy chọn ngôn ngữ của bạn. Tập lệnh quảng cáo hiển thị Google AdSense chỉ được tải sau khi đã cấu hình publisher ID. Khi quảng cáo được bật, Google có thể đặt cookie theo chính sách công nghệ quảng cáo của Google (https://policies.google.com/technologies/ads). Khi publisher ID để trống, trang này không tải tập lệnh quảng cáo.",
       "thirdTitle": "Liên kết bên thứ ba",
       "thirdDesc": "Trang web của chúng tôi chứa liên kết đến các trang web bên thứ ba như Twitter, YouTube và Reddit. Chúng tôi không chịu trách nhiệm về hoạt động bảo mật của các trang web bên thứ ba này.",
       "contactTitle": "Liên hệ với chúng tôi",

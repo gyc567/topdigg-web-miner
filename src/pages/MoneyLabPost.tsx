@@ -8,6 +8,7 @@ import MarkdownContent from "@/components/MarkdownContent";
 import { SEO } from "@/components/SEO";
 import { makeBlogPostingSchema } from "@/lib/jsonld";
 import { siteConfig } from "@/config/site";
+import { AdUnit } from "@/components/ads/AdUnit";
 
 const DIFFICULTY_COLORS: Record<string, string> = {
   "简单": "bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300",
@@ -173,6 +174,7 @@ const MoneyLabPost = () => {
           content={localizeText(fullPost.content, currentLocale as SupportedLocale)}
           className="mt-6"
         />
+        <AdUnit />
       </article>
     </>
   );

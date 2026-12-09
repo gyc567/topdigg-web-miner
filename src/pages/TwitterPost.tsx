@@ -11,6 +11,7 @@ import { Button } from "@/components/ui/button";
 import MarkdownContent from "@/components/MarkdownContent";
 import { useSupportedLocale } from "@/hooks/useSupportedLocale";
 import { makeTwitterArticleSchema } from "@/lib/jsonld";
+import { AdUnit } from "@/components/ads/AdUnit";
 
 const TwitterPost = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -228,10 +229,13 @@ const TwitterPost = () => {
               <div className="text-lg text-muted-foreground">正在加载分析报告...</div>
             </div>
           ) : markdownContent ? (
-            <MarkdownContent 
-              content={markdownContent} 
-              className="prose-headings:scroll-mt-8 prose-pre:overflow-x-auto" 
-            />
+            <>
+              <MarkdownContent
+                content={markdownContent}
+                className="prose-headings:scroll-mt-8 prose-pre:overflow-x-auto"
+              />
+              <AdUnit />
+            </>
           ) : (
             <div className="text-center py-16">
               <div className="text-lg text-muted-foreground">无法加载分析报告内容</div>

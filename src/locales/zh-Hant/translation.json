@@ -3,6 +3,9 @@
     "viewAll": "查看全部 →",
     "visit": "訪問 →"
   },
+  "ads": {
+    "label": "廣告"
+  },
   "home": {
     "seoTitle": "挖掘 Web 流量與商業機會",
     "seoDesc": "TopDigg 專注 SEO 與增長，提供優質博客內容與 Twitter 深度分析專欄。",
@@ -69,11 +72,11 @@
       "title": "隱私政策",
       "seoDesc": "TopDigg 隱私政策說明：我們如何收集、使用和保護您的資訊。",
       "h1": "隱私政策",
-      "lastUpdated": "最後更新：2026年7月",
+      "lastUpdated": "最後更新：2026年12月",
       "collectTitle": "我們收集什麼資訊",
       "collectDesc": "TopDigg 是一個內容聚合平台，主要展示公開可獲取的資訊。我們不要求用戶註冊帳號，也不主動收集個人資訊。當您存取我們的網站時，我們可能會收集基本的瀏覽資訊，如 IP 位址、瀏覽器類型和存取頁面，這些資訊僅用於網站分析和改進。",
       "cookieTitle": "Cookie 使用",
-      "cookieDesc": "我們使用 Cookie 來記住您的語言偏好設定（如您選擇的站點語言）。我們不使用追蹤性 Cookie 進行廣告定位或跨網站追蹤。",
+      "cookieDesc": "我們使用 Cookie 來記住您的語言偏好設定（如您選擇的站點語言）。Google AdSense 展示廣告腳本僅在設定了發布商 ID 後載入；啟用後，Google 可能按其廣告技術政策（https://policies.google.com/technologies/ads）設定 Cookie。未設定發布商 ID 時，本站不載入廣告腳本。",
       "thirdTitle": "第三方連結",
       "thirdDesc": "我們的網站包含指向第三方網站（如 Twitter、YouTube、Reddit）的連結。我們對這些第三方網站的隱私行為不承擔責任。",
       "contactTitle": "聯繫我們",

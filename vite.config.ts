@@ -1,10 +1,14 @@
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { componentTagger } from "lovable-tagger";
+import { adsenseAdsTxtPlugin } from "./src/components/ads/adsTxtPlugin";
 
 // https://vitejs.dev/config/
-export default defineConfig(({ mode }) => ({
+export default defineConfig(({ mode }) => {
+  // Only the AdSense publisher id. Do not load the rest of the env here.
+  const adsenseEnv = loadEnv(mode, process.cwd(), "VITE_ADSENSE_");
+  return ({
   server: {
     host: "::",
     port: 8080,
@@ -30,6 +34,7 @@ export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
     mode === "development" && componentTagger(),
+    adsenseAdsTxtPlugin(adsenseEnv.VITE_ADSENSE_CLIENT_ID ?? ""),
   ].filter(Boolean),
   resolve: {
     alias: {
@@ -74,4 +79,5 @@ export default defineConfig(({ mode }) => ({
     // index entry 不再依赖它们 — 它们只在路由级用 dynamic import 加载.
     chunkSizeWarningLimit: 1500,
   },
-}));
+});
+});
