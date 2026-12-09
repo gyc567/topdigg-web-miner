@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-10-game-anything-ai-game-factory",
+      "date": "2026-12-10",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tools",
+        "Open source projects",
+        "Game development",
+        "Agent environments",
+        "Cost reduction and efficiency"
+      ],
+      "categories": [],
+      "title": "AI 造遊戲的門檻不在生成，在能不能證明它按規則在跑",
+      "description": "HKUDS 開源的 Game-Anything 四天漲到 4594 星、451 fork，MIT 授權，56 個 commit，9 個貢獻者。它最值錢的是給 AI 生成的遊戲裝了一道驗收閘門：六項自動檢查，一條決定結果的規則拿掉後結果必須變，同一款遊戲人類能玩、Agent 也能訓練。本文核出全部實測數據：16 款示範遊戲、13 套風格包、31 個類型模板、6 個引擎模板、35 個工作室技能、10 個已發布 Mod，以及環境驗收常數 MIN_DIFFICULTIES 3、WINDOW_BAND [0.2,0.8]、WINDOW_SEEDS 16、TRAIN_SEEDS 12。訓練側結論更硬：貪婪即時獎勵在 64 個留出回合裡 0 勝率，表格 Q-learning 41/64（64.1%，Wilson 95% 區間 51.8 到 74.7%），隨機 2/64。六個必須提前知道的坑：環境品質靠人寫 knowledge.json、Mod 覆蓋六個商業遊戲需按不可信程式碼評估、專案只有四天歷史介面還會動、npm 與 PyPI 尚無該套件（registry 404）、8 個 issue 裡已有中文提問、AGX 平臺程式碼不在倉庫內，且 arXiv 2611.29238 是同組關聯工作而非本文專案。"
+    },
+    {
       "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
       "date": "2026-12-09",
       "author": "瑞哥观势",

@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "slug": "2026-12-10-game-anything-ai-game-factory",
+      "title": {
+        "en": "The barrier to AI-made games is not generation, but proving the game runs by the rules",
+        "ja": "AIがゲームを作る敷居は生成ではなく、ルールどおりに動いているかを証明できるかにある",
+        "vi": "Rào cản của việc dùng AI làm game không nằm ở khả năng sinh ra, mà ở khả năng chứng minh nó chạy đúng luật",
+        "zh-Hans": "AI 造游戏的门槛不在生成，在能不能证明它按规则在跑",
+        "zh-Hant": "AI 造遊戲的門檻不在生成，在能不能證明它按規則在跑"
+      },
+      "description": {
+        "en": "Game-Anything, open sourced by HKUDS, climbed to 4594 stars and 451 forks in four days, MIT license, 56 commits, 9 contributors. Its most valuable part is an acceptance gate for AI-generated games: six automated checks, and if you remove one rule that decides the outcome, the result must change. The same game is playable by humans and trainable by agents. This article verifies all the measured data: 16 sample games, 13 style packs, 31 genre templates, 6 engine templates, 35 studio skills, 10 published mods, plus the environment acceptance constants MIN_DIFFICULTIES 3, WINDOW_BAND [0.2,0.8], WINDOW_SEEDS 16, TRAIN_SEEDS 12. The training conclusions are even harder: greedy immediate reward gets a 0% win rate over 64 held-out episodes, tabular Q-learning gets 41/64 (64.1%, Wilson 95% interval 51.8 to 74.7%), random gets 2/64. Six pitfalls you must know in advance: environment quality depends on a hand written knowledge.json, mods that cover six commercial games must be evaluated as untrusted code, the project has only four days of history and the interfaces will still change, the package is not on npm or PyPI yet (registry 404), two of the 8 issues are already questions in Chinese, the AGX platform code is not in the repository, and arXiv 2611.29238 is related work from the same group rather than this project.",
+        "ja": "HKUDS が公開した Game-Anything は 4 日で星 4594、fork 451、MIT ライセンス、commit 56、コントリビューター 9 名に達した。一番価値があるのは、AI 生成のゲームに受け入れ検査のゲートを装着した点である。6 項目の自動検査、1 本の決定的なルールを取り除くと結果が変わる、同じゲームを人間が遊べ Agent も訓練できる。本稿では実測データをすべて検証した。サンプルゲーム 16 本、スタイルパック 13 セット、ジャンルテンプレート 31 種、エンジンテンプレート 6 種、スタジオスキル 35 件、公開済み Mod 10 件、そして環境受け入れ定数 MIN_DIFFICULTIES 3、WINDOW_BAND [0.2,0.8]、WINDOW_SEEDS 16、TRAIN_SEEDS 12。訓練側の結論はより厳しい。貪欲即時報酬は 64 のホールドアウトエピソードで勝率 0%、表形式 Q-learning は 41/64（64.1%、Wilson 95% 区間 51.8 から 74.7%）、ランダムは 2/64。事前に知っておくべき 6 つの落とし穴は、環境品質は人間が knowledge.json を書く、Mod は 6 つの商用ゲームに及び信頼できないコードとして評価される、プロジェクトは 4 日分の履歴しかなくインターフェースもまだ動く、npm と PyPI に当該パッケージは未公開（registry 404）、8 件の issue にすでに中国語の質問がある、AGX プラットフォームのコードはリポジトリ外、そして arXiv 2611.29238 は同一グループの関連研究でこのプロジェクトそのものではない。",
+        "vi": "Game-Anything mã nguồn mở của HKUDS chỉ trong bốn ngày đã lên tới 4594 sao, 451 fork, giấy phép MIT, 56 commit, 9 người đóng góp. Điều đáng giá nhất là nó lắp cho game do AI sinh ra một cổng nghiệm định: sáu hạng mục kiểm tra tự động, thay đổi một luật quyết định kết quả thì kết quả bắt buộc phải thay đổi, cùng một game thì con người chơi được và agent cũng huấn luyện được. Bài viết này đối chiếu toàn bộ số liệu đo thực tế: 16 game mẫu, 13 bộ style pack, 31 template thể loại, 6 template engine, 35 kỹ năng studio, 10 mod đã phát hành, cùng các hằng số nghiệm định môi trường MIN_DIFFICULTIES 3, WINDOW_BAND [0.2,0.8], WINDOW_SEEDS 16, TRAIN_SEEDS 12. Kết luận phía huấn luyện cứng hơn nữa: phần thưởng tức thời tham lam có tỉ lệ thắng 0/64 ở 64 lượt giữ lại, Q-learning dạng bảng đạt 41/64 (64.1%, khoảng tin cậy Wilson 95% từ 51.8 đến 74.7%), ngẫu nhiên 2/64. Sáu cái bẫy cần biết trước: chất lượng môi trường phụ thuộc vào knowledge.json do người viết tay, mod phủ sáu game thương mại phải được đánh giá như mã không đáng tin, dự án mới chỉ có bốn ngày lịch sử và API vẫn còn thay đổi, npm và PyPI chưa có gói này (registry trả về 404), trong 8 issue đã có câu hỏi bằng tiếng Trung, mã nền tảng AGX không nằm trong repo, và arXiv 2611.29238 là công trình liên quan cùng nhóm chứ không phải dự án trong bài này.",
+        "zh-Hans": "HKUDS 开源的 Game-Anything 四天涨到 4594 星、451 fork，MIT 协议，56 个 commit，9 个贡献者。它最值钱的是给 AI 生成的游戏装了一道验收闸门：六项自动检查，一条决定结果的规则拿掉后结果必须变，同一款游戏人类能玩、Agent 也能训练。本文核出全部实测数据：16 款示例游戏、13 套风格包、31 个类型模板、6 个引擎模板、35 个工作室技能、10 个已发布 Mod，以及环境验收常量 MIN_DIFFICULTIES 3、WINDOW_BAND [0.2,0.8]、WINDOW_SEEDS 16、TRAIN_SEEDS 12。训练侧结论更硬：贪心即时奖励在 64 个留出回合里 0 胜率，表格 Q-learning 41/64（64.1%，Wilson 95% 区间 51.8 到 74.7%），随机 2/64。六个必须提前知道的坑：环境质量靠人写 knowledge.json、Mod 覆盖六个商业游戏需按不可信代码评估、项目只有四天历史接口还会动、npm 与 PyPI 尚无该包（registry 404）、8 个 issue 里已有中文提问、AGX 平台代码不在仓库内，且 arXiv 2611.29238 是同组关联工作而非本文项目。",
+        "zh-Hant": "HKUDS 開源的 Game-Anything 四天漲到 4594 星、451 fork，MIT 授權，56 個 commit，9 個貢獻者。它最值錢的是給 AI 生成的遊戲裝了一道驗收閘門：六項自動檢查，一條決定結果的規則拿掉後結果必須變，同一款遊戲人類能玩、Agent 也能訓練。本文核出全部實測數據：16 款示範遊戲、13 套風格包、31 個類型模板、6 個引擎模板、35 個工作室技能、10 個已發布 Mod，以及環境驗收常數 MIN_DIFFICULTIES 3、WINDOW_BAND [0.2,0.8]、WINDOW_SEEDS 16、TRAIN_SEEDS 12。訓練側結論更硬：貪婪即時獎勵在 64 個留出回合裡 0 勝率，表格 Q-learning 41/64（64.1%，Wilson 95% 區間 51.8 到 74.7%），隨機 2/64。六個必須提前知道的坑：環境品質靠人寫 knowledge.json、Mod 覆蓋六個商業遊戲需按不可信程式碼評估、專案只有四天歷史介面還會動、npm 與 PyPI 尚無該套件（registry 404）、8 個 issue 裡已有中文提問、AGX 平臺程式碼不在倉庫內，且 arXiv 2611.29238 是同組關聯工作而非本文專案。"
+      },
+      "date": "2026-12-10",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tools",
+        "Open source projects",
+        "Game development",
+        "Agent environments",
+        "Cost reduction and efficiency"
+      ],
+      "categories": []
+    },
+    {
       "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
       "title": {
         "en": "The Moat in AI Images Is Not Resolution, It Is the Cost of Rework",

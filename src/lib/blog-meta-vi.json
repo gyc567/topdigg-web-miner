@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-10-game-anything-ai-game-factory",
+      "date": "2026-12-10",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tools",
+        "Open source projects",
+        "Game development",
+        "Agent environments",
+        "Cost reduction and efficiency"
+      ],
+      "categories": [],
+      "title": "Rào cản của việc dùng AI làm game không nằm ở khả năng sinh ra, mà ở khả năng chứng minh nó chạy đúng luật",
+      "description": "Game-Anything mã nguồn mở của HKUDS chỉ trong bốn ngày đã lên tới 4594 sao, 451 fork, giấy phép MIT, 56 commit, 9 người đóng góp. Điều đáng giá nhất là nó lắp cho game do AI sinh ra một cổng nghiệm định: sáu hạng mục kiểm tra tự động, thay đổi một luật quyết định kết quả thì kết quả bắt buộc phải thay đổi, cùng một game thì con người chơi được và agent cũng huấn luyện được. Bài viết này đối chiếu toàn bộ số liệu đo thực tế: 16 game mẫu, 13 bộ style pack, 31 template thể loại, 6 template engine, 35 kỹ năng studio, 10 mod đã phát hành, cùng các hằng số nghiệm định môi trường MIN_DIFFICULTIES 3, WINDOW_BAND [0.2,0.8], WINDOW_SEEDS 16, TRAIN_SEEDS 12. Kết luận phía huấn luyện cứng hơn nữa: phần thưởng tức thời tham lam có tỉ lệ thắng 0/64 ở 64 lượt giữ lại, Q-learning dạng bảng đạt 41/64 (64.1%, khoảng tin cậy Wilson 95% từ 51.8 đến 74.7%), ngẫu nhiên 2/64. Sáu cái bẫy cần biết trước: chất lượng môi trường phụ thuộc vào knowledge.json do người viết tay, mod phủ sáu game thương mại phải được đánh giá như mã không đáng tin, dự án mới chỉ có bốn ngày lịch sử và API vẫn còn thay đổi, npm và PyPI chưa có gói này (registry trả về 404), trong 8 issue đã có câu hỏi bằng tiếng Trung, mã nền tảng AGX không nằm trong repo, và arXiv 2611.29238 là công trình liên quan cùng nhóm chứ không phải dự án trong bài này."
+    },
+    {
       "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
       "date": "2026-12-09",
       "author": "瑞哥观势",

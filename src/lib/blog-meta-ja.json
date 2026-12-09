@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-10-game-anything-ai-game-factory",
+      "date": "2026-12-10",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tools",
+        "Open source projects",
+        "Game development",
+        "Agent environments",
+        "Cost reduction and efficiency"
+      ],
+      "categories": [],
+      "title": "AIがゲームを作る敷居は生成ではなく、ルールどおりに動いているかを証明できるかにある",
+      "description": "HKUDS が公開した Game-Anything は 4 日で星 4594、fork 451、MIT ライセンス、commit 56、コントリビューター 9 名に達した。一番価値があるのは、AI 生成のゲームに受け入れ検査のゲートを装着した点である。6 項目の自動検査、1 本の決定的なルールを取り除くと結果が変わる、同じゲームを人間が遊べ Agent も訓練できる。本稿では実測データをすべて検証した。サンプルゲーム 16 本、スタイルパック 13 セット、ジャンルテンプレート 31 種、エンジンテンプレート 6 種、スタジオスキル 35 件、公開済み Mod 10 件、そして環境受け入れ定数 MIN_DIFFICULTIES 3、WINDOW_BAND [0.2,0.8]、WINDOW_SEEDS 16、TRAIN_SEEDS 12。訓練側の結論はより厳しい。貪欲即時報酬は 64 のホールドアウトエピソードで勝率 0%、表形式 Q-learning は 41/64（64.1%、Wilson 95% 区間 51.8 から 74.7%）、ランダムは 2/64。事前に知っておくべき 6 つの落とし穴は、環境品質は人間が knowledge.json を書く、Mod は 6 つの商用ゲームに及び信頼できないコードとして評価される、プロジェクトは 4 日分の履歴しかなくインターフェースもまだ動く、npm と PyPI に当該パッケージは未公開（registry 404）、8 件の issue にすでに中国語の質問がある、AGX プラットフォームのコードはリポジトリ外、そして arXiv 2611.29238 は同一グループの関連研究でこのプロジェクトそのものではない。"
+    },
+    {
       "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
       "date": "2026-12-09",
       "author": "瑞哥观势",

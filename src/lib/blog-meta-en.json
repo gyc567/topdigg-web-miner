@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-10-game-anything-ai-game-factory",
+      "date": "2026-12-10",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI-native tools",
+        "Open source projects",
+        "Game development",
+        "Agent environments",
+        "Cost reduction and efficiency"
+      ],
+      "categories": [],
+      "title": "The barrier to AI-made games is not generation, but proving the game runs by the rules",
+      "description": "Game-Anything, open sourced by HKUDS, climbed to 4594 stars and 451 forks in four days, MIT license, 56 commits, 9 contributors. Its most valuable part is an acceptance gate for AI-generated games: six automated checks, and if you remove one rule that decides the outcome, the result must change. The same game is playable by humans and trainable by agents. This article verifies all the measured data: 16 sample games, 13 style packs, 31 genre templates, 6 engine templates, 35 studio skills, 10 published mods, plus the environment acceptance constants MIN_DIFFICULTIES 3, WINDOW_BAND [0.2,0.8], WINDOW_SEEDS 16, TRAIN_SEEDS 12. The training conclusions are even harder: greedy immediate reward gets a 0% win rate over 64 held-out episodes, tabular Q-learning gets 41/64 (64.1%, Wilson 95% interval 51.8 to 74.7%), random gets 2/64. Six pitfalls you must know in advance: environment quality depends on a hand written knowledge.json, mods that cover six commercial games must be evaluated as untrusted code, the project has only four days of history and the interfaces will still change, the package is not on npm or PyPI yet (registry 404), two of the 8 issues are already questions in Chinese, the AGX platform code is not in the repository, and arXiv 2611.29238 is related work from the same group rather than this project."
+    },
+    {
       "slug": "2026-12-09-nano-banana-3-image-editing-arbitrage",
       "date": "2026-12-09",
       "author": "瑞哥观势",
