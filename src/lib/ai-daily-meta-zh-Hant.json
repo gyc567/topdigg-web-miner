@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-11-ai-daily",
+      "date": "2026-12-11",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "英偉達風險因素從 3 項增到 11 項，Claude Duet 取消等候名單",
+      "description": "英偉達延遲提交的季報把風險因素從 3 項增至 11 項，同日美國首次起訴晶片走私案。Anthropic 結束 Claude Duet 研究預覽、取消等候名單，覆蓋 150 多個國家。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-10-ai-daily",
       "date": "2026-12-10",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Google DeepMind 發布 Gemini 4 Carbon 前沿模型",
       "description": "Google DeepMind 正式向開發者、企業、科學家和普通用戶開放 Gemini 4 Carbon，定位為其最強前沿模型，主打網路安全能力與複雜知識工作、軟體工程、科學推理中的長程智慧體工作流。同日 MiniMax 發布開源圖像生成模型 H3-Image，10 秒內生成 4K 圖像。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-10-ai-daily",
-      "date": "2026-11-10",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Anthropic 發佈 Claude Fable 5.2 與 Claude Mythos 5.2",
-      "description": "Anthropic 發佈 Claude Fable 5.2 和 Claude Mythos 5.2，兩者為同一底層模型，Mythos 需透過 Cyber 或 Life Sciences Verification Program 申請存取。同日 Meta 發佈主打智能體高頻任務的最小最高效模型 Muse Ember，位元組 Seedream 5.5 支援 100 輪連續編輯與原生 RGBA 透明輸出。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

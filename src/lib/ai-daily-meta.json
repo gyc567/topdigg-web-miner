@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-11-ai-daily",
+      "title": {
+        "en": "Nvidia's risk factors grow from 3 to 11, Claude Duet drops its waitlist",
+        "ja": "Nvidia のリスク要因が 3 項目から 11 項目へ増加、Claude Duet はウェイトリストを廃止",
+        "vi": "Rủi ro của Nvidia tăng từ 3 lên 11 yếu tố, Claude Duet bỏ danh sách chờ",
+        "zh-Hans": "英伟达风险因素从 3 项增到 11 项，Claude Duet 取消等候名单",
+        "zh-Hant": "英偉達風險因素從 3 項增到 11 項，Claude Duet 取消等候名單"
+      },
+      "description": {
+        "en": "Nvidia's late-filed quarterly report expands risk factors from 3 to 11, and on the same day the U.S. files its first chip smuggling case. Anthropic ends the Claude Duet research preview and lifts the waitlist across more than 150 countries.",
+        "ja": "Nvidia の遅延提出四半期報告によりリスク要因が 3 項目から 11 項目へ増え、同じ日に米国は初めてチップ密輸を起訴。Anthropic は Claude Duet の研究プレビューを終了してウェイトリストを廃止し、150 以上の国で提供を始めた。",
+        "vi": "Báo cáo quý nộp muộn của Nvidia làm số yếu tố rủi ro tăng từ 3 lên 11, cùng ngày Mỹ lần đầu kiện tố cáo vụ buôn lậu chip. Anthropic kết thúc bản xem trước nghiên cứu của Claude Duet, bỏ danh sách chờ, phủ sóng hơn 150 quốc gia.",
+        "zh-Hans": "英伟达延迟提交的季报把风险因素从 3 项增至 11 项，同日美国首次起诉芯片走私案。Anthropic 结束 Claude Duet 研究预览、取消等候名单，覆盖 150 多个国家。",
+        "zh-Hant": "英偉達延遲提交的季報把風險因素從 3 項增至 11 項，同日美國首次起訴晶片走私案。Anthropic 結束 Claude Duet 研究預覽、取消等候名單，覆蓋 150 多個國家。"
+      },
+      "date": "2026-12-11",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-10-ai-daily",
       "title": {
         "en": "Google Releases Nano Banana 3 Image Model: Layered Editing and Precise Creative Control",
