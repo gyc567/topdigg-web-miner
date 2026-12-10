@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-11-finance-daily",
+      "date": "2026-12-11",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Briefing",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Briefing"
+      ],
+      "title": "Daily Finance Briefing | 2026-12-11",
+      "description": "The dollar strengthened, EUR/USD fell to 1.0757, USD/JPY rose to 161.70, and the offshore yuan reached 6.6838. US tech stocks slumped, with Apple down 3.08% to $341.43, Tesla down 0.33% to $347.87, and NVIDIA plunging 5.46% to $125.57 with a P/E of only 13.5x. Gold fell 1.64% and silver fell 2.79%. The Fed raised rates unanimously to 4.00%-4.25% on December 9, the ECB held rates unchanged in October, and US-China tariffs entered a phased freeze.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-10-finance-daily",
       "date": "2026-12-10",
       "author": "瑞哥观势",
@@ -576,29 +596,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-11-11",
       "description": "US October CPI came in at +0.4% m/m, above expectations, and Fed Governor Waller flagged a possible 50bp hike in December, with CME pricing a 25bp December move at 95.6%. Gold slumped 2.41% to $4039/oz and silver fell 3.45%, while NVDA dropped 5.54% with RSI at just 19.3, deep in oversold territory. Houthi strikes on Saudi oil facilities and tanker explosions in the Strait of Hormuz pushed Brent briefly below $90 as the market priced in de-escalation.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-10-finance-daily",
-      "date": "2026-11-10",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics",
-        "Crude Oil",
-        "Geopolitics",
-        "Federal Reserve"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-11-10",
-      "description": "Brent crude plunged 6.78% in a single day after Trump said the Iran war is 'effectively over' and that he is willing to negotiate with Tehran, with security in the Strait of Hormuz expected to recover and global risk appetite warming fast; the Nikkei rose 3% back above 60,000 and the KOSPI jumped 5.1%, triggering a circuit breaker. Gold rose against the trend by 1.68% to $4123.84, while NVDA fell 4.27% but with RSI at just 27.4 in oversold territory and the Nov 17 earnings report approaching. The Fed held 3.75%-4.00% unchanged and scrapped forward guidance, while China's October PPI rose 5.7% year on year against CPI of only +0.7%, leaving the room for policy easing locked.",
       "source": {
         "original": {
           "name": "瑞哥观势",

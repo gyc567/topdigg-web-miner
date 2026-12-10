@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-11-finance-daily",
+      "title": {
+        "en": "Daily Finance Briefing | 2026-12-11",
+        "ja": "デイリー金融ブリーフ | 2026-12-11",
+        "vi": "Bản tin tài chính hằng ngày | 2026-12-11",
+        "zh-Hans": "每日财经简报 | 2026-12-11",
+        "zh-Hant": "每日財經簡報 | 2026-12-11"
+      },
+      "description": {
+        "en": "The dollar strengthened, EUR/USD fell to 1.0757, USD/JPY rose to 161.70, and the offshore yuan reached 6.6838. US tech stocks slumped, with Apple down 3.08% to $341.43, Tesla down 0.33% to $347.87, and NVIDIA plunging 5.46% to $125.57 with a P/E of only 13.5x. Gold fell 1.64% and silver fell 2.79%. The Fed raised rates unanimously to 4.00%-4.25% on December 9, the ECB held rates unchanged in October, and US-China tariffs entered a phased freeze.",
+        "ja": "ドル高。EUR/USD は 1.0757、USD/JPY は 161.70 まで上昇、オフショア人民元は 6.6838。米国テック株は大幅に下落し、Apple は 3.08% 安の 341.43 ドル、Tesla は 0.33% 安の 347.87 ドル、NVIDIA は 5.46% 安と急落して 125.57 ドル、PER は 13.5 倍にとどまる。金は 1.64% 安、銀は 2.79% 安。FRB は 12 月 9 日に全会一致で 4.00%-4.25% まで利上げ、ECB は 10 月に据え置き、中国と米国の関税は事実上の凍結に入った。",
+        "vi": "Đô la mạnh lên, EUR/USD giảm về 1.0757, USD/JPY tăng lên 161.70, nhân dân tệ ngoại hối ở 6.6838. Cổ phiếu công nghệ Mỹ bị bán tháo mạnh, Apple giảm 3.08% xuống 341.43 USD, Tesla giảm 0.33% xuống 347.87 USD, NVIDIA bùng nổ giảm 5.46% xuống 125.57 USD với định giá P/E chỉ 13,5 lần. Vàng giảm 1.64%, bạc giảm 2.79%. Fed đã tăng lãi suất toàn phiếu lên 4.00%-4.25% vào ngày 9 tháng 12, ECB giữ nguyên lãi suất trong tháng 10, thuế quan Trung-Mỹ bước vào trạng thái đóng băng tạm thời.",
+        "zh-Hans": "美元走强，EUR/USD 跌至 1.0757，USD/JPY 升至 161.70，离岸人民币 6.6838。美股科技股重挫，Apple 跌 3.08% 至 341.43 美元，Tesla 跌 0.33% 至 347.87 美元，NVIDIA 暴跌 5.46% 至 125.57 美元、市盈率仅 13.5 倍。黄金跌 1.64%，白银跌 2.79%。美联储 12 月 9 日已全票加息至 4.00%-4.25%，欧洲央行 10 月维持利率不变，中美关税进入阶段性冻结。",
+        "zh-Hant": "美元走強，EUR/USD 跌至 1.0757，USD/JPY 升至 161.70，離岸人民幣 6.6838。美股科技股重挫，Apple 跌 3.08% 至 341.43 美元，Tesla 跌 0.33% 至 347.87 美元，NVIDIA 暴跌 5.46% 至 125.57 美元、市盈率僅 13.5 倍。黃金跌 1.64%，白銀跌 2.79%。美聯儲 12 月 9 日已全票加息至 4.00%-4.25%，歐洲央行 10 月維持利率不變，中美關稅進入階段性凍結。"
+      },
+      "date": "2026-12-11",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Briefing",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Briefing"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-10-finance-daily",
       "title": {
         "en": "Daily Finance Briefing | 2026-12-10",
