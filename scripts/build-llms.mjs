@@ -192,7 +192,7 @@ function buildLlmsTxt() {
           "/money-lab": "Zero-barrier money-making case studies",
           "/aura-workbench": "Desktop productivity workbench for Windows & macOS",
           "/twitter": "In-depth Twitter account analysis reports",
-          "/columns/twitter": "Curated Twitter growth accounts",
+          "/tk-radar": "Daily TikTok Shop US bestseller radar",
           "/external-links": "Curated external resources",
         };
         return navItems.map((it) => {
@@ -259,18 +259,10 @@ function buildLlmsTxt() {
     lines.push("");
   }
 
-  lines.push("## Columns — Top Accounts");
+  lines.push("## TK Bestseller Radar");
   lines.push("");
-  lines.push("### Twitter");
-  lines.push("Top Twitter accounts for growth and entrepreneurship:");
-  const twAccounts = [
-    { name: "Sahil Bloom", handle: "@SahilBloom", url: "https://x.com/SahilBloom" },
-    { name: "Julian Shapiro", handle: "@Julian", url: "https://x.com/Julian" },
-    { name: "Brian Lovin", handle: "@brian_lovin", url: "https://x.com/brian_lovin" },
-    { name: "Lenny Rachitsky", handle: "@lennysan", url: "https://x.com/lennysan" },
-    { name: "Andrew Chen", handle: "@andrewchen", url: "https://x.com/andrewchen" },
-  ];
-  for (const acc of twAccounts) lines.push(`- ${acc.name} (${acc.handle}): ${acc.url}`);
+  lines.push("Daily TikTok Shop US bestseller radar — today's bestsellers, why they went viral, replicable themes, and copy-paste scripts:");
+  lines.push(`- TK 爆款雷达: ${BASE}/tk-radar`);
   lines.push("");
 
   lines.push("---");

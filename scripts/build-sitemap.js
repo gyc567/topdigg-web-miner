@@ -17,7 +17,7 @@ const staticRoutes = [
   { loc: '/money-lab', priority: '0.8' },
   { loc: '/aura-workbench', priority: '0.8' },
   { loc: '/twitter', priority: '0.8' },
-  { loc: '/columns/twitter', priority: '0.7' },
+  { loc: '/tk-radar', priority: '0.8' },
   { loc: '/external-links', priority: '0.5' },
   { loc: '/about', priority: '0.5' },
   { loc: '/privacy', priority: '0.3' },

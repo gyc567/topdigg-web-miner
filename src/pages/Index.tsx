@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { SEO } from "@/components/SEO";
-import { siteConfig } from "@/config/site";
 import { useTranslation } from "react-i18next";
 import { localizeText, normalizeLang } from "@/lib/locale";
 import { blogDataSource } from "@/lib/blog-data";
@@ -44,26 +43,13 @@ const Index = () => {
       </section>
 
       <section className="mt-12 flex justify-center">
-        {[
-          siteConfig.columns.twitter,
-        ].map((col) => (
-          <article key={col.id} className="rounded-xl border p-6 hover:shadow-sm transition-shadow w-full max-w-md">
-            <h2 className="text-xl font-bold mb-2">{localizeText(col.title, currentLocale)}</h2>
-            <p className="text-sm text-muted-foreground mb-4">{localizeText(col.description, currentLocale)}</p>
-            <ul className="space-y-2 text-sm">
-              {col.topAccounts.slice(0, 5).map((acc) => (
-                <li key={acc.url}>
-                  <a href={acc.url} target="_blank" rel="noopener noreferrer" className="text-foreground hover:text-brand transition-colors">
-                    {acc.name} {acc.handle ? `(${acc.handle})` : ""}
-                  </a>
-                </li>
-              ))}
-            </ul>
-            <Link to={`/columns/${col.id}`} className="mt-4 inline-flex text-sm text-brand hover:underline">
-              {t("common.viewAll")}
-            </Link>
-          </article>
-        ))}
+        <article className="rounded-xl border p-6 hover:shadow-sm transition-shadow w-full max-w-md">
+          <h2 className="text-xl font-bold mb-2">TK 爆款雷达</h2>
+          <p className="text-sm text-muted-foreground mb-4">每天更新的 TikTok Shop 美国店畅销榜：今日最畅销、可复制题材与一键文案。</p>
+          <Link to="/tk-radar" className="mt-4 inline-flex text-sm text-brand hover:underline">
+            {t("common.viewAll")}
+          </Link>
+        </article>
       </section>
 
       <section className="mt-12">

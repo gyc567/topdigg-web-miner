@@ -10,7 +10,7 @@ import "./i18n";
 const Index = lazy(() => import("./pages/Index"));
 const BlogIndex = lazy(() => import("./pages/BlogIndex"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
-const ColumnPage = lazy(() => import("./pages/ColumnPage"));
+const TkRadar = lazy(() => import("./pages/TkRadar"));
 const TwitterIndex = lazy(() => import("./pages/TwitterIndex"));
 const TwitterPost = lazy(() => import("./pages/TwitterPost"));
 const ExternalLinks = lazy(() => import("./pages/ExternalLinks"));
@@ -64,7 +64,7 @@ const App = () => (
               <Route path="/finance-daily/:slug" element={<FinanceDailyPost />} />
               <Route path="/twitter" element={<TwitterIndex />} />
               <Route path="/twitter/:slug" element={<TwitterPost />} />
-              <Route path="/columns/:id" element={<ColumnPage />} />
+              <Route path="/tk-radar" element={<TkRadar />} />
               <Route path="/external-links" element={<ExternalLinks />} />
               <Route path="/aura-workbench" element={<AuraWorkbench />} />
               <Route path="/creators" element={<CreatorHub />} />

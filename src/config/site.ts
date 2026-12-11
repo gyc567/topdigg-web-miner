@@ -12,20 +12,6 @@ export type NavLink = {
   external?: boolean;
 };
 
-export type Account = {
-  name: string;
-  handle?: string;
-  url: string;
-  avatar?: string;
-};
-
-export type ColumnConfig = {
-  id: string;
-  title: LocalizedText;
-  description: LocalizedText;
-  topAccounts: Account[];
-};
-
 export type BlogPost = {
   slug: string;
   title: LocalizedText;
@@ -150,15 +136,15 @@ export const siteConfig = {
         }, 
         href: "/blog" 
       },
-      { 
+      {
         label: {
-          "zh-Hans": "Twitter专栏",
-          "zh-Hant": "Twitter專欄",
-          "en": "Twitter Column",
-          "ja": "Twitterコラム",
-          "vi": "Chuyên mục Twitter"
-        }, 
-        href: "/columns/twitter" 
+          "zh-Hans": "TK 爆款雷达",
+          "zh-Hant": "TK 爆款雷達",
+          "en": "TK Bestseller Radar",
+          "ja": "TKベストセラーレーダー",
+          "vi": "Radar Bán Chạy TK"
+        },
+        href: "/tk-radar"
       },
       { 
         label: {
@@ -236,32 +222,6 @@ export const siteConfig = {
       },
     ] as NavLink[],
   },
-  columns: {
-    twitter: {
-      id: "twitter",
-      title: {
-        "zh-Hans": "Twitter专栏",
-        "zh-Hant": "Twitter專欄",
-        "en": "Twitter Column",
-        "ja": "Twitterコラム",
-        "vi": "Chuyên mục Twitter"
-      },
-      description: {
-        "zh-Hans": "关注增长黑客与创业者，捕捉流量风向标。",
-        "zh-Hant": "關注增長黑客與創業者，捕捉流量風向標。",
-        "en": "Follow growth hackers and entrepreneurs, catch traffic trends.",
-        "ja": "グロースハッカーと起業家をフォローし、トラフィックトレンドをキャッチ。",
-        "vi": "Theo dõi các growth hacker và doanh nhân, nắm bắt xu hướng lưu lượng truy cập."
-      },
-      topAccounts: [
-        { name: "Sahil Bloom", handle: "@SahilBloom", url: "https://x.com/SahilBloom" },
-        { name: "Julian Shapiro", handle: "@Julian", url: "https://x.com/Julian" },
-        { name: "Brian Lovin", handle: "@brian_lovin", url: "https://x.com/brian_lovin" },
-        { name: "Lenny Rachitsky", handle: "@lennysan", url: "https://x.com/lennysan" },
-        { name: "Andrew Chen", handle: "@andrewchen", url: "https://x.com/andrewchen" },
-      ],
-    } as ColumnConfig,
-  } as Record<string, ColumnConfig>,
   twitter: {
     analyses: [
       {
@@ -445,10 +405,6 @@ export const siteConfig = {
       }
       ] as TwitterAnalysis[],
   },
-};
-
-export const getColumnById = (id: string): ColumnConfig | undefined => {
-  return siteConfig.columns[id];
 };
 
 export const getTwitterAnalysisBySlug = (slug: string): TwitterAnalysis | undefined => {

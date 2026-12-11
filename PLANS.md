@@ -6,6 +6,7 @@
 
 - [修复生产部署使「推文打分器」下线生效](plans/fix-vercel-deploy-tweet-scorer.md)
 - [公众号「瑞哥观势」→「瑞哥观势」重塑品牌 + QR 图替换](plans/rebrand-biticaifu-to-ruige-2026.md)
+- [TK 爆款雷达页面上线 + Twitter 专栏下线](plans/tk-radar.md)
 
 ## Completed Plans
 

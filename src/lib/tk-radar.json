@@ -1,0 +1,847 @@
+{
+  "date": "2026-12-11",
+  "title": "TK 爆款雷达",
+  "market": "US",
+  "sources": {
+    "tiktok_ranking_url": "https://shop.tiktok.com/us/events/ranking-list",
+    "deviantly_url": "https://deviantly.ai/trending",
+    "deviantly_window": {
+      "start": "2026-11-13",
+      "end": "2026-12-10",
+      "days": 28
+    },
+    "deviantly_data_to": "2026-12-10T03:00:00Z"
+  },
+  "caveats": [
+    "TikTok 榜 sold 数是页面显示的销量计数，页面未说明是 30 天销量还是累计销量，绝不写成“30 天销量”。",
+    "Deviantly 28 天销量 = 该窗口内公开 sold 计数器的增量；收入 = 销量 × 标价，是估算值；数据滞后约 1 天。"
+  ],
+  "top_sellers": {
+    "tiktok_by_sold": {
+      "name": "Toplux Magnesium Complex 8 Essential Magnesium Supplement",
+      "shop": "Toplux Nutrition",
+      "sold_raw": "2.4M sold",
+      "price_usd": 16.97,
+      "discount_pct": 66,
+      "rating": 4.6,
+      "reviews": 180046
+    },
+    "deviantly_by_daily_units": {
+      "name": "NAD+ EGF Firming Serum",
+      "shop": "medicube US Store",
+      "units_28d": 221062,
+      "units_per_day": 7895.1,
+      "rating": 4.6
+    },
+    "top_shop": {
+      "name": "medicube US Store",
+      "units_28d": 2737208,
+      "est_revenue_usd": 230724736.74,
+      "tracked_products": 124
+    }
+  },
+  "tiktok_top10": [
+    {
+      "rank": 1,
+      "name": "Toplux Magnesium Complex 8 Essential Magnesium Supplement",
+      "shop": "Toplux Nutrition",
+      "rating": 4.6,
+      "sold_raw": "2.4M sold",
+      "price_usd": 16.97,
+      "discount_pct": 66,
+      "flash_sale": false,
+      "sold_num": 2400000
+    },
+    {
+      "rank": 2,
+      "name": "[Dr.Melaxin Official] Gifted Collagen Boost Set Pore Spot Skin Care Calcium Collagen Volume Firming Balm for Enhanced Skin Health routine, Skin Products, Moisturizer For Face",
+      "shop": "Dr.Melaxin",
+      "rating": 4.5,
+      "sold_raw": "565.8K sold",
+      "price_usd": 46.5,
+      "discount_pct": 83,
+      "flash_sale": false,
+      "sold_num": 565800
+    },
+    {
+      "rank": 3,
+      "name": "SEESE |6-in-1 Cordless Pressure Washer Gun, 1000 PSI Portable Electric Power Washer with 1 Rechargeable 21V Battery, Foam Sprayer, Winter Road Salt Removal, Car & Bathroom Cleaning, Fences, Driveways, Patios & Home Cleaning, White Elephant",
+      "shop": "SEESE Store",
+      "rating": 4.2,
+      "sold_raw": "621.9K sold",
+      "price_usd": 36.74,
+      "discount_pct": 38,
+      "flash_sale": true,
+      "sold_num": 621900
+    },
+    {
+      "rank": 4,
+      "name": "Goli Zero Sugar Best Seller Trio – Daily Gut & Wellness Support with Pre, Post & Probiotics, Apple Cider Vinegar, Ashwagandha & L-Theanine Gummies",
+      "shop": "Goli Nutrition",
+      "rating": 4.5,
+      "sold_raw": "1.1M sold",
+      "price_usd": 34.8,
+      "discount_pct": 39,
+      "flash_sale": false,
+      "sold_num": 1100000
+    },
+    {
+      "rank": 5,
+      "name": "First Saturday Lime Insect Repellent, Multi-Purpose Pet Friendly Pest Control & Deodorizer for Home, Garden, Yard & Chicken Coop Protect Homes And Other Buildings Protect Yards From Ticks Garden Bug Repellent",
+      "shop": "First Saturday Lime",
+      "rating": 4.4,
+      "sold_raw": "143.2K sold",
+      "price_usd": 25.49,
+      "discount_pct": 15,
+      "flash_sale": true,
+      "sold_num": 143200
+    },
+    {
+      "rank": 6,
+      "name": "Caramela Beauty Cyperus Rotundus Oil - Naturally Derived Gentle Moisturizing Hair Inhibitor, Body & Massage Oil for Sensitive Skin, Waxing Aftercare, Strawberry Skin Fix, Smooth Silky Beauty Products, Daily Hairs Removal Treatment Hair Removal",
+      "shop": "CARAMELA BEAUTY",
+      "rating": 4.2,
+      "sold_raw": "633.5K sold",
+      "price_usd": 23.39,
+      "discount_pct": 60,
+      "flash_sale": true,
+      "sold_num": 633500
+    },
+    {
+      "rank": 7,
+      "name": "SHAPERX Shapewear for Women Tummy Control Bodysuits Zip-Up Comfort Ultra Stretch Fabric Customizable Fit Breathable Mesh Design Comfortable Fit",
+      "shop": "SHAPERX",
+      "rating": 4.6,
+      "sold_raw": "432.9K sold",
+      "price_usd": 28.99,
+      "discount_pct": 59,
+      "flash_sale": false,
+      "sold_num": 432900
+    },
+    {
+      "rank": 8,
+      "name": "Crocs Women's Saturday Two-Strap Sandals",
+      "shop": "CROCS US SHOP",
+      "rating": 4.8,
+      "sold_raw": "94.6K sold",
+      "price_usd": 24.99,
+      "discount_pct": 50,
+      "flash_sale": false,
+      "sold_num": 94600
+    },
+    {
+      "rank": 9,
+      "name": "SEESE Turbo Jet Leaf Blower,Cordless Leaf Blower, Violent Turbo Fan, Pure Copper Motor,Car Drying After Wash, Handheld Snow Blower,Cordless Turbo Power Air Duster,Home Improve,Garden Mainte Holiday gifts, Christmas Gifts&white elephant gifts",
+      "shop": null,
+      "rating": 4.4,
+      "sold_raw": "464.5K sold",
+      "price_usd": 39.99,
+      "discount_pct": 33,
+      "flash_sale": false,
+      "sold_num": 464500
+    },
+    {
+      "rank": 10,
+      "name": "LeeFar Cutting Drink Mix |30 Servings",
+      "shop": null,
+      "rating": 4.3,
+      "sold_raw": "569.8K sold",
+      "price_usd": 16.98,
+      "discount_pct": 53,
+      "flash_sale": true,
+      "sold_num": 569800
+    }
+  ],
+  "tiktok_full": [
+    {
+      "rank": 1,
+      "name": "Toplux Magnesium Complex 8 Essential Magnesium Supplement",
+      "shop": "Toplux Nutrition",
+      "rating": 4.6,
+      "sold_raw": "2.4M sold",
+      "sold_num": 2400000,
+      "price_usd": 16.97,
+      "discount_pct": 66,
+      "flash_sale": false
+    },
+    {
+      "rank": 2,
+      "name": "[Dr.Melaxin Official] Gifted Collagen Boost Set Pore Spot Skin Care Calcium Collagen Volume Firming Balm for Enhanced Skin Health routine, Skin Products, Moisturizer For Face",
+      "shop": "Dr.Melaxin",
+      "rating": 4.5,
+      "sold_raw": "565.8K sold",
+      "sold_num": 565800,
+      "price_usd": 46.5,
+      "discount_pct": 83,
+      "flash_sale": false
+    },
+    {
+      "rank": 3,
+      "name": "SEESE |6-in-1 Cordless Pressure Washer Gun, 1000 PSI Portable Electric Power Washer with 1 Rechargeable 21V Battery, Foam Sprayer, Winter Road Salt Removal, Car & Bathroom Cleaning, Fences, Driveways, Patios & Home Cleaning, White Elephant",
+      "shop": "SEESE Store",
+      "rating": 4.2,
+      "sold_raw": "621.9K sold",
+      "sold_num": 621900,
+      "price_usd": 36.74,
+      "discount_pct": 38,
+      "flash_sale": true
+    },
+    {
+      "rank": 4,
+      "name": "Goli Zero Sugar Best Seller Trio – Daily Gut & Wellness Support with Pre, Post & Probiotics, Apple Cider Vinegar, Ashwagandha & L-Theanine Gummies",
+      "shop": "Goli Nutrition",
+      "rating": 4.5,
+      "sold_raw": "1.1M sold",
+      "sold_num": 1100000,
+      "price_usd": 34.8,
+      "discount_pct": 39,
+      "flash_sale": false
+    },
+    {
+      "rank": 5,
+      "name": "First Saturday Lime Insect Repellent, Multi-Purpose Pet Friendly Pest Control & Deodorizer for Home, Garden, Yard & Chicken Coop Protect Homes And Other Buildings Protect Yards From Ticks Garden Bug Repellent",
+      "shop": "First Saturday Lime",
+      "rating": 4.4,
+      "sold_raw": "143.2K sold",
+      "sold_num": 143200,
+      "price_usd": 25.49,
+      "discount_pct": 15,
+      "flash_sale": true
+    },
+    {
+      "rank": 6,
+      "name": "Caramela Beauty Cyperus Rotundus Oil - Naturally Derived Gentle Moisturizing Hair Inhibitor, Body & Massage Oil for Sensitive Skin, Waxing Aftercare, Strawberry Skin Fix, Smooth Silky Beauty Products, Daily Hairs Removal Treatment Hair Removal",
+      "shop": "CARAMELA BEAUTY",
+      "rating": 4.2,
+      "sold_raw": "633.5K sold",
+      "sold_num": 633500,
+      "price_usd": 23.39,
+      "discount_pct": 60,
+      "flash_sale": true
+    },
+    {
+      "rank": 7,
+      "name": "SHAPERX Shapewear for Women Tummy Control Bodysuits Zip-Up Comfort Ultra Stretch Fabric Customizable Fit Breathable Mesh Design Comfortable Fit",
+      "shop": "SHAPERX",
+      "rating": 4.6,
+      "sold_raw": "432.9K sold",
+      "sold_num": 432900,
+      "price_usd": 28.99,
+      "discount_pct": 59,
+      "flash_sale": false
+    },
+    {
+      "rank": 8,
+      "name": "Crocs Women's Saturday Two-Strap Sandals",
+      "shop": "CROCS US SHOP",
+      "rating": 4.8,
+      "sold_raw": "94.6K sold",
+      "sold_num": 94600,
+      "price_usd": 24.99,
+      "discount_pct": 50,
+      "flash_sale": false
+    },
+    {
+      "rank": 9,
+      "name": "SEESE Turbo Jet Leaf Blower,Cordless Leaf Blower, Violent Turbo Fan, Pure Copper Motor,Car Drying After Wash, Handheld Snow Blower,Cordless Turbo Power Air Duster,Home Improve,Garden Mainte Holiday gifts, Christmas Gifts&white elephant gifts",
+      "shop": null,
+      "rating": 4.4,
+      "sold_raw": "464.5K sold",
+      "sold_num": 464500,
+      "price_usd": 39.99,
+      "discount_pct": 33,
+      "flash_sale": false
+    },
+    {
+      "rank": 10,
+      "name": "LeeFar Cutting Drink Mix |30 Servings",
+      "shop": null,
+      "rating": 4.3,
+      "sold_raw": "569.8K sold",
+      "sold_num": 569800,
+      "price_usd": 16.98,
+      "discount_pct": 53,
+      "flash_sale": true
+    },
+    {
+      "rank": 11,
+      "name": "NeoCell Collagen Peptides Powder 20oz - Grassfed Protein Supplement - Advanced with 18 Essential Amino Acids",
+      "shop": "NeoCell Collagen",
+      "rating": 4.7,
+      "sold_raw": "893.8K sold",
+      "sold_num": 893800,
+      "price_usd": 29.99,
+      "discount_pct": 14,
+      "flash_sale": false
+    },
+    {
+      "rank": 12,
+      "name": "[Dr.Melaxin Official] Calcium Multi Balm Eye Care Routine Korean Skin Care Anti-aging Cosmetics Collagen Eye Stick 9g, Persea Gratissima (Avocado) Oil, Normal, Moisturizing, Olea Europaea (Olive) Fruit Oil",
+      "shop": "Dr.Melaxin",
+      "rating": 4.3,
+      "sold_raw": "1.3M sold",
+      "sold_num": 1300000,
+      "price_usd": 11.4,
+      "discount_pct": 68,
+      "flash_sale": false
+    },
+    {
+      "rank": 13,
+      "name": "Sloosh-L/XL Inflatable Tanning Pool Lounge Float With Cup Holder, 70“X46”/85″ x 57″ Extra Large Pool Floats Adult with Pillow, 4 in 1 Suntan Tub Raft Floatie, Sunbathing Bed Lounge for Water Blow Up Kids Ball Pit Party Gifts, inflatable Sofa Summervibes",
+      "shop": null,
+      "rating": 4.7,
+      "sold_raw": "197.6K sold",
+      "sold_num": 197600,
+      "price_usd": 51.99,
+      "discount_pct": null,
+      "flash_sale": false
+    },
+    {
+      "rank": 14,
+      "name": "LeeFar Cutting Drink Mix | 30 Servings",
+      "shop": null,
+      "rating": 4.3,
+      "sold_raw": "410.3K sold",
+      "sold_num": 410300,
+      "price_usd": 16.99,
+      "discount_pct": 53,
+      "flash_sale": false
+    },
+    {
+      "rank": 15,
+      "name": "Shapermint Truekind Convertible Strapless Bandeau Bra with Wireless Comfort, Anti-Slip Grip & Removable Straps Fit Outfits Fabric Soft Customized Lightweight",
+      "shop": "Shapermint US",
+      "rating": 4.2,
+      "sold_raw": "123.5K sold",
+      "sold_num": 123500,
+      "price_usd": 39.99,
+      "discount_pct": 20,
+      "flash_sale": false
+    },
+    {
+      "rank": 16,
+      "name": "Bamboo Sheet Set - 4/6 Pc Bedding Set with 16'' Deep Pocket Lightweight, Twill, Smooth Fitted Sheets, Cooling Breathable, Hotel Luxury Super Silky Soft, Wrinkle & Fade Resistant",
+      "shop": null,
+      "rating": 4.4,
+      "sold_raw": "446.6K sold",
+      "sold_num": 446600,
+      "price_usd": 22.4,
+      "discount_pct": 55,
+      "flash_sale": false
+    },
+    {
+      "rank": 17,
+      "name": "LeeFar Cutting Drink Mix | 30 Servings",
+      "shop": null,
+      "rating": 4.4,
+      "sold_raw": "352.6K sold",
+      "sold_num": 352600,
+      "price_usd": 16.98,
+      "discount_pct": 53,
+      "flash_sale": true
+    },
+    {
+      "rank": 18,
+      "name": "[Dr.Melaxin Official] Peel Shot Keratin Care Spray 200ml, Kojic Acid Turmeric Formula, Pore Clearing Exfoliating Skin Repair Scrub, Body Care Products, Exfoliating Solution Body Peels, Dead Skin Treatment, Dark Spots Treatment, Gentle Exfoliant, Dead Skin",
+      "shop": "Dr.Melaxin",
+      "rating": 4.3,
+      "sold_raw": "838.5K sold",
+      "sold_num": 838500,
+      "price_usd": 16.7,
+      "discount_pct": 58,
+      "flash_sale": false
+    },
+    {
+      "rank": 19,
+      "name": "HydroJug Traveler | Leak-Proof Insulated Tumbler with Flip Straw & Cup Holder Fit Flasks Lid Drinkware Leakproof Tumbler Ergonomic Handle Ergonomic Handle",
+      "shop": "HydroJug",
+      "rating": 4.8,
+      "sold_raw": "338.9K sold",
+      "sold_num": 338900,
+      "price_usd": 17.99,
+      "discount_pct": 40,
+      "flash_sale": false
+    }
+  ],
+  "deviantly_top10": [
+    {
+      "rank": 1,
+      "name": "NAD+ EGF Firming Serum",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 221062,
+      "units_per_day": 7895.1,
+      "price_usd": 9878.7,
+      "est_revenue_usd": null,
+      "rating": 4.6
+    },
+    {
+      "rank": 2,
+      "name": "Nature x Science Rosemary Water and Rice Water |100% Natural",
+      "shop": "Bare Anatomy Haircare",
+      "niche": "beauty",
+      "units_28d": 217717,
+      "units_per_day": 7775.6,
+      "price_usd": 14.99,
+      "est_revenue_usd": 3263577.83,
+      "rating": 4.6
+    },
+    {
+      "rank": 3,
+      "name": "Smooth & Clear Body Care Set",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 185062,
+      "units_per_day": 6609.4,
+      "price_usd": 87.1,
+      "est_revenue_usd": 16118900.2,
+      "rating": 4.6
+    },
+    {
+      "rank": 4,
+      "name": "Zero Pore Pads (AHA + BHA)",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 184841,
+      "units_per_day": 6601.5,
+      "price_usd": 40.29,
+      "est_revenue_usd": 7447243.89,
+      "rating": 4.8
+    },
+    {
+      "rank": 5,
+      "name": "Essential Eyelash Growth Serum, Jumbo Size 0.5fl.oz",
+      "shop": "epais",
+      "niche": "beauty",
+      "units_28d": 166207,
+      "units_per_day": 5936,
+      "price_usd": 30,
+      "est_revenue_usd": 4986210,
+      "rating": 4.5
+    },
+    {
+      "rank": 6,
+      "name": "Calcium Dark Spot Eye Cream",
+      "shop": "Dr.Melaxin",
+      "niche": "beauty",
+      "units_28d": 136936,
+      "units_per_day": 4890.6,
+      "price_usd": 31.2,
+      "est_revenue_usd": 4272403.2,
+      "rating": 4.1
+    },
+    {
+      "rank": 7,
+      "name": "Collagen Niacinamide Jelly Cream (Hydrolyzed Collagen +",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 136684,
+      "units_per_day": 4881.6,
+      "price_usd": 32.5,
+      "est_revenue_usd": 4442230,
+      "rating": 4.6
+    },
+    {
+      "rank": 8,
+      "name": "Loaded Tea – Single Packet",
+      "shop": "Caffeine, Candles & Chaos",
+      "niche": "food",
+      "units_28d": 130599,
+      "units_per_day": 4664.3,
+      "price_usd": 7.26,
+      "est_revenue_usd": 948148.74,
+      "rating": 4.9
+    },
+    {
+      "rank": 9,
+      "name": "(KKPeople Easy-Off Bodysuit) Tummy Control Butt Lifter Faja",
+      "shop": "KKpeople Shapewear",
+      "niche": "womenswear",
+      "units_28d": 127500,
+      "units_per_day": 4553.6,
+      "price_usd": 28.9,
+      "est_revenue_usd": 3684750,
+      "rating": 4.5
+    },
+    {
+      "rank": 10,
+      "name": "NAD+ EGF Firming Serum Mask",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 126975,
+      "units_per_day": 4534.8,
+      "price_usd": 52,
+      "est_revenue_usd": 6602700,
+      "rating": 4.4
+    }
+  ],
+  "deviantly_products_top20": [
+    {
+      "rank": 1,
+      "name": "NAD+ EGF Firming Serum",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 221062,
+      "units_per_day": 7895.1,
+      "price_usd": 9878.7,
+      "est_revenue_usd": null,
+      "rating": 4.6
+    },
+    {
+      "rank": 2,
+      "name": "Nature x Science Rosemary Water and Rice Water |100% Natural",
+      "shop": "Bare Anatomy Haircare",
+      "niche": "beauty",
+      "units_28d": 217717,
+      "units_per_day": 7775.6,
+      "price_usd": 14.99,
+      "est_revenue_usd": 3263577.83,
+      "rating": 4.6
+    },
+    {
+      "rank": 3,
+      "name": "Smooth & Clear Body Care Set",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 185062,
+      "units_per_day": 6609.4,
+      "price_usd": 87.1,
+      "est_revenue_usd": 16118900.2,
+      "rating": 4.6
+    },
+    {
+      "rank": 4,
+      "name": "Zero Pore Pads (AHA + BHA)",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 184841,
+      "units_per_day": 6601.5,
+      "price_usd": 40.29,
+      "est_revenue_usd": 7447243.89,
+      "rating": 4.8
+    },
+    {
+      "rank": 5,
+      "name": "Essential Eyelash Growth Serum, Jumbo Size 0.5fl.oz",
+      "shop": "epais",
+      "niche": "beauty",
+      "units_28d": 166207,
+      "units_per_day": 5936,
+      "price_usd": 30,
+      "est_revenue_usd": 4986210,
+      "rating": 4.5
+    },
+    {
+      "rank": 6,
+      "name": "Calcium Dark Spot Eye Cream",
+      "shop": "Dr.Melaxin",
+      "niche": "beauty",
+      "units_28d": 136936,
+      "units_per_day": 4890.6,
+      "price_usd": 31.2,
+      "est_revenue_usd": 4272403.2,
+      "rating": 4.1
+    },
+    {
+      "rank": 7,
+      "name": "Collagen Niacinamide Jelly Cream (Hydrolyzed Collagen +",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 136684,
+      "units_per_day": 4881.6,
+      "price_usd": 32.5,
+      "est_revenue_usd": 4442230,
+      "rating": 4.6
+    },
+    {
+      "rank": 8,
+      "name": "Loaded Tea – Single Packet",
+      "shop": "Caffeine, Candles & Chaos",
+      "niche": "food",
+      "units_28d": 130599,
+      "units_per_day": 4664.3,
+      "price_usd": 7.26,
+      "est_revenue_usd": 948148.74,
+      "rating": 4.9
+    },
+    {
+      "rank": 9,
+      "name": "(KKPeople Easy-Off Bodysuit) Tummy Control Butt Lifter Faja",
+      "shop": "KKpeople Shapewear",
+      "niche": "womenswear",
+      "units_28d": 127500,
+      "units_per_day": 4553.6,
+      "price_usd": 28.9,
+      "est_revenue_usd": 3684750,
+      "rating": 4.5
+    },
+    {
+      "rank": 10,
+      "name": "NAD+ EGF Firming Serum Mask",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 126975,
+      "units_per_day": 4534.8,
+      "price_usd": 52,
+      "est_revenue_usd": 6602700,
+      "rating": 4.4
+    },
+    {
+      "rank": 11,
+      "name": "Hismile iD Stain Whitening Mouthwash for White Teeth,",
+      "shop": "Hismile US",
+      "niche": "beauty",
+      "units_28d": 125273,
+      "units_per_day": 4474,
+      "price_usd": 19.98,
+      "est_revenue_usd": 2502954.54,
+      "rating": 4.5
+    },
+    {
+      "rank": 12,
+      "name": "PUTARE Wireless Induction Audio Speaker Stand, 5in1",
+      "shop": "PUTARE",
+      "niche": "electronics",
+      "units_28d": 106352,
+      "units_per_day": 3798.3,
+      "price_usd": 21.99,
+      "est_revenue_usd": 2338680.48,
+      "rating": 4.7
+    },
+    {
+      "rank": 13,
+      "name": "PDRN Pink Peptide Ampoule Mask 6EA",
+      "shop": "medicube US Store",
+      "niche": "beauty",
+      "units_28d": 104317,
+      "units_per_day": 3725.6,
+      "price_usd": 52,
+      "est_revenue_usd": 5424484,
+      "rating": 4.8
+    },
+    {
+      "rank": 14,
+      "name": "OEAK Women Jelly Bras Wirefree Full Coverage No Underwire",
+      "shop": "OEAK Apparel",
+      "niche": "womenswear",
+      "units_28d": 103519,
+      "units_per_day": 3697.1,
+      "price_usd": 21.99,
+      "est_revenue_usd": 2276382.81,
+      "rating": 4.4
+    },
+    {
+      "rank": 15,
+      "name": "Toplux Magnesium Complex 8 Essential Magnesium Supplement",
+      "shop": "Toplux Nutrition",
+      "niche": "health",
+      "units_28d": 102056,
+      "units_per_day": 3644.9,
+      "price_usd": 49.97,
+      "est_revenue_usd": 5099738.32,
+      "rating": 4.6
+    },
+    {
+      "rank": 16,
+      "name": "Calcium Multi Balm Eye Care Routine Korean Skin Care",
+      "shop": "Dr.Melaxin",
+      "niche": "beauty",
+      "units_28d": 100961,
+      "units_per_day": 3605.8,
+      "price_usd": 29.9,
+      "est_revenue_usd": 3018733.9,
+      "rating": 4.2
+    },
+    {
+      "rank": 17,
+      "name": "GOMYMO LED Drawing Board for Kids",
+      "shop": "GOMYMO",
+      "niche": "toys",
+      "units_28d": 93157,
+      "units_per_day": 3327,
+      "price_usd": 16.87,
+      "est_revenue_usd": 1571558.59,
+      "rating": 4.2
+    },
+    {
+      "rank": 18,
+      "name": "Voyage Nova",
+      "shop": "QAWAFI",
+      "niche": "beauty",
+      "units_28d": 92843,
+      "units_per_day": 3315.8,
+      "price_usd": 30.99,
+      "est_revenue_usd": 2877204.57,
+      "rating": 4.3
+    },
+    {
+      "rank": 19,
+      "name": "PHOFAY Sensitive Skin Hair Removal Spray&B5 Ice Cooling",
+      "shop": "PHOFAY-Skin Care",
+      "niche": "beauty",
+      "units_28d": 91646,
+      "units_per_day": 3273.1,
+      "price_usd": 59.99,
+      "est_revenue_usd": 5497843.54,
+      "rating": 4
+    },
+    {
+      "rank": 20,
+      "name": "The Body Refining Trio",
+      "shop": "Chemist at Play",
+      "niche": "beauty",
+      "units_28d": 90256,
+      "units_per_day": 3223.4,
+      "price_usd": 42.97,
+      "est_revenue_usd": 3878300.32,
+      "rating": 4.6
+    }
+  ],
+  "category_mix_top20": [
+    {
+      "niche": "beauty",
+      "count": 14
+    },
+    {
+      "niche": "womenswear",
+      "count": 2
+    },
+    {
+      "niche": "food",
+      "count": 1
+    },
+    {
+      "niche": "electronics",
+      "count": 1
+    },
+    {
+      "niche": "health",
+      "count": 1
+    },
+    {
+      "niche": "toys",
+      "count": 1
+    }
+  ],
+  "shops_top5": [
+    {
+      "rank": 1,
+      "name": "medicube US Store",
+      "units_28d": 2737208,
+      "est_revenue_usd": 230724736.74,
+      "tracked_products": 124
+    },
+    {
+      "rank": 2,
+      "name": "Dr.Melaxin",
+      "units_28d": 788163,
+      "est_revenue_usd": 43728514.74,
+      "tracked_products": 64
+    },
+    {
+      "rank": 3,
+      "name": "JOYIN",
+      "units_28d": 627729,
+      "est_revenue_usd": 15493696.85,
+      "tracked_products": 56
+    },
+    {
+      "rank": 4,
+      "name": "Comfrt",
+      "units_28d": 623277,
+      "est_revenue_usd": 46612245.13,
+      "tracked_products": 155
+    },
+    {
+      "rank": 5,
+      "name": "Pacsun",
+      "units_28d": 533330,
+      "est_revenue_usd": 24955965.24,
+      "tracked_products": 55
+    }
+  ],
+  "overlap": [
+    {
+      "name": "Toplux Magnesium Complex 8 Essential Magnesium Supplement",
+      "tiktok_rank": 1,
+      "tiktok_sold_raw": "2.4M sold",
+      "deviantly_rank": 15,
+      "units_28d": 102056,
+      "units_per_day": 3644.9
+    },
+    {
+      "name": "[Dr.Melaxin Official] Calcium Multi Balm Eye Care Routine Korean Skin Care Anti-aging Cosmetics Collagen Eye Stick 9g, Persea Gratissima (Avocado) Oil, Normal, Moisturizing, Olea Europaea (Olive) Fruit Oil",
+      "tiktok_rank": 12,
+      "tiktok_sold_raw": "1.3M sold",
+      "deviantly_rank": 16,
+      "units_28d": 100961,
+      "units_per_day": 3605.8
+    }
+  ],
+  "reasons": [
+    "品类集中在美妆 + 健康补剂：Deviantly 前 20 里美妆占 14 席；TikTok 榜前列是镁、胶原蛋白、精华、面膜——美国店的基本盘就是这两类。",
+    "低价 + 深折扣：主力 $15–$35，有折扣的 18 款里 11 款 ≥5 折，Toplux -66%、Dr.Melaxin 套装 -83%，闪购再加紧迫感。",
+    "高评分背书：上榜商品评分 4.0–4.9，Toplux 有 180,046 条评价，评论数本身就是信任状。",
+    "功效看得见：精华、面膜、塑身衣、高压水枪、睫毛精华——都是“用前用后有对比”的品，天然适合短视频演示。",
+    "品牌矩阵抢榜：medicube 124 个商品在售、Dr.Melaxin 3 款上榜、LeeFar 同款饮品 3 个 listing 同时上榜——多品多 listing 放大占榜概率。",
+    "场景 + 习惯：镁 = 睡前场景，胶原蛋白 = 晨起日常，清洁工具 = 周末居家场景；卖的是一个固定习惯，不是单次购买。"
+  ],
+  "reasons_note": "基于榜单数据的分析推测，仅供参考。",
+  "copyable_angles": [
+    {
+      "title": "睡眠 / 助眠",
+      "desc": "镁补充剂“睡前一粒”，睡眠前后对比、睡眠打卡。"
+    },
+    {
+      "title": "美妆 7 天实测",
+      "desc": "精华 / 面膜 / 眼霜，每日打卡 + 前后对比。"
+    },
+    {
+      "title": "爽感清洁",
+      "desc": "高压水枪 / 鼓风机，先脏后净的清洁演示。"
+    },
+    {
+      "title": "塑身试穿",
+      "desc": "塑身衣 / 内衣，穿前穿后即时对比。"
+    },
+    {
+      "title": "饮品冲泡",
+      "desc": "代餐 / 燃饮，冲泡过程 + 体重腰围打卡。"
+    },
+    {
+      "title": "小众功效场景化",
+      "desc": "天然成分油、驱虫剂，宠物 / 庭院 / 露营场景。"
+    }
+  ],
+  "lessons": [
+    "别只看累计 sold：Toplux 累计 2.4M，但 28 天日均 3,645 件；真正的日销冠军是 medicube 精华（日均 7,895 件）。选品看增量，不看累计。",
+    "榜单是结果，店铺是基本盘：medicube 一个店 28 天 273 万件，靠 124 个商品的矩阵，不是单品。",
+    "低价 + 深折扣 + 高评分是美国店通行组合，主力价格带 $15–$35。",
+    "同款多 listing 放大占榜概率：LeeFar 一款饮品 3 个 listing 同时上榜。",
+    "美妆拼“可视化功效”，补剂拼“场景 + 习惯”。"
+  ],
+  "replicate_skill_md": "# tk-viral-replicate — TikTok Shop 美国店爆款复刻\n\n## 什么时候用\n拿到当日《爆款雷达日报》后，10 分钟内输出一个可拍的复刻方案。\n\n## 输入\n当日雷达日报（TikTok 榜 + Deviantly 28 天榜）。\n\n## 步骤\n1. 选品打分（每项 0–2 分，≥7 分才动手）：\n   价格 $15–$35；折扣 ≥40%；评分 ≥4.3；\n   28 天日均 ≥3,000 件；功效看得见（前后对比能拍出来）。\n2. 定题材：从题材库选一个最贴合的——\n   睡眠 / 7 天实测 / 爽感清洁 / 试穿对比 / 冲泡打卡 / 场景化小众。\n3. 写 15–30 秒脚本：Hook（前 3 秒讲痛点或数字）→\n   演示（产品使用过程）→ 证据（前后对比 / 数据）→\n   CTA（进小黄车 / 点主页链接）。\n4. 红线检查：不承诺疗效，不说“治愈 / 治疗”，不用绝对化用语，\n   价格与折扣以商品页为准，AIGC 生成画面按平台规则标注。\n\n## 输出\n一张复刻卡：选品 + 得分 + 题材 + 脚本 + 拍摄清单。\n\n## 红线\n不编销量，不编功效数据，不抄别家原片。\n",
+  "scripts": [
+    {
+      "product": "Toplux Magnesium Complex（镁补充剂）",
+      "angle": "睡眠",
+      "duration_sec": 25,
+      "script_en": "If you keep waking up at 3AM, it's probably not stress. It's magnesium. Most of us are running low — and that's why you toss, turn, and wake up exhausted. One capsule before bed. That's it. 2.4 million sold, 4.6 stars, 180,000 reviews. Tap the cart — it's 66% off today.",
+      "shot_notes_cn": "开头对镜讲痛点 → 手拿胶囊 + 水杯特写 → 手机睡眠记录截图一闪 → 结尾指小黄车。注意：口播按个人体验表述，不做医疗宣称，加非医疗建议声明。"
+    },
+    {
+      "product": "medicube NAD+ EGF Firming Serum（精华）",
+      "angle": "7 天实测",
+      "duration_sec": 20,
+      "script_en": "I tested the serum that sold 221,000 bottles in 28 days. Day 1 vs Day 7. Same light, no filter. One pump, morning and night. 7,800 bottles a day — it sells out for a reason. Link below.",
+      "shot_notes_cn": "Day 1 / Day 7 同光线前后对比 → 按压泵头上脸特写 → 瓶身 + 销量数字字幕。"
+    },
+    {
+      "product": "SEESE 6-in-1 Pressure Washer Gun（高压水枪）",
+      "angle": "爽感清洁",
+      "duration_sec": 20,
+      "script_en": "This $36 gadget made my driveway look brand new. Watch this. No hose, no outlet — just charge and spray. Over 600,000 sold. Link in the cart.",
+      "shot_notes_cn": "脏地面全景 → 一冲即净的慢镜头 → 手持产品展示充电口 → 结尾价格字幕。"
+    }
+  ]
+}

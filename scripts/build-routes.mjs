@@ -29,7 +29,7 @@ const STATIC_PATHS = [
   "/finance-daily",
   "/money-lab",
   "/twitter",
-  "/columns/twitter",
+  "/tk-radar",
   "/external-links",
   "/aura-workbench",
   "/about",
