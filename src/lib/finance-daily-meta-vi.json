@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-12-finance-daily",
+      "date": "2026-12-12",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2026-12-12",
+      "description": "Đô la mạnh, kim loại quý giảm, cổ phiếu A phân hóa cấu trúc — cùng một logic là \"lãi suất Mỹ cao hơn và kéo dài hơn\". Trong ngày EUR/USD 1.0786 (-0.96%), USD/JPY 161.38, vàng 3726.83 (-2.53%), bạc 43.76 (-6.49%); chứng khoán Mỹ NVDA +1.56% dẫn đầu tăng, STAR 50 -2.82% dẫn đầu giảm. Biên bản Fed nghiêng về hawkish, biên bản ECB đang cân nhắc tăng lãi suất, Ngân hàng Trung ương Trung Quốc giữ nguyên LPR ở mức 3.00%.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-11-finance-daily",
       "date": "2026-12-11",
       "author": "瑞哥观势",
@@ -573,29 +593,6 @@
       ],
       "title": "Bản tin tài chính hằng ngày | 2026-11-12",
       "description": "Kỳ vọng tăng lãi suất đẩy EUR/USD trở lại dưới 1.11, vàng chịu áp lực trên vùng 4000 USD, trong khi các sự cố liên tiếp ở eo Hormuz trở thành biến số lớn nhất hôm nay. Đồng thời Wall Street Journal đưa tin hội đồng quản trị NVIDIA đang chuẩn bị bãi nhiệm Jensen Huang, nên rủi ro quản trị và kết quả kinh doanh ngày 17/11 được định giá cùng lúc.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-11-finance-daily",
-      "date": "2026-11-11",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô",
-        "Fed",
-        "Vàng",
-        "Địa chính trị"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hằng ngày | 2026-11-11",
-      "description": "CPI tháng 10 của Mỹ tăng 0,4% so với dự kiến, thống đốc Fed Waller tuyên bố có thể cần tăng lãi suất 50bp vào tháng 12, CME định giá xác suất tăng 25bp đạt 95,6%. Vàng giảm 2,41% về $4039/oz, bạc giảm 3,45%. NVDA giảm 5,54% với RSI chỉ 19,3, ở vùng quá bán. Houthis tấn công các cơ sở dầu Ả Rập Saudi, ba tàu chở dầu nổ trong eo Hormuz, trong khi Brent từng xuống dưới 90 USD vì thị trường đánh cược căng thẳng Iran hạ nhiệt.",
       "source": {
         "original": {
           "name": "瑞哥观势",

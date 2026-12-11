@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-12-finance-daily",
+      "date": "2026-12-12",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-12",
+      "description": "Dollar strong, precious metals lower, A-shares structurally divergent — all the same 'higher-for-longer US rates' logic. Today EUR/USD 1.0786 (-0.96%), USD/JPY 161.38, gold 3726.83 (-2.53%), silver 43.76 (-6.49%); in US equities NVDA +1.56% led, STAR 50 -2.82% lagged. Fed minutes skew hawkish, ECB minutes brew rate hikes, PBoC keeps LPR unchanged at 3.00%.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-11-finance-daily",
       "date": "2026-12-11",
       "author": "瑞哥观势",
@@ -573,29 +593,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-11-12",
       "description": "Rate hike expectations pushed EUR/USD back below 1.11 and left gold under pressure above $4000, while repeated incidents in the Strait of Hormuz became the biggest variable of the day. The Wall Street Journal also reported that NVIDIA's board is preparing to remove Jensen Huang, so governance risk and the 11/17 earnings are being priced at the same time.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-11-finance-daily",
-      "date": "2026-11-11",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics",
-        "Fed",
-        "Gold",
-        "Geopolitics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-11-11",
-      "description": "US October CPI came in at +0.4% m/m, above expectations, and Fed Governor Waller flagged a possible 50bp hike in December, with CME pricing a 25bp December move at 95.6%. Gold slumped 2.41% to $4039/oz and silver fell 3.45%, while NVDA dropped 5.54% with RSI at just 19.3, deep in oversold territory. Houthi strikes on Saudi oil facilities and tanker explosions in the Strait of Hormuz pushed Brent briefly below $90 as the market priced in de-escalation.",
       "source": {
         "original": {
           "name": "瑞哥观势",

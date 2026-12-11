@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-12-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-12",
+        "ja": "デイリー金融ブリーフ | 2026-12-12",
+        "vi": "Bản tin tài chính hằng ngày | 2026-12-12",
+        "zh-Hans": "每日财经简报 | 2026-12-12",
+        "zh-Hant": "每日財經簡報 | 2026-12-12"
+      },
+      "description": {
+        "en": "Dollar strong, precious metals lower, A-shares structurally divergent — all the same 'higher-for-longer US rates' logic. Today EUR/USD 1.0786 (-0.96%), USD/JPY 161.38, gold 3726.83 (-2.53%), silver 43.76 (-6.49%); in US equities NVDA +1.56% led, STAR 50 -2.82% lagged. Fed minutes skew hawkish, ECB minutes brew rate hikes, PBoC keeps LPR unchanged at 3.00%.",
+        "ja": "ドル高、貴金属安、中国A株は構造的に乖離——同じ論理が動いている。「米国金利はより高く、より長く」の再評価。本日の EUR/USD 1.0786（-0.96%）、USD/JPY 161.38、金 3726.83（-2.53%）、銀 43.76（-6.49%）。米国株は NVDA +1.56% が最高値、STAR市場50 は -2.82% が最大安。米国連邦準備理事会の議事録はタカ寄り、欧州中央銀行の議事録では利上げを協議、中国人民銀行は LPR 3.00% を据え置き。",
+        "vi": "Đô la mạnh, kim loại quý giảm, cổ phiếu A phân hóa cấu trúc — cùng một logic là \"lãi suất Mỹ cao hơn và kéo dài hơn\". Trong ngày EUR/USD 1.0786 (-0.96%), USD/JPY 161.38, vàng 3726.83 (-2.53%), bạc 43.76 (-6.49%); chứng khoán Mỹ NVDA +1.56% dẫn đầu tăng, STAR 50 -2.82% dẫn đầu giảm. Biên bản Fed nghiêng về hawkish, biên bản ECB đang cân nhắc tăng lãi suất, Ngân hàng Trung ương Trung Quốc giữ nguyên LPR ở mức 3.00%.",
+        "zh-Hans": "美元强、贵金属跌、A股结构分化——同一条「美国利率更高更久」的逻辑。当日 EUR/USD 1.0786（-0.96%）、USD/JPY 161.38、黄金 3726.83（-2.53%）、白银 43.76（-6.49%）；美股 NVDA +1.56% 领涨，科创50 -2.82% 领跌。美联储纪要偏鹰、ECB 纪要酝酿加息，中国央行维持 LPR 3.00% 不变。",
+        "zh-Hant": "美元強、貴金屬跌、A股結構分化——同一條「美國利率更高更久」的邏輯。當日 EUR/USD 1.0786（-0.96%）、USD/JPY 161.38、黃金 3726.83（-2.53%）、白銀 43.76（-6.49%）；美股 NVDA +1.56% 領漲，科創50 -2.82% 領跌。Fed 紀要偏鷹、ECB 紀要醞釀升息，中國央行維持 LPR 3.00% 不變。"
+      },
+      "date": "2026-12-12",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-11-finance-daily",
       "title": {
         "en": "Daily Finance Briefing | 2026-12-11",
