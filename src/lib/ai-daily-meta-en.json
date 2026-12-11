@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-12-ai-daily",
+      "date": "2026-12-12",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI Releases Flagship Model GPT-6.3 Astra; Anthropic Raises Automated Research Risk Rating to Uncertain",
+      "description": "OpenAI releases GPT-6.3 Astra, which scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, at roughly one-tenth the per-task cost of Fable. Anthropic raises the catastrophic-risk rating for automated AI research from low to uncertain after its internal Model 7 crossed the warning threshold.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-11-ai-daily",
       "date": "2026-12-11",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Google Ships Gemini Decisions API and Gemini Decision 1 for Fast Multimodal Closed-Set Decisions",
       "description": "Google launched the Gemini Decisions API, powered by Gemini Decision 1, which can score up to 1000 multimodal closed-set questions in 150-250ms end to end. Baidu simultaneously released ERNIE 5.5 Flash Preview with 280B total parameters, 14B active, 1M context, and open weights by November 25.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-11-ai-daily",
-      "date": "2026-11-11",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google DeepMind Releases Gemini 4 Carbon Frontier Model",
-      "description": "Google DeepMind officially opened Gemini 4 Carbon to developers, enterprises, scientists and general users, positioning it as its strongest frontier model focused on cybersecurity capabilities and long-horizon agent workflows across complex knowledge work, software engineering and scientific reasoning. On the same day MiniMax released the open-weight image generation model H3-Image, which produces 4K images in 10 seconds.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

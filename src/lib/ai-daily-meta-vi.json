@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-12-ai-daily",
+      "date": "2026-12-12",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI ra mắt mô hình flagship GPT-6.3 Astra, Anthropic nâng mức rủi ro nghiên cứu AI tự động lên uncertain",
+      "description": "OpenAI ra mắt GPT-6.3 Astra, điểm Terminal-Bench 4.1 cao hơn Gemini 4 Neon và Claude Fable 5.2, chi phí mỗi tác vụ chỉ khoảng một phần mười của Fable. Anthropic nâng xếp hạng rủi ro thảm họa của nghiên cứu AI tự động từ low lên uncertain vì Model 7 nội bộ đã vượt qua ngưỡng cảnh báo.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-11-ai-daily",
       "date": "2026-12-11",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Google ra mắt Gemini Decisions API và Gemini Decision 1, chuyên quyết định đóng đa phương thức tốc độ cao",
       "description": "Google giới thiệu Gemini Decisions API do Gemini Decision 1 dẫn dắt, có thể chấm tối đa 1000 câu hỏi đóng đa phương thức trong 150-250ms. Cùng ngày Baidu tung ERNIE 5.5 Flash Preview với 280B tham số tổng, 14B kích hoạt, 1M context, mở trọng số trước ngày 25/11.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-11-ai-daily",
-      "date": "2026-11-11",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google DeepMind phát hành mô hình tiền tuyến Gemini 4 Carbon",
-      "description": "Google DeepMind chính thức mở Gemini 4 Carbon cho các nhà phát triển, doanh nghiệp, nhà khoa học và người dùng phổ thông, định vị đây là mô hình tiền tuyến mạnh nhất của họ, tập trung vào năng lực an ninh mạng và quy trình làm việc của agent dài hạn trong tri thức phức tạp, kỹ thuật phần mềm và suy luận khoa học. Cùng ngày, MiniMax phát hành mô hình tạo ảnh mã nguồn mở H3-Image, tạo ảnh 4K trong 10 giây.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

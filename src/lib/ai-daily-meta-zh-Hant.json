@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-12-ai-daily",
+      "date": "2026-12-12",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI 發布旗艦模型 GPT-6.3 Astra，Anthropic 把自動化研究風險上調至 uncertain",
+      "description": "OpenAI 發布 GPT-6.3 Astra，Terminal-Bench 4.1 得分高於 Gemini 4 Neon 和 Claude Fable 5.2，單任務成本約為 Fable 的十分之一。Anthropic 因內部 Model 7 越過預警門檻，將自動化 AI 研究災難性風險評級從 low 上調至 uncertain。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-11-ai-daily",
       "date": "2026-12-11",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Google 發布 Gemini Decisions API 與 Gemini Decision 1 模型，專注快速多模態封閉式決策",
       "description": "Google 推出由 Gemini Decision 1 驅動的 Gemini Decisions API，可在 150-250ms 延遲內一次性評估最多 1000 道多模態封閉題。百度同步發布 ERNIE 5.5 Flash Preview，總參數 280B、激活 14B、支援 1M 上下文，權重將於 11 月 25 日前開源。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-11-ai-daily",
-      "date": "2026-11-11",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google DeepMind 發布 Gemini 4 Carbon 前沿模型",
-      "description": "Google DeepMind 正式向開發者、企業、科學家和普通用戶開放 Gemini 4 Carbon，定位為其最強前沿模型，主打網路安全能力與複雜知識工作、軟體工程、科學推理中的長程智慧體工作流。同日 MiniMax 發布開源圖像生成模型 H3-Image，10 秒內生成 4K 圖像。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

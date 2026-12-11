@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-12-ai-daily",
+      "date": "2026-12-12",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI 新型最上位モデル GPT-6.3 Astra を発表、Anthropic は自動化研究リスクを uncertain へ引き上げ",
+      "description": "OpenAI が GPT-6.3 Astra を発表。Terminal-Bench 4.1 のスコアは Gemini 4 Neon と Claude Fable 5.2 を上回り、タスクあたりのコストは約 1/10。Anthropic は内部の Model 7 が警戒閾値を超えたことを受け、自動化 AI 研究の壊滅的リスク評価を low から uncertain へ引き上げた。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-11-ai-daily",
       "date": "2026-12-11",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Google、Gemini Decisions API と Gemini Decision 1 を発表。高速なマルチモーダル閉鎖型判断にFocus",
       "description": "Google が Gemini Decision 1 で動く Gemini Decisions API を発表。150-250ms のレイテンシで最大1000件のマルチモーダルな設問を一度に評価できる。同日 Baidu は ERNIE 5.5 Flash Preview を公開し、総パラメータ 280B、有効 14B、1M コンテキスト対応、11月25日までに重みを公開予定。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-11-ai-daily",
-      "date": "2026-11-11",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google DeepMind、Gemini 4 Carbon フロンティアモデルを発表",
-      "description": "Google DeepMind が Gemini 4 Carbon を開発者、企業、科学者、一般ユーザー向けに正式に公開した。最強のフロンティアモデルとして位置づけ、サイバーセキュリティ能力と複雑な知識業務、ソフトウェア開発、科学推論における長期のエージェントワークフローを主打つ。同じ日に MiniMax は 10 秒で 4K 画像を生成するオープンウェイト画像生成モデル H3-Image をリリースした。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

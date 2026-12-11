@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-12-ai-daily",
+      "title": {
+        "en": "OpenAI Releases Flagship Model GPT-6.3 Astra; Anthropic Raises Automated Research Risk Rating to Uncertain",
+        "ja": "OpenAI 新型最上位モデル GPT-6.3 Astra を発表、Anthropic は自動化研究リスクを uncertain へ引き上げ",
+        "vi": "OpenAI ra mắt mô hình flagship GPT-6.3 Astra, Anthropic nâng mức rủi ro nghiên cứu AI tự động lên uncertain",
+        "zh-Hans": "OpenAI 发布旗舰模型 GPT-6.3 Astra，Anthropic 把自动化研究风险上调至 uncertain",
+        "zh-Hant": "OpenAI 發布旗艦模型 GPT-6.3 Astra，Anthropic 把自動化研究風險上調至 uncertain"
+      },
+      "description": {
+        "en": "OpenAI releases GPT-6.3 Astra, which scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, at roughly one-tenth the per-task cost of Fable. Anthropic raises the catastrophic-risk rating for automated AI research from low to uncertain after its internal Model 7 crossed the warning threshold.",
+        "ja": "OpenAI が GPT-6.3 Astra を発表。Terminal-Bench 4.1 のスコアは Gemini 4 Neon と Claude Fable 5.2 を上回り、タスクあたりのコストは約 1/10。Anthropic は内部の Model 7 が警戒閾値を超えたことを受け、自動化 AI 研究の壊滅的リスク評価を low から uncertain へ引き上げた。",
+        "vi": "OpenAI ra mắt GPT-6.3 Astra, điểm Terminal-Bench 4.1 cao hơn Gemini 4 Neon và Claude Fable 5.2, chi phí mỗi tác vụ chỉ khoảng một phần mười của Fable. Anthropic nâng xếp hạng rủi ro thảm họa của nghiên cứu AI tự động từ low lên uncertain vì Model 7 nội bộ đã vượt qua ngưỡng cảnh báo.",
+        "zh-Hans": "OpenAI 发布 GPT-6.3 Astra，Terminal-Bench 4.1 得分高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本约为 Fable 的十分之一。Anthropic 因内部 Model 7 越过预警阈值，将自动化 AI 研究灾难性风险评级从 low 上调至 uncertain。",
+        "zh-Hant": "OpenAI 發布 GPT-6.3 Astra，Terminal-Bench 4.1 得分高於 Gemini 4 Neon 和 Claude Fable 5.2，單任務成本約為 Fable 的十分之一。Anthropic 因內部 Model 7 越過預警門檻，將自動化 AI 研究災難性風險評級從 low 上調至 uncertain。"
+      },
+      "date": "2026-12-12",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-11-ai-daily",
       "title": {
         "en": "Nvidia's risk factors grow from 3 to 11, Claude Duet drops its waitlist",
