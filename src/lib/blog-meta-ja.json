@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-11-zhang-yiming-sig-wang-qiong-investor",
+      "date": "2026-12-11",
+      "author": "瑞哥观势",
+      "tags": [
+        "Founder stories",
+        "Venture capital",
+        "Zhang Yiming",
+        "ByteDance",
+        "Fundraising environment"
+      ],
+      "categories": [],
+      "title": "張一鳴の背後にある「恩人」の物語には3つの嘘がある",
+      "description": "張一鳴は約1050億米ドルの純資産でアジア一の富豪になった。しかし中国語圏で最も広まっているその物語の版には3つの事実誤りがある。テンセントの買収申し出は存在しない（2016年に張一鳴自身が社内メールで否定した）、Aラウンドは500万ドルではなく100万ドル、そして15000倍のリターンは現金化されたことのない帳簿上の数字だ（ByteDanceは未上場）。本稿は全ての項目を検証した上で、王瓊がSIG海納アジアで行った3つの正しい手と、経営者への3つの判断、そしてドルVCの中国撤退が今年の資金調達に何をもたらすかをdoseで語る。"
+    },
+    {
       "slug": "2026-12-10-game-anything-ai-game-factory",
       "date": "2026-12-10",
       "author": "瑞哥观势",

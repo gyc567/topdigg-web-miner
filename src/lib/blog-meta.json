@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "slug": "2026-12-11-zhang-yiming-sig-wang-qiong-investor",
+      "title": {
+        "en": "Behind Asia's richest man: three things the famous mentor story gets wrong",
+        "ja": "張一鳴の背後にある「恩人」の物語には3つの嘘がある",
+        "vi": "Sau lưng người giàu nhất châu Á, ba điều sai trong câu chuyện người quen biên được kể nhiều nhất",
+        "zh-Hans": "张一鸣登顶亚洲首富背后，那段流传最广的贵人故事有三处是假的",
+        "zh-Hant": "亞洲首富背後，那段貴人故事有三處是假的"
+      },
+      "description": {
+        "en": "Zhang Yiming topped Asia's richest list with a net worth of about 105 billion USD. But the version of this story that circulates most widely online has three factual errors: there was no Tencent acquisition offer (Zhang Yiming himself denied it by internal email in 2016), the Series A was 1 million USD rather than 5 million, and the 15,000x return is a paper figure that has never been realized because ByteDance has never gone public. This article verifies every claim, then rebuilds the story around what SIG Asia's Wang Qiong actually did right: three moves, and three judgments for business owners, plus why dollar VC is now leaving China and what that means for the capital you can raise this year.",
+        "ja": "張一鳴は約1050億米ドルの純資産でアジア一の富豪になった。しかし中国語圏で最も広まっているその物語の版には3つの事実誤りがある。テンセントの買収申し出は存在しない（2016年に張一鳴自身が社内メールで否定した）、Aラウンドは500万ドルではなく100万ドル、そして15000倍のリターンは現金化されたことのない帳簿上の数字だ（ByteDanceは未上場）。本稿は全ての項目を検証した上で、王瓊がSIG海納アジアで行った3つの正しい手と、経営者への3つの判断、そしてドルVCの中国撤退が今年の資金調達に何をもたらすかをdoseで語る。",
+        "vi": "Zhang Yiming đạt khoảng 105 tỷ USD và trở thành người giàu nhất châu Á. Nhưng phiên bản câu chuyện được lưu hành rộng rãi nhất trên internet Trung Quốc có ba lỗi thực tế: không có lời mời mua lại từ Tencent (năm 2016 chính Zhang Yiming đã gửi email nội bộ phủ nhận), vòng A là 1 triệu USD chứ không phải 5 triệu, và mức hoàn vốn 15.000 lần chỉ là con số trên giấy chưa bao giờ được hiện thực hoá vì ByteDance chưa bao giờ niêm yết. Bài viết này kiểm chứng từng chi tiết, sau đó dựng lại câu chuyện quanh những gì Wang Qiong của SIG Asia thực sự làm đúng: ba nước đi, ba nhận định dành cho các ông chủ, và lý do dollar VC đang rút khỏi Trung Quốc kéo theo gì cho số vốn bạn gọi được trong năm nay.",
+        "zh-Hans": "张一鸣2026年9月以1050亿美元身家登顶亚洲首富。但中文互联网流传最广的那版故事有三处硬伤：腾讯收购邀约不存在（2016年是张一鸣本人发内部邮件否认）、A轮并非500万美元而是100万美元、15000倍回报是账面数字不是到账的钱。本文逐条核查后重建这段故事：SIG海纳亚洲王琼真正做对的三个动作，以及对当下老板的三条判断——稀缺的不是资本而是在所有人拒绝时还愿意听完的能力；真实结构是连续创业者在同一家机构里被反复验证而非遇到贵人；美元VC正在退场，美元基金在华投资金额五年萎缩84%，国资渗透率达44.55%，找融资的窗口和定价权都在重排。",
+        "zh-Hant": "張一鳴2026年9月以1050億美元身家登頂亞洲首富。但中文網際網路流傳最廣的那版故事有三處硬傷：騰訊收購邀約不存在（2016年是張一鳴本人發內部郵件否認）、A輪並非500萬美元而是100萬美元、15000倍回報是帳面數字不是到帳的錢。本文逐條覈查後重建這段故事：SIG海納亞洲王瓊真正做對的三個動作，以及對當下老闆的三條判斷：稀缺的不是資本而是在所有人拒絕時還願意聽完的能力；真實結構是連續創業者在同一家機構裡被反覆驗證而非遇到貴人；美元VC正在退場，美元基金在華投資金額五年萎縮84%，國資滲透率達44.55%，找融資的視窗和定價權都在重排。"
+      },
+      "date": "2026-12-11",
+      "author": "瑞哥观势",
+      "tags": [
+        "Founder stories",
+        "Venture capital",
+        "Zhang Yiming",
+        "ByteDance",
+        "Fundraising environment"
+      ],
+      "categories": []
+    },
+    {
       "slug": "2026-12-10-game-anything-ai-game-factory",
       "title": {
         "en": "The barrier to AI-made games is not generation, but proving the game runs by the rules",

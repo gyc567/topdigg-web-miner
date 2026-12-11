@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-11-zhang-yiming-sig-wang-qiong-investor",
+      "date": "2026-12-11",
+      "author": "瑞哥观势",
+      "tags": [
+        "Founder stories",
+        "Venture capital",
+        "Zhang Yiming",
+        "ByteDance",
+        "Fundraising environment"
+      ],
+      "categories": [],
+      "title": "Sau lưng người giàu nhất châu Á, ba điều sai trong câu chuyện người quen biên được kể nhiều nhất",
+      "description": "Zhang Yiming đạt khoảng 105 tỷ USD và trở thành người giàu nhất châu Á. Nhưng phiên bản câu chuyện được lưu hành rộng rãi nhất trên internet Trung Quốc có ba lỗi thực tế: không có lời mời mua lại từ Tencent (năm 2016 chính Zhang Yiming đã gửi email nội bộ phủ nhận), vòng A là 1 triệu USD chứ không phải 5 triệu, và mức hoàn vốn 15.000 lần chỉ là con số trên giấy chưa bao giờ được hiện thực hoá vì ByteDance chưa bao giờ niêm yết. Bài viết này kiểm chứng từng chi tiết, sau đó dựng lại câu chuyện quanh những gì Wang Qiong của SIG Asia thực sự làm đúng: ba nước đi, ba nhận định dành cho các ông chủ, và lý do dollar VC đang rút khỏi Trung Quốc kéo theo gì cho số vốn bạn gọi được trong năm nay."
+    },
+    {
       "slug": "2026-12-10-game-anything-ai-game-factory",
       "date": "2026-12-10",
       "author": "瑞哥观势",

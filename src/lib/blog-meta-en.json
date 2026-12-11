@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-11-zhang-yiming-sig-wang-qiong-investor",
+      "date": "2026-12-11",
+      "author": "瑞哥观势",
+      "tags": [
+        "Founder stories",
+        "Venture capital",
+        "Zhang Yiming",
+        "ByteDance",
+        "Fundraising environment"
+      ],
+      "categories": [],
+      "title": "Behind Asia's richest man: three things the famous mentor story gets wrong",
+      "description": "Zhang Yiming topped Asia's richest list with a net worth of about 105 billion USD. But the version of this story that circulates most widely online has three factual errors: there was no Tencent acquisition offer (Zhang Yiming himself denied it by internal email in 2016), the Series A was 1 million USD rather than 5 million, and the 15,000x return is a paper figure that has never been realized because ByteDance has never gone public. This article verifies every claim, then rebuilds the story around what SIG Asia's Wang Qiong actually did right: three moves, and three judgments for business owners, plus why dollar VC is now leaving China and what that means for the capital you can raise this year."
+    },
+    {
       "slug": "2026-12-10-game-anything-ai-game-factory",
       "date": "2026-12-10",
       "author": "瑞哥观势",
