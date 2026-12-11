@@ -49,6 +49,16 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://topdigg.com/blog/2026-12-11-zhang-yiming-sig-wang-qiong-investor</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/blog/2026-12-10-game-anything-ai-game-factory</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://topdigg.com/blog/2026-12-09-nano-banana-3-image-editing-arbitrage</loc>
     <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
@@ -1243,6 +1253,14 @@
   <url>
     <loc>https://topdigg.com/twitter/yangyi-twitter-analysis-2026-04-16</loc>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/ai-daily/2026-12-11-ai-daily</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/ai-daily/2026-12-10-ai-daily</loc>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://topdigg.com/ai-daily/2026-12-09-ai-daily</loc>
