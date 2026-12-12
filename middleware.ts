@@ -27,6 +27,7 @@ const VALID_ROUTES = new Set([
   "/money-lab",
   "/aura-workbench",
   "/twitter",
+  "/tk-radar",
   "/columns",
   "/external-links",
   "/about",
