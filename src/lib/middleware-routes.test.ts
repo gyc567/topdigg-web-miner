@@ -26,9 +26,22 @@ function extractValidRoutes(): string[] {
   return [...src.slice(start, end).matchAll(/"([^"]+)"/g)].map((m) => m[1]);
 }
 
+function extractStaticPaths(): string[] {
+  const src = fs.readFileSync(
+    path.join(projectRoot, "scripts/build-routes.mjs"),
+    "utf8"
+  );
+  const start = src.indexOf("const STATIC_PATHS = [");
+  expect(start).toBeGreaterThan(-1);
+  const end = src.indexOf("];", start);
+  expect(end).toBeGreaterThan(start);
+  return [...src.slice(start, end).matchAll(/"([^"]+)"/g)].map((m) => m[1]);
+}
+
 describe("middleware VALID_ROUTES 与 App 路由一致", () => {
   const appRoutes = extractAppRoutes();
   const validRoutes = extractValidRoutes();
+  const staticPaths = extractStaticPaths();
 
   it("App.tsx 至少注册了一条路由", () => {
     expect(appRoutes.length).toBeGreaterThan(0);
@@ -45,4 +58,11 @@ describe("middleware VALID_ROUTES 与 App 路由一致", () => {
   it("/tk-radar 在 middleware 白名单中（2026-12-12 死链回归）", () => {
     expect(validRoutes).toContain("/tk-radar");
   });
+
+  it.each(staticPaths)(
+    "预渲染路径 %s 在 middleware 白名单中（否则线上 404，预渲染产物白生成）",
+    (path) => {
+      expect(validRoutes).toContain(path);
+    }
+  );
 });
