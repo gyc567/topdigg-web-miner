@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-13-ai-daily",
+      "date": "2026-12-13",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI 发布 GPT-6.3 Astra，同一天营收目标被曝大面积未达成",
+      "description": "OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，单任务成本大幅降低、速度提升约 25%，新增 24 小时持久推理与原生音视频理解。同一天《华尔街日报》曝出 OpenAI 11 月营收目标大面积未达成，企业产品销售额低于目标 42%。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-12-ai-daily",
       "date": "2026-12-12",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "NVIDIA 突然换帅：黄仁勋辞任 CEO，CFO 临时接任",
       "description": "NVIDIA 董事会宣布黄仁勋即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 出任临时 CEO 并启动继任遴选。同日 Anthropic 官宣 IPO，Google DeepMind 发布 Gemini 4 Hydrogen，AI 巨头的人事与资本动作在同一窗口叠加。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-12-ai-daily",
-      "date": "2026-11-12",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策",
-      "description": "Google 推出由 Gemini Decision 1 驱动的 Gemini Decisions API，可在 150-250ms 延迟内一次性评估最多 1000 道多模态封闭题。百度同步发布 ERNIE 5.5 Flash Preview，总参数 280B、激活 14B、支持 1M 上下文，权重将于 11 月 25 日前开源。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-13-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-13",
+        "ja": "デイリー金融ブリーフ | 2026-12-13",
+        "vi": "Bản tin tài chính hàng ngày | 2026-12-13",
+        "zh-Hans": "每日财经简报 | 2026-12-13",
+        "zh-Hant": "每日財經簡報 | 2026-12-13"
+      },
+      "description": {
+        "en": "Weekend edition: the three mega-cap tech stocks diverged, the STAR 50 was hammered -2.82%, and gold and silver fell together. Today EUR/USD 1.0784 (-0.98%), USD/JPY 161.39, gold 3732.21 (-2.39%), silver 43.85 (-6.30%); AAPL 338.65, TSLA 349.17, NVDA 127.53. Fed minutes skew hawkish and push rate-hike expectations into 2027, BofA advises buying risk assets only after money flows out; PBoC keeps LPR unchanged for a 14th straight month.",
+        "ja": "週末発行版：米国大手テック3株は分歧、STAR市場50は 2.82% 下落、金銀とも大きく売り。先日の EUR/USD 1.0784（-0.98%）、USD/JPY 161.39、金 3732.21（-2.39%）、銀 43.85（-6.30%）。AAPL 338.65、TSLA 349.17、NVDA 127.53。米国連邦準備理事会の議事録はタカ寄りで利上げ観測を 2027 年まで延長し、米銀は資金流出後にリスク資産を買うよう助言。中国人民銀行の LPR は 14 か月連続で据え置き。",
+        "vi": "Bản cuối tuần: ba cổ phiếu công nghệ lớn của Mỹ phân hóa, chỉ số STAR 50 giảm mạnh 2.82%, vàng bạc cùng lao dốc. Cùng ngày EUR/USD 1.0784 (-0.98%), USD/JPY 161.39, vàng 3732.21 (-2.39%), bạc 43.85 (-6.30%); AAPL 338.65, TSLA 349.17, NVDA 127.53. Biên bản Fed mang tính diều hâu và kéo dài kỳ vọng tăng lãi suất sang năm 2027, BofA khuyên chờ dòng vốn rút ra rồi mới mua tài sản rủi ro; LPR của Ngân hàng Trung Quốc giữ nguyên trong 14 tháng liên tiếp.",
+        "zh-Hans": "周末版：美股三大科技股分化、科创50重挫2.82%、黄金白银同步大跌。当日 EUR/USD 1.0784（-0.98%）、USD/JPY 161.39、黄金 3732.21（-2.39%）、白银 43.85（-6.30%）；AAPL 338.65、TSLA 349.17、NVDA 127.53。美联储纪要偏鹰并把加息预期延伸到2027年，美银建议等资金流出后再买风险资产；中国央行 LPR 连续14个月不变。",
+        "zh-Hant": "週末版：美股三大科技股分化、科創50重挫2.82%、黃金白銀同步大跌。當日 EUR/USD 1.0784（-0.98%）、USD/JPY 161.39、黃金 3732.21（-2.39%）、白銀 43.85（-6.30%）；AAPL 338.65、TSLA 349.17、NVDA 127.53。聯準會紀要偏鷹並把升息預期延伸到2027年，美銀建議等資金流出後再買風險資產；中國央行 LPR 連續14個月不變。"
+      },
+      "date": "2026-12-13",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-12-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-12",

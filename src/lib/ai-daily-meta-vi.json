@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-13-ai-daily",
+      "date": "2026-12-13",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI ra mắt GPT-6.3 Astra, cùng ngày mục tiêu doanh thu bị phát hiện không đạt trên diện rộng",
+      "description": "OpenAI ra mắt mô hình flagship GPT-6.3 Astra đúng ngày thành lập lần thứ 11, chi phí mỗi tác vụ giảm mạnh, tốc độ tăng khoảng 25%, bổ sung suy luận bền vững 24 giờ và khả năng hiểu âm thanh hình ảnh gốc. Cùng ngày, The Wall Street Journal tiết lộ mục tiêu doanh thu tháng 11 của OpenAI không đạt trên diện rộng, doanh số bán sản phẩm doanh nghiệp thấp hơn mục tiêu 42%.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-12-ai-daily",
       "date": "2026-12-12",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "NVIDIA đổi hướng: Jensen Huang từ chức CEO, CFO tiếp quản",
       "description": "Hội đồng quản trị NVIDIA thông báo Jensen Huang lập tức từ chức chủ tịch, CEO và thành viên HĐQT, CFO Colette Kress được bổ nhiệm làm CEO tạm thời trong khi cuộc tìm người kế nhiệm bắt đầu. Cùng ngày đó, Anthropic công bố IPO và Google DeepMind phát hành Gemini 4 Hydrogen.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-12-ai-daily",
-      "date": "2026-11-12",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google ra mắt Gemini Decisions API và Gemini Decision 1, chuyên quyết định đóng đa phương thức tốc độ cao",
-      "description": "Google giới thiệu Gemini Decisions API do Gemini Decision 1 dẫn dắt, có thể chấm tối đa 1000 câu hỏi đóng đa phương thức trong 150-250ms. Cùng ngày Baidu tung ERNIE 5.5 Flash Preview với 280B tham số tổng, 14B kích hoạt, 1M context, mở trọng số trước ngày 25/11.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

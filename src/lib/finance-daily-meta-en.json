@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-13-finance-daily",
+      "date": "2026-12-13",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-13",
+      "description": "Weekend edition: the three mega-cap tech stocks diverged, the STAR 50 was hammered -2.82%, and gold and silver fell together. Today EUR/USD 1.0784 (-0.98%), USD/JPY 161.39, gold 3732.21 (-2.39%), silver 43.85 (-6.30%); AAPL 338.65, TSLA 349.17, NVDA 127.53. Fed minutes skew hawkish and push rate-hike expectations into 2027, BofA advises buying risk assets only after money flows out; PBoC keeps LPR unchanged for a 14th straight month.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-12-finance-daily",
       "date": "2026-12-12",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-11-13",
       "description": "Jensen Huang's resignation as Nvidia CEO is the biggest variable in global markets today. NVDA fell 4.34% with RSI at 26 (oversold), yet the analyst consensus target still sits 71.7% above spot. USD/JPY at 159.83, NY Fed President Williams' hawkish remarks pushed the 2-year Treasury yield to 4.892%, and gold retreated to $3,884/oz.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-12-finance-daily",
-      "date": "2026-11-12",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-11-12",
-      "description": "Rate hike expectations pushed EUR/USD back below 1.11 and left gold under pressure above $4000, while repeated incidents in the Strait of Hormuz became the biggest variable of the day. The Wall Street Journal also reported that NVIDIA's board is preparing to remove Jensen Huang, so governance risk and the 11/17 earnings are being priced at the same time.",
       "source": {
         "original": {
           "name": "瑞哥观势",

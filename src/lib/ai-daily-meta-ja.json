@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-13-ai-daily",
+      "date": "2026-12-13",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI が GPT-6.3 Astra を発表、創業11周年当日に売上目標が大面積に未達と判明",
+      "description": "OpenAI は創業11周年当日に旗艦モデル GPT-6.3 Astra を発表。1タスクあたりのコストが大幅に低下し、速度は約25%向上、24時間の持続的推論とネイティブな音声・動画理解を追加した。一方同じ日、『ウォール・ストリート・ジャーナル』により OpenAI の11月の売上目標がほぼ全面的に未達で、企業製品の売上高は目標を下回ると報じられた。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-12-ai-daily",
       "date": "2026-12-12",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "NVIDIA 突然の陣容交代：ジェンセン・ファングが CEO を退任、CFO が代行",
       "description": "NVIDIA 取締役会はジェンセン・ファングが即日、社長兼CEO 兼取締役を退任し、CFO のコレット・クレスが後任指名の手続きを開始する形で interim CEO に就任したと発表しました。同じ日に Anthropic が IPO を発表し、Google DeepMind は Gemini 4 Hydrogen をリリースしました。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-12-ai-daily",
-      "date": "2026-11-12",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google、Gemini Decisions API と Gemini Decision 1 を発表。高速なマルチモーダル閉鎖型判断にFocus",
-      "description": "Google が Gemini Decision 1 で動く Gemini Decisions API を発表。150-250ms のレイテンシで最大1000件のマルチモーダルな設問を一度に評価できる。同日 Baidu は ERNIE 5.5 Flash Preview を公開し、総パラメータ 280B、有効 14B、1M コンテキスト対応、11月25日までに重みを公開予定。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-13-finance-daily",
+      "date": "2026-12-13",
+      "author": "瑞哥观势",
+      "tags": [
+        "Tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Tin tài chính"
+      ],
+      "title": "Bản tin tài chính hàng ngày | 2026-12-13",
+      "description": "Bản cuối tuần: ba cổ phiếu công nghệ lớn của Mỹ phân hóa, chỉ số STAR 50 giảm mạnh 2.82%, vàng bạc cùng lao dốc. Cùng ngày EUR/USD 1.0784 (-0.98%), USD/JPY 161.39, vàng 3732.21 (-2.39%), bạc 43.85 (-6.30%); AAPL 338.65, TSLA 349.17, NVDA 127.53. Biên bản Fed mang tính diều hâu và kéo dài kỳ vọng tăng lãi suất sang năm 2027, BofA khuyên chờ dòng vốn rút ra rồi mới mua tài sản rủi ro; LPR của Ngân hàng Trung Quốc giữ nguyên trong 14 tháng liên tiếp.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-12-finance-daily",
       "date": "2026-12-12",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hằng ngày | 2026-11-13",
       "description": "Việc Jensen Huang từ chức CEO Nvidia là biến số lớn nhất của thị trường toàn cầu hôm nay. NVDA giảm 4,34%, RSI rơi về 26 (quá bán), nhưng giá mục tiêu trung bình của analyst vẫn cao hơn giá thị trường 71,7%. USD/JPY ở 159,83, phát biểu diều hành khiêm tốn của Chủ tịch Fed New York Williams đẩy lợi suất trái phiếu 2 năm lên 4,892%, vàng giảm về 3.884 USD/oz.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-12-finance-daily",
-      "date": "2026-11-12",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hằng ngày | 2026-11-12",
-      "description": "Kỳ vọng tăng lãi suất đẩy EUR/USD trở lại dưới 1.11, vàng chịu áp lực trên vùng 4000 USD, trong khi các sự cố liên tiếp ở eo Hormuz trở thành biến số lớn nhất hôm nay. Đồng thời Wall Street Journal đưa tin hội đồng quản trị NVIDIA đang chuẩn bị bãi nhiệm Jensen Huang, nên rủi ro quản trị và kết quả kinh doanh ngày 17/11 được định giá cùng lúc.",
       "source": {
         "original": {
           "name": "瑞哥观势",

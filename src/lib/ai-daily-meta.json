@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-13-ai-daily",
+      "title": {
+        "en": "OpenAI Releases GPT-6.3 Astra; Same Day, Revenue Targets Missed Across the Board",
+        "ja": "OpenAI が GPT-6.3 Astra を発表、創業11周年当日に売上目標が大面積に未達と判明",
+        "vi": "OpenAI ra mắt GPT-6.3 Astra, cùng ngày mục tiêu doanh thu bị phát hiện không đạt trên diện rộng",
+        "zh-Hans": "OpenAI 发布 GPT-6.3 Astra，同一天营收目标被曝大面积未达成",
+        "zh-Hant": "OpenAI 發布 GPT-6.3 Astra，同一天營收目標被曝大面積未達成"
+      },
+      "description": {
+        "en": "OpenAI released its flagship model GPT-6.3 Astra on the company's 11th anniversary, cutting per-task cost sharply and boosting speed by about 25%, while adding persistent reasoning up to 24 hours and native audio-video understanding. The same day, The Wall Street Journal revealed that OpenAI missed most of its November revenue targets, with enterprise product sales 42% below goal.",
+        "ja": "OpenAI は創業11周年当日に旗艦モデル GPT-6.3 Astra を発表。1タスクあたりのコストが大幅に低下し、速度は約25%向上、24時間の持続的推論とネイティブな音声・動画理解を追加した。一方同じ日、『ウォール・ストリート・ジャーナル』により OpenAI の11月の売上目標がほぼ全面的に未達で、企業製品の売上高は目標を下回ると報じられた。",
+        "vi": "OpenAI ra mắt mô hình flagship GPT-6.3 Astra đúng ngày thành lập lần thứ 11, chi phí mỗi tác vụ giảm mạnh, tốc độ tăng khoảng 25%, bổ sung suy luận bền vững 24 giờ và khả năng hiểu âm thanh hình ảnh gốc. Cùng ngày, The Wall Street Journal tiết lộ mục tiêu doanh thu tháng 11 của OpenAI không đạt trên diện rộng, doanh số bán sản phẩm doanh nghiệp thấp hơn mục tiêu 42%.",
+        "zh-Hans": "OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，单任务成本大幅降低、速度提升约 25%，新增 24 小时持久推理与原生音视频理解。同一天《华尔街日报》曝出 OpenAI 11 月营收目标大面积未达成，企业产品销售额低于目标 42%。",
+        "zh-Hant": "OpenAI 在成立 11 週年當天發布旗艦模型 GPT-6.3 Astra，單任務成本大幅降低、速度提升約 25%，新增 24 小時持久推理與原生音視頻理解。同一天《華爾街日報》曝出 OpenAI 11 月營收目標大面積未達成，企業產品銷售額低於目標 42%。"
+      },
+      "date": "2026-12-13",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-12-ai-daily",
       "title": {
         "en": "OpenAI Releases Flagship Model GPT-6.3 Astra; Anthropic Raises Automated Research Risk Rating to Uncertain",
