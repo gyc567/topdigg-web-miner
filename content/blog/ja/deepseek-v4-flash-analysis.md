@@ -468,7 +468,7 @@ arXiv 2607.06906 論文の Harness 効果理論と組み合わせると：
 - [DeepSeek V4 Flash 0731 on Artificial Analysis](https://artificialanalysis.ai/models/deepseek-v4-flash#price-cost)
 - [DeepSeek 公式サイト](https://www.deepseek.com)
 - [DeepSeek V4 Flash on Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731)
-- [Artificial Analysis Intelligence Index Methodology](/methodology/intelligence-benchmarking)
+- [Artificial Analysis Intelligence Index Methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
 - [MIT License](https://opensource.org/license/mit)
 
 ---

@@ -32,6 +32,9 @@ const VALID_ROUTES = new Set([
   "/external-links",
   "/about",
   "/privacy",
+  // 预渲染静态页（scripts/build-routes.mjs STATIC_PATHS）
+  "/contact",
+  "/notfound",
   "/creators",
   "/creators/join",
   "/creators/submit",
