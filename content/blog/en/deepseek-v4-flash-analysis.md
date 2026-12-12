@@ -468,7 +468,7 @@ Assuming an enterprise processes 10 million tokens per day:
 - [DeepSeek V4 Flash 0731 on Artificial Analysis](https://artificialanalysis.ai/models/deepseek-v4-flash#price-cost)
 - [DeepSeek Official Website](https://www.deepseek.com)
 - [DeepSeek V4 Flash on Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731)
-- [Artificial Analysis Intelligence Index Methodology](/methodology/intelligence-benchmarking)
+- [Artificial Analysis Intelligence Index Methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
 - [MIT License](https://opensource.org/license/mit)
 
 ---

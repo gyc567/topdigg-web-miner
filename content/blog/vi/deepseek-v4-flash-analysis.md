@@ -468,7 +468,7 @@ Giả sử một doanh nghiệp xử lý 10 triệu tokens mỗi ngày:
 - [DeepSeek V4 Flash 0731 trên Artificial Analysis](https://artificialanalysis.ai/models/deepseek-v4-flash#price-cost)
 - [Trang Web Chính Thức Của DeepSeek](https://www.deepseek.com)
 - [DeepSeek V4 Flash trên Hugging Face](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731)
-- [Phương Pháp Luận Intelligence Index của Artificial Analysis](/methodology/intelligence-benchmarking)
+- [Phương Pháp Luận Intelligence Index của Artificial Analysis](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
 - [Giấy Phép MIT](https://opensource.org/license/mit)
 
 ---
