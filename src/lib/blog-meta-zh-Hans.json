@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-14-fengji-ai-three-accounts",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Selection",
+        "AI Cost",
+        "Agent Security",
+        "Business Model",
+        "Boss Perspective"
+      ],
+      "categories": [],
+      "title": "冯骥说惨绝人寰，老板该算的是三笔账",
+      "description": "《黑神话：悟空》制作人冯骥看完 GPT-6.3 Astra 的实测后写下「惨绝人寰」。他给出的判断是：真正稀缺的是前沿模型和背后的算力，而不是谁更会用 AI。这句话等于宣布，买课、买工具、招人学提示词这条路的边际回报正在归零。本文用三组硬数据回答老板真正要算的三笔账：一是模型选型口径该从每百万 Token 单价改成每任务预估成本；二是 OpenRouter 报告显示你的 AI 账单降本杠杆九成以上在你自己手里，厂商降价只贡献了 84% 降幅里的 3 个点；三是牛津 EconSecBench 证明十个模型在对抗性交互中全部亏钱，智能体支付权限必须先做对抗测试。另附新加坡国立大学 NeurIPS 2026 论文揭示的智能体记忆投毒后门。"
+    },
+    {
       "slug": "2026-12-11-zhang-yiming-sig-wang-qiong-investor",
       "date": "2026-12-11",
       "author": "瑞哥观势",

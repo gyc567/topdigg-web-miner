@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-14-fengji-ai-three-accounts",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Selection",
+        "AI Cost",
+        "Agent Security",
+        "Business Model",
+        "Boss Perspective"
+      ],
+      "categories": [],
+      "title": "Feng Ji Says 'Utterly Heartbreaking' — Bosses Should Be Counting Three Sets of Books",
+      "description": "Feng Ji, producer of Black Myth: Wukong, watched the hands-on test of GPT-6.3 Astra and wrote 'utterly heartbreaking.' His judgment: what is genuinely scarce is frontier models and the compute behind them, not who is better at using AI. That sentence is an announcement: the marginal return on buying courses, buying tools, and hiring people to learn prompt engineering is heading to zero. This piece answers the three accounts a boss really has to settle, with three sets of hard numbers: first, model selection should shift from price per million Tokens to estimated cost per task; second, OpenRouter's report shows more than ninety percent of the lever for cutting your AI bill sits in your own hands, while vendor price cuts contributed only 3 of the 84 percentage points of decline; third, Oxford's EconSecBench proves that all ten models lost money in adversarial interactions, so agent payment authority must be adversarially tested first. Plus, a NUS paper accepted at NeurIPS 2026 reveals a memory-poisoning backdoor in agents."
+    },
+    {
       "slug": "2026-12-11-zhang-yiming-sig-wang-qiong-investor",
       "date": "2026-12-11",
       "author": "瑞哥观势",

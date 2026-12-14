@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "slug": "2026-12-14-fengji-ai-three-accounts",
+      "title": {
+        "en": "Feng Ji Says 'Utterly Heartbreaking' — Bosses Should Be Counting Three Sets of Books",
+        "ja": "フー・ジが「惨絶人寰」、ボスが計算すべきは三つの勘定",
+        "vi": "Feng Ji nói thảm hại, ông chủ cần tính ba cuốn sổ",
+        "zh-Hans": "冯骥说惨绝人寰，老板该算的是三笔账",
+        "zh-Hant": "馮驥說慘絕人寰，老板該算的是三筆帳"
+      },
+      "description": {
+        "en": "Feng Ji, producer of Black Myth: Wukong, watched the hands-on test of GPT-6.3 Astra and wrote 'utterly heartbreaking.' His judgment: what is genuinely scarce is frontier models and the compute behind them, not who is better at using AI. That sentence is an announcement: the marginal return on buying courses, buying tools, and hiring people to learn prompt engineering is heading to zero. This piece answers the three accounts a boss really has to settle, with three sets of hard numbers: first, model selection should shift from price per million Tokens to estimated cost per task; second, OpenRouter's report shows more than ninety percent of the lever for cutting your AI bill sits in your own hands, while vendor price cuts contributed only 3 of the 84 percentage points of decline; third, Oxford's EconSecBench proves that all ten models lost money in adversarial interactions, so agent payment authority must be adversarially tested first. Plus, a NUS paper accepted at NeurIPS 2026 reveals a memory-poisoning backdoor in agents.",
+        "ja": "『黒神話：悟空』プロデューサー・フー・ジは GPT-6.3 Astra の実測を見て「惨絶人寰」と書いた。彼の判断は、本当に希少なのは先端モデルとそれを支える演算資源であり、誰がより AI を使えるかではないというものである。この一言は、講座を買う、ツールを買う、人を雇ってプロンプトを学ばせるという道の限界収益が、ゼロへ向かっていることを宣言している。本稿は三つの硬い数字で、ボスが本当に計算すべき三つの勘定に答える。第一に、モデル選定の物差しは「100万トークンの単価」ではなく「1タスクあたりの予測コスト」へ変えるべきである。第二に、OpenRouter の報告は、AI 請求を削減するレバレッジの九割以上は自分の手の中にあり、ベンダーの値下げは 84% 低下のうち 3 ポイントしか寄与しないと示す。第三に、オックスフォードの EconSecBench は、10 個のモデルすべてが敵対的な交互で資金を失ったことを証明し、エージェントの支払権限には先に敵対テストが必要である。加えて、NeurIPS 2026 に採択されたシンガポール国立大学の論文が、エージェントの記憶毒化によるバックドアを明かす。",
+        "vi": "Nhà sản xuất Black Myth: Wukong Feng Ji sau khi xem kết quả thực nghiệm GPT-6.3 Astra đã dùng bốn chữ 「thảm hại」. Phán đoán của ông: thứ thực sự khan hiếm là mô hình tiên tiến và năng lực tính toán đằng sau nó, chứ không phải ai dùng AI giỏi hơn. Câu đó cũng như một tuyên bố: hiệu suất biên của khoản tiền bạn bỏ ra để mua khóa học, mua công cụ, thuê người học prompt đang về không. Bài viết này dùng ba nhóm số liệu cứng để trả lời ba cuốn sổ ông chủ thực sự phải tính: tiêu chuẩn chọn model phải đổi từ đơn giá mỗi triệu Token sang chi phí ước tính mỗi tác vụ; báo cáo OpenRouter cho thấy hơn 90% đòn bẩy giảm chi phí nằm trong tay bạn, phần nhà sản xuất hạ giá chỉ đóng góp 3 điểm trong 84 điểm giảm; EconSecBench của Oxford chứng minh cả mười model đều lỗ tiền trong tương tác đối kháng, nên phải làm đối kháng test trước khi trao quyền thanh toán cho agent. Kèm theo là bài báo của Đại học Quốc gia Singapore được NeurIPS 2026 tiếp nhận về backdoor đầu độc trí nhớ agent.",
+        "zh-Hans": "《黑神话：悟空》制作人冯骥看完 GPT-6.3 Astra 的实测后写下「惨绝人寰」。他给出的判断是：真正稀缺的是前沿模型和背后的算力，而不是谁更会用 AI。这句话等于宣布，买课、买工具、招人学提示词这条路的边际回报正在归零。本文用三组硬数据回答老板真正要算的三笔账：一是模型选型口径该从每百万 Token 单价改成每任务预估成本；二是 OpenRouter 报告显示你的 AI 账单降本杠杆九成以上在你自己手里，厂商降价只贡献了 84% 降幅里的 3 个点；三是牛津 EconSecBench 证明十个模型在对抗性交互中全部亏钱，智能体支付权限必须先做对抗测试。另附新加坡国立大学 NeurIPS 2026 论文揭示的智能体记忆投毒后门。",
+        "zh-Hant": "《黑神話：悟空》製作人馮驥看完 GPT-6.3 Astra 的實測後寫下「慘絕人寰」。他給出的判斷是：真正稀缺的是前沿模型和背後的算力，而不是誰更會用 AI。這句話等於宣布，買課、買工具、招人學提示詞這條路的邊際回報正在歸零。本文用三組硬數據回答老闆真正要算的三筆帳：一是模型選型口徑該從每百萬 Token 單價改成每任務預估成本；二是 OpenRouter 報告顯示你的 AI 帳單降本槓桿九成以上在你自己手裡，廠商降價只貢獻了 84% 降幅裡的 3 個點；三是牛津 EconSecBench 證明十個模型在對抗性互動中全部虧錢，智能體支付權限必須先做對抗測試。另附新加坡國立大學 NeurIPS 2026 論文揭示的智能體記憶投毒後門。"
+      },
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Selection",
+        "AI Cost",
+        "Agent Security",
+        "Business Model",
+        "Boss Perspective"
+      ],
+      "categories": []
+    },
+    {
       "slug": "2026-12-11-zhang-yiming-sig-wang-qiong-investor",
       "title": {
         "en": "Behind Asia's richest man: three things the famous mentor story gets wrong",

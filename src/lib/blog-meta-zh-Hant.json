@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-14-fengji-ai-three-accounts",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Selection",
+        "AI Cost",
+        "Agent Security",
+        "Business Model",
+        "Boss Perspective"
+      ],
+      "categories": [],
+      "title": "馮驥說慘絕人寰，老板該算的是三筆帳",
+      "description": "《黑神話：悟空》製作人馮驥看完 GPT-6.3 Astra 的實測後寫下「慘絕人寰」。他給出的判斷是：真正稀缺的是前沿模型和背後的算力，而不是誰更會用 AI。這句話等於宣布，買課、買工具、招人學提示詞這條路的邊際回報正在歸零。本文用三組硬數據回答老闆真正要算的三筆帳：一是模型選型口徑該從每百萬 Token 單價改成每任務預估成本；二是 OpenRouter 報告顯示你的 AI 帳單降本槓桿九成以上在你自己手裡，廠商降價只貢獻了 84% 降幅裡的 3 個點；三是牛津 EconSecBench 證明十個模型在對抗性互動中全部虧錢，智能體支付權限必須先做對抗測試。另附新加坡國立大學 NeurIPS 2026 論文揭示的智能體記憶投毒後門。"
+    },
+    {
       "slug": "2026-12-11-zhang-yiming-sig-wang-qiong-investor",
       "date": "2026-12-11",
       "author": "瑞哥观势",

@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "slug": "2026-12-14-fengji-ai-three-accounts",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Selection",
+        "AI Cost",
+        "Agent Security",
+        "Business Model",
+        "Boss Perspective"
+      ],
+      "categories": [],
+      "title": "Feng Ji nói thảm hại, ông chủ cần tính ba cuốn sổ",
+      "description": "Nhà sản xuất Black Myth: Wukong Feng Ji sau khi xem kết quả thực nghiệm GPT-6.3 Astra đã dùng bốn chữ 「thảm hại」. Phán đoán của ông: thứ thực sự khan hiếm là mô hình tiên tiến và năng lực tính toán đằng sau nó, chứ không phải ai dùng AI giỏi hơn. Câu đó cũng như một tuyên bố: hiệu suất biên của khoản tiền bạn bỏ ra để mua khóa học, mua công cụ, thuê người học prompt đang về không. Bài viết này dùng ba nhóm số liệu cứng để trả lời ba cuốn sổ ông chủ thực sự phải tính: tiêu chuẩn chọn model phải đổi từ đơn giá mỗi triệu Token sang chi phí ước tính mỗi tác vụ; báo cáo OpenRouter cho thấy hơn 90% đòn bẩy giảm chi phí nằm trong tay bạn, phần nhà sản xuất hạ giá chỉ đóng góp 3 điểm trong 84 điểm giảm; EconSecBench của Oxford chứng minh cả mười model đều lỗ tiền trong tương tác đối kháng, nên phải làm đối kháng test trước khi trao quyền thanh toán cho agent. Kèm theo là bài báo của Đại học Quốc gia Singapore được NeurIPS 2026 tiếp nhận về backdoor đầu độc trí nhớ agent."
+    },
+    {
       "slug": "2026-12-11-zhang-yiming-sig-wang-qiong-investor",
       "date": "2026-12-11",
       "author": "瑞哥观势",
