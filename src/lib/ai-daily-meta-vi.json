@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-14-ai-daily",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI công bố bằng chứng mới cho giả thuyết Riemann: lần đầu tiên AI chạm đến phần cốt lõi của toán học",
+      "description": "OpenAI công bố 12 bài báo toán học, trong đó có một bằng chứng mở rộng khoảng 150 trang cho giả thuyết Riemann đã vượt qua kiểm chứng hình thức trong Lean nhưng chưa được các nhà toán học thẩm định. Cùng ngày, GPT-6.3 Astra đứng thứ hai trên Agent Arena và Anthropic siết chặt quyền truy cập nghiên cứu mật mã. Năng lực AI và rào cản AI đang cùng tăng tốc.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-13-ai-daily",
       "date": "2026-12-13",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Hậu quả sau khi Huang từ chức: Nhà đầu tư Israel bắt đầu đặt cược vào những kẻ thách thức",
       "description": "Sau khi Jensen Huang từ chức CEO của NVIDIA, các nhà đầu tư và cơ quan quản lý Israel bắt đầu tính toán lại: một số cho rằng việc ra quyết định chậm lại sẽ mở ra cơ hội cho các đối thủ trong lĩnh vực chip AI và phần mềm suy luận, trong khi một nhóm nghiên cứu Mỹ dùng dấu vân tay trọng số để chứng minh các mô hình mạnh nhất của Trung Quốc vẫn phụ thuộc vào chip Blackwell bị cấm xuất khẩu.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-13-ai-daily",
-      "date": "2026-11-13",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "NVIDIA đổi hướng: Jensen Huang từ chức CEO, CFO tiếp quản",
-      "description": "Hội đồng quản trị NVIDIA thông báo Jensen Huang lập tức từ chức chủ tịch, CEO và thành viên HĐQT, CFO Colette Kress được bổ nhiệm làm CEO tạm thời trong khi cuộc tìm người kế nhiệm bắt đầu. Cùng ngày đó, Anthropic công bố IPO và Google DeepMind phát hành Gemini 4 Hydrogen.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

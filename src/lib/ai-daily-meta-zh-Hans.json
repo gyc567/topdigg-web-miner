@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-14-ai-daily",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI 拿出黎曼猜想新证明：AI 第一次动到了数学的硬骨头",
+      "description": "OpenAI 公布 12 篇数学论文，包含约 150 页的黎曼猜想扩展证明，已在 Lean 中通过验证但尚未经数学家审阅。同日 GPT-6.3 Astra 登 Agent Arena 第二、Anthropic 收紧密码学访问，AI 能力扩张与边界收紧同时加速。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-13-ai-daily",
       "date": "2026-12-13",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "黄仁勋离任余震未平：以色列投资人开始押注挑战者",
       "description": "黄仁勋辞任 NVIDIA CEO 后，以色列投资人与监管者开始重新算账：一方面他们认为决策放缓会为 AI 芯片与推理软件竞争者腾出空间，另一方面美国研究机构用权重指纹反证中国最强模型仍依赖被禁出口的 Blackwell 芯片。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-13-ai-daily",
-      "date": "2026-11-13",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "NVIDIA 突然换帅：黄仁勋辞任 CEO，CFO 临时接任",
-      "description": "NVIDIA 董事会宣布黄仁勋即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 出任临时 CEO 并启动继任遴选。同日 Anthropic 官宣 IPO，Google DeepMind 发布 Gemini 4 Hydrogen，AI 巨头的人事与资本动作在同一窗口叠加。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

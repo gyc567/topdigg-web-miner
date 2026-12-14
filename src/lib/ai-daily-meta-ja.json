@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-14-ai-daily",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI がリーマン予想の新証明を発表、AI は数学の難所へ初めて手を入れる",
+      "description": "OpenAI は数学論文12本を公開し、そのうち約150ページの拡張リーマン予想の証明は Lean で形式検証を通過したものの、数学者による査読はこれから。同じ日に GPT-6.3 Astra は Agent Arena で2位、Anthropic は暗号研究へのアクセスを縮小。AI の能力拡張とガードレール強化が同時に加速している。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-13-ai-daily",
       "date": "2026-12-13",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "黄仁勳退任の余波：イスラエルの投資家が挑戦者に賭け始める",
       "description": "黄仁勳が NVIDIA の CEO を退任した後、イスラエルの投資家と規制当局が状況，重新評価を始めています。意思決定の鈍化は AI チップと推論ソフトウェアの挑戦者に隙を与えると見る一方、米国の研究機関は重みの指紋を用いて，中国最強のモデルも輸出禁止された Blackwell チップに依存していることを示しました。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-13-ai-daily",
-      "date": "2026-11-13",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "NVIDIA 突然の陣容交代：ジェンセン・ファングが CEO を退任、CFO が代行",
-      "description": "NVIDIA 取締役会はジェンセン・ファングが即日、社長兼CEO 兼取締役を退任し、CFO のコレット・クレスが後任指名の手続きを開始する形で interim CEO に就任したと発表しました。同じ日に Anthropic が IPO を発表し、Google DeepMind は Gemini 4 Hydrogen をリリースしました。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-14-finance-daily",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "Tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Tin tài chính"
+      ],
+      "title": "Bản tin tài chính hàng ngày | 2026-12-14",
+      "description": "Bản tin trước giờ mở cửa thứ Hai: Fed tăng lãi suất 25 điểm cơ bản đến 3.75%-4.00% với 12/12 phiếu thuận ngày 9 tháng 12, USD/JPY 161.39, CNH ngoại hối 6.6856, EUR/USD giảm về 1.0784. Vàng 3732.21 (-2.39%), bạc 43.85 (-6.30%); NVDA 127.53 (+1.56%) với PE phiên tương lai chỉ 8.83 lần, bám sát đáy 52 tuần, RSI 32.6. Đình chỉ thương mại Trung-Mỹ được xác nhận kéo dài, EU ra mắt công cụ phòng thủ thương mại ReadyEU.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-13-finance-daily",
       "date": "2026-12-13",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-14",
       "description": "A-share và H-share cùng lao dốc, ChiNext giảm hơn 3%, vàng bạc đồng loạt điêu đứng, dầu thơn ngược lại tăng 3%. RSI của NVIDIA rơi về 24.9 (quá bán) trong khi giá mục tiêu trung bình vẫn cao hơn giá hiện tại 74%, báo cáo lợi nhuận sau giờ giao dịch ngày 11/17 là cửa sổ then chốt. Fed giữ nguyên lãi suất trong tháng 10 nhưng có hai phiếu đòi tăng, cuộc gặp lãnh đạo Mỹ - Trung Quốc tuần tới có thể mở ra đợt định giá lại về kiểm soát chip và xuất khẩu đất hiếm.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-13-finance-daily",
-      "date": "2026-11-13",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hằng ngày | 2026-11-13",
-      "description": "Việc Jensen Huang từ chức CEO Nvidia là biến số lớn nhất của thị trường toàn cầu hôm nay. NVDA giảm 4,34%, RSI rơi về 26 (quá bán), nhưng giá mục tiêu trung bình của analyst vẫn cao hơn giá thị trường 71,7%. USD/JPY ở 159,83, phát biểu diều hành khiêm tốn của Chủ tịch Fed New York Williams đẩy lợi suất trái phiếu 2 năm lên 4,892%, vàng giảm về 3.884 USD/oz.",
       "source": {
         "original": {
           "name": "瑞哥观势",

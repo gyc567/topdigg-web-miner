@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-14-ai-daily",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI Ships a New Proof of the Riemann Hypothesis: AI Touches the Hard Core of Math for the First Time",
+      "description": "OpenAI published 12 math papers, including a roughly 150-page extended proof of the Riemann hypothesis that has already passed verification in Lean but has not yet been reviewed by working mathematicians. On the same day, GPT-6.3 Astra took second place on Agent Arena and Anthropic tightened access to cryptography research. AI capability and AI guardrails are accelerating at the same time.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-13-ai-daily",
       "date": "2026-12-13",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Nvidia Turmoil Unsettled: Israeli Investors Start Backing Challengers",
       "description": "After Jensen Huang stepped down as NVIDIA CEO, Israeli investors and regulators are repricing the landscape: some see a slowdown opening room for AI chip and inference software challengers, while a US research group used weight fingerprints to show China's strongest models still depend on export-banned Blackwell chips.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-13-ai-daily",
-      "date": "2026-11-13",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "NVIDIA Changes Course: Jensen Huang Steps Down as CEO, CFO Takes Over",
-      "description": "NVIDIA's board announced that Jensen Huang immediately resigned as president, CEO and director, with CFO Colette Kress named interim CEO while a successor search begins. On the same day Anthropic announced its IPO and Google DeepMind released Gemini 4 Hydrogen.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

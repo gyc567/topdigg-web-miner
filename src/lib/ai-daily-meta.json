@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-14-ai-daily",
+      "title": {
+        "en": "OpenAI Ships a New Proof of the Riemann Hypothesis: AI Touches the Hard Core of Math for the First Time",
+        "ja": "OpenAI がリーマン予想の新証明を発表、AI は数学の難所へ初めて手を入れる",
+        "vi": "OpenAI công bố bằng chứng mới cho giả thuyết Riemann: lần đầu tiên AI chạm đến phần cốt lõi của toán học",
+        "zh-Hans": "OpenAI 拿出黎曼猜想新证明：AI 第一次动到了数学的硬骨头",
+        "zh-Hant": "OpenAI 拿出黎曼猜想新證明：AI 第一次動到了數學的硬骨頭"
+      },
+      "description": {
+        "en": "OpenAI published 12 math papers, including a roughly 150-page extended proof of the Riemann hypothesis that has already passed verification in Lean but has not yet been reviewed by working mathematicians. On the same day, GPT-6.3 Astra took second place on Agent Arena and Anthropic tightened access to cryptography research. AI capability and AI guardrails are accelerating at the same time.",
+        "ja": "OpenAI は数学論文12本を公開し、そのうち約150ページの拡張リーマン予想の証明は Lean で形式検証を通過したものの、数学者による査読はこれから。同じ日に GPT-6.3 Astra は Agent Arena で2位、Anthropic は暗号研究へのアクセスを縮小。AI の能力拡張とガードレール強化が同時に加速している。",
+        "vi": "OpenAI công bố 12 bài báo toán học, trong đó có một bằng chứng mở rộng khoảng 150 trang cho giả thuyết Riemann đã vượt qua kiểm chứng hình thức trong Lean nhưng chưa được các nhà toán học thẩm định. Cùng ngày, GPT-6.3 Astra đứng thứ hai trên Agent Arena và Anthropic siết chặt quyền truy cập nghiên cứu mật mã. Năng lực AI và rào cản AI đang cùng tăng tốc.",
+        "zh-Hans": "OpenAI 公布 12 篇数学论文，包含约 150 页的黎曼猜想扩展证明，已在 Lean 中通过验证但尚未经数学家审阅。同日 GPT-6.3 Astra 登 Agent Arena 第二、Anthropic 收紧密码学访问，AI 能力扩张与边界收紧同时加速。",
+        "zh-Hant": "OpenAI 公布 12 篇數學論文，包含約 150 頁的黎曼猜想擴展證明，已在 Lean 中通過驗證但尚未經數學家審閱。同日 GPT-6.3 Astra 登 Agent Arena 第二、Anthropic 收緊密碼學存取，AI 能力擴張與邊界收緊同時加速。"
+      },
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-13-ai-daily",
       "title": {
         "en": "OpenAI Releases GPT-6.3 Astra; Same Day, Revenue Targets Missed Across the Board",

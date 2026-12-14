@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-14-finance-daily",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "財經簡報",
+        "宏觀經濟"
+      ],
+      "categories": [
+        "財經簡報"
+      ],
+      "title": "每日財經簡報 | 2026-12-14",
+      "description": "週一盤前版：聯邦準備理事會 12 月 9 日全票升息 25 基點至 3.75%-4.00%，美元兌日圓 161.39、離岸人民幣 6.6856，EUR/USD 回落至 1.0784。黃金 3732.21（-2.39%）、白銀 43.85（-6.30%）；NVDA 127.53（+1.56%）遠期本益比僅 8.83 倍、貼住 52 週低點，RSI 32.6。美中貿易休戰確認延長，歐盟推出 ReadyEU 貿易防禦工具。",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-13-finance-daily",
       "date": "2026-12-13",
       "author": "瑞哥观势",
@@ -576,26 +596,6 @@
       "source": {
         "original": {
           "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-13-finance-daily",
-      "date": "2026-11-13",
-      "author": "瑞哥观势",
-      "tags": [
-        "財經簡報",
-        "宏觀經濟"
-      ],
-      "categories": [
-        "財經簡報"
-      ],
-      "title": "每日財經簡報 | 2026-11-13",
-      "description": "黃仁勳辭任英偉達CEO成為今日全球最大變數，NVDA單日跌4.34%、RSI跌至26超賣，但分析師目標價均值仍高出71.7%。美元兌日圓159.83，威廉姆斯連發鷹派表態把兩年期美債收益率推至4.892%，黃金回落至3884美元。",
-      "source": {
-        "original": {
-          "name": "瑞哥觀勢",
           "url": "https://mp.weixin.qq.com/s/xxxxx"
         }
       }

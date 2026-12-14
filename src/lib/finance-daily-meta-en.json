@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-14-finance-daily",
+      "date": "2026-12-14",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-14",
+      "description": "Monday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.39, offshore yuan 6.6856, EUR/USD slipped back to 1.0784. Gold 3732.21 (-2.39%), silver 43.85 (-6.30%); NVDA 127.53 (+1.56%) with a forward P/E of just 8.83x, hugging its 52-week low, RSI 32.6. The China-US trade truce was confirmed extended, and the EU unveiled the ReadyEU trade defense instrument.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-13-finance-daily",
       "date": "2026-12-13",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-11-14",
       "description": "A-shares and H-shares sold off together, the ChiNext lost more than 3%, gold and silver were hit hard while crude rose 3%. Nvidia's RSI fell to 24.9 (oversold) yet the consensus target still sits 74% above spot, making the November 17 after-hours earnings report the key window. The Fed held in October but two members voted for a hike, and next week's China-US meeting could trigger a repricing of chip controls and rare earth exports.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-13-finance-daily",
-      "date": "2026-11-13",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-11-13",
-      "description": "Jensen Huang's resignation as Nvidia CEO is the biggest variable in global markets today. NVDA fell 4.34% with RSI at 26 (oversold), yet the analyst consensus target still sits 71.7% above spot. USD/JPY at 159.83, NY Fed President Williams' hawkish remarks pushed the 2-year Treasury yield to 4.892%, and gold retreated to $3,884/oz.",
       "source": {
         "original": {
           "name": "瑞哥观势",
