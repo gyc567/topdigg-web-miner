@@ -6,9 +6,11 @@
 
 - [修复生产部署使「推文打分器」下线生效](plans/fix-vercel-deploy-tweet-scorer.md)
 - [公众号「瑞哥观势」→「瑞哥观势」重塑品牌 + QR 图替换](plans/rebrand-biticaifu-to-ruige-2026.md)
-- [TK 爆款雷达页面上线 + Twitter 专栏下线](plans/tk-radar.md)
 
 ## Completed Plans
+
+- [TK 爆款雷达每日数据自动化 + 陈旧度可见](plans/tk-radar-daily-pipeline.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
+- [TK 爆款雷达页面上线 + Twitter 专栏下线](plans/tk-radar.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 
 - [全站屏蔽「推文打分器」（TopDiggX）](plans/hide-tweet-scorer-2026.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [小白向云服务器（VPS）入门教程（5 语言）](plans/beginner-cloud-server-guide.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
@@ -44,4 +46,4 @@ _计划文件完工后删除，仅靠 git commit log 留档（不在本文件长
 
 ---
 
-_Last updated: 2026-09-28_
+_Last updated: 2026-12-14_
