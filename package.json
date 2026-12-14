@@ -20,6 +20,8 @@
     "build:llms": "node scripts/build-llms.mjs",
     "build:prerender": "node scripts/prerender.mjs",
     "build:routes": "node -e \"import('./scripts/build-routes.mjs').then(m => m.prerenderRoutes.forEach(r => console.log(r)))\"",
+    "update:tk-radar": "node scripts/update-tk-radar.mjs",
+    "check:tk-radar": "node scripts/check-tk-radar-freshness.mjs",
     "lint": "eslint .",
     "smoke:assets": "node scripts/smoke-test-assets.mjs",
     "preview": "vite preview",
