@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-15-ai-daily",
+      "date": "2026-12-15",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "DeepSeek V4.1-Flash-1214 發布：CUA 電腦操作成主戰場",
+      "description": "DeepSeek 更新 V4.1 Flash 到 1214 版，網頁端、App 與 API 同步上線，並行工具呼叫與長程電腦操作是主打。同日 OpenAI 推出 Skydive、谷歌上線 Gemini 智慧體，電腦操作能力成為三大廠同一天的主戰場。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-14-ai-daily",
       "date": "2026-12-14",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "黃仁勳走了之後，開源模型的錢袋子先空了",
       "description": "Nathan Lambert 撰文分析黃仁勳辭職後美國開源模型生態的真空，認為 Nvidia 對開源模型的資金支持很可能隨黃仁勳的離開而乾涸。同時馬斯克等 11.5 萬人聯署請願要求恢復黃仁勳職務，亞洲多國政府則忙著回應 Nvidia 的去留。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-14-ai-daily",
-      "date": "2026-11-14",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Nvidia 動盪未平：以色列投資人開始押注挑戰者",
-      "description": "黃仁勳辭任 NVIDIA CEO 後，以色列投資人與監管者重新算帳：一方面認為決策放緩會為 AI 晶片與推理軟體競爭者騰出空間，另一方面美國研究機構用權重指紋反證中國最強模型仍依賴被禁出口的 Blackwell 晶片。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

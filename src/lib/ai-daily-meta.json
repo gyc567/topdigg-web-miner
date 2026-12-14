@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-15-ai-daily",
+      "title": {
+        "en": "DeepSeek V4.1-Flash-1214 Released: Computer Use Becomes the Main Battleground",
+        "ja": "DeepSeek V4.1-Flash-1214 発表：CUA によるPC操作が主戦場に",
+        "vi": "DeepSeek V4.1-Flash-1214 phát hành: thao tác máy tính bằng CUA trở thành chiến trường chính",
+        "zh-Hans": "DeepSeek V4.1-Flash-1214 发布：CUA 电脑操作成主战场",
+        "zh-Hant": "DeepSeek V4.1-Flash-1214 發布：CUA 電腦操作成主戰場"
+      },
+      "description": {
+        "en": "DeepSeek updates V4.1 Flash to the 1214 build, with the web version, App and API live simultaneously, led by parallel tool calls and long-horizon computer operation. On the same day OpenAI launches Skydive and Google ships a Gemini agent — computer use becomes the shared main battleground for the three major labs in a single day.",
+        "ja": "DeepSeek が V4.1 Flash を 1214 版へ更新し、Web・App・API で同時に提供。並列ツール呼び出しと長時間のPC操作が主役だ。同日 OpenAI が Skydive を発表し、Google が Gemini のエージェント機能を公開。PC操作能力が3社で同日に進んだ。",
+        "vi": "DeepSeek cập nhật V4.1 Flash lên bản 1214, đồng thời ra mắt trên web, app và API, với trọng tâm là gọi công cụ song song và thao tác máy tính dài hạn. Cùng ngày, OpenAI giới thiệu Skydive, Google ra mắt trợ lý Gemini, khiến năng lực thao tác máy tính trở thành chiến trường chính của cả ba hãng trong một ngày.",
+        "zh-Hans": "DeepSeek 更新 V4.1 Flash 到 1214 版，网页端、App 与 API 同步上线，并行工具调用与长程电脑操作是主打。同日 OpenAI 推出 Skydive、谷歌上线 Gemini 智能体，电脑操作能力成为三大厂同一天的主战场。",
+        "zh-Hant": "DeepSeek 更新 V4.1 Flash 到 1214 版，網頁端、App 與 API 同步上線，並行工具呼叫與長程電腦操作是主打。同日 OpenAI 推出 Skydive、谷歌上線 Gemini 智慧體，電腦操作能力成為三大廠同一天的主戰場。"
+      },
+      "date": "2026-12-15",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-14-ai-daily",
       "title": {
         "en": "OpenAI Ships a New Proof of the Riemann Hypothesis: AI Touches the Hard Core of Math for the First Time",
