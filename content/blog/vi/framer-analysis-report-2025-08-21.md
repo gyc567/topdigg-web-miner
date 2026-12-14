@@ -711,9 +711,6 @@ Kiến thức, dữ liệu nghiệp vụ và dữ liệu khách hàng của doan
 
 Website: kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Kênh Telegram**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 Nhóm thông tin tiền mã hóa trên Telegram**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 Kênh YouTube**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 Nền tảng liên quan

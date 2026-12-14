@@ -421,9 +421,6 @@ keywords: ["GenColor.aiレビュー", "AI塗り絵ジェネレーター", "ス�
 
 公式サイト：kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegramチャンネル**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 暗号化情報TGグループ**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTubeチャンネル**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 関連プラットフォーム

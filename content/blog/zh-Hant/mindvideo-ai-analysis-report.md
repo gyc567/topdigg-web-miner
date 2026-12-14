@@ -456,9 +456,6 @@ MindVideo AI作為免費平台，具備快速獲取用戶的優勢，但需要�
 
 官網：kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegram頻道**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 加密情報TG群**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTube頻道**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 相關平台
