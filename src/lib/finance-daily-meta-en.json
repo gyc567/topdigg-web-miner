@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-15-finance-daily",
+      "date": "2026-12-15",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-15",
+      "description": "Tuesday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.77, EUR/USD slipped back to 1.0743, offshore yuan 6.6983. Gold 3663.11 (-1.84%), silver 41.89 (-4.47%); NVDA 123.62 (-3.07%) with a forward P/E of just 8.59x, RSI 31 entering oversold territory. The China-US trade truce was confirmed extended, and the EU unveiled the DiversifyEU supply-chain diversification instrument.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-14-finance-daily",
       "date": "2026-12-14",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-11-15",
       "description": "Three weekend events stacked up: two tankers exploded in the Strait of Hormuz in the early hours of Nov 14 while Friday's oil prices barely moved; Nvidia still has no permanent CEO and reports earnings after the close on Nov 17; Trump flies to Shenzhen on the 18th for the APEC summit, with China having suspended the 24% additional US tariffs for two months. Gold fell 2.40%, silver fell 4.97%, and the euro touched a 52-week low.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-14-finance-daily",
-      "date": "2026-11-14",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-11-14",
-      "description": "A-shares and H-shares sold off together, the ChiNext lost more than 3%, gold and silver were hit hard while crude rose 3%. Nvidia's RSI fell to 24.9 (oversold) yet the consensus target still sits 74% above spot, making the November 17 after-hours earnings report the key window. The Fed held in October but two members voted for a hike, and next week's China-US meeting could trigger a repricing of chip controls and rare earth exports.",
       "source": {
         "original": {
           "name": "瑞哥观势",

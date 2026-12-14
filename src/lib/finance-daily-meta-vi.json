@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-15-finance-daily",
+      "date": "2026-12-15",
+      "author": "瑞哥观势",
+      "tags": [
+        "Tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Tin tài chính"
+      ],
+      "title": "Bản tin tài chính hàng ngày | 2026-12-15",
+      "description": "Bản tin trước giờ mở cửa thứ Ba: Fed tăng lãi suất 25 điểm cơ bản đến 3.75%-4.00% với 12/12 phiếu thuận ngày 9 tháng 12, USD/JPY 161.77, EUR/USD giảm về 1.0743, nhân dân tệ ngoại hối 6.6983. Vàng 3663.11 (-1.84%), bạc 41.89 (-4.47%); NVDA 123.62 (-3.07%) với PE phiên tương lai chỉ 8.59 lần, RSI 31 bước vào vùng quá bán. Đình chỉ thương mại Trung-Mỹ được xác nhận kéo dài, EU ra mắt công cụ đa dạng hóa chuỗi cung ứng DiversifyEU.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-14-finance-daily",
       "date": "2026-12-14",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-15",
       "description": "Ba sự kiện lớn chồng lên nhau trong cuối tuần: lúc rạng sáng ngày 14/11, hai tàu chở dầu nổ trong eo Hormuz, trong khi giá dầu thứ Sáu gần như không nhúc nhích; NVIDIA cho tới nay vẫn chưa có CEO chính thức, tối 17/11 phải công bố báo cáo tài chính; Trump bay tới Thâm Quyến ngày 18/11 dự hội nghị APEC, phía Trung Quốc đã tạm dừng thuế đánh thêm 24% lên hàng Mỹ trong hai tháng. Vàng giảm 2,40%, bạc giảm 4,97%, euro chạm đáy 52 tuần.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-14-finance-daily",
-      "date": "2026-11-14",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-14",
-      "description": "A-share và H-share cùng lao dốc, ChiNext giảm hơn 3%, vàng bạc đồng loạt điêu đứng, dầu thơn ngược lại tăng 3%. RSI của NVIDIA rơi về 24.9 (quá bán) trong khi giá mục tiêu trung bình vẫn cao hơn giá hiện tại 74%, báo cáo lợi nhuận sau giờ giao dịch ngày 11/17 là cửa sổ then chốt. Fed giữ nguyên lãi suất trong tháng 10 nhưng có hai phiếu đòi tăng, cuộc gặp lãnh đạo Mỹ - Trung Quốc tuần tới có thể mở ra đợt định giá lại về kiểm soát chip và xuất khẩu đất hiếm.",
       "source": {
         "original": {
           "name": "瑞哥观势",

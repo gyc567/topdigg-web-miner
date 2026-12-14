@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-15-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-15",
+        "ja": "デイリー金融ブリーフ | 2026-12-15",
+        "vi": "Bản tin tài chính hàng ngày | 2026-12-15",
+        "zh-Hans": "每日财经简报 | 2026-12-15",
+        "zh-Hant": "每日財經簡報 | 2026-12-15"
+      },
+      "description": {
+        "en": "Tuesday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.77, EUR/USD slipped back to 1.0743, offshore yuan 6.6983. Gold 3663.11 (-1.84%), silver 41.89 (-4.47%); NVDA 123.62 (-3.07%) with a forward P/E of just 8.59x, RSI 31 entering oversold territory. The China-US trade truce was confirmed extended, and the EU unveiled the DiversifyEU supply-chain diversification instrument.",
+        "ja": "火曜日の寄り付き前版：米国連邦準備理事会（FRB）は12月9日に全会一致で25bp利上げ、3.75%-4.00%へ。ドル円161.77、EUR/USDは1.0743へ下落、オフショア人民元6.6983。金3663.11（-1.84%）、銀41.89（-4.47%）；NVDA 123.62（-3.07%）で先物PERはわずか8.59倍、RSI 31が売られ過ぎ域入り。米中の貿易休戦延長を確認、EUは供給網多様化ツールDiversifyEUを発表。",
+        "vi": "Bản tin trước giờ mở cửa thứ Ba: Fed tăng lãi suất 25 điểm cơ bản đến 3.75%-4.00% với 12/12 phiếu thuận ngày 9 tháng 12, USD/JPY 161.77, EUR/USD giảm về 1.0743, nhân dân tệ ngoại hối 6.6983. Vàng 3663.11 (-1.84%), bạc 41.89 (-4.47%); NVDA 123.62 (-3.07%) với PE phiên tương lai chỉ 8.59 lần, RSI 31 bước vào vùng quá bán. Đình chỉ thương mại Trung-Mỹ được xác nhận kéo dài, EU ra mắt công cụ đa dạng hóa chuỗi cung ứng DiversifyEU.",
+        "zh-Hans": "周二盘前版：美联储12月9日全票加息25基点至3.75%-4.00%，美元兑日元161.77、EUR/USD回落至1.0743，离岸人民币6.6983。黄金3663.11（-1.84%）、白银41.89（-4.47%）；NVDA 123.62（-3.07%）远期PE仅8.59倍、RSI 31进入超卖区。中美贸易休战确认延长，欧盟推出DiversifyEU供应链多元化工具。",
+        "zh-Hant": "週二盤前版：聯邦準備理事會 12 月 9 日全票升息 25 基點至 3.75%-4.00%，美元兌日圓 161.77、EUR/USD 回落至 1.0743，離岸人民幣 6.6983。黃金 3663.11（-1.84%）、白銀 41.89（-4.47%）；NVDA 123.62（-3.07%）遠期本益比僅 8.59 倍、RSI 31 進入超賣區。中美貿易休戰確認延長，歐盟推出 DiversifyEU 供應鏈多元化工具。"
+      },
+      "date": "2026-12-15",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-14-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-14",
