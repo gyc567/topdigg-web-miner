@@ -421,9 +421,6 @@ keywords: ["GenColor.ai评测", "AI涂色页生成器", "智能涂色工具", "�
 
 官网：kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegram频道**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 加密情报TG群**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTube频道**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 相关平台

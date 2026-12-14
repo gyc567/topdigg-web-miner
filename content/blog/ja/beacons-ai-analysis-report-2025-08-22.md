@@ -729,9 +729,6 @@ keywords: ["Beacons.ai レビュー", "クリエイターツール", "Link-in-Bi
 
 公式サイト：kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegramチャンネル**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 暗号資産インテリジェンスTGグループ**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTubeチャンネル**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 関連プラットフォーム

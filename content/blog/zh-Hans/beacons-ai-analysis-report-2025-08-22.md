@@ -729,9 +729,6 @@ keywords: ["Beacons.ai评测", "创作者工具", "Link-in-Bio", "AI创作助手
 
 官网：kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegram频道**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 加密情报TG群**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTube频道**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 相关平台

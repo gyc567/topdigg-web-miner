@@ -456,9 +456,6 @@ Your knowledge, business data and customer data stay on your own hardware, deplo
 
 Website: kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegram Channel**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 Crypto Intelligence TG Group**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTube Channel**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 Related Platforms

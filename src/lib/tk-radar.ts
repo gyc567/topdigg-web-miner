@@ -137,3 +137,33 @@ export function barWidth(value: number, max: number): number {
   if (max <= 0) return 0;
   return Math.max(0, Math.min(100, (value / max) * 100));
 }
+
+/** 首份日报（2026-12-11）的快照，作为后续每日数据的对比基线。 */
+export const RADAR_BASELINE_DATE = "2026-12-11";
+
+export interface RadarFreshness {
+  /** 数据日期（YYYY-MM-DD） */
+  date: string;
+  /** 距今天数：今天=0，昨天=1 */
+  daysBehind: number;
+  /** 是否为首日基线快照 */
+  isBaseline: boolean;
+  /** 是否已落后于今天（≥1 天） */
+  isStale: boolean;
+}
+
+/**
+ * 数据新鲜度：数据由 VM cron 每天 07:00 生成，链路断掉时页面会展示旧快照。
+ * 这里算出落后天数，让页面自己说清楚「这是哪天的数据」，而不是默认「今天」。
+ */
+export function radarFreshness(data: TkRadarData, now: Date = new Date()): RadarFreshness {
+  const target = Date.parse(`${data.date}T00:00:00Z`);
+  const todayUtc = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  const daysBehind = Math.round((todayUtc - target) / 86400000);
+  return {
+    date: data.date,
+    daysBehind,
+    isBaseline: data.date === RADAR_BASELINE_DATE,
+    isStale: daysBehind >= 1,
+  };
+}

@@ -27,18 +27,7 @@ export const AuthorBio = () => {
               <span className="text-muted-foreground">{t("footer.wechat")}:</span>
               <span className="text-foreground">360369487</span>
             </div>
-            <div className="flex items-center gap-2">
-              <span className="text-muted-foreground">{t("footer.telegram")}:</span>
-              <a href="https://t.me/fatoshi_block" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">https://t.me/fatoshi_block ↗</a>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-muted-foreground">{t("footer.telegramChannel")}:</span>
-              <a href="https://t.me/cryptochanneleric" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">https://t.me/cryptochanneleric ↗</a>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-muted-foreground">{t("footer.cryptoGroup")}:</span>
-              <a href="https://t.me/btcgogopen" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">https://t.me/btcgogopen ↗</a>
-            </div>
+
             <div className="flex items-center gap-2">
               <span className="text-muted-foreground">{t("footer.youtube")}:</span>
               <a href="https://www.youtube.com/@0XBitFinance" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">@0XBitFinance ↗</a>

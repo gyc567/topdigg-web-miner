@@ -987,9 +987,6 @@ keywords: ["3DLogoLab评测", "3D Logo生成器", "Logo动画制作", "2D转3D�
 
 官网：kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegram频道**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 加密情报TG群**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTube频道**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 相关平台

@@ -490,9 +490,6 @@ keywords: ["PicWishレビュー", "AI写真エディタ", "スマート画像処
 
 公式サイト：kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegramチャンネル**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 暗号情報TGグループ**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTubeチャンネル**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 関連プラットフォーム

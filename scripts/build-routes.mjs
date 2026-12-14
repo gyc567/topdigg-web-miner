@@ -21,6 +21,11 @@ const __dirname = path.dirname(__filename);
 const projectRoot = path.join(__dirname, "..");
 
 // Static paths that should always be prerendered.
+//
+// 不进 STATIC_PATHS 的路由（如 /creators、/login）走 SPA fallback：服务器返回首页
+// index.html 作为外壳，客户端再渲染。它们的 canonical 也指向首页，因此不进 sitemap。
+// 有意为之：/creators 的列表是客户端拉 API 的，预渲染只能拿到壳，收益有限；
+// /login 是私有页，不该被搜索引擎单独收录。
 const STATIC_PATHS = [
   "/",
   "/blog",

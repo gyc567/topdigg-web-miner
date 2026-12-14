@@ -584,9 +584,6 @@ keywords: ["Klaviyo评测", "B2C CRM平台", "邮件营销工具", "营销自动
 
 官网：kumolabsai.com
 
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegram频道**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 加密情报TG群**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTube频道**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 相关平台

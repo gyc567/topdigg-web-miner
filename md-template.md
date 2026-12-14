@@ -447,9 +447,6 @@ MindVideo AI作为免费平台，具备快速获取用户的优势，但需要�
 - **📧 邮箱**: [gyc567@gmail.com](mailto:gyc567@gmail.com)
 - **🐦 Twitter**: [@EricBlock2100](https://twitter.com/EricBlock2100)
 - **💬 微信**: 360369487
-- **📱 Telegram**: [https://t.me/fatoshi_block](https://t.me/fatoshi_block)
-- **📢 Telegram频道**: [https://t.me/cryptochanneleric](https://t.me/cryptochanneleric)
-- **👥 加密情报TG群**: [https://t.me/btcgogopen](https://t.me/btcgogopen)
 - **🎥 YouTube频道**: [https://www.youtube.com/@0XBitFinance](https://www.youtube.com/@0XBitFinance)
 
 ### 🌐 相关平台

@@ -8,6 +8,8 @@ import {
   priceFacts,
   formatCount,
   formatUsd,
+  radarFreshness,
+  RADAR_BASELINE_DATE,
   formatPrice,
   buildSkillCopyText,
   buildScriptCopyText,
@@ -100,5 +102,24 @@ describe("tk-radar data helpers", () => {
     expect(barWidth(100, 200)).toBe(50);
     expect(barWidth(300, 200)).toBe(100);
     expect(barWidth(0, 0)).toBe(0);
+  });
+  it("radarFreshness marks the baseline snapshot", () => {
+    const f = radarFreshness(tkRadarData, new Date("2026-12-11T00:00:00Z"));
+    expect(f.date).toBe(tkRadarData.date);
+    expect(f.daysBehind).toBe(0);
+    expect(f.isBaseline).toBe(tkRadarData.date === RADAR_BASELINE_DATE);
+    expect(f.isStale).toBe(false);
+  });
+
+  it("radarFreshness counts the days behind and flags stale data", () => {
+    const f = radarFreshness(tkRadarData, new Date("2026-12-14T09:00:00Z"));
+    expect(f.daysBehind).toBe(3);
+    expect(f.isStale).toBe(true);
+  });
+
+  it("radarFreshness treats the day after the snapshot as stale", () => {
+    const f = radarFreshness(tkRadarData, new Date("2026-12-12T09:00:00Z"));
+    expect(f.daysBehind).toBe(1);
+    expect(f.isStale).toBe(true);
   });
 });

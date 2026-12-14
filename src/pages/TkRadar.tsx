@@ -8,7 +8,7 @@ import { SEO } from "@/components/SEO";
 import { ChampionCards } from "@/components/tk-radar/ChampionCards";
 import { ChartPanels } from "@/components/tk-radar/ChartPanels";
 import { SkillBlock, ScriptBlocks } from "@/components/tk-radar/CopyBlocks";
-import { formatCount, tkRadarData } from "@/lib/tk-radar";
+import { formatCount, radarFreshness, tkRadarData } from "@/lib/tk-radar";
 
 const data = tkRadarData;
 
@@ -41,6 +41,7 @@ function splitReason(reason: string): [string, string] {
 
 const TkRadar = () => {
   const dailyUnits = Math.round(data.top_sellers.deviantly_by_daily_units.units_per_day);
+  const freshness = radarFreshness(data);
   return (
     <>
       <SEO
@@ -59,13 +60,22 @@ const TkRadar = () => {
           <div className="mb-6 flex flex-wrap items-center justify-between gap-2 text-sm text-muted-foreground">
             <span className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-3 py-1 font-medium text-white dark:bg-slate-700">
               <span className="h-2 w-2 rounded-full bg-green-400" />
-              {data.date} · 首日基线
+              {freshness.date} · {freshness.isBaseline ? "首日基线" : "每日更新"}
             </span>
             <span>TikTok Shop 美国畅销榜 + Deviantly Track（28 天）</span>
           </div>
 
+          {freshness.isStale && (
+            <p className="mb-6 rounded-lg border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-sm text-amber-700 dark:text-amber-300">
+              本页数据为 {freshness.date} 的快照（距今 {freshness.daysBehind} 天），每日 07:00 自动更新；
+              若日期未滚动，说明数据链路未同步。
+            </p>
+          )}
+
           <header className="mb-8">
-            <h1 className="mb-4 text-4xl font-extrabold leading-tight">今天美国店，什么卖得最疯？</h1>
+            <h1 className="mb-4 text-4xl font-extrabold leading-tight">
+              {freshness.isStale ? `${freshness.daysBehind} 天前的美国店，什么卖得最疯？` : "今天美国店，什么卖得最疯？"}
+            </h1>
             <p className="text-lg leading-relaxed text-muted-foreground">
               Toplux 镁以 <strong className="text-foreground">{data.top_sellers.tiktok_by_sold.sold_raw}</strong> 领跑榜单显示销量，
               medicube 精华 28 天日均 <strong className="text-foreground">{formatCount(dailyUnits)} 件</strong> 才是真正的速度冠军。

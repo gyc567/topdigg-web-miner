@@ -1,0 +1,56 @@
+name: TK Radar Daily
+
+# 每天 07:00（Asia/Shanghai = UTC+8 → 前一天 23:00 UTC）把 VM 上生成的雷达日报
+# 拉进仓库并提交，push 触发 Vercel 自动部署。
+#
+# 需要在仓库 Settings → Variables 里配置 TK_RADAR_SOURCE_URL，指向
+#   https://<VM 可访问的地址>/tk-radar.json
+# 未配置时本任务只做过期检测并跳过自动更新（不报错，避免每日红叉噪声）。
+
+on:
+  schedule:
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tk-radar-daily
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: 拉取并校验新数据
+        env:
+          TK_RADAR_SOURCE_URL: ${{ vars.TK_RADAR_SOURCE_URL }}
+        run: |
+          if [ -n "$TK_RADAR_SOURCE_URL" ]; then
+            node scripts/update-tk-radar.mjs --from "$TK_RADAR_SOURCE_URL"
+          else
+            echo "::notice::未配置 TK_RADAR_SOURCE_URL，跳过自动更新（只做过期检测）"
+          fi
+
+      - name: 提交数据变更
+        run: |
+          if git diff --quiet -- src/lib/tk-radar.json; then
+            echo "数据无变化，跳过提交"
+            exit 0
+          fi
+          git config user.name "TopDigg Bot"
+          git config user.email "bot@topdigg.com"
+          git add src/lib/tk-radar.json
+          git commit -m "chore(tk-radar): 更新雷达日报数据 $(date -u +%F)"
+          # 内容机器人可能同一时刻在推 main，push 失败时 rebase 后重试一次
+          git push || (git pull --rebase --autostash origin main && git push)
+
+      - name: 过期检测（断流告警）
+        run: node scripts/check-tk-radar-freshness.mjs --max-age-days 2

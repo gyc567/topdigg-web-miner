@@ -278,10 +278,10 @@ KnowClip 特别适合以下场景：
 **License**：AGPL-3.0（名称与 logo 为商标）
 
 **开发博客系列**：
-- [让 AI 长出耳朵](/KnowClip-ai/knowclip/blob/main/docs/articles/01-让AI长出耳朵.md)：Whisper 与 Paraformer 选型对比
-- [让 AI 看懂什么是精彩](/KnowClip-ai/knowclip/blob/main/docs/articles/02-让AI看懂什么是精彩.md)：LLM 挑片段的三代方案迭代
-- [视频是如何剪出来的](/KnowClip-ai/knowclip/blob/main/docs/articles/03-视频是如何剪出来的.md)：ffmpeg 流复制与渲染原理
-- [让镜头盯住 IP 本人](/KnowClip-ai/knowclip/blob/main/docs/articles/04-让镜头盯住IP本人.md)：横转竖的人物追踪（持续更新）
+- [让 AI 长出耳朵](https://github.com/KnowClip-ai/knowclip/blob/main/docs/articles/01-让AI长出耳朵.md)：Whisper 与 Paraformer 选型对比
+- [让 AI 看懂什么是精彩](https://github.com/KnowClip-ai/knowclip/blob/main/docs/articles/02-让AI看懂什么是精彩.md)：LLM 挑片段的三代方案迭代
+- [视频是如何剪出来的](https://github.com/KnowClip-ai/knowclip/blob/main/docs/articles/03-视频是如何剪出来的.md)：ffmpeg 流复制与渲染原理
+- [让镜头盯住 IP 本人](https://github.com/KnowClip-ai/knowclip/blob/main/docs/articles/04-让镜头盯住IP本人.md)：横转竖的人物追踪（持续更新）
 
 ---
 
