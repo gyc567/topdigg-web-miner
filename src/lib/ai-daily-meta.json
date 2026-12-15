@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-16-ai-daily",
+      "title": {
+        "en": "Google Lyria 4 Turns Music Generation into Co-Production",
+        "ja": "Google Lyria 4 が音楽生成を共同制作へ",
+        "vi": "Google Lyria 4 biến việc tạo nhạc thành quá trình đồng sáng tạo",
+        "zh-Hans": "Google Lyria 4 把音乐生成变成共同制作",
+        "zh-Hant": "Google Lyria 4 把音樂生成變成共同製作"
+      },
+      "description": {
+        "en": "Google releases the Lyria 4 music model, which plans a timestamped song structure before generating and supports section-level editing plus audio references. On the same day, Nvidia pauses shipments of four compliant AI chips to China, and OpenAI introduces Skydive for real-time voice control of your computer.",
+        "ja": "Google は音楽モデル Lyria 4 を発表。生成前にタイムスタンプ付きの楽曲プランを立てるため、パート単位の編集やオーディオリファレンスに対応。同日 Nvidia は中国向け4機種の AI チップの出荷を停止し、OpenAI は Skydive でリアルタイム音声のPC操作を実現。",
+        "vi": "Google phát hành mô hình âm nhạc Lyria 4, lập kế hoạch cấu trúc bài hát có dấu thời gian trước khi tạo, hỗ trợ chỉnh sửa theo từng đoạn và âm thanh tham chiếu. Cùng ngày, Nvidia tạm ngừng xuất khẩu bốn chip AI tuân thủ quy định sang Trung Quốc, OpenAI ra mắt Skydive để điều khiển máy tính bằng giọng nói thời gian thực.",
+        "zh-Hans": "Google 发布 Lyria 4 音乐模型，生成前先做带时间戳的歌曲结构规划，支持分段编辑与音频参考。同日 Nvidia 暂停向中国出货四款合规 AI 芯片，OpenAI 推出 Skydive 实时语音操控电脑。",
+        "zh-Hant": "Google 發布 Lyria 4 音樂模型，生成前先做帶時間戳的歌曲結構規劃，支援分段編輯與音訊參考。同日 Nvidia 暫停向中國出貨四款合規 AI 晶片，OpenAI 推出 Skydive 即時語音操控電腦。"
+      },
+      "date": "2026-12-16",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-15-ai-daily",
       "title": {
         "en": "DeepSeek V4.1-Flash-1214 Released: Computer Use Becomes the Main Battleground",

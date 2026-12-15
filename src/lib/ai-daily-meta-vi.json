@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-16-ai-daily",
+      "date": "2026-12-16",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google Lyria 4 biến việc tạo nhạc thành quá trình đồng sáng tạo",
+      "description": "Google phát hành mô hình âm nhạc Lyria 4, lập kế hoạch cấu trúc bài hát có dấu thời gian trước khi tạo, hỗ trợ chỉnh sửa theo từng đoạn và âm thanh tham chiếu. Cùng ngày, Nvidia tạm ngừng xuất khẩu bốn chip AI tuân thủ quy định sang Trung Quốc, OpenAI ra mắt Skydive để điều khiển máy tính bằng giọng nói thời gian thực.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-15-ai-daily",
       "date": "2026-12-15",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Hôm nay yên tĩnh, không có chuyện gì lớn",
       "description": "Trong khoảng 08:00 ngày 15/11 đến 08:00 ngày 16/11 theo giờ Bắc Kinh, cửa sổ tổng hợp của AI HOT không ghi nhận sự kiện AI mới nào: phát hành mô hình, cập nhật sản phẩm và tin ngành đều trống. Một ngày yên tĩnh thường không phải đi lùi, mà là giai đoạn nạp đạn cho đợt phát hành tập trung sắp tới.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-15-ai-daily",
-      "date": "2026-11-15",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Sau khi Huang rời đi, túi tiền của mô hình mã nguồn mở cạn trước tiên",
-      "description": "Nathan Lambert phân tích khoảng trống trong hệ sinh thái mô hình mã nguồn mở của Mỹ sau khi Jensen Huang từ chức, cho rằng nguồn tài trợ của Nvidia cho mô hình mã nguồn mở nhiều khả năng cùng cạn kiệt với sự ra đi của ông. Trong khi đó, 115 nghìn chữ ký do Musk dẫn đầu kêu gọi yêu cầu ông trở lại, và các chính phủ châu Á đang tích cực phản ứng.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

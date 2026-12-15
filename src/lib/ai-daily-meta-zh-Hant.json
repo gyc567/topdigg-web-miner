@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-16-ai-daily",
+      "date": "2026-12-16",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google Lyria 4 把音樂生成變成共同製作",
+      "description": "Google 發布 Lyria 4 音樂模型，生成前先做帶時間戳的歌曲結構規劃，支援分段編輯與音訊參考。同日 Nvidia 暫停向中國出貨四款合規 AI 晶片，OpenAI 推出 Skydive 即時語音操控電腦。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-15-ai-daily",
       "date": "2026-12-15",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "今日安靜，沒有大事發生",
       "description": "北京時間 11 月 15 日 08:00 至 11 月 16 日 08:00，AI HOT 彙總視窗內沒有新的 AI 大事發生，模型發布、產品更新、行業動態等板塊均為空。安靜的一天往往不是停滯，而是下一輪集中發布的蓄力期。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-15-ai-daily",
-      "date": "2026-11-15",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "黃仁勳走了之後，開源模型的錢袋子先空了",
-      "description": "Nathan Lambert 撰文分析黃仁勳辭職後美國開源模型生態的真空，認為 Nvidia 對開源模型的資金支持很可能隨黃仁勳的離開而乾涸。同時馬斯克等 11.5 萬人聯署請願要求恢復黃仁勳職務，亞洲多國政府則忙著回應 Nvidia 的去留。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

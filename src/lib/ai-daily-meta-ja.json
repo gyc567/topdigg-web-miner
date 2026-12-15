@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-16-ai-daily",
+      "date": "2026-12-16",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google Lyria 4 が音楽生成を共同制作へ",
+      "description": "Google は音楽モデル Lyria 4 を発表。生成前にタイムスタンプ付きの楽曲プランを立てるため、パート単位の編集やオーディオリファレンスに対応。同日 Nvidia は中国向け4機種の AI チップの出荷を停止し、OpenAI は Skydive でリアルタイム音声のPC操作を実現。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-15-ai-daily",
       "date": "2026-12-15",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "今日は静かだった，目立つニュースはなし",
       "description": "北京時間 11 月 15 日 08:00 から 11 月 16 日 08:00 まで，AI HOT の集計ウィンドウ内で新たな目立ったニュースは発生しませんでした。モデル発表，製品更新，業界動向の各セクションはいずれも空です。静かな日は停滞ではなく，次の集中発表に向けた積み上げの期間です。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-15-ai-daily",
-      "date": "2026-11-15",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "黄仁勳退去後、オープンソースモデルの資金が最初に枯れた",
-      "description": "Nathan Lambert は黄仁勳の退任後に：美国オープンソースモデル・エコシステムにおける空白を分析し、Nvidia のオープンソースモデルへの資金供給も黄仁勳の離任とともに枯れる可能性が高いと論じています。一方、Musk らによる 11.5 万人の署名で黄仁勳復職を求める請願書が出ており、アジア各国政府も Nvidia の動向に反応しています。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

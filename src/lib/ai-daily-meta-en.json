@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-16-ai-daily",
+      "date": "2026-12-16",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google Lyria 4 Turns Music Generation into Co-Production",
+      "description": "Google releases the Lyria 4 music model, which plans a timestamped song structure before generating and supports section-level editing plus audio references. On the same day, Nvidia pauses shipments of four compliant AI chips to China, and OpenAI introduces Skydive for real-time voice control of your computer.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-15-ai-daily",
       "date": "2026-12-15",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "A Quiet Day with Nothing Major to Report",
       "description": "Between 08:00 on November 15 and 08:00 on November 16 Beijing time, the AI HOT aggregation window saw no new AI events at all: model releases, product updates and industry news all came back empty. A quiet day is rarely a standstill, more often the loading phase before the next concentrated wave of releases.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-15-ai-daily",
-      "date": "2026-11-15",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "After Jensen Huang Left, the Open-Source Money Went First",
-      "description": "Nathan Lambert analyzes the vacuum in the US open-source model ecosystem after Jensen Huang's resignation, arguing Nvidia's funding for open-source models may dry up with his departure. Meanwhile 115,000 signatories led by Musk petition to reinstate him, and Asian governments rush to respond.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
