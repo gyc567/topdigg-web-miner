@@ -271,6 +271,9 @@
   "Industry Trends": [
    "policy-industry"
   ],
+  "In-Depth AI Tool Analysis": [
+   "ai-tools"
+  ],
   "Academic Research": [
    "research-paper"
   ],
@@ -1011,6 +1014,10 @@
   ],
   "Xu hướng ngành": [
    "policy-industry"
+  ],
+  "Phân tích sâu công cụ AI": [
+   "ai-tools",
+   "deep-analysis"
   ],
   "Đánh giá": [
    "review"
@@ -1971,6 +1978,7 @@
   "DevOps Basics": "software-eng",
   "Analysis": "policy-industry",
   "Industry Trends": "policy-industry",
+  "In-Depth AI Tool Analysis": "ai-tools",
   "Academic Research": "research-paper",
   "Technical Analysis": "deep-analysis",
   "Agent Systems": "ai-agent",

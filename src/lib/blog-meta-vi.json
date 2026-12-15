@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-15-freefall-open-source-computer-agent",
+      "date": "2026-12-15",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source",
+        "Computer Agents",
+        "AI Safety",
+        "Agents",
+        "MCP",
+        "Cost Efficiency"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "2810 sao trong một đêm: ranh giới thật của phương án thay thế mã nguồn mở Skydive",
+      "description": "Sau khi OpenAI khóa tính năng computer agent có thể nhìn màn hình và bấm chuột vào gói thuê bao ChatGPT Pro được hơn mười giờ, một phương án thay thế theo giấy phép MIT xuất hiện trên GitHub: Freefall. Bài viết này phân tích thiết kế cổng an toàn, bốn chế độ vận hành, kiến trúc không phụ thuộc model và tích hợp MCP của nó, kiểm chứng bốn khoảng trống thực tế (đạt thành quả trong một ngày, chữ ký ad-hoc làm quyền hạn âm thầm mất hiệu lực, client Windows/Linux chưa dùng được, câu quảng cáo cần hạ giá), và đưa ra hướng dẫn 8 bước có thể tái lập ngay."
+    },
+    {
       "slug": "2026-12-14-fengji-ai-three-accounts",
       "date": "2026-12-14",
       "author": "瑞哥观势",

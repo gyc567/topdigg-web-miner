@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-15-freefall-open-source-computer-agent",
+      "date": "2026-12-15",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source",
+        "Computer Agents",
+        "AI Safety",
+        "Agents",
+        "MCP",
+        "Cost Efficiency"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "2,810 Stars in One Night: The True Dividing Line for an Open-Source Skydive Alternative",
+      "description": "Hours after OpenAI locked a screen-reading, mouse-clicking computer agent into the ChatGPT Pro subscription, an MIT-licensed alternative named Freefall appeared on GitHub. This piece breaks down its safety-gate design, its four operating modes, its model-agnostic architecture and MCP integration, verifies its four real gaps (built in a day, ad-hoc signing silently invalidates permissions, the Windows/Linux clients are unusable, and the marketing claims need discounting), and gives you a reproducible 8-step hands-on tutorial."
+    },
+    {
       "slug": "2026-12-14-fengji-ai-three-accounts",
       "date": "2026-12-14",
       "author": "瑞哥观势",

@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-15-freefall-open-source-computer-agent",
+      "date": "2026-12-15",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source",
+        "Computer Agents",
+        "AI Safety",
+        "Agents",
+        "MCP",
+        "Cost Efficiency"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "一个晚上2810星：Skydive开源替代的真分水岭",
+      "description": "OpenAI 把能看屏幕、能点鼠标的电脑代理锁进 ChatGPT Pro 订阅后十几个小时，GitHub 上出现了一个 MIT 协议的替代品 Freefall。本文拆解它的安全闸门设计、四种操作模式、模型无关架构与 MCP 集成，核验了它的四个真实缺口（一天速成、ad-hoc 签名让权限静默失效、Windows/Linux 客户端不可用、营销话术要打折），并给出可直接复现的 8 步上手教程。"
+    },
+    {
       "slug": "2026-12-14-fengji-ai-three-accounts",
       "date": "2026-12-14",
       "author": "瑞哥观势",
