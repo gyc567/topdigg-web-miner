@@ -6,13 +6,17 @@
  * Dodo's overlay. The API key never leaves the server.
  */
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { useSearchParams } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { DodoPayments } from "dodopayments-checkout";
 import { dodoConfig, DODO_PLANS, isDodoPlan, type DodoPlan } from "@/lib/dodo-config";
+import { useSession } from "@/lib/auth-client";
 
 type CheckoutState = "idle" | "loading" | "ready" | "error";
 
 export default function DodoCheckout() {
+  const { t } = useTranslation();
+  const { data: session, isPending } = useSession();
   const [searchParams] = useSearchParams();
   const requested = searchParams.get("plan");
   const initialPlan: DodoPlan = isDodoPlan(requested) ? requested : "monthly";
@@ -49,7 +53,7 @@ export default function DodoCheckout() {
     DodoPayments.Initialize({
       mode: dodoConfig.environment === "live_mode" ? "live" : "test",
       displayType: "overlay",
-      onEvent: (event: any) => {
+      onEvent: (event: { name?: string }) => {
         if (event?.name) log(`Dodo event: ${event.name}`);
       },
     });
@@ -70,6 +74,7 @@ export default function DodoCheckout() {
     try {
       const response = await fetch("/api/checkout", {
         method: "POST",
+        credentials: "include",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ plan }),
       });
@@ -83,10 +88,11 @@ export default function DodoCheckout() {
       log(`Checkout URL: ${payload.checkoutUrl}`);
       DodoPayments.Checkout.open({ checkoutUrl: payload.checkoutUrl });
       setCheckoutState("ready");
-    } catch (err: any) {
-      setErrorMsg(err?.message ?? String(err));
+    } catch (err: unknown) {
+      const message = err instanceof Error ? err.message : String(err);
+      setErrorMsg(message);
       setCheckoutState("error");
-      log(`Error: ${err?.message ?? err}`);
+      log(`Error: ${message}`);
     }
   }, [plan, log]);
 
@@ -126,6 +132,13 @@ export default function DodoCheckout() {
         </div>
       )}
 
+      {!isPending && !session?.user && (
+        <div className="mb-4 p-4 border rounded-lg text-sm">
+          {t("auth.loginToCheckout")}{" "}
+          <Link to="/login" className="text-primary hover:underline">{t("auth.login")}</Link>
+        </div>
+      )}
+
       {errorMsg && (
         <div className="mb-4 p-4 bg-destructive/10 border border-destructive/30 rounded-lg text-destructive text-sm">
           <strong>Error:</strong> {errorMsg}
@@ -147,7 +160,7 @@ export default function DodoCheckout() {
 
         <button
           onClick={openCheckout}
-          disabled={checkoutState === "loading"}
+          disabled={checkoutState === "loading" || isPending || !session?.user}
           className="px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium disabled:opacity-50"
         >
           {checkoutState === "loading" ? "Creating session..." : "Open Checkout (Overlay)"}

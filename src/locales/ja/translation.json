@@ -367,6 +367,7 @@
     "unlockedByCredits": "{{cost}} ポイントで交換",
     "unlockedByPurchase": "購入で解除",
     "subscribeNow": "購読する",
+    "loginToCheckout": "先にログインしてください。支払いはこのアカウントの会員に紐づきます。未ログインの決済では会員は有効になりません。",
     "emailNotVerified": "メールアドレス未検証です。顧客ポータルには検証が必要です。",
     "resendVerification": "確認メールを再送信",
     "checkInbox": "確認メールをご確認ください",

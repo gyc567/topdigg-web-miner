@@ -367,6 +367,7 @@
     "unlockedByCredits": "Đổi bằng {{cost}} điểm",
     "unlockedByPurchase": "Đã mua",
     "subscribeNow": "Đăng ký thành viên",
+    "loginToCheckout": "Hãy đăng nhập trước. Khoản thanh toán được gắn với tài khoản này; thanh toán khi chưa đăng nhập sẽ không kích hoạt hội viên.",
     "emailNotVerified": "Email của bạn chưa được xác minh — cổng khách hàng yêu cầu xác minh.",
     "resendVerification": "Gửi lại email xác minh",
     "checkInbox": "Kiểm tra hộp thư của bạn",

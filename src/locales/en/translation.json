@@ -367,6 +367,7 @@
     "unlockedByCredits": "Redeemed with {{cost}} credits",
     "unlockedByPurchase": "Purchased",
     "subscribeNow": "Subscribe",
+    "loginToCheckout": "Sign in first. Payment is attached to this account; a checkout without a session does not activate membership.",
     "emailNotVerified": "Your email is not verified yet — the customer portal requires it.",
     "resendVerification": "Resend the verification email",
     "checkInbox": "Check your inbox",
