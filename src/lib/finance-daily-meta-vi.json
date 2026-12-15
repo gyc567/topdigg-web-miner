@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-16-finance-daily",
+      "date": "2026-12-16",
+      "author": "瑞哥观势",
+      "tags": [
+        "Báo cáo tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Báo cáo tài chính"
+      ],
+      "title": "Báo cáo tài chính hàng ngày | 2026-12-16",
+      "description": "Bản thứ Tư: Fed tăng 25 điểm cơ bản ngày 9/12 với tỷ lệ nhất trí, USD/JPY bật lên 161.76, EUR/USD đi ngang ở 1.0772, CNH ngoài lề 6.7066. Vàng 3708.97 (-0.77%), bạc 42.88 (-2.42%); NVDA 119.22 (-3.56%) rơi về vùng thấp của tháng 5/2025, PE chỉ 12.81 lần, RSI 29.4 đã vào vùng quá bán. Thỏa thuận ngừng chiến thương mại Trung-Mỹ dự kiến được kéo dài nhưng mốc 10/1 chưa chốt, công cụ DiversifyEU của EU tiếp tục mở rộng đa dạng hóa chuỗi cung ứng.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-15-finance-daily",
       "date": "2026-12-15",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-16",
       "description": "Trục định giá toàn cầu đang chuyển từ niềm tin vào phần cứng AI sang định giá ứng dụng AI: Bộ trưởng Tài chính Hoa Kỳ Bessent công khai đòi Nvidia thực hiện 「cải tổ đột phá」 và đề nghị một CEO bên ngoài, NVDA giảm 2,01% với RSI chỉ còn 19,1, cùng tuần Anthropic thực hiện IPO. Fed giữ nguyên 3,75%-4,00% với tỷ lệ 10:2 và hai thành viên đòi nâng lãi suất, ECB giữ tiền gửi ở 2,50% và cảnh báo cú sốc năng lượng. Vàng ở 3885,6 USD/ounce, nhân dân tị giá ổn định quanh 6,67, chỉ số ChiNext giảm 3,32% trong phiên thứ Sáu tuần trước.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-15-finance-daily",
-      "date": "2026-11-15",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-15",
-      "description": "Ba sự kiện lớn chồng lên nhau trong cuối tuần: lúc rạng sáng ngày 14/11, hai tàu chở dầu nổ trong eo Hormuz, trong khi giá dầu thứ Sáu gần như không nhúc nhích; NVIDIA cho tới nay vẫn chưa có CEO chính thức, tối 17/11 phải công bố báo cáo tài chính; Trump bay tới Thâm Quyến ngày 18/11 dự hội nghị APEC, phía Trung Quốc đã tạm dừng thuế đánh thêm 24% lên hàng Mỹ trong hai tháng. Vàng giảm 2,40%, bạc giảm 4,97%, euro chạm đáy 52 tuần.",
       "source": {
         "original": {
           "name": "瑞哥观势",

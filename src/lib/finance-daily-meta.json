@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-16-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-16",
+        "ja": "デイリー ファイナンス ブリーフ | 2026-12-16",
+        "vi": "Báo cáo tài chính hàng ngày | 2026-12-16",
+        "zh-Hans": "每日财经简报 | 2026-12-16",
+        "zh-Hant": "每日財經簡報 | 2026-12-16"
+      },
+      "description": {
+        "en": "Wednesday edition: The Federal Reserve raised rates by 25 basis points to 3.75%-4.00% in a unanimous 12-0 vote on December 9, USD/JPY spiked to 161.76, EUR/USD stayed flat at 1.0772 and the offshore yuan stood at 6.7066. Gold fell 0.77% to 3708.97 and silver dropped 2.42% to 42.88, while NVDA lost 3.56% to 119.22, a low not seen since May 2025, with a PE of only 12.81 and RSI at 29.4 in oversold territory. The China-US trade truce is expected to be extended but its January 10 expiry is not yet settled, and the EU's DiversifyEU supply-chain diversification tool is being widened.",
+        "ja": "水曜版：Fedは12月9日に全員一致で25bp利上げし、政策金利は3.75%-4.00%へ。USD/JPYは161.76へ上伸し、EUR/USDは1.0772で横ばい、オフショア人民元は6.7066。ゴールドは3708.97（-0.77%）、シルバーは42.88（-2.42%）、NVDAは119.22（-3.56%）で2025年5月の安値、PERは12.81倍、RSI 29.4と売られ過ぎ圏。中米貿易の休戦協定は延長される可能性が示されたものの1月10日の期限は未確定で、EUのDiversifyEUはサプライチェーン分散措置を拡大。",
+        "vi": "Bản thứ Tư: Fed tăng 25 điểm cơ bản ngày 9/12 với tỷ lệ nhất trí, USD/JPY bật lên 161.76, EUR/USD đi ngang ở 1.0772, CNH ngoài lề 6.7066. Vàng 3708.97 (-0.77%), bạc 42.88 (-2.42%); NVDA 119.22 (-3.56%) rơi về vùng thấp của tháng 5/2025, PE chỉ 12.81 lần, RSI 29.4 đã vào vùng quá bán. Thỏa thuận ngừng chiến thương mại Trung-Mỹ dự kiến được kéo dài nhưng mốc 10/1 chưa chốt, công cụ DiversifyEU của EU tiếp tục mở rộng đa dạng hóa chuỗi cung ứng.",
+        "zh-Hans": "周三版：美联储12月9日全票加息25基点至3.75%-4.00%，USD/JPY上冲161.76，EUR/USD横盘1.0772，离岸人民币6.7066。黄金3708.97（-0.77%）、白银42.88（-2.42%）；NVDA 119.22（-3.56%）跌至2025年5月低位、市盈率仅12.81倍、RSI 29.4进入超卖区。中美贸易休战协议拟延长但1月10日到期日未落定，欧盟DiversifyEU供应链多元化工具扩围。",
+        "zh-Hant": "週三版：美聯儲12月9日全票加息25基點至3.75%-4.00%，USD/JPY上衝161.76，EUR/USD橫盤1.0772，離岸人民幣6.7066。黃金3708.97（-0.77%）、白銀42.88（-2.42%）；NVDA 119.22（-3.56%）跌至2025年5月低位、市盈率僅12.81倍、RSI 29.4進入超賣區。中美貿易休戰協議擬延長但1月10日到期日未落定，歐盟DiversifyEU供應鏈多元化工具擴圍。"
+      },
+      "date": "2026-12-16",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "ファイナンスブリーフ",
+          "マクロエコノミクス"
+        ],
+        "vi": [
+          "Báo cáo tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "ファイナンスブリーフ"
+        ],
+        "vi": [
+          "Báo cáo tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-15-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-15",
