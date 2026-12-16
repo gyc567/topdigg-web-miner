@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-17-ai-daily",
+      "date": "2026-12-17",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google が Gemini Live 1 とフルデュプレックスモデル Gemini Live Duplex 1 を発表",
+      "description": "Google は同日、リアルタイムの音声・動画対話モデル Gemini Live 1 と Gemini Live Duplex 1 を発表し、音声の対話を「交互に発言する」から「割り込み可能な連続対話」へと変えた。同じ期間、米国の4州検察長が OpenAI、Anthropic、Google を含む9社を提訴し、高リスクなモデルの公開停止を求めた。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-16-ai-daily",
       "date": "2026-12-16",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Qwen が Qwen4-Max を発表：2.4T パラメータのバックボーン、100 万トークンのコンテキスト、長期間のエージェント能力",
       "description": "Qwen チームが新しい Qwen4 アーキテクチャに基づく Qwen4-Max をリリースした。バックボーン 2.4T、トークンあたり 71B の活性パラメータ、328B の N-gram Embedding パラメータ、ネイティブの視覚機能、100 万トークンのコンテキストウィンドウを持つ。同じ日、Tencent Hunyuan は総パラメータ 224B、活性 12B、1M コンテキスト、入力 100 万トークンあたり 0.5 元の Hy4 flash を発表した。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-16-ai-daily",
-      "date": "2026-11-16",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "今日は静かだった，目立つニュースはなし",
-      "description": "北京時間 11 月 15 日 08:00 から 11 月 16 日 08:00 まで，AI HOT の集計ウィンドウ内で新たな目立ったニュースは発生しませんでした。モデル発表，製品更新，業界動向の各セクションはいずれも空です。静かな日は停滞ではなく，次の集中発表に向けた積み上げの期間です。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

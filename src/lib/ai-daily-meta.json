@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-17-ai-daily",
+      "title": {
+        "en": "Google Releases Gemini Live 1 and the Full-Duplex Model Gemini Live Duplex 1",
+        "ja": "Google が Gemini Live 1 とフルデュプレックスモデル Gemini Live Duplex 1 を発表",
+        "vi": "Google ra mắt Gemini Live 1 cùng mô hình toàn phương Gemini Live Duplex 1",
+        "zh-Hans": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+        "zh-Hant": "Google 發布 Gemini Live 1 與全雙工模型 Gemini Live Duplex 1"
+      },
+      "description": {
+        "en": "Google launched two real-time audio and video conversation models on the same day, Gemini Live 1 and Gemini Live Duplex 1, turning voice interaction from turn-taking into an interruptible, continuous conversation. In the same window, attorneys general from four US states sued nine companies including OpenAI, Anthropic and Google, demanding a halt to high-risk model releases.",
+        "ja": "Google は同日、リアルタイムの音声・動画対話モデル Gemini Live 1 と Gemini Live Duplex 1 を発表し、音声の対話を「交互に発言する」から「割り込み可能な連続対話」へと変えた。同じ期間、米国の4州検察長が OpenAI、Anthropic、Google を含む9社を提訴し、高リスクなモデルの公開停止を求めた。",
+        "vi": "Google ra mắt cùng ngày hai mô hình hội thoại âm thanh – hình ảnh thời gian thực Gemini Live 1 và Gemini Live Duplex 1, biến tương tác bằng giọng nói từ lượt phát biểu xen kẽ thành hội thoại liên tục có thể bị ngắt. Trong cùng khung thời gian, bốn tổng chức quận của các bang Mỹ kiện OpenAI, Anthropic, Google cùng tám công ty khác, yêu cầu dừng phát hành các mô hình rủi ro cao.",
+        "zh-Hans": "Google 同日推出 Gemini Live 1 与 Gemini Live Duplex 1 两款实时音视频对话模型，语音交互从轮流发言变成可打断的连续对话。同一窗口内，美国四州总检察长起诉 OpenAI、Anthropic、Google 等九家公司，要求叫停高风险模型发布。",
+        "zh-Hant": "Google 同日推出 Gemini Live 1 與 Gemini Live Duplex 1 兩款即時音影片對話模型，語音互動從輪流發言變成可打斷的連續對話。同一時間窗內，美國四州總檢察長起訴 OpenAI、Anthropic、Google 等九家公司，要求叫停高風險模型發布。"
+      },
+      "date": "2026-12-17",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-16-ai-daily",
       "title": {
         "en": "Google Lyria 4 Turns Music Generation into Co-Production",

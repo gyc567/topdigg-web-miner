@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-17-ai-daily",
+      "date": "2026-12-17",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google 發布 Gemini Live 1 與全雙工模型 Gemini Live Duplex 1",
+      "description": "Google 同日推出 Gemini Live 1 與 Gemini Live Duplex 1 兩款即時音影片對話模型，語音互動從輪流發言變成可打斷的連續對話。同一時間窗內，美國四州總檢察長起訴 OpenAI、Anthropic、Google 等九家公司，要求叫停高風險模型發布。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-16-ai-daily",
       "date": "2026-12-16",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Qwen 發佈 Qwen4-Max：2.4T 參數骨干、百萬 token 上下文與長程智能體能力",
       "description": "Qwen 團隊發佈 Qwen4-Max，基於新的 Qwen4 架構，擁有 2.4T 骨干參數、每 token 活化 71B、328B N-gram Embedding 參數，具備原生視覺能力與 100 萬 token 上下文視窗。騰訊混元同日推出 Hy4 flash，總參數 224B、活化 12B、1M 上下文，輸入每百萬 tokens 僅 0.5 元。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-16-ai-daily",
-      "date": "2026-11-16",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "今日安靜，沒有大事發生",
-      "description": "北京時間 11 月 15 日 08:00 至 11 月 16 日 08:00，AI HOT 彙總視窗內沒有新的 AI 大事發生，模型發布、產品更新、行業動態等板塊均為空。安靜的一天往往不是停滯，而是下一輪集中發布的蓄力期。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

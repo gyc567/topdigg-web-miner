@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-17-finance-daily",
+      "date": "2026-12-17",
+      "author": "瑞哥观势",
+      "tags": [
+        "Báo cáo tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Báo cáo tài chính"
+      ],
+      "title": "Báo cáo tài chính hàng ngày | 2026-12-17",
+      "description": "Bản thứ Tư: NVDA hồi 3.41% lên 123.28 (từng chạm đáy 52 tuần 118.25 trong phiên rồi bật tăng), AAPL 326.57 (-0.34%), TSLA 363.56 (-0.72%). EUR/USD xuống dưới 1.07 ở 1.0669 (-0.69%), USD/JPY bứt lên 162.11, USD/CNH 6.7191 (+0.32%). Vàng 3658.17 (-0.17%), bạc 42.391 (+1.10%). Cổ phiếu A ngày 16/12 phân hóa: ChiNext +1.29%, SSE -0.15%, robot và CPO dẫn đầu, hai sàn giao dịch đạt 1.4 nghìn tỷ nhân dân tệ. Bộ trưởng Tài chính Mỹ Bessent nói Trung Quốc đã thực hiện đầy đủ các cam kết trong đàm phán, mốc hết hạn thỏa thuận ngừng chiến Mỹ-Trung Quốc ngày 10/1/2027 vẫn chưa chốt.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-16-finance-daily",
       "date": "2026-12-16",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-17",
       "description": "Đô la chạm đỉnh 19 tháng khi thị trường định giá lại từ cắt lãi suất sang tăng lãi suất: chứng khoán Mỹ bán tháo mạnh với Nasdaq giảm 2,49%, NVDA giảm 4,12% trong khi PER chỉ 19,7 lần và RSI 24,8. Thị trường Trung Quốc giảm với Thượng Hải 0,87% và ChiNext 4,37%. Vàng giảm 1,06%, bạc giảm 3,91%. Trung Quốc xác nhận sẽ tổ chức hội nghị cấp cao với Mỹ và Nga.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-16-finance-daily",
-      "date": "2026-11-16",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-16",
-      "description": "Trục định giá toàn cầu đang chuyển từ niềm tin vào phần cứng AI sang định giá ứng dụng AI: Bộ trưởng Tài chính Hoa Kỳ Bessent công khai đòi Nvidia thực hiện 「cải tổ đột phá」 và đề nghị một CEO bên ngoài, NVDA giảm 2,01% với RSI chỉ còn 19,1, cùng tuần Anthropic thực hiện IPO. Fed giữ nguyên 3,75%-4,00% với tỷ lệ 10:2 và hai thành viên đòi nâng lãi suất, ECB giữ tiền gửi ở 2,50% và cảnh báo cú sốc năng lượng. Vàng ở 3885,6 USD/ounce, nhân dân tị giá ổn định quanh 6,67, chỉ số ChiNext giảm 3,32% trong phiên thứ Sáu tuần trước.",
       "source": {
         "original": {
           "name": "瑞哥观势",

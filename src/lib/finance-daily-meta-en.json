@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-17-finance-daily",
+      "date": "2026-12-17",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-17",
+      "description": "Thursday edition: NVDA rebounded 3.41% to 123.28 (after touching a 52-week low of 118.25 intraday), AAPL at 326.57 (-0.34%), TSLA at 363.56 (-0.72%). EUR/USD broke below 1.07 to 1.0669 (-0.69%), USD/JPY spiked to 162.11, USD/CNH at 6.7191 (+0.32%). Gold 3658.17 (-0.17%), silver 42.391 (+1.10%). A-shares diverged on the December 16 close: ChiNext +1.29%, Shanghai Composite -0.15%, with robotics and CPO leading and turnover of 1.4 trillion yuan. U.S. Treasury Secretary Scott Bessent said China has fulfilled all commitments made in the talks, and the China-US truce agreement's January 10, 2027 expiry is still not settled.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-16-finance-daily",
       "date": "2026-12-16",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-11-17",
       "description": "The dollar hit a 19-month high as the market repriced from rate cuts to rate hikes: US equities sold off hard with the Nasdaq down 2.49% and NVDA down 4.12% on just 19.7x earnings and an RSI of 24.8; China's Shanghai Composite fell 0.87% and ChiNext 4.37%; gold slipped 1.06% and silver 3.91%; China confirmed an upcoming summit with the US and Russia.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-16-finance-daily",
-      "date": "2026-11-16",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-11-16",
-      "description": "The global pricing narrative is shifting from AI hardware conviction to AI application pricing: US Treasury Secretary Bessent publicly demanded a \"dramatic shakeup\" at Nvidia and urged an outside CEO, NVDA fell 2.01% with RSI at just 19.1, and Anthropic's IPO landed the same week. Fed held 3.75%-4.00% on a 10-2 vote with two dissenters wanting a hike, ECB kept the deposit rate at 2.50% while flagging the energy shock. Gold at 3885.6 USD/oz, offshore yuan steady at 6.67, and the ChiNext index dropped 3.32% last Friday.",
       "source": {
         "original": {
           "name": "瑞哥观势",
