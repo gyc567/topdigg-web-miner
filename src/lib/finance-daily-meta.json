@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-18-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-18",
+        "ja": "デイリー金融ブリーフ | 2026-12-18",
+        "vi": "Báo cáo tài chính hàng ngày | 2026-12-18",
+        "zh-Hans": "每日财经简报 | 2026-12-18",
+        "zh-Hant": "每日財經簡報 | 2026-12-18"
+      },
+      "description": {
+        "en": "Friday edition: NVDA surged 11.75% in a single session to 137.77 USD (static PE only 14.80), AAPL at 328.73 (+0.66%, RSI 20.5 oversold), TSLA at 376.03 (+3.43%). EUR/USD 1.0726 (-0.31%), USD/JPY 161.54, USD/CNH 6.7128. Gold 3701.20 (+0.17%), silver 43.52 (+2.41%). A-shares diverged on the December 17 close: Shanghai Composite -0.17%, Shenzhen Component +0.07%, ChiNext +0.31%. The European Central Bank raised rates by 25 basis points on December 17, its third hike of the year, lifting the deposit facility rate to 2.75%, with 2026 and 2027 inflation forecasts both at 3.1%. The PBOC left the LPR unchanged for another month and shifted to DR001-linked floating-rate pricing. The U.S. Senate Banking Committee held a hearing on AI chip export controls, and the January 10 expiry date of the China-US trade truce agreement is still unsettled.",
+        "ja": "金曜日版: NVDA が 1 日で 11.75% 上昇し 137.77 ドル（静的 PER は 14.80 しかなく割安）、AAPL 328.73（+0.66%、RSI 20.5 で売られ過ぎ）、TSLA 376.03（+3.43%）。EUR/USD 1.0726（-0.31%）、USD/JPY 161.54、USD/CNH 6.7128。金 3701.20（+0.17%）、銀 43.52（+2.41%）。Ａ株は 12 月 17 日の終値がまちまち: 上証指数 -0.17%、深証成指 +0.07%、創業板指数 +0.31%。ECB は 12 月 17 日に年内で 3 度目の 25 ベーシスポイント利上げを決め、預金施設利率を 2.75% へ引き上げた。2026 年と 2027 年のインフレ率予測はいずれも 3.1%。中国中央銀行の LPR は据え置きのままだが、DR001 に連動する変動金利の価格形成へ移行。米国上院銀行委員会は AI チップの輸出管理について公聴会を開き、中米貿易休戦合意の 1 月 10 日期限はいまだ決まっていない。",
+        "vi": "Bản thứ Sáu: NVDA tăng mạnh 11.75% lên 137.77 USD (PE tĩnh chỉ 14.80), AAPL 328.73 (+0.66%, RSI 20.5 ở vùng quá bán), TSLA 376.03 (+3.43%). EUR/USD 1.0726 (-0.31%), USD/JPY 161.54, USD/CNH 6.7128. Vàng 3701.20 (+0.17%), bạc 43.52 (+2.41%). Cổ phiếu A ngày 17/12 đóng cửa phân hóa: SSE -0.17%, SZSE +0.07%, ChiNext +0.31%. Ngân hàng Trung ương châu Âu ngày 17/12 tăng lãi suất 25 điểm cơ bản lần thứ ba trong năm, lãi suất tiền gửi cơ chế lên 2.75%, dự báo lạm phát 2026-2027 đều là 3.1%. Ngân hàng Nhân dân Trung Quốc giữ nguyên LPR nhiều tháng liên tiếp, chuyển sang định giá theo lãi suất thả nổi gắn với DR001. Ủy ban Ngân hàng Thượng viện Mỹ tổ chức phiên điều trần về kiểm soát xuất khẩu chip AI, mốc hết hạn thỏa thuận ngừng chiến Mỹ-Trung Quốc ngày 10/1 vẫn chưa chốt.",
+        "zh-Hans": "周五版：NVDA 单日大涨11.75%至137.77美元（静态PE仅14.80），AAPL 328.73（+0.66%，RSI 20.5超卖），TSLA 376.03（+3.43%）。EUR/USD 1.0726（-0.31%），USD/JPY 161.54，USD/CNH 6.7128。黄金 3701.20（+0.17%）、白银 43.52（+2.41%）。A 股12月17日收盘分化：沪指-0.17%、深成指+0.07%、创业板指+0.31%。欧洲央行12月17日年内第三次加息25个基点，存款机制利率升至2.75%，2026-2027年通胀预测均为3.1%。中国央行LPR连续按兵不动，转向DR001挂钩浮动利率定价。美国参议院银行委员会就AI芯片出口管制举行听证，中美贸易休战协议1月10日到期日仍未落定。",
+        "zh-Hant": "週五版：NVDA 單日大漲11.75%至137.77美元（靜態PE僅14.80），AAPL 328.73（+0.66%，RSI 20.5超賣），TSLA 376.03（+3.43%）。EUR/USD 1.0726（-0.31%），USD/JPY 161.54，USD/CNH 6.7128。黃金 3701.20（+0.17%）、白銀 43.52（+2.41%）。A股12月17日收盤分化：滬指-0.17%、深成指+0.07%、創業板指+0.31%。歐洲央行12月17日年內第三次加息25個基點，存款機制利率升至2.75%，2026-2027年通脹預測均為3.1%。中國央行LPR連續按兵不動，轉向DR001掛鉤浮動利率定價。美國參議院銀行委員會就AI晶片出口管制舉行聽證，中美貿易休戰協議1月10日到期日仍未落定。"
+      },
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Báo cáo tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Báo cáo tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-17-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-17",

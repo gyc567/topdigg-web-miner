@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-18-finance-daily",
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-18",
+      "description": "Friday edition: NVDA surged 11.75% in a single session to 137.77 USD (static PE only 14.80), AAPL at 328.73 (+0.66%, RSI 20.5 oversold), TSLA at 376.03 (+3.43%). EUR/USD 1.0726 (-0.31%), USD/JPY 161.54, USD/CNH 6.7128. Gold 3701.20 (+0.17%), silver 43.52 (+2.41%). A-shares diverged on the December 17 close: Shanghai Composite -0.17%, Shenzhen Component +0.07%, ChiNext +0.31%. The European Central Bank raised rates by 25 basis points on December 17, its third hike of the year, lifting the deposit facility rate to 2.75%, with 2026 and 2027 inflation forecasts both at 3.1%. The PBOC left the LPR unchanged for another month and shifted to DR001-linked floating-rate pricing. The U.S. Senate Banking Committee held a hearing on AI chip export controls, and the January 10 expiry date of the China-US trade truce agreement is still unsettled.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-17-finance-daily",
       "date": "2026-12-17",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-11-18",
       "description": "Foreign exchange went nowhere: EUR/USD at 1.0989, USD/JPY at 159.50, offshore yuan at 6.6689, with everyone waiting for the Fed's final 2026 meeting on December 8-9. NVDA fell to $155.46 with an RSI of 22 on just 19.41 times earnings against 83 percent revenue growth; China's Shanghai Composite lost 0.50 percent and ChiNext 1.20 percent; gold slipped 0.98 percent and silver 0.31 percent; the China-US trade council held its first meeting on November 13.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-17-finance-daily",
-      "date": "2026-11-17",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-11-17",
-      "description": "The dollar hit a 19-month high as the market repriced from rate cuts to rate hikes: US equities sold off hard with the Nasdaq down 2.49% and NVDA down 4.12% on just 19.7x earnings and an RSI of 24.8; China's Shanghai Composite fell 0.87% and ChiNext 4.37%; gold slipped 1.06% and silver 3.91%; China confirmed an upcoming summit with the US and Russia.",
       "source": {
         "original": {
           "name": "瑞哥观势",

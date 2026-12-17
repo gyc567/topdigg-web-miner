@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-17T23:12:37.315Z
+Generated: 2026-12-17T23:34:42.696Z
 
 ## Site Overview
 
@@ -86,6 +86,11 @@ Tiny co-founder Andrew Wilkinson argued on November 30, 2026 that software as a 
 
 ## Daily Finance Brief (latest 5)
 
+### Daily Finance Brief | 2026-12-18
+URL: https://topdigg.com/finance-daily/2026-12-18-finance-daily | Date: 2026-12-18 | Author: 瑞哥观势
+
+Friday edition: NVDA surged 11.75% in a single session to 137.77 USD (static PE only 14.80), AAPL at 328.73 (+0.66%, RSI 20.5 oversold), TSLA at 376.03 (+3.43%). EUR/USD 1.0726 (-0.31%), USD/JPY 161.54, USD/CNH 6.7128. Gold 3701.20 (+0.17%), silver 43.52 (+2.41%). A-shares diverged on the December 1
+
 ### Daily Finance Brief | 2026-12-17
 URL: https://topdigg.com/finance-daily/2026-12-17-finance-daily | Date: 2026-12-17 | Author: 瑞哥观势
 
@@ -105,11 +110,6 @@ Tuesday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on Dece
 URL: https://topdigg.com/finance-daily/2026-12-14-finance-daily | Date: 2026-12-14 | Author: 瑞哥观势
 
 Monday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.39, offshore yuan 6.6856, EUR/USD slipped back to 1.0784. Gold 3732.21 (-2.39%), silver 43.85 (-6.30%); NVDA 127.53 (+1.56%) with a forward P/E of just 8.83x, hu
-
-### Daily Finance Brief | 2026-12-13
-URL: https://topdigg.com/finance-daily/2026-12-13-finance-daily | Date: 2026-12-13 | Author: 瑞哥观势
-
-Weekend edition: the three mega-cap tech stocks diverged, the STAR 50 was hammered -2.82%, and gold and silver fell together. Today EUR/USD 1.0784 (-0.98%), USD/JPY 161.39, gold 3732.21 (-2.39%), silver 43.85 (-6.30%); AAPL 338.65, TSLA 349.17, NVDA 127.53. Fed minutes skew hawkish and push rate-hik
 
 ## AI Product Analyses (latest 5)
 

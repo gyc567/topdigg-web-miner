@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-18-finance-daily",
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "Báo cáo tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Báo cáo tài chính"
+      ],
+      "title": "Báo cáo tài chính hàng ngày | 2026-12-18",
+      "description": "Bản thứ Sáu: NVDA tăng mạnh 11.75% lên 137.77 USD (PE tĩnh chỉ 14.80), AAPL 328.73 (+0.66%, RSI 20.5 ở vùng quá bán), TSLA 376.03 (+3.43%). EUR/USD 1.0726 (-0.31%), USD/JPY 161.54, USD/CNH 6.7128. Vàng 3701.20 (+0.17%), bạc 43.52 (+2.41%). Cổ phiếu A ngày 17/12 đóng cửa phân hóa: SSE -0.17%, SZSE +0.07%, ChiNext +0.31%. Ngân hàng Trung ương châu Âu ngày 17/12 tăng lãi suất 25 điểm cơ bản lần thứ ba trong năm, lãi suất tiền gửi cơ chế lên 2.75%, dự báo lạm phát 2026-2027 đều là 3.1%. Ngân hàng Nhân dân Trung Quốc giữ nguyên LPR nhiều tháng liên tiếp, chuyển sang định giá theo lãi suất thả nổi gắn với DR001. Ủy ban Ngân hàng Thượng viện Mỹ tổ chức phiên điều trần về kiểm soát xuất khẩu chip AI, mốc hết hạn thỏa thuận ngừng chiến Mỹ-Trung Quốc ngày 10/1 vẫn chưa chốt.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-17-finance-daily",
       "date": "2026-12-17",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-18",
       "description": "Ngoại hối đi ngang toàn diện: EUR/USD 1,0989, USD/JPY 159,50, nhân dân tị ngoại 6,6689, thị trường đang chờ cuộc họp cuối năm của Fed vào ngày 8-9 tháng 12. NVDA giảm về 155,46 USD với RSI chỉ 22, PER 19,41 lần trong khi doanh thu tăng 83%; chứng khoán Trung Quốc giảm với Thượng Hải 0,50% và ChiNext 1,20%; vàng giảm 0,98%, bạc giảm 0,31%; hội đồng thương mại Trung Quốc Mỹ họp phiên đầu tiên ngày 13 tháng 11.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-17-finance-daily",
-      "date": "2026-11-17",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-17",
-      "description": "Đô la chạm đỉnh 19 tháng khi thị trường định giá lại từ cắt lãi suất sang tăng lãi suất: chứng khoán Mỹ bán tháo mạnh với Nasdaq giảm 2,49%, NVDA giảm 4,12% trong khi PER chỉ 19,7 lần và RSI 24,8. Thị trường Trung Quốc giảm với Thượng Hải 0,87% và ChiNext 4,37%. Vàng giảm 1,06%, bạc giảm 3,91%. Trung Quốc xác nhận sẽ tổ chức hội nghị cấp cao với Mỹ và Nga.",
       "source": {
         "original": {
           "name": "瑞哥观势",
