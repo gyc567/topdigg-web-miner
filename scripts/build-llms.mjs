@@ -165,6 +165,7 @@ function buildLlmsTxt() {
   const twitterAnalyses = readTwitterAnalyses();
   const aiProducts = readAIProductsMeta();
   const moneyLabMeta = readJson(path.join(PROJECT_ROOT, "src/lib/money-lab-meta.json"));
+  const financeDailyMeta = readJson(path.join(PROJECT_ROOT, "src/lib/finance-daily-meta.json"));
   const BASE = "https://topdigg.com";
 
   const lines = [
@@ -189,6 +190,7 @@ function buildLlmsTxt() {
           "/blog": "All articles",
           "/ai-products": "Deep analyses of profitable AI products",
           "/ai-daily": "Daily AI industry news digest",
+          "/finance-daily": "Daily macro and cross-border finance briefing",
           "/money-lab": "Zero-barrier money-making case studies",
           "/aura-workbench": "Desktop productivity workbench for Windows & macOS",
           "/twitter": "In-depth Twitter account analysis reports",
@@ -215,6 +217,32 @@ function buildLlmsTxt() {
     lines.push("");
     lines.push(desc.slice(0, 300));
     lines.push("");
+  }
+
+  // Daily Finance Brief (latest 5) — 2026-12-17 新增，此前 llms.txt 完全没收录财经简报
+  const financeReports = [...(financeDailyMeta?.reports || [])].sort(
+    (a, b) => new Date(b.date) - new Date(a.date)
+  );
+  if (financeReports.length) {
+    lines.push("## Daily Finance Brief (latest 5)");
+    lines.push("");
+    for (const report of financeReports.slice(0, 5)) {
+      const title =
+        report.title?.en ||
+        report.title?.["zh-Hans"] ||
+        Object.values(report.title || {})[0] ||
+        report.slug;
+      const desc =
+        report.description?.en ||
+        report.description?.["zh-Hans"] ||
+        Object.values(report.description || {})[0] ||
+        "";
+      lines.push(`### ${title}`);
+      lines.push(`URL: ${BASE}/finance-daily/${report.slug} | Date: ${report.date} | Author: ${report.author}`);
+      lines.push("");
+      lines.push(desc.slice(0, 300));
+      lines.push("");
+    }
   }
 
   // AI Products Analyses (latest 5)

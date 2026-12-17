@@ -44,6 +44,22 @@ if (fs.existsSync(aiDailyMetaPath)) {
 }
 
 // AI 产品分析：从 meta JSON 取 slug（构建产物）
+// 每日财经简报：从 meta JSON 取 slug（构建产物，不读 content 目录）
+// 2026-12-17 修复：此前只收了索引页 /finance-daily，文章 URL 一条都没进 sitemap，
+// 导致全部财经简报文章（含历史 60+ 篇）无法被搜索引擎抓取。
+let financeDailySlugs = [];
+const financeDailyMetaPath = path.join(root, 'src/lib/finance-daily-meta.json');
+if (fs.existsSync(financeDailyMetaPath)) {
+  try {
+    const financeDailyMeta = JSON.parse(
+      fs.readFileSync(financeDailyMetaPath, 'utf-8')
+    );
+    financeDailySlugs = (financeDailyMeta.reports || [])
+      .map((r) => r.slug)
+      .filter(Boolean);
+  } catch {}
+}
+
 let aiProductsData = { products: [] };
 const aiProductsMetaPath = path.join(root, 'src/lib/ai-products-meta.json');
 if (fs.existsSync(aiProductsMetaPath)) {
@@ -72,6 +88,10 @@ const urls = [
   ...twitterSlugs.map((s) => ({ loc: `${BASE}/twitter/${s}`, priority: '0.7' })),
   ...aiDailySlugs.map((s) => ({
     loc: `${BASE}/ai-daily/${s}`,
+    priority: '0.6',
+  })),
+  ...financeDailySlugs.map((s) => ({
+    loc: `${BASE}/finance-daily/${s}`,
     priority: '0.6',
   })),
   ...(aiProductsData.products || []).map((p) => ({

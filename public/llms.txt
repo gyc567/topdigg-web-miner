@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-16T23:11:26.756Z
+Generated: 2026-12-17T05:17:32.065Z
 
 ## Site Overview
 
@@ -18,7 +18,7 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | TK Bestseller Radar | https://topdigg.com/tk-radar | Daily TikTok Shop US bestseller radar |
 | Twitter Analytics | https://topdigg.com/twitter | In-depth Twitter account analysis reports |
 | Money Lab | https://topdigg.com/money-lab | Zero-barrier money-making case studies |
-| Finance Daily | https://topdigg.com/finance-daily |  |
+| Finance Daily | https://topdigg.com/finance-daily | Daily macro and cross-border finance briefing |
 | External Links | https://topdigg.com/external-links | Curated external resources |
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
@@ -83,6 +83,33 @@ URL: https://topdigg.com/blog/2026-12-05-software-ate-the-world-boss-view | Date
 Tags: AI business, SaaS, moat, business model, cost reduction
 
 Tiny co-founder Andrew Wilkinson argued on November 30, 2026 that software as a category is essentially over. This article independently verifies his numbers: Stack Overflow monthly questions fell from 153,815 to 791 (-99.5%), Chegg lost 99.6% of its market value, and one engineer rebuilt seven Adob
+
+## Daily Finance Brief (latest 5)
+
+### Daily Finance Brief | 2026-12-17
+URL: https://topdigg.com/finance-daily/2026-12-17-finance-daily | Date: 2026-12-17 | Author: 瑞哥观势
+
+Thursday edition: NVDA rebounded 3.41% to 123.28 (after touching a 52-week low of 118.25 intraday), AAPL at 326.57 (-0.34%), TSLA at 363.56 (-0.72%). EUR/USD broke below 1.07 to 1.0669 (-0.69%), USD/JPY spiked to 162.11, USD/CNH at 6.7191 (+0.32%). Gold 3658.17 (-0.17%), silver 42.391 (+1.10%). A-sh
+
+### Daily Finance Brief | 2026-12-16
+URL: https://topdigg.com/finance-daily/2026-12-16-finance-daily | Date: 2026-12-16 | Author: 瑞哥观势
+
+Wednesday edition: The Federal Reserve raised rates by 25 basis points to 3.75%-4.00% in a unanimous 12-0 vote on December 9, USD/JPY spiked to 161.76, EUR/USD stayed flat at 1.0772 and the offshore yuan stood at 6.7066. Gold fell 0.77% to 3708.97 and silver dropped 2.42% to 42.88, while NVDA lost 3
+
+### Daily Finance Brief | 2026-12-15
+URL: https://topdigg.com/finance-daily/2026-12-15-finance-daily | Date: 2026-12-15 | Author: 瑞哥观势
+
+Tuesday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.77, EUR/USD slipped back to 1.0743, offshore yuan 6.6983. Gold 3663.11 (-1.84%), silver 41.89 (-4.47%); NVDA 123.62 (-3.07%) with a forward P/E of just 8.59x, R
+
+### Daily Finance Brief | 2026-12-14
+URL: https://topdigg.com/finance-daily/2026-12-14-finance-daily | Date: 2026-12-14 | Author: 瑞哥观势
+
+Monday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.39, offshore yuan 6.6856, EUR/USD slipped back to 1.0784. Gold 3732.21 (-2.39%), silver 43.85 (-6.30%); NVDA 127.53 (+1.56%) with a forward P/E of just 8.83x, hu
+
+### Daily Finance Brief | 2026-12-13
+URL: https://topdigg.com/finance-daily/2026-12-13-finance-daily | Date: 2026-12-13 | Author: 瑞哥观势
+
+Weekend edition: the three mega-cap tech stocks diverged, the STAR 50 was hammered -2.82%, and gold and silver fell together. Today EUR/USD 1.0784 (-0.98%), USD/JPY 161.39, gold 3732.21 (-2.39%), silver 43.85 (-6.30%); AAPL 338.65, TSLA 349.17, NVDA 127.53. Fed minutes skew hawkish and push rate-hik
 
 ## AI Product Analyses (latest 5)
 
