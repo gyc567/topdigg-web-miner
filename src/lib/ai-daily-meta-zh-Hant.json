@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-18-ai-daily",
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google 發佈 Gemini Live Duplex 1 與 Gemini Live 1，並重構 Gemini Live API",
+      "description": "Google 同日推出 Gemini Live Duplex 1 與 Gemini Live 1，Duplex 1 是其首個全雙工音視頻模型，在 Artificial Analysis Speech-to-Speech Index 排名第一。同一窗口內，Meta 發佈 Muse Video 2 與 Muse Image 2 並登頂多個視頻榜單，Mistral 發佈 Mistral 5 Nano 與 Flash 開放權重預覽版。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥觀勢",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-17-ai-daily",
       "date": "2026-12-17",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI 發布 GPT-6.2 Astra 與 GPT-6.2 Sol",
       "description": "OpenAI 發布面向複雜專業工作的 GPT-6.2 Astra 與面向日常工作的 GPT-6.2 Sol，兩者在更少輸出 token 下取得更好結果。同日 Microsoft MAI 在 Ignite 2026 發布七款新模型，MAI Code 2 以約 40% 的成本達到 GPT-6.1 Sol 98% 的效能。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-17-ai-daily",
-      "date": "2026-11-17",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Qwen 發佈 Qwen4-Max：2.4T 參數骨干、百萬 token 上下文與長程智能體能力",
-      "description": "Qwen 團隊發佈 Qwen4-Max，基於新的 Qwen4 架構，擁有 2.4T 骨干參數、每 token 活化 71B、328B N-gram Embedding 參數，具備原生視覺能力與 100 萬 token 上下文視窗。騰訊混元同日推出 Hy4 flash，總參數 224B、活化 12B、1M 上下文，輸入每百萬 tokens 僅 0.5 元。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-18-ai-daily",
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google Releases Gemini Live Duplex 1 and Gemini Live 1, and Rebuilds the Gemini Live API",
+      "description": "Google launched Gemini Live Duplex 1 and Gemini Live 1 on the same day; Duplex 1 is its first full-duplex audio-video model and tops the Artificial Analysis Speech-to-Speech Index. In the same window, Meta released Muse Video 2 and Muse Image 2, leading multiple video leaderboards, while Mistral released the open-weight previews of Mistral 5 Nano and Flash.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-17-ai-daily",
       "date": "2026-12-17",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI Ships GPT-6.2 Astra and GPT-6.2 Sol",
       "description": "OpenAI released GPT-6.2 Astra for complex professional work and GPT-6.2 Sol for everyday work, both achieving better results with fewer output tokens. Microsoft MAI also shipped seven new models at Ignite 2026, with MAI Code 2 reaching 98% of GPT-6.1 Sol performance at roughly 40% of the cost.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-17-ai-daily",
-      "date": "2026-11-17",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Qwen Ships Qwen4-Max: 2.4T Backbone, Million-Token Context and Long-Horizon Agents",
-      "description": "The Qwen team released Qwen4-Max on the new Qwen4 architecture with a 2.4T backbone, 71B active parameters per token, 328B N-gram Embedding parameters, native vision and a 1M token context window. Tencent Hunyuan launched Hy4 flash the same day with 224B total parameters, 12B active and 1M context at 0.5 yuan per million input tokens.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

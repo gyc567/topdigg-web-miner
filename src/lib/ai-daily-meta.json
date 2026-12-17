@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-18-ai-daily",
+      "title": {
+        "en": "Google Releases Gemini Live Duplex 1 and Gemini Live 1, and Rebuilds the Gemini Live API",
+        "ja": "Google が Gemini Live Duplex 1 と Gemini Live 1 を発表、Gemini Live API を再構成",
+        "vi": "Google phát hành Gemini Live Duplex 1 và Gemini Live 1, đồng thời tái kiến trúc Gemini Live API",
+        "zh-Hans": "Google 发布 Gemini Live Duplex 1 与 Gemini Live 1，并重构 Gemini Live API",
+        "zh-Hant": "Google 發佈 Gemini Live Duplex 1 與 Gemini Live 1，並重構 Gemini Live API"
+      },
+      "description": {
+        "en": "Google launched Gemini Live Duplex 1 and Gemini Live 1 on the same day; Duplex 1 is its first full-duplex audio-video model and tops the Artificial Analysis Speech-to-Speech Index. In the same window, Meta released Muse Video 2 and Muse Image 2, leading multiple video leaderboards, while Mistral released the open-weight previews of Mistral 5 Nano and Flash.",
+        "ja": "Google は同日に Gemini Live Duplex 1 と Gemini Live 1 を発表し、Duplex 1 は初の完全二重化音声・動画モデルとして Artificial Analysis Speech-to-Speech Index で1位を獲得した。同一期間に Meta は Muse Video 2 と Muse Image 2 を発表して複数の動画ランキングで首位を占め、Mistral は Mistral 5 Nano と Flash のオープンウェイトプレビューをリリースした。",
+        "vi": "Google tung ra Gemini Live Duplex 1 và Gemini Live 1 cùng một ngày, trong đó Duplex 1 là mô hình âm thanh-video toàn phục đầu tiên của hãng và đứng đầu Artificial Analysis Speech-to-Speech Index. Trong cùng khung thời gian này, Meta phát hành Muse Video 2 và Muse Image 2, leo lên đầu nhiều bảng xếp hạng video, còn Mistral phát hành bản xem trước Mistral 5 Nano và Flash với trọng số mở.",
+        "zh-Hans": "Google 同日推出 Gemini Live Duplex 1 与 Gemini Live 1，Duplex 1 是其首个全双工音视频模型，在 Artificial Analysis Speech-to-Speech Index 排名第一。同一窗口内，Meta 发布 Muse Video 2 与 Muse Image 2 并登顶多个视频榜单，Mistral 发布 Mistral 5 Nano 与 Flash 开放权重预览版。",
+        "zh-Hant": "Google 同日推出 Gemini Live Duplex 1 與 Gemini Live 1，Duplex 1 是其首個全雙工音視頻模型，在 Artificial Analysis Speech-to-Speech Index 排名第一。同一窗口內，Meta 發佈 Muse Video 2 與 Muse Image 2 並登頂多個視頻榜單，Mistral 發佈 Mistral 5 Nano 與 Flash 開放權重預覽版。"
+      },
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-17-ai-daily",
       "title": {
         "en": "Google Releases Gemini Live 1 and the Full-Duplex Model Gemini Live Duplex 1",
