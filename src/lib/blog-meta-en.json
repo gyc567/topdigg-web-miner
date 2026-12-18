@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-18-fframes-rust-video-framework",
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Rust",
+        "AI Video",
+        "Video Generation",
+        "Remotion",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Writing Video in Rust: fframes Is 30x Faster than Remotion, but Speed Is Not the Real Moat",
+      "description": "fframes is a framework for rendering video with Rust code, with 7,286 GitHub stars and official measurements showing it is 17 to 30 times faster than Remotion. This article breaks down its SVG tree rendering pipeline, compile-time hash cache, native preview and AI review JSON channel, and also verifies the places where the official benchmark must be taken with a discount (an SVG overdraw stress test with 99,000 overlapping circles, and the GPU row comes from a different machine), plus eight pitfalls and a reproducible getting-started tutorial."
+    },
+    {
       "slug": "2026-12-15-freefall-open-source-computer-agent",
       "date": "2026-12-15",
       "author": "瑞哥观势",

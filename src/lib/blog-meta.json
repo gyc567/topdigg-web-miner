@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "2026-12-18-fframes-rust-video-framework",
+      "title": {
+        "en": "Writing Video in Rust: fframes Is 30x Faster than Remotion, but Speed Is Not the Real Moat",
+        "ja": "Rust で動画を作る：fframes は Remotion より 30 倍速いが、本物の堀は速さではない",
+        "vi": "Viết video bằng Rust: fframes nhanh hơn Remotion 30 lần, nhưng hào lũy thật sự không phải là tốc độ",
+        "zh-Hans": "Rust 写视频：fframes 比 Remotion 快 30 倍，但真正的护城河不是速度",
+        "zh-Hant": "Rust 寫影片：fframes 比 Remotion 快 30 倍，但真正的護城河不是速度"
+      },
+      "description": {
+        "en": "fframes is a framework for rendering video with Rust code, with 7,286 GitHub stars and official measurements showing it is 17 to 30 times faster than Remotion. This article breaks down its SVG tree rendering pipeline, compile-time hash cache, native preview and AI review JSON channel, and also verifies the places where the official benchmark must be taken with a discount (an SVG overdraw stress test with 99,000 overlapping circles, and the GPU row comes from a different machine), plus eight pitfalls and a reproducible getting-started tutorial.",
+        "ja": "fframes は Rust コードで動画をレンダリングするフレームワークで、GitHub スター 7286。公式の実測では Remotion より 17 倍から 30 倍速い。本稿では SVG ツリーによるレンダリングパイプライン、コンパイルタイムのハッシュキャッシュ、ネイティブプレビューと AI 注釈の JSON チャンネルを解体し、公式ベンチマークで割り引くべき部分（99,000 個の重なる円による SVG オーバードロー負荷テスト、GPU の行は別マシンからの数値）を検証し、8 つの落とし穴とそのまま再現できる入門チュートリアルを提示する。",
+        "vi": "fframes là một framework kết xuất video bằng mã Rust, có 7286 sao trên GitHub, và theo đo chính thức nhanh hơn Remotion từ 17 đến 30 lần. Bài viết phân tích pipeline kết xuất cây SVG của nó, bộ nhớ đệm băm tại thời điểm biên dịch, cửa sổ xem trước gốc và kênh JSON ghi chú của AI, đồng thời kiểm chứng những chỗ mà bài benchmark chính thức phải tính thêm bớt (bài test áp lực vẽ đè SVG với 99.000 hình tròn chồng lấn, và dòng GPU còn đến từ một máy khác), rồi đưa ra tám cái bẫy và một bộ hướng dẫn khởi đầu có thể tái lập ngay.",
+        "zh-Hans": "fframes 是一个用 Rust 代码渲染视频的框架，GitHub 7286 星，官方实测比 Remotion 快 17 到 30 倍。本文拆解它的 SVG 树渲染管线、编译期哈希缓存、原生预览与 AI 批注 JSON 通道，也核验了官方基准测试必须打折的地方（99,000 个重叠圆形的 SVG 过度绘制压力测试，GPU 那一行还来自另一台机器），并给出八个坑和一套可直接复现的上手教程。",
+        "zh-Hant": "fframes 是一個用 Rust 程式碼渲染影片的框架，GitHub 7286 星，官方實測比 Remotion 快 17 到 30 倍。本文拆解它的 SVG 樹渲染管線、編譯期雜湊快取、原生預覽與 AI 批註 JSON 通道，也核驗了官方基準測試必須打折扣的地方（99,000 個重疊圓形的 SVG 過度繪製壓力測試，GPU 那一行還來自另一台機器），並給出八個坑和一套可直接重現的上手教學。"
+      },
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Rust",
+        "AI Video",
+        "Video Generation",
+        "Remotion",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ]
+    },
+    {
       "slug": "2026-12-15-freefall-open-source-computer-agent",
       "title": {
         "en": "2,810 Stars in One Night: The True Dividing Line for an Open-Source Skydive Alternative",

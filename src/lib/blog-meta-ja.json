@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-18-fframes-rust-video-framework",
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Rust",
+        "AI Video",
+        "Video Generation",
+        "Remotion",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Rust で動画を作る：fframes は Remotion より 30 倍速いが、本物の堀は速さではない",
+      "description": "fframes は Rust コードで動画をレンダリングするフレームワークで、GitHub スター 7286。公式の実測では Remotion より 17 倍から 30 倍速い。本稿では SVG ツリーによるレンダリングパイプライン、コンパイルタイムのハッシュキャッシュ、ネイティブプレビューと AI 注釈の JSON チャンネルを解体し、公式ベンチマークで割り引くべき部分（99,000 個の重なる円による SVG オーバードロー負荷テスト、GPU の行は別マシンからの数値）を検証し、8 つの落とし穴とそのまま再現できる入門チュートリアルを提示する。"
+    },
+    {
       "slug": "2026-12-15-freefall-open-source-computer-agent",
       "date": "2026-12-15",
       "author": "瑞哥观势",

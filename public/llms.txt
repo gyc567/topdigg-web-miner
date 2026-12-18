@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-17T23:34:42.696Z
+Generated: 2026-12-18T03:27:35.134Z
 
 ## Site Overview
 
@@ -23,6 +23,12 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### Writing Video in Rust: fframes Is 30x Faster than Remotion, but Speed Is Not the Real Moat
+URL: https://topdigg.com/blog/2026-12-18-fframes-rust-video-framework | Date: 2026-12-18 | Author: 瑞哥观势
+Tags: Open Source Project, Rust, AI Video, Video Generation, Remotion, Cost Reduction and Efficiency Gains
+
+fframes is a framework for rendering video with Rust code, with 7,286 GitHub stars and official measurements showing it is 17 to 30 times faster than Remotion. This article breaks down its SVG tree rendering pipeline, compile-time hash cache, native preview and AI review JSON channel, and also verif
 
 ### 2,810 Stars in One Night: The True Dividing Line for an Open-Source Skydive Alternative
 URL: https://topdigg.com/blog/2026-12-15-freefall-open-source-computer-agent | Date: 2026-12-15 | Author: 瑞哥观势
@@ -77,12 +83,6 @@ URL: https://topdigg.com/blog/2026-12-05-short-drama-topics-downweighted | Date:
 Tags: micro-short dramas, content regulation, algorithmic distribution, going global, IP operations, business models
 
 NRTA's Dec 1 meeting cut CEO-domance, rebirth, underdog, sweet-romance and time-travel themes. The data, and three bets for operators.
-
-### Software Is Becoming Aluminum Foil: What a Boss Should Actually Defend
-URL: https://topdigg.com/blog/2026-12-05-software-ate-the-world-boss-view | Date: 2026-12-05 | Author: 瑞哥观势
-Tags: AI business, SaaS, moat, business model, cost reduction
-
-Tiny co-founder Andrew Wilkinson argued on November 30, 2026 that software as a category is essentially over. This article independently verifies his numbers: Stack Overflow monthly questions fell from 153,815 to 791 (-99.5%), Chegg lost 99.6% of its market value, and one engineer rebuilt seven Adob
 
 ## Daily Finance Brief (latest 5)
 
@@ -201,4 +201,4 @@ Daily TikTok Shop US bestseller radar — today's bestsellers, why they went vir
 - TK 爆款雷达: https://topdigg.com/tk-radar
 
 ---
-End of llms.txt | 240 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 241 blog posts | 4 Twitter analyses | 7 AI products

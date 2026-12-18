@@ -670,6 +670,9 @@
   "技術解析": [
    "deep-analysis"
   ],
+  "AIツール深掘り解説": [
+   "ai-tools"
+  ],
   "学術研究": [
    "research-paper"
   ],
@@ -1016,6 +1019,10 @@
    "policy-industry"
   ],
   "Phân tích sâu công cụ AI": [
+   "ai-tools",
+   "deep-analysis"
+  ],
+  "Phân tích chuyên sâu công cụ AI": [
    "ai-tools",
    "deep-analysis"
   ],
@@ -2096,6 +2103,7 @@
   "産業トレンド": "policy-industry",
   "業界動向": "policy-industry",
   "技術解析": "deep-analysis",
+  "AIツール深掘り解説": "ai-tools",
   "学術研究": "research-paper",
   "技術解説": "deep-analysis",
   "深掘り解説": "deep-analysis",

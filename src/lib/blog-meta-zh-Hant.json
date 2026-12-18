@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-18-fframes-rust-video-framework",
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Rust",
+        "AI Video",
+        "Video Generation",
+        "Remotion",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Rust 寫影片：fframes 比 Remotion 快 30 倍，但真正的護城河不是速度",
+      "description": "fframes 是一個用 Rust 程式碼渲染影片的框架，GitHub 7286 星，官方實測比 Remotion 快 17 到 30 倍。本文拆解它的 SVG 樹渲染管線、編譯期雜湊快取、原生預覽與 AI 批註 JSON 通道，也核驗了官方基準測試必須打折扣的地方（99,000 個重疊圓形的 SVG 過度繪製壓力測試，GPU 那一行還來自另一台機器），並給出八個坑和一套可直接重現的上手教學。"
+    },
+    {
       "slug": "2026-12-15-freefall-open-source-computer-agent",
       "date": "2026-12-15",
       "author": "瑞哥观势",

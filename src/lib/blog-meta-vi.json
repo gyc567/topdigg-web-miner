@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-18-fframes-rust-video-framework",
+      "date": "2026-12-18",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Rust",
+        "AI Video",
+        "Video Generation",
+        "Remotion",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Viết video bằng Rust: fframes nhanh hơn Remotion 30 lần, nhưng hào lũy thật sự không phải là tốc độ",
+      "description": "fframes là một framework kết xuất video bằng mã Rust, có 7286 sao trên GitHub, và theo đo chính thức nhanh hơn Remotion từ 17 đến 30 lần. Bài viết phân tích pipeline kết xuất cây SVG của nó, bộ nhớ đệm băm tại thời điểm biên dịch, cửa sổ xem trước gốc và kênh JSON ghi chú của AI, đồng thời kiểm chứng những chỗ mà bài benchmark chính thức phải tính thêm bớt (bài test áp lực vẽ đè SVG với 99.000 hình tròn chồng lấn, và dòng GPU còn đến từ một máy khác), rồi đưa ra tám cái bẫy và một bộ hướng dẫn khởi đầu có thể tái lập ngay."
+    },
+    {
       "slug": "2026-12-15-freefall-open-source-computer-agent",
       "date": "2026-12-15",
       "author": "瑞哥观势",
