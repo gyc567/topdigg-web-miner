@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-19-ai-daily",
+      "date": "2026-12-19",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google が Gemini Helium を発表、高並行ワークフロー向けの低遅延・低コストを強調",
+      "description": "Google は高負荷ワークフローや並列サブエージェント、複雑な日常業務向けの Gemini Helium を発表した。Artificial Analysis の評価では知能指数が Claude Opus 5.5 に並び、単一タスクあたりのコストは約3分の1にとどまる。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-18-ai-daily",
       "date": "2026-12-18",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Google DeepMind が Gemini 4 Neon を発表",
       "description": "Google DeepMind は Gemini 4 Neon を発表し、Artificial Analysis Intelligence Index で 61 点の 3 位、Agent Arena Index で 1336 点の世界 2 位となった。同じ日 Latent Space が OpenAI の GPT-6.2 Astra と Sol をまとめ、新しい Astra は Intelligence Index 62 点の 2 位で Fable 5.2 の 65 点に僅差するにとどまると報じた。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-18-ai-daily",
-      "date": "2026-11-18",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI が GPT-6.2 Astra と GPT-6.2 Sol を発表",
-      "description": "OpenAI は複雑な専門業務向けの GPT-6.2 Astra と日常業務向けの GPT-6.2 Sol をリリースし、どちらも出力 token を減らしながらより良い結果を得た。Microsoft MAI も Ignite 2026 で新モデル 7 款を同時公開し、MAI Code 2 は約 40 パーセントのコストで GPT-6.1 Sol の 98 パーセントの性能を達成した。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

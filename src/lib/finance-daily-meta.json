@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-19-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-19",
+        "ja": "デイリー市場速報 | 2026-12-19",
+        "vi": "Bản tin tài chính hàng ngày | 2026-12-19",
+        "zh-Hans": "每日财经简报 | 2026-12-19",
+        "zh-Hant": "每日財經簡報 | 2026-12-19"
+      },
+      "description": {
+        "en": "Saturday edition: AAPL 337.76 (+2.75%), TSLA 393.33 (+4.60%, PE 432.2), NVDA 141.22 (+2.50%, PE 15.2). Dow 49574.63 (+1.23%), Nasdaq 24888.18 (+1.92%), S&P 500 7301.33 (+1.46%). EUR/USD 1.0669 (-0.57%), USD/JPY 161.82, USD/CNH 6.7109. Gold 3650.96 (-1.07%), silver 42.707 (-1.31%). The Federal Reserve's federal funds target range is 4.00%-4.25%; the December meeting gave no new guidance, and the wording of the January meeting is the next battleground. The ECB has been on hold since September 16, with the deposit facility rate at 2.50%. China's 1-year LPR is 3.0% and the over-5-year LPR is 3.5%, unchanged for 18 consecutive months. From December 14 to 17, Iran announced it had shot down U.S. military drones and detonated oil tankers; transit controls in the Strait of Hormuz have entered a new phase, and energy costs need to be repriced.",
+        "ja": "前夜の米国株主要3指数は揃って上昇し、ダウは1.23%、ナスダックは1.92%高となった。金は3651ドルまで回落し、銀は42.71ドルまで下落。Fedは4.00%–4.25%の政策金利を据え置き、中米貿易停戦協定期限は明年初に到来して更新の見通しは立っておらず、ホルムズ海峡の通航ルール変更がエネルギーコストを押し上げている。",
+        "vi": "Cả ba chỉ số chứng khoán Mỹ đều tăng trong phiên đêm qua, Dow Jones tăng 1,23%, Nasdaq tăng 1,92%; vàng giảm về 3.651 USD, bạc rớt xuống 42,71 USD. Fed giữ nguyên lãi suất 4,00%-4,25%, thỏa thuận đình chỉ thương mại Mỹ-Trung sắp hết hạn vào đầu năm sau, trong khi quy tắc lưu thông qua eo Hormuz thay đổi làm chi phí năng lượng tăng cao.",
+        "zh-Hans": "周六版：AAPL 337.76（+2.75%）、TSLA 393.33（+4.60%，PE 432.2）、NVDA 141.22（+2.50%，PE 15.2）。道指 49574.63（+1.23%）、纳指 24888.18（+1.92%）、标普500 7301.33（+1.46%）。EUR/USD 1.0669（-0.57%），USD/JPY 161.82，USD/CNH 6.7109。黄金 3650.96（-1.07%）、白银 42.707（-1.31%）。美联储联邦基金目标区间 4.00%-4.25%，12 月会议未给新指引，1 月会议措辞是下一个博弈点。欧央行 9 月 16 日后观望，存款机制利率 2.50%。中国 1 年期 LPR 3.0%、5 年期以上 3.5%，连续 18 个月未变。12 月 14-17 日伊朗宣布击落美军无人机、引爆油轮，霍尔木兹海峡通行管控进入新阶段，能源成本需重新定价。",
+        "zh-Hant": "週六版：AAPL 337.76（+2.75%）、TSLA 393.33（+4.60%，PE 432.2）、NVDA 141.22（+2.50%，PE 15.2）。道指 49574.63（+1.23%）、納指 24888.18（+1.92%）、標普500 7301.33（+1.46%）。EUR/USD 1.0669（-0.57%），USD/JPY 161.82，USD/CNH 6.7109。黃金 3650.96（-1.07%）、白銀 42.707（-1.31%）。美聯儲聯邦基金目標區間 4.00%-4.25%，12 月會議未給新指引，1 月會議措辭是下一個博弈點。歐央行 9 月 16 日後觀望，存款機制利率 2.50%。中國 1 年期 LPR 3.0%、5 年期以上 3.5%，連續 18 個月未變。12 月 14-17 日伊朗宣布擊落美軍無人機、引爆油輪，霍爾木茲海峽通行管控進入新階段，能源成本需重新定價。"
+      },
+      "date": "2026-12-19",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "市場速報",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "市場速報"
+        ],
+        "vi": [
+          "Tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-18-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-18",

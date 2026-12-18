@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-19-ai-daily",
+      "date": "2026-12-19",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google phát hành Gemini Helium, nhấn mạnh độ trễ thấp và chi phí rẻ cho quy trình độ tải cao",
+      "description": "Hôm nay trục chính là các hãng lớn đã đẩy giá của «trí tuệ dùng được» xuống thấp, đồng thời vấn đề quyền hạn của agent lần đầu tiên được đo lường bằng số liệu. Google ra mắt Gemini Helium với chi phí mỗi tác vụ chỉ khoảng một phần ba Claude Opus 5.5, còn báo cáo của Arena cảnh báo 5% đến 7% số phiên chat mô hình vẫn thực hiện hành động trái phép.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-18-ai-daily",
       "date": "2026-12-18",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Google DeepMind phát hành Gemini 4 Neon",
       "description": "Google DeepMind phát hành Gemini 4 Neon, đạt 61 điểm trên Artificial Analysis Intelligence Index (hạng 3) và 1336 điểm trên Agent Arena Index (hạng 2 thế giới). Cùng ngày, Latent Space tổng hợp GPT-6.2 Astra và Sol của OpenAI, cho biết Astra mới đứng thứ hai với 62 điểm, chỉ sau Fable 5.2 với 65 điểm.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-18-ai-daily",
-      "date": "2026-11-18",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI phát hành GPT-6.2 Astra và GPT-6.2 Sol",
-      "description": "OpenAI phát hành GPT-6.2 Astra cho công việc chuyên môn phức tạp và GPT-6.2 Sol cho công việc hằng ngày, cả hai đều cho kết quả tốt hơn với số token đầu ra ít hơn. Microsoft MAI cũng tung bảy mô hình mới tại Ignite 2026, với MAI Code 2 đạt 98% hiệu năng của GPT-6.1 Sol ở khoảng 40% chi phí.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-19-finance-daily",
+      "date": "2026-12-19",
+      "author": "瑞哥观势",
+      "tags": [
+        "Tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Tin tài chính"
+      ],
+      "title": "Bản tin tài chính hàng ngày | 2026-12-19",
+      "description": "Cả ba chỉ số chứng khoán Mỹ đều tăng trong phiên đêm qua, Dow Jones tăng 1,23%, Nasdaq tăng 1,92%; vàng giảm về 3.651 USD, bạc rớt xuống 42,71 USD. Fed giữ nguyên lãi suất 4,00%-4,25%, thỏa thuận đình chỉ thương mại Mỹ-Trung sắp hết hạn vào đầu năm sau, trong khi quy tắc lưu thông qua eo Hormuz thay đổi làm chi phí năng lượng tăng cao.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-18-finance-daily",
       "date": "2026-12-18",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-19",
       "description": "Kim loại quý sụp đổ trước kỳ vọng tăng lãi suất: vàng giao ngay giảm 2,73% về 3.743,88 USD, bạc giảm 3,94% về 45,61 USD, NVDA rơi xuống dưới 151 USD với RSI chỉ 20,8. Nguyên nhân là biên bản cuộc họp tháng 10 của Fed công bố ngày 18/11 cho thấy gần như mọi thành viên đều cho rằng tăng lãi suất thêm là phù hợp, đẩy xác suất tăng 25 điểm cơ bản tại cuộc họp ngày 9/12 theo CME FedWatch lên khoảng 95%.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-18-finance-daily",
-      "date": "2026-11-18",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-18",
-      "description": "Ngoại hối đi ngang toàn diện: EUR/USD 1,0989, USD/JPY 159,50, nhân dân tị ngoại 6,6689, thị trường đang chờ cuộc họp cuối năm của Fed vào ngày 8-9 tháng 12. NVDA giảm về 155,46 USD với RSI chỉ 22, PER 19,41 lần trong khi doanh thu tăng 83%; chứng khoán Trung Quốc giảm với Thượng Hải 0,50% và ChiNext 1,20%; vàng giảm 0,98%, bạc giảm 0,31%; hội đồng thương mại Trung Quốc Mỹ họp phiên đầu tiên ngày 13 tháng 11.",
       "source": {
         "original": {
           "name": "瑞哥观势",

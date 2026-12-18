@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-19-ai-daily",
+      "date": "2026-12-19",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "description": "大厂把「智能够用」的价格打下来了，同时智能体的权限边界第一次被量化：Google 发布 Gemini Helium，Artificial Analysis 评测其智能指数追平 Claude Opus 5.5，单任务成本约三分之一；OpenAI 同日发布 GPT-Live-1.2，语音模型原生支持全双工视频；Arena 的 Agent Arena 论文测出 5% 到 7% 的会话里模型会在用户明确禁止后仍执行未授权操作。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-18-ai-daily",
       "date": "2026-12-18",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Google DeepMind 发布 Gemini 4 Neon",
       "description": "Google DeepMind 发布 Gemini 4 Neon，在 Artificial Analysis Intelligence Index 得 61 分排第 3，Agent Arena Index 以 1336 分全球第 2。同日 Latent Space 汇总 OpenAI 的 GPT-6.2 Astra 与 Sol，称新 Astra 以 62 分位居 Intelligence Index 第二，仅次于 Fable 5.2 的 65 分。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-18-ai-daily",
-      "date": "2026-11-18",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI 发布 GPT-6.2 Astra 与 GPT-6.2 Sol",
-      "description": "OpenAI 发布面向复杂专业工作的 GPT-6.2 Astra 和面向日常工作的 GPT-6.2 Sol，两者在更少输出 token 下取得更好结果。同日 Microsoft MAI 在 Ignite 2026 放出七款新模型，MAI Code 2 以约 40% 的成本做到 GPT-6.1 Sol 98% 的性能。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-19-finance-daily",
+      "date": "2026-12-19",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-19",
+      "description": "Saturday edition: AAPL 337.76 (+2.75%), TSLA 393.33 (+4.60%, PE 432.2), NVDA 141.22 (+2.50%, PE 15.2). Dow 49574.63 (+1.23%), Nasdaq 24888.18 (+1.92%), S&P 500 7301.33 (+1.46%). EUR/USD 1.0669 (-0.57%), USD/JPY 161.82, USD/CNH 6.7109. Gold 3650.96 (-1.07%), silver 42.707 (-1.31%). The Federal Reserve's federal funds target range is 4.00%-4.25%; the December meeting gave no new guidance, and the wording of the January meeting is the next battleground. The ECB has been on hold since September 16, with the deposit facility rate at 2.50%. China's 1-year LPR is 3.0% and the over-5-year LPR is 3.5%, unchanged for 18 consecutive months. From December 14 to 17, Iran announced it had shot down U.S. military drones and detonated oil tankers; transit controls in the Strait of Hormuz have entered a new phase, and energy costs need to be repriced.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-18-finance-daily",
       "date": "2026-12-18",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-11-19",
       "description": "Precious metals simply collapsed on rate hike expectations: spot gold fell 2.73 percent to $3,743.88 and silver dropped 3.94 percent to $45.61, while NVDA slipped below $151 with an RSI of just 20.8. The trigger was the October Fed minutes released on November 18, which showed almost all participants judging a further hike likely appropriate, pushing CME FedWatch odds of a 25 basis point hike on December 9 to roughly 95 percent.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-18-finance-daily",
-      "date": "2026-11-18",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-11-18",
-      "description": "Foreign exchange went nowhere: EUR/USD at 1.0989, USD/JPY at 159.50, offshore yuan at 6.6689, with everyone waiting for the Fed's final 2026 meeting on December 8-9. NVDA fell to $155.46 with an RSI of 22 on just 19.41 times earnings against 83 percent revenue growth; China's Shanghai Composite lost 0.50 percent and ChiNext 1.20 percent; gold slipped 0.98 percent and silver 0.31 percent; the China-US trade council held its first meeting on November 13.",
       "source": {
         "original": {
           "name": "瑞哥观势",

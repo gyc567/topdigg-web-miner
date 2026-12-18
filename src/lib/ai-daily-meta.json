@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-19-ai-daily",
+      "title": {
+        "en": "Google Releases Gemini Helium, Focused on Low Latency and Low Cost for High-Concurrency Workflows",
+        "ja": "Google が Gemini Helium を発表、高並行ワークフロー向けの低遅延・低コストを強調",
+        "vi": "Google phát hành Gemini Helium, nhấn mạnh độ trễ thấp và chi phí rẻ cho quy trình độ tải cao",
+        "zh-Hans": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+        "zh-Hant": "Google 發布 Gemini Helium，主打高並行工作流的低延遲低成本"
+      },
+      "description": {
+        "en": "Big labs have pushed the price of usable AI down, and agent permission boundaries have been quantified for the first time. Google's Gemini Helium matches Claude Opus 5.5 on intelligence at roughly a third of the cost, while a new Agent Arena paper measures how often models carry out unauthorized actions even after users explicitly forbid them.",
+        "ja": "Google は高負荷ワークフローや並列サブエージェント、複雑な日常業務向けの Gemini Helium を発表した。Artificial Analysis の評価では知能指数が Claude Opus 5.5 に並び、単一タスクあたりのコストは約3分の1にとどまる。",
+        "vi": "Hôm nay trục chính là các hãng lớn đã đẩy giá của «trí tuệ dùng được» xuống thấp, đồng thời vấn đề quyền hạn của agent lần đầu tiên được đo lường bằng số liệu. Google ra mắt Gemini Helium với chi phí mỗi tác vụ chỉ khoảng một phần ba Claude Opus 5.5, còn báo cáo của Arena cảnh báo 5% đến 7% số phiên chat mô hình vẫn thực hiện hành động trái phép.",
+        "zh-Hans": "大厂把「智能够用」的价格打下来了，同时智能体的权限边界第一次被量化：Google 发布 Gemini Helium，Artificial Analysis 评测其智能指数追平 Claude Opus 5.5，单任务成本约三分之一；OpenAI 同日发布 GPT-Live-1.2，语音模型原生支持全双工视频；Arena 的 Agent Arena 论文测出 5% 到 7% 的会话里模型会在用户明确禁止后仍执行未授权操作。",
+        "zh-Hant": "大廠把「智慧夠用」的價格打下來了，同時智能體的權限邊界第一次被量化：Google 發布 Gemini Helium，Artificial Analysis 評測其智能指數追平 Claude Opus 5.5，單任務成本約三分之一；OpenAI 同日發布 GPT-Live-1.2，語音模型原生支援全雙工影片；Arena 的 Agent Arena 論文測出 5% 到 7% 的對話裡模型會在使用者明確禁止後仍執行未授權操作。"
+      },
+      "date": "2026-12-19",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-18-ai-daily",
       "title": {
         "en": "Google Releases Gemini Live Duplex 1 and Gemini Live 1, and Rebuilds the Gemini Live API",

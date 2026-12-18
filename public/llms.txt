@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-18T03:27:35.134Z
+Generated: 2026-12-18T22:38:39.578Z
 
 ## Site Overview
 
@@ -86,6 +86,11 @@ NRTA's Dec 1 meeting cut CEO-domance, rebirth, underdog, sweet-romance and time-
 
 ## Daily Finance Brief (latest 5)
 
+### Daily Finance Brief | 2026-12-19
+URL: https://topdigg.com/finance-daily/2026-12-19-finance-daily | Date: 2026-12-19 | Author: 瑞哥观势
+
+Saturday edition: AAPL 337.76 (+2.75%), TSLA 393.33 (+4.60%, PE 432.2), NVDA 141.22 (+2.50%, PE 15.2). Dow 49574.63 (+1.23%), Nasdaq 24888.18 (+1.92%), S&P 500 7301.33 (+1.46%). EUR/USD 1.0669 (-0.57%), USD/JPY 161.82, USD/CNH 6.7109. Gold 3650.96 (-1.07%), silver 42.707 (-1.31%). The Federal Reserv
+
 ### Daily Finance Brief | 2026-12-18
 URL: https://topdigg.com/finance-daily/2026-12-18-finance-daily | Date: 2026-12-18 | Author: 瑞哥观势
 
@@ -105,11 +110,6 @@ Wednesday edition: The Federal Reserve raised rates by 25 basis points to 3.75%-
 URL: https://topdigg.com/finance-daily/2026-12-15-finance-daily | Date: 2026-12-15 | Author: 瑞哥观势
 
 Tuesday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.77, EUR/USD slipped back to 1.0743, offshore yuan 6.6983. Gold 3663.11 (-1.84%), silver 41.89 (-4.47%); NVDA 123.62 (-3.07%) with a forward P/E of just 8.59x, R
-
-### Daily Finance Brief | 2026-12-14
-URL: https://topdigg.com/finance-daily/2026-12-14-finance-daily | Date: 2026-12-14 | Author: 瑞哥观势
-
-Monday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.39, offshore yuan 6.6856, EUR/USD slipped back to 1.0784. Gold 3732.21 (-2.39%), silver 43.85 (-6.30%); NVDA 127.53 (+1.56%) with a forward P/E of just 8.83x, hu
 
 ## AI Product Analyses (latest 5)
 

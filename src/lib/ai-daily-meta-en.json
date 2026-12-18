@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-19-ai-daily",
+      "date": "2026-12-19",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI日报"
+      ],
+      "categories": [
+        "AI日报"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google Releases Gemini Helium, Focused on Low Latency and Low Cost for High-Concurrency Workflows",
+      "description": "Big labs have pushed the price of usable AI down, and agent permission boundaries have been quantified for the first time. Google's Gemini Helium matches Claude Opus 5.5 on intelligence at roughly a third of the cost, while a new Agent Arena paper measures how often models carry out unauthorized actions even after users explicitly forbid them.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-18-ai-daily",
       "date": "2026-12-18",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Google DeepMind Ships Gemini 4 Neon",
       "description": "Google DeepMind released Gemini 4 Neon, scoring 61 on the Artificial Analysis Intelligence Index for third place and 1336 on the Agent Arena Index for second worldwide. The same day, Latent Space summarized OpenAI's GPT-6.2 Astra and Sol, noting the new Astra takes second place on the Intelligence Index with 62 points, just behind Fable 5.2 at 65.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-18-ai-daily",
-      "date": "2026-11-18",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI Ships GPT-6.2 Astra and GPT-6.2 Sol",
-      "description": "OpenAI released GPT-6.2 Astra for complex professional work and GPT-6.2 Sol for everyday work, both achieving better results with fewer output tokens. Microsoft MAI also shipped seven new models at Ignite 2026, with MAI Code 2 reaching 98% of GPT-6.1 Sol performance at roughly 40% of the cost.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
