@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-18T22:38:39.578Z
+Generated: 2026-12-19T22:47:14.106Z
 
 ## Site Overview
 
@@ -86,6 +86,11 @@ NRTA's Dec 1 meeting cut CEO-domance, rebirth, underdog, sweet-romance and time-
 
 ## Daily Finance Brief (latest 5)
 
+### Daily Finance Brief | 2026-12-20
+URL: https://topdigg.com/finance-daily/2026-12-20-finance-daily | Date: 2026-12-20 | Author: 瑞哥观势
+
+Weekend edition: The Fed hiked 25 basis points on December 9 by a unanimous 12-0 vote to 4.00%-4.25%, with the dot plot pointing to two or three more hikes in 2027; the ECB hiked 25 basis points on December 17, lifting the deposit facility rate to 2.75%. AAPL 337.76 (+2.75%), TSLA 393.33 (+4.60%, PE
+
 ### Daily Finance Brief | 2026-12-19
 URL: https://topdigg.com/finance-daily/2026-12-19-finance-daily | Date: 2026-12-19 | Author: 瑞哥观势
 
@@ -105,11 +110,6 @@ Thursday edition: NVDA rebounded 3.41% to 123.28 (after touching a 52-week low o
 URL: https://topdigg.com/finance-daily/2026-12-16-finance-daily | Date: 2026-12-16 | Author: 瑞哥观势
 
 Wednesday edition: The Federal Reserve raised rates by 25 basis points to 3.75%-4.00% in a unanimous 12-0 vote on December 9, USD/JPY spiked to 161.76, EUR/USD stayed flat at 1.0772 and the offshore yuan stood at 6.7066. Gold fell 0.77% to 3708.97 and silver dropped 2.42% to 42.88, while NVDA lost 3
-
-### Daily Finance Brief | 2026-12-15
-URL: https://topdigg.com/finance-daily/2026-12-15-finance-daily | Date: 2026-12-15 | Author: 瑞哥观势
-
-Tuesday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.77, EUR/USD slipped back to 1.0743, offshore yuan 6.6983. Gold 3663.11 (-1.84%), silver 41.89 (-4.47%); NVDA 123.62 (-3.07%) with a forward P/E of just 8.59x, R
 
 ## AI Product Analyses (latest 5)
 

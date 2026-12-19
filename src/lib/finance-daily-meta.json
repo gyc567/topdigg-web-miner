@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-20-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-20",
+        "ja": "デイリー市場速報 | 2026-12-20",
+        "vi": "Bản tin tài chính hàng ngày | 2026-12-20",
+        "zh-Hans": "每日财经简报 | 2026-12-20",
+        "zh-Hant": "每日財經簡報 | 2026-12-20"
+      },
+      "description": {
+        "en": "Weekend edition: The Fed hiked 25 basis points on December 9 by a unanimous 12-0 vote to 4.00%-4.25%, with the dot plot pointing to two or three more hikes in 2027; the ECB hiked 25 basis points on December 17, lifting the deposit facility rate to 2.75%. AAPL 337.76 (+2.75%), TSLA 393.33 (+4.60%, PE 414.0), NVDA 141.22 (+2.50%, PE 14.8). EUR/USD 1.0667 (-0.59%), USD/JPY 161.80, USD/CNH 6.7109. Gold 3656.96 (-0.91%), silver 42.895 (-0.87%). The China-US leaders met for the fourth time this year; the trade truce agreement expires in January 2027 but no official confirmation has been given on an extension; the Strait of Hormuz has still not returned to normal pre-war navigation.",
+        "ja": "週末版：Fedは12月9日に12対0の全会一致で25ベースポイントの利上げを承認し、4.00%-4.25%まで引き上げた。ドットプロットは2027年にさらに2回から3回の利上げを示唆している。ECBは12月17日に25ベースポイント引き上げ、預金施設金利は2.75%へ。AAPL 337.76（+2.75%）、TSLA 393.33（+4.60%、PER 414.0）、NVDA 141.22（+2.50%、PER 14.8）。EUR/USD 1.0667（-0.59%）、USD/JPY 161.80、USD/CNH 6.7109。金は3656.96（-0.91%）、銀は42.895（-0.87%）。中米首脳会談は年内4回目。貿易停戦協定は2027年1月に期限切れとなるが、延長は公式に確認されていない。ホルムズ海峡はなお戦前の正常な通航に回復していない。",
+        "vi": "Bản cuối tuần: Fed ngày 9 tháng 12 tăng lãi suất 25 điểm cơ bản với phiếu thuận tuyệt đối 12-0, đưa dải lãi suất lên 4.00%-4.25%, dự báo dot plot cho thấy năm 2027 còn phải tăng thêm hai đến ba lần; ECB ngày 17 tháng 12 tăng lãi suất 25 điểm cơ bản, lãi suất tiền gửi lên 2.75%. AAPL 337.76 (+2.75%), TSLA 393.33 (+4.60%, PE 414.0), NVDA 141.22 (+2.50%, PE 14.8). EUR/USD 1.0667 (-0.59%), USD/JPY 161.80, USD/CNH 6.7109. Vàng 3656.96 (-0.91%), bạc 42.895 (-0.87%). Người đứng đầu Mỹ - Trung gặp nhau lần thứ tư trong năm, thỏa thuận đình chỉ thương mại hết hạn vào tháng 1 năm 2027 nhưng chưa có xác nhận chính thức về việc gia hạn; eo Hormuz vẫn chưa khôi phục lưu thông bình thường như trước chiến tranh.",
+        "zh-Hans": "周末版：美联储 12 月 9 日以 12 比 0 全票加息 25 个基点至 4.00%-4.25%，点阵图指向 2027 年还要再加息两到三次；欧洲央行 12 月 17 日加息 25 个基点，存款便利利率升至 2.75%。AAPL 337.76（+2.75%）、TSLA 393.33（+4.60%，PE 414.0）、NVDA 141.22（+2.50%，PE 14.8）。EUR/USD 1.0667（-0.59%）、USD/JPY 161.80、USD/CNH 6.7109。黄金 3656.96（-0.91%）、白银 42.895（-0.87%）。中美元首年内第四次会晤，贸易休战协议 2027 年 1 月到期但延长未获官方确认；霍尔木兹海峡仍未恢复战前正常通航。",
+        "zh-Hant": "週末版：美聯儲 12 月 9 日以 12 比 0 全票加息 25 個基點至 4.00%-4.25%，點陣圖指向 2027 年還要再加息兩到三次；歐洲央行 12 月 17 日加息 25 個基點，存款便利利率升至 2.75%。AAPL 337.76（+2.75%）、TSLA 393.33（+4.60%，PE 414.0）、NVDA 141.22（+2.50%，PE 14.8）。EUR/USD 1.0667（-0.59%）、USD/JPY 161.80、USD/CNH 6.7109。黃金 3656.96（-0.91%）、白銀 42.895（-0.87%）。中美元首年內第四次會晤，貿易休戰協議 2027 年 1 月到期但延長未獲官方確認；霍爾木茲海峽仍未恢復戰前正常通航。"
+      },
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "市場速報",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "市場速報"
+        ],
+        "vi": [
+          "Tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-19-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-19",

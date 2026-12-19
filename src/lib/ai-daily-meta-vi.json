@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-20-ai-daily",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Meta mã nguồn mở Muse Glimmer 1.5, đồng thời Anthropic bắt đầu chặn nghiên cứu tiền huấn luyện LLM",
+      "description": "Meta phát hành mô hình đa phương thức mã nguồn mở Muse Glimmer 1.5 với 30B tham số, chạy được cục bộ với 17GB bộ nhớ; cùng ngày đó Anthropic tuyên bố chặn các yêu cầu nghiên cứu tiền huấn luyện LLM kể từ thế hệ Opus kế tiếp, gây ra làn sóng phản đối cạnh tranh trong cộng đồng. Cổ phiếu Anthropic tăng 12,78% trong một ngày, vốn hóa lần đầu vượt mốc 2 nghìn tỷ USD.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-19-ai-daily",
       "date": "2026-12-19",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Anthropic niêm yết trên Nasdaq, mở cửa 111 USD, cao hơn 33% giá chào bán",
       "description": "Anthropic hoàn tất IPO trên Nasdaq, mở cửa tại 111,50 USD, cao hơn 33% so với giá chào bán 83 USD, thu vốn hơn 81 tỷ USD, tiền mặt dự kiến đạt 220 tỷ USD và vốn hóa vượt 2 nghìn tỷ USD. Song song, các công ty công nghệ Trung Quốc chịu đòn kép từ việc chip bị chặn và đường dẫn cloud nước ngoài bị đóng.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-19-ai-daily",
-      "date": "2026-11-19",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google DeepMind phát hành Gemini 4 Neon",
-      "description": "Google DeepMind phát hành Gemini 4 Neon, đạt 61 điểm trên Artificial Analysis Intelligence Index (hạng 3) và 1336 điểm trên Agent Arena Index (hạng 2 thế giới). Cùng ngày, Latent Space tổng hợp GPT-6.2 Astra và Sol của OpenAI, cho biết Astra mới đứng thứ hai với 62 điểm, chỉ sau Fable 5.2 với 65 điểm.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
