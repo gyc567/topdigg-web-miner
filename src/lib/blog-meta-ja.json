@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-jepa-solved-or-not",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Embodied AI",
+        "World Models",
+        "JEPA",
+        "Robotics",
+        "AI Cost Reduction and Efficiency",
+        "Industry Observation"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "JEPA は本当に解けたのか？経営者が本当に見るべきはコスト",
+      "description": "浙江大学の博士課程1年生のソン・ジュンハンさんが12月13日にXで投稿し、JEPAを完全に解いたと宣言し、LeCunはいいねの代わりに目👀を残し、中国語コミュニティでは1週間意地悪な嘲笑が続いた。本稿ではINTACT（arXiv:2607.26056）とSADL（arXiv:2611.21596）の2つの論文の実際の数値を照合する。崩壊率50%から0%へ、計画レイテンシ1.48秒から4.8ミリ秒へ、探索なしの成功率95.61%。同時に「完全に解いた」という表現が成立しない理由（論文のコードも重みも依然として非公開、JEPAは1つの問題ではなく技術の方向性、LLMとワールドモデルはもともと役割分担）も示す。本当の結論はこうだ。機械が物理世界を学習するコストは1桁下がるかもしれない。経営者がやるべきは自分のAIコスト構造を分解し、独立した評価セットを作ることだ。"
+    },
+    {
       "slug": "2026-12-20-rattle-anthropic-verified-language",
       "date": "2026-12-20",
       "author": "瑞哥观势",

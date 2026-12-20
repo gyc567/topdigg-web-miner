@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-jepa-solved-or-not",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Embodied AI",
+        "World Models",
+        "JEPA",
+        "Robotics",
+        "AI Cost Reduction and Efficiency",
+        "Industry Observation"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "JEPA thật sự đã được giải quyết? Thứ sếp thật sự nên nhìn là chi phí",
+      "description": "Sinh viên tiến sĩ năm nhất của Đại học Triệu Châu, Tôn Tuẫn Hàm, ngày 13 tháng 12 đăng bài trên X tuyên bố đã hoàn toàn giải quyết JEPA, LeCun để lại một biểu tượng mắt, cộng đồng Trung Quốc chế giễu suốt một tuần. Bài viết này đối chiếu số liệu thật của hai luận án INTACT (arXiv:2607.26056) và SADL (arXiv:2611.21596): tỷ lệ sụp đổ giảm từ 50% xuống 0%, độ trễ lập kế hoạch bị nén từ 1,48 giây xuống 4,8 mili giây, tỷ lệ thành công không tìm kiếm là 95,61%, đồng thời chỉ ra vì sao tuyên bố "
+    },
+    {
       "slug": "2026-12-20-rattle-anthropic-verified-language",
       "date": "2026-12-20",
       "author": "瑞哥观势",

@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-jepa-solved-or-not",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Embodied AI",
+        "World Models",
+        "JEPA",
+        "Robotics",
+        "AI Cost Reduction and Efficiency",
+        "Industry Observation"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "JEPA 真被解決了？老闆真正該看的是成本",
+      "description": "浙大博一學生孫俊涵 12 月 13 日在 X 發帖稱徹底解決了 JEPA，LeCun 留下一個眼睛表情，中文社群嘲了一週。本文核對了 INTACT（arXiv:2607.26056）與 SADL（arXiv:2611.21596）兩篇論文的真實數據：坍縮率 50% 降到 0%、規劃延遲 1.48 秒壓到 4.8 毫秒、無搜尋成功率 95.61%，也指出「徹底解決」這個說法為何站不住（論文程式碼權重至今未公開、JEPA 是一條技術方向而非一道題、LLM 與世界模型本就是分工）。真正的結論是：機器學習物理世界的成本可能降了一個數量級，老闆該做的是拆自己的 AI 成本結構，並建立獨立評測集。"
+    },
+    {
       "slug": "2026-12-20-rattle-anthropic-verified-language",
       "date": "2026-12-20",
       "author": "瑞哥观势",
