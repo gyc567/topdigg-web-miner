@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-rattle-anthropic-verified-language",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Formal Verification",
+        "Rust",
+        "AI Safety",
+        "Systems Programming",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Anthropic が形式検証をコンパイラの日常工程にした：Rattle 徹底解説",
+      "description": "Anthropic が Rattle をオープンソースにした。3 日で 20,858 star。Rattle は言語ではなく 3 つの要素でできている：Rattle の依存型言語、AnTT 証明アシスタント、x86 命令セットの形式モデル。本稿では requires/ensures 契約が開発のやり方をどう変えるか、検証版 zlib と光線トレーサの実際の性能、5 段階ブートストラップの信頼境界、そして脅威モデル文書が明かしている 6 つの落とし穴（フロントエンドの静かな誤コンパイル、FFI は公理に等しい、AnTT のキャッシュ失効など）を分解し、そのまま再現できる 6 ステップの入門手順と、検証層が AI 時代の新しい堀になるかもしれないという 1 つの判断を示す。"
+    },
+    {
       "slug": "2026-12-18-fframes-rust-video-framework",
       "date": "2026-12-18",
       "author": "瑞哥观势",

@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-rattle-anthropic-verified-language",
+      "title": {
+        "en": "Anthropic Turned Formal Verification Into a Daily Compiler Routine: A Deep Dive Into Rattle",
+        "ja": "Anthropic が形式検証をコンパイラの日常工程にした：Rattle 徹底解説",
+        "vi": "Anthropic biến chứng minh hình thức thành công đoạn làm việc hằng ngày của trình biên dịch: phân tích sâu Rattle",
+        "zh-Hans": "Anthropic 把形式验证做成了编译器的日常工序：Rattle 深度拆解",
+        "zh-Hant": "Anthropic 把形式驗證做成了編譯器的日常工序：Rattle 深度拆解"
+      },
+      "description": {
+        "en": "Anthropic open-sourced Rattle, which reached 20,858 stars in three days. It is not a language but three things: the Rattle dependently typed language, the AnTT proof assistant, and a formal model of the x86 instruction set. This article breaks down how requires/ensures contracts change the way you develop, the real performance of a verified zlib and a verified ray tracer, the trust boundary of a five-stage bootstrap, and the six pitfalls the threat model document states outright (silent frontend miscompilation, FFI treated as axioms, stale AnTT caches, and more), plus a reproducible six-step getting-started tutorial and one judgement: the verification layer may be the new moat of the AI era.",
+        "ja": "Anthropic が Rattle をオープンソースにした。3 日で 20,858 star。Rattle は言語ではなく 3 つの要素でできている：Rattle の依存型言語、AnTT 証明アシスタント、x86 命令セットの形式モデル。本稿では requires/ensures 契約が開発のやり方をどう変えるか、検証版 zlib と光線トレーサの実際の性能、5 段階ブートストラップの信頼境界、そして脅威モデル文書が明かしている 6 つの落とし穴（フロントエンドの静かな誤コンパイル、FFI は公理に等しい、AnTT のキャッシュ失効など）を分解し、そのまま再現できる 6 ステップの入門手順と、検証層が AI 時代の新しい堀になるかもしれないという 1 つの判断を示す。",
+        "vi": "Anthropic mở mã nguồn Rattle, 20.858 sao trong ba ngày. Đây không phải một ngôn ngữ, mà là ba thứ: ngôn ngữ phụ thuộc kiểu Rattle, trợ giải chứng minh AnTT và mô hình hình thức của tập lệnh x86. Bài viết phân tích cách hợp đồng requires/ensures thay đổi cách phát triển, hiệu năng thực tế của zlib đã kiểm chứng và bộ dò tia, ranh giới tin cậy của quy trình tự sinh năm giai đoạn, cùng sáu cái bẫy được nêu thẳng trong tài liệu mô hình đe doạ (front-end biên dịch sai âm thầm, FFI tương đương định đề, cache AnTT bị lỗi thời...), kèm hướng dẫn sáu bước có thể tái lập ngay và một kết luận: tầng kiểm chứng có thể là hào lũy mới của thời đại AI.",
+        "zh-Hans": "Anthropic 开源 Rattle，三天 20,858 star。它不是一个语言，而是三样东西：Rattle 依赖类型语言、AnTT 证明助手、x86 指令集形式模型。本文拆解 requires/ensures 契约如何改变开发方式、验证版 zlib 与光线追踪器的真实性能、五阶段自举的信任边界，以及威胁模型文档里明说的六个坑（前端静默误编译、FFI 等于公理、AnTT 缓存过期等），并给出可直接复现的六步上手教程和一层判断：验证层可能是 AI 时代的新护城河。",
+        "zh-Hant": "Anthropic 開源 Rattle，三天 20,858 star。它不是一個語言，而是三樣東西：Rattle 相依型語言、AnTT 證明助手、x86 指令集形式模型。本文拆解 requires/ensures 契約如何改變開發方式、驗證版 zlib 與光線追蹤器的真實效能、五階段自舉的信任邊界，以及威脅模型文件裡明說的六個坑（前端靜默誤編譯、FFI 等於公理、AnTT 快取過期等），並給出可直接重現的六步上手教學和一層判斷：驗證層可能是 AI 時代的新護城河。"
+      },
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Formal Verification",
+        "Rust",
+        "AI Safety",
+        "Systems Programming",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ]
+    },
+    {
       "slug": "2026-12-18-fframes-rust-video-framework",
       "title": {
         "en": "Writing Video in Rust: fframes Is 30x Faster than Remotion, but Speed Is Not the Real Moat",

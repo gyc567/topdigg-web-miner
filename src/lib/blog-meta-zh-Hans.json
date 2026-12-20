@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-rattle-anthropic-verified-language",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Formal Verification",
+        "Rust",
+        "AI Safety",
+        "Systems Programming",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Anthropic 把形式验证做成了编译器的日常工序：Rattle 深度拆解",
+      "description": "Anthropic 开源 Rattle，三天 20,858 star。它不是一个语言，而是三样东西：Rattle 依赖类型语言、AnTT 证明助手、x86 指令集形式模型。本文拆解 requires/ensures 契约如何改变开发方式、验证版 zlib 与光线追踪器的真实性能、五阶段自举的信任边界，以及威胁模型文档里明说的六个坑（前端静默误编译、FFI 等于公理、AnTT 缓存过期等），并给出可直接复现的六步上手教程和一层判断：验证层可能是 AI 时代的新护城河。"
+    },
+    {
       "slug": "2026-12-18-fframes-rust-video-framework",
       "date": "2026-12-18",
       "author": "瑞哥观势",

@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-rattle-anthropic-verified-language",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Formal Verification",
+        "Rust",
+        "AI Safety",
+        "Systems Programming",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Anthropic Turned Formal Verification Into a Daily Compiler Routine: A Deep Dive Into Rattle",
+      "description": "Anthropic open-sourced Rattle, which reached 20,858 stars in three days. It is not a language but three things: the Rattle dependently typed language, the AnTT proof assistant, and a formal model of the x86 instruction set. This article breaks down how requires/ensures contracts change the way you develop, the real performance of a verified zlib and a verified ray tracer, the trust boundary of a five-stage bootstrap, and the six pitfalls the threat model document states outright (silent frontend miscompilation, FFI treated as axioms, stale AnTT caches, and more), plus a reproducible six-step getting-started tutorial and one judgement: the verification layer may be the new moat of the AI era."
+    },
+    {
       "slug": "2026-12-18-fframes-rust-video-framework",
       "date": "2026-12-18",
       "author": "瑞哥观势",
