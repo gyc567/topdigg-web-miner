@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-22-ai-daily",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI、GPT-6.2 Cyber サイバーセキュリティモデルを発表、Daybreak へのアクセスも拡大",
+      "description": "OpenAIはGPT-6.2 Cyberを発表し、脆弱性の検出、バイナリの修正、レッドチームテストを最優先する最強のサイバーセキュリティモデルと位置づけた。同じ日、AnthropicはClaude Opus 5.6とSonnet 5.6をリリースし、前世代と同じ価格を維持する一方、外部利用者によるClaudeを用いた事前学習研究を制限する方針を表明した。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-21-ai-daily",
       "date": "2026-12-21",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Anthropicの数学者がClaudeとの合作的によるリーマン予想の証明を発表、数時間後にスタンフォードが純人間の競合ドラフトを公開",
       "description": "Anthropicの数学者Levent AlpögeはClaudeと共同でリーマン予想および広義リーマン予想の証明を完成したと発表した。証明は14個のLean形式化データパッケージとして公開され、印刷すると25万ページ超になる。Together AIは2026年6月から7月にかけてのサーバーレス推論サービスのプロンプト漏洩事件を報告した。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-21-ai-daily",
-      "date": "2026-11-21",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Thinking Machines Lab、ノートPCで動くオープンウェイトモデル Inkling 2 Mini を発表",
-      "description": "Thinking Machines Labは再帰型Transformerアーキテクチャ採用のオープンウェイトモデルInkling 2 Miniを発表。総パラメータ26.4B、活性3.4Bで、32GB以上のメモリを積んだMacでローカル実行できる。Tencent Hunyuanは総パラメータ770B、1Mコンテキスト対応のネイティブマルチモーダルMoEとなるHy4のウェイトを公開した。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

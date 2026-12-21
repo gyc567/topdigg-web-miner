@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-22-ai-daily",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "OpenAI 發布 GPT-6.2 Cyber 網路安全模型並擴大 Daybreak 存取",
+      "description": "OpenAI 發布 GPT-6.2 Cyber，定位為尋找漏洞、修補二進位檔與紅隊測試的最強網路安全模型。同一天 Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，價格與上一代持平，同時收緊對外部使用者使用 Claude 做預訓練研究的限制。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-21-ai-daily",
       "date": "2026-12-21",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Anthropic 數學家稱與 Claude 完成黎曼猜想證明，斯坦福數小時後發布純人類競爭草稿",
       "description": "Anthropic 數學家 Levent Alpöge 宣布與 Claude 合作完成黎曼猜想及廣義黎曼猜想的證明，證明以 Lean 語言分 14 個資料包發布，列印將超過 25 萬頁。Together AI 通報 2026 年 6-7 月 serverless 推理服務提示詞洩露事件。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-21-ai-daily",
-      "date": "2026-11-21",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Thinking Machines Lab 發布可跑在筆電上的開源權重模型 Inkling 2 Mini",
-      "description": "Thinking Machines Lab 發布開源權重模型 Inkling 2 Mini，循環 Transformer 架構，總參數 26.4B、啟用 3.4B，可在 32GB 記憶體以上的 Mac 本地執行。騰訊混元同步開放 Hy4 權重，770B 總參數、支援 1M 上下文。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
