@@ -6,6 +6,11 @@ import zhHant from "./locales/zh-Hant/translation.json";
 import en from "./locales/en/translation.json";
 import ja from "./locales/ja/translation.json";
 import vi from "./locales/vi/translation.json";
+import zhHansTk from "./locales/zh-Hans/tk-radar.json";
+import zhHantTk from "./locales/zh-Hant/tk-radar.json";
+import enTk from "./locales/en/tk-radar.json";
+import jaTk from "./locales/ja/tk-radar.json";
+import viTk from "./locales/vi/tk-radar.json";
 import {
   bootLanguageFromDocument,
   defaultLocale,
@@ -30,11 +35,11 @@ void i18n
   .use(initReactI18next)
   .init({
     resources: {
-      "zh-Hans": { translation: zhHans },
-      "zh-Hant": { translation: zhHant },
-      en: { translation: en },
-      ja: { translation: ja },
-      vi: { translation: vi },
+      "zh-Hans": { translation: zhHans, tkRadar: zhHansTk },
+      "zh-Hant": { translation: zhHant, tkRadar: zhHantTk },
+      en: { translation: en, tkRadar: enTk },
+      ja: { translation: ja, tkRadar: jaTk },
+      vi: { translation: vi, tkRadar: viTk },
     },
     ...(bootLng ? { lng: bootLng } : {}),
     fallbackLng: ["en", defaultLocale],

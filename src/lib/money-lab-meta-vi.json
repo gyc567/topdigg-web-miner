@@ -10,8 +10,8 @@
       "earnings": null,
       "difficulty": null,
       "timeRequired": null,
-      "title": "PhotoCraft：纯Rust实现的Photoshop开源替代，架构设计与Agent化实践",
-      "description": "深度解析PhotoCraft项目：纯Rust实现的开源Photoshop替代方案，包含架构设计哲学、命令系统、PSD兼容实现、Agent驱动能力，以及详细安装与使用教程。"
+      "title": "PhotoCraft: Thay thế Photoshop mã nguồn mở thuần Rust — Kiến trúc & Agent",
+      "description": "Phân tích sâu PhotoCraft: tái hiện Photoshop kiểu clean-room bằng thuần Rust, gồm triết lý kiến trúc, hệ lệnh, tương thích PSD, khả năng Agent và hướng dẫn cài đặt."
     },
     {
       "slug": "ai-money-maker-handbook-2026",

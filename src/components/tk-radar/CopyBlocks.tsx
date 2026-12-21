@@ -1,27 +1,31 @@
+import { useTranslation } from "react-i18next";
 import { CopyButton } from "./CopyButton";
-import { buildScriptCopyText, buildSkillCopyText, type TkRadarData } from "@/lib/tk-radar";
+import { asStringList } from "./radar-i18n";
+import { buildScriptCopyText, type TkRadarData } from "@/lib/tk-radar";
 
-/** Skill 全文复制块。 */
+/** Skill markdown block with localized copy button. */
 export function SkillBlock({ data }: { data: TkRadarData }) {
+  const { t } = useTranslation("tkRadar");
+  const skill = t("skillMd");
+  const text = skill && !skill.startsWith("skillMd") ? skill.trim() : data.replicate_skill_md.trim();
   return (
     <section className="rounded-xl border bg-card">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b p-4">
         <div>
           <h3 className="font-bold">tk-viral-replicate</h3>
-          <p className="text-sm text-muted-foreground">TikTok Shop 美国店爆款复刻 · Markdown 全文</p>
+          <p className="text-sm text-muted-foreground">{t("copy.skillSubtitle")}</p>
         </div>
-        <CopyButton text={buildSkillCopyText(data)} label="一键复制 Skill" />
+        <CopyButton text={text} label={t("copy.copySkill")} />
       </div>
-      <pre className="overflow-x-auto p-4 text-sm leading-relaxed">{data.replicate_skill_md.trim()}</pre>
+      <pre className="overflow-x-auto p-4 text-sm leading-relaxed">{text}</pre>
     </section>
   );
 }
 
-/**
- * 3 条英文口播脚本复制块。脚本复制只复制英文口播；中文拍摄提示仅展示。
- * 镁补充剂脚本下方附非医疗建议声明。
- */
+/** Script cards: copy English voiceover only; shot notes are localized. */
 export function ScriptBlocks({ data }: { data: TkRadarData }) {
+  const { t } = useTranslation("tkRadar");
+  const shotNotes = asStringList(t("shotNotes", { returnObjects: true }), []);
   return (
     <div className="space-y-6">
       {data.scripts.map((script, i) => (
@@ -29,26 +33,32 @@ export function ScriptBlocks({ data }: { data: TkRadarData }) {
           <div className="flex flex-wrap items-center justify-between gap-2 border-b p-4">
             <div>
               <h3 className="font-bold">
-                脚本 {i + 1}：{script.product} — {script.angle}
+                {t("copy.scriptTitle", { n: i + 1, product: script.product, angle: script.angle })}
               </h3>
-              <p className="text-sm text-muted-foreground">约 {script.duration_sec} 秒</p>
+              <p className="text-sm text-muted-foreground">
+                {t("copy.aboutSeconds", { sec: script.duration_sec })}
+              </p>
             </div>
-            <CopyButton text={buildScriptCopyText(script)} label="复制这条文案" />
+            <CopyButton text={buildScriptCopyText(script)} label={t("copy.copyScript")} />
           </div>
           <div className="space-y-3 p-4">
             <div>
-              <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">英文口播</p>
+              <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                {t("copy.voiceover")}
+              </p>
               <p className="leading-relaxed">{script.script_en}</p>
             </div>
             <div>
-              <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">中文拍摄提示</p>
-              <p className="text-sm leading-relaxed text-muted-foreground">{script.shot_notes_cn}</p>
-            </div>
-            {script.product.includes("Magnesium") && (
-              <p className="rounded-lg bg-muted/60 p-3 text-sm">
-                非医疗建议：以上口播按个人体验表述，不构成医疗建议；不承诺疗效。
+              <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                {t("copy.shotNotes")}
               </p>
-            )}
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                {shotNotes[i] || script.shot_notes_cn}
+              </p>
+            </div>
+            {script.product.includes("Magnesium") || /补剂|サプリ|TPCN|magnesium/i.test(script.product) ? (
+              <p className="rounded-lg bg-muted/60 p-3 text-sm">{t("copy.medical")}</p>
+            ) : null}
           </div>
         </section>
       ))}

@@ -10,8 +10,8 @@
       "earnings": null,
       "difficulty": null,
       "timeRequired": null,
-      "title": "PhotoCraft：纯Rust实现的Photoshop开源替代，架构设计与Agent化实践",
-      "description": "深度解析PhotoCraft项目：纯Rust实现的开源Photoshop替代方案，包含架构设计哲学、命令系统、PSD兼容实现、Agent驱动能力，以及详细安装与使用教程。"
+      "title": "PhotoCraft：純Rustで作るPhotoshopオープンソース代替——アーキテクチャとAgent化",
+      "description": "PhotoCraftの深掘り：純RustによるPhotoshopクリーンルーム再実装。アーキテクチャ哲学、コマンド体系、PSD互換、Agent駆動、導入手順まで。"
     },
     {
       "slug": "ai-money-maker-handbook-2026",

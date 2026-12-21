@@ -1,3 +1,4 @@
+import { useTranslation } from "react-i18next";
 import type { DonutSegment } from "@/lib/tk-radar";
 
 type CategoryDonutProps = {
@@ -8,11 +9,11 @@ const R = 64;
 const SIZE = 168;
 const CENTER = SIZE / 2;
 
-/**
- * 手写 SVG 环形图：无图表依赖。每段用 stroke-dasharray / stroke-dashoffset 画，圆心显示美妆占比。
- */
+/** Hand-rolled SVG donut; beauty share shown in the center. */
 export function CategoryDonut({ segments }: CategoryDonutProps) {
+  const { t } = useTranslation("tkRadar");
   const beauty = segments.find((s) => s.niche === "beauty");
+  const pct = beauty ? Math.round(beauty.pct) : 0;
   return (
     <div className="flex flex-col items-center gap-4 sm:flex-row sm:gap-6">
       <svg
@@ -20,7 +21,7 @@ export function CategoryDonut({ segments }: CategoryDonutProps) {
         height={SIZE}
         viewBox={`0 0 ${SIZE} ${SIZE}`}
         role="img"
-        aria-label={`品类分布：美妆占 ${beauty ? Math.round(beauty.pct) : 0}%`}
+        aria-label={t("charts.donutAria", { pct })}
         className="shrink-0 -rotate-90"
       >
         <circle cx={CENTER} cy={CENTER} r={R} fill="none" strokeWidth="28" style={{ stroke: "hsl(var(--muted))" }} />
@@ -40,10 +41,8 @@ export function CategoryDonut({ segments }: CategoryDonutProps) {
       </svg>
       <div className="w-full flex-1 space-y-2">
         <div className="text-center sm:text-left">
-          <span className="text-3xl font-extrabold tabular-nums">
-            {beauty ? Math.round(beauty.pct) : 0}%
-          </span>
-          <span className="ml-1 text-sm text-muted-foreground">是美妆</span>
+          <span className="text-3xl font-extrabold tabular-nums">{pct}%</span>
+          <span className="ml-1 text-sm text-muted-foreground">{t("charts.beautyShare")}</span>
         </div>
         <ul className="space-y-1.5 text-sm">
           {segments.map((seg) => (

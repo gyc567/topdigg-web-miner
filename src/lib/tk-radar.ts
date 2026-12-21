@@ -54,13 +54,14 @@ export function shopsTop5(data: TkRadarData): TkRadarShop[] {
   return [...data.shops_top5].sort((a, b) => b.units_28d - a.units_28d);
 }
 
+/** Fallback niche labels (English); UI prefers tkRadar.niches via i18n. */
 export const NICHE_LABELS: Record<string, string> = {
-  beauty: "美妆",
-  womenswear: "女装",
-  food: "食品",
-  electronics: "电子",
-  health: "健康",
-  toys: "玩具",
+  beauty: "Beauty",
+  womenswear: "Women's wear",
+  food: "Food",
+  electronics: "Electronics",
+  health: "Health",
+  toys: "Toys",
 };
 
 const DONUT_COLORS = ["#0e7a4d", "#1971c2", "#e8590c", "#7048e8", "#f59f00", "#12b86a"];
