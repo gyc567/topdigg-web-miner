@@ -76,7 +76,11 @@ export default function DodoCheckout() {
         method: "POST",
         credentials: "include",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ plan }),
+        body: JSON.stringify({
+          plan,
+          slug: searchParams.get("slug") ?? undefined,
+          section: searchParams.get("section") ?? undefined,
+        }),
       });
 
       const payload = await response.json().catch(() => ({}));
@@ -94,7 +98,7 @@ export default function DodoCheckout() {
       setCheckoutState("error");
       log(`Error: ${message}`);
     }
-  }, [plan, log]);
+  }, [plan, log, searchParams]);
 
   return (
     <div className="container mx-auto max-w-2xl px-4 py-16">

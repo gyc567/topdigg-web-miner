@@ -387,7 +387,16 @@
     "unlock": "{{cost}} ポイントで解锁",
     "insufficient": "ポイントが不足しています",
     "redeemFailed": "兌換に失敗しました。再試行してください",
-    "orSubscribe": "または購読してすべて読み放題"
+    "orSubscribe": "または購読してすべて読み放題",
+    "buySingle": "$4.90 でこの記事を購入",
+    "buyFailed": "単品の決済を開始できませんでした",
+    "inviteHint": "メール確認済みの人を3人招待すると、マネーラボと AI Daily を7日間読めます。"
+  },
+  "invite": {
+    "title": "友達を招待",
+    "rule": "メール確認を完了した人を3人招待すると7日間付与されます。この7日間はマネーラボと AI Daily の両方を読めます。",
+    "progress": "確認済み招待 {{count}} / {{required}}",
+    "activeUntil": "招待特典の期限 {{date}}"
   },
   "nav": {
     "more": "その他",

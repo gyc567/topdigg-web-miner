@@ -17,7 +17,7 @@ export const PAYWALL_SECTIONS = {
   blog: false,
   "ai-daily": true,
   "finance-daily": false,
-  "money-lab": false,
+  "money-lab": true,
   "ai-products": false,
   twitter: false,
 } as const;

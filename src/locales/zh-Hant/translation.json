@@ -387,7 +387,16 @@
     "unlock": "用 {{cost}} 積分解鎖本文",
     "insufficient": "積分不足，先去賺取或購買積分吧",
     "redeemFailed": "兌換失敗，請稍後重試",
-    "orSubscribe": "或者訂閱會員，暢讀全部內容"
+    "orSubscribe": "或者訂閱會員，暢讀全部內容",
+    "buySingle": "用 $4.90 買下本文",
+    "buyFailed": "無法建立單篇訂單，請稍後重試",
+    "inviteHint": "邀請 3 個完成郵箱驗證的人，可獲得 7 天閱讀賺錢實驗室和 AI Daily。"
+  },
+  "invite": {
+    "title": "邀請好友",
+    "rule": "邀請 3 個完成郵箱驗證的人，換 7 天。這 7 天可閱讀賺錢實驗室和 AI Daily。",
+    "progress": "已驗證邀請 {{count}} / {{required}}",
+    "activeUntil": "邀請權益有效至 {{date}}"
   },
   "nav": {
     "more": "更多",

@@ -387,7 +387,16 @@
     "unlock": "Mở khóa với {{cost}} điểm",
     "insufficient": "Không đủ điểm — hãy tích lũy thêm",
     "redeemFailed": "Đổi thưởng thất bại, vui lòng thử lại",
-    "orSubscribe": "Hoặc đăng ký để đọc không giới hạn"
+    "orSubscribe": "Hoặc đăng ký để đọc không giới hạn",
+    "buySingle": "Mua bài này với $4.90",
+    "buyFailed": "Không tạo được đơn mua bài lẻ",
+    "inviteHint": "Mời 3 người xác minh email để đọc Money Lab và AI Daily trong 7 ngày."
+  },
+  "invite": {
+    "title": "Mời bạn bè",
+    "rule": "Mời 3 người hoàn tất xác minh email để nhận 7 ngày. 7 ngày đó mở Money Lab và AI Daily.",
+    "progress": "Lời mời đã xác minh {{count}} / {{required}}",
+    "activeUntil": "Quyền mời còn hiệu lực đến {{date}}"
   },
   "nav": {
     "more": "Thêm",

@@ -21,6 +21,8 @@ import { contentUnlock } from "../../src/db/app-schema.js";
 import { and, eq } from "drizzle-orm";
 import { ARTICLE_UNLOCK_CREDITS } from "../../src/config/paywall.js";
 import { randomUUID } from "node:crypto";
+import { isGatedSection } from "../../src/lib/membership/constants.js";
+import { ensureMembershipSchema } from "../../src/lib/membership/ensure-schema.js";
 
 const CREDIT_ENTITLEMENT_ID = process.env.DODO_CREDIT_ENTITLEMENT_ID ?? "";
 const IDEMPOTENCY_PREFIX = "redeem";
@@ -38,6 +40,11 @@ export default async function handler(req: any, res: any) {
     res.status(400).json({ error: "Missing slug" });
     return;
   }
+  if (!isGatedSection(section)) {
+    res.status(400).json({ error: "Unknown section" });
+    return;
+  }
+  await ensureMembershipSchema();
 
   const session = await auth.api.getSession({ headers: fromNodeHeaders(req.headers ?? {}) });
   if (!session?.user) {
@@ -51,7 +58,13 @@ export default async function handler(req: any, res: any) {
   const existing = await db
     .select({ id: contentUnlock.id })
     .from(contentUnlock)
-    .where(and(eq(contentUnlock.userId, userId), eq(contentUnlock.contentSlug, slug)))
+    .where(
+      and(
+        eq(contentUnlock.userId, userId),
+        eq(contentUnlock.section, section),
+        eq(contentUnlock.contentSlug, slug),
+      ),
+    )
     .limit(1);
   if (existing.length > 0) {
     res.status(200).json({ unlocked: true, alreadyUnlocked: true, creditsSpent: 0 });
@@ -108,7 +121,7 @@ export default async function handler(req: any, res: any) {
       credit_entitlement_id: CREDIT_ENTITLEMENT_ID,
       amount: String(ARTICLE_UNLOCK_CREDITS),
       entry_type: "debit",
-      idempotency_key: `${IDEMPOTENCY_PREFIX}:${userId}:${slug}`,
+      idempotency_key: `${IDEMPOTENCY_PREFIX}:${userId}:${section}:${slug}`,
       reason: `Unlock ${section}/${slug}`,
     });
   } catch (err: any) {
