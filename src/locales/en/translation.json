@@ -387,7 +387,16 @@
     "unlock": "Unlock with {{cost}} credits",
     "insufficient": "Not enough credits — earn or top up first",
     "redeemFailed": "Redemption failed, please retry",
-    "orSubscribe": "Or subscribe for unlimited access"
+    "orSubscribe": "Or subscribe for unlimited access",
+    "buySingle": "Buy this article for $4.90",
+    "buyFailed": "Could not start the single-article checkout",
+    "inviteHint": "Invite 3 people who verify their email to get 7 days of Money Lab and AI Daily."
+  },
+  "invite": {
+    "title": "Invite friends",
+    "rule": "Invite 3 people who complete email verification to get 7 days. Those 7 days open Money Lab and AI Daily.",
+    "progress": "Verified invites {{count}} / {{required}}",
+    "activeUntil": "Invite access until {{date}}"
   },
   "nav": {
     "more": "More",

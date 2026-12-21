@@ -137,6 +137,41 @@ describe("POST /api/checkout", () => {
     );
   });
 
+  it("attaches slug and section when unlocking a single gated article", async () => {
+    getSession.mockResolvedValue({ user });
+    const r = res();
+    await handler(
+      {
+        method: "POST",
+        body: { plan: "single", slug: "xiaohongshu-daihuo-2026", section: "money-lab" },
+        headers: {},
+      },
+      r,
+    );
+    expect(r.statusCode).toBe(200);
+    expect(createMock).toHaveBeenCalledWith(
+      expect.objectContaining({
+        metadata: {
+          plan: "single",
+          user_id: "user_1",
+          slug: "xiaohongshu-daihuo-2026",
+          section: "money-lab",
+        },
+      }),
+    );
+  });
+
+  it("rejects a single unlock aimed at a public section", async () => {
+    getSession.mockResolvedValue({ user });
+    const r = res();
+    await handler(
+      { method: "POST", body: { plan: "single", slug: "hello", section: "blog" }, headers: {} },
+      r,
+    );
+    expect(r.statusCode).toBe(400);
+    expect(createMock).not.toHaveBeenCalled();
+  });
+
   it("fails closed when the product id is not configured", async () => {
     vi.stubEnv("DODO_PRODUCT_MONTHLY", "");
     getSession.mockResolvedValue({ user });

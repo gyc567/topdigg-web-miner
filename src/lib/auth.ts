@@ -11,6 +11,7 @@ import { checkout, dodopayments, portal } from "@dodopayments/better-auth";
 import { db } from "./db.js";
 import { dodo as dodoPayments } from "./dodo.js";
 import { sendAuthResetPasswordEmail, sendAuthVerificationEmail } from "./email-templates.js";
+import { markInviteeVerified } from "./membership/invite/invite-service.js";
 
 const baseURL = process.env.BETTER_AUTH_URL ?? "http://localhost:8080";
 
@@ -45,6 +46,13 @@ export const auth = betterAuth({
     expiresIn: 3600,
     sendVerificationEmail: async (data, request) => {
       await sendAuthVerificationEmail(data, request);
+    },
+    afterEmailVerification: async (verifiedUser) => {
+      try {
+        await markInviteeVerified(verifiedUser.id);
+      } catch (err) {
+        console.error("[auth] invite verification hook failed:", err);
+      }
     },
   },
   trustedOrigins,

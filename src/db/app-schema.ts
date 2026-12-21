@@ -18,5 +18,34 @@ export const contentUnlock = pgTable(
     creditsSpent: integer("credits_spent").default(0).notNull(),
     createdAt: timestamp("created_at").defaultNow().notNull(),
   },
-  (table) => [uniqueIndex("content_unlock_user_slug_idx").on(table.userId, table.contentSlug)],
+  (table) => [
+    uniqueIndex("content_unlock_user_section_slug_idx").on(
+      table.userId,
+      table.section,
+      table.contentSlug,
+    ),
+  ],
 );
+
+/** One invite code per user, plus the 7-day grant earned from verified invitees. */
+export const inviteProfile = pgTable("invite_profile", {
+  userId: text("user_id")
+    .primaryKey()
+    .references(() => user.id, { onDelete: "cascade" }),
+  code: text("code").notNull().unique(),
+  accessUntil: timestamp("access_until"),
+  grantedAt: timestamp("granted_at"),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+});
+
+/** Invitee can be attributed once. verifiedAt is set after email verification. */
+export const inviteReferral = pgTable("invite_referral", {
+  inviteeUserId: text("invitee_user_id")
+    .primaryKey()
+    .references(() => user.id, { onDelete: "cascade" }),
+  inviterUserId: text("inviter_user_id")
+    .notNull()
+    .references(() => user.id, { onDelete: "cascade" }),
+  verifiedAt: timestamp("verified_at"),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+});

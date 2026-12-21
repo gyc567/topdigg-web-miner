@@ -362,10 +362,11 @@ export interface BlogPostingSchemaParams {
   authorName: string;
   tags?: string[];
   image?: string;
+  isAccessibleForFree?: boolean;
 }
 
 export function makeBlogPostingSchema(params: BlogPostingSchemaParams) {
-  return {
+  const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: params.title,
@@ -383,6 +384,15 @@ export function makeBlogPostingSchema(params: BlogPostingSchemaParams) {
     keywords: params.tags?.join(", "),
     image: params.image ? `${BASE}${params.image}` : undefined,
   };
+  if (params.isAccessibleForFree === false) {
+    schema.isAccessibleForFree = false;
+    schema.hasPart = {
+      "@type": "WebPageElement",
+      isAccessibleForFree: false,
+      cssSelector: ".paywall",
+    };
+  }
+  return schema;
 }
 
 // ---------------------------------------------------------------------------

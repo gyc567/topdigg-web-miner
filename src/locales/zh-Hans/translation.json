@@ -387,7 +387,16 @@
     "unlock": "用 {{cost}} 积分解锁本文",
     "insufficient": "积分不足，先去赚取或购买积分吧",
     "redeemFailed": "兑换失败，请稍后重试",
-    "orSubscribe": "或者订阅会员，畅读全部内容"
+    "orSubscribe": "或者订阅会员，畅读全部内容",
+    "buySingle": "用 $4.90 买下本文",
+    "buyFailed": "无法创建单篇订单，请稍后重试",
+    "inviteHint": "邀请 3 个完成邮箱验证的人，可获得 7 天阅读赚钱实验室和 AI Daily。"
+  },
+  "invite": {
+    "title": "邀请好友",
+    "rule": "邀请 3 个完成邮箱验证的人，换 7 天。这 7 天可阅读赚钱实验室和 AI Daily。",
+    "progress": "已验证邀请 {{count}} / {{required}}",
+    "activeUntil": "邀请权益有效至 {{date}}"
   },
   "nav": {
     "more": "更多",

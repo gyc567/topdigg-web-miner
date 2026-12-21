@@ -21,6 +21,7 @@ import DodoPayments from "dodopayments";
 import { fromNodeHeaders } from "better-auth/node";
 import { isDodoPlan, type DodoPlan } from "../src/lib/dodo-plans.js";
 import { auth } from "../src/lib/auth.js";
+import { isGatedSection } from "../src/lib/membership/constants.js";
 
 type CheckoutUser = {
   id: string;
@@ -61,7 +62,7 @@ function originOf(host?: string, proto?: string): string {
 export async function createCheckoutSession(
   plan: DodoPlan,
   user: CheckoutUser,
-  opts: { returnUrl?: string } = {},
+  opts: { returnUrl?: string; slug?: string; section?: string } = {},
 ) {
   const productId = productIdFor(plan);
   if (!productId) {
@@ -83,7 +84,12 @@ export async function createCheckoutSession(
     customer,
     always_create_new_customer: false,
     allow_customer_editing_email: false,
-    metadata: { plan, user_id: user.id },
+    metadata: {
+      plan,
+      user_id: user.id,
+      ...(opts.slug ? { slug: opts.slug } : {}),
+      ...(opts.section ? { section: opts.section } : {}),
+    },
     ...(opts.returnUrl ? { return_url: opts.returnUrl } : {}),
   });
 }
@@ -119,9 +125,17 @@ export default async function handler(req: CheckoutRequest, res: CheckoutRespons
   }
 
   try {
-    const plan = (raw as { plan?: unknown } | null)?.plan;
+    const body = (raw ?? {}) as { plan?: unknown; slug?: unknown; section?: unknown };
+    const plan = body.plan;
     if (!isDodoPlan(plan)) {
       res.status(400).json({ error: "Unknown plan" });
+      return;
+    }
+
+    const slug = typeof body.slug === "string" ? body.slug : undefined;
+    const section = typeof body.section === "string" ? body.section : undefined;
+    if (plan === "single" && (slug || section) && (!slug || !isGatedSection(section))) {
+      res.status(400).json({ error: "Single unlock requires slug and a gated section" });
       return;
     }
 
@@ -140,7 +154,7 @@ export default async function handler(req: CheckoutRequest, res: CheckoutRespons
       Array.isArray(host) ? host[0] : host,
       Array.isArray(proto) ? proto[0] : proto,
     )}/checkout`;
-    const checkout = await createCheckoutSession(plan, user, { returnUrl });
+    const checkout = await createCheckoutSession(plan, user, { returnUrl, slug, section });
 
     res.status(200).json({
       checkoutUrl: checkout.checkout_url,

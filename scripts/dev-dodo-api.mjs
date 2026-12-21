@@ -50,7 +50,9 @@ const handleWebhook =
 const authHandler = interop(await import("../api/auth/index.ts"));
 const accountHandler = interop(await import("../api/account.ts"));
 const contentHandler = interop(await import("../api/content/ai-daily/[slug].ts"));
+const moneyLabHandler = interop(await import("../api/content/money-lab/[slug].ts"));
 const redeemHandler = interop(await import("../api/credits/redeem.ts"));
+const inviteHandler = interop(await import("../api/invite/index.ts"));
 
 function vresOf(res) {
   return {
@@ -94,8 +96,17 @@ const server = http.createServer(async (req, res) => {
   // --- Gated content (paywall) ---
   if (url.startsWith("/api/content/")) {
     req.query = { slug: decodeURIComponent(url.split("/").pop() ?? "") };
-    try { await contentHandler(req, vresOf(res)); }
+    const handlerForContent = url.startsWith("/api/content/money-lab/") ? moneyLabHandler : contentHandler;
+    try { await handlerForContent(req, vresOf(res)); }
     catch (e) { console.error("[dev-content]", e); if (!res.headersSent) res.writeHead(500, { "Content-Type": "application/json" }); res.end(JSON.stringify({ error: String(e?.message ?? e) })); }
+    return;
+  }
+
+  // --- Invite codes ---
+  if (url.startsWith("/api/invite")) {
+    if (req.method === "POST") { try { req.body = raw ? JSON.parse(raw) : {}; } catch { req.body = {}; } }
+    try { await inviteHandler(req, vresOf(res)); }
+    catch (e) { console.error("[dev-invite]", e); if (!res.headersSent) res.writeHead(500, { "Content-Type": "application/json" }); res.end(JSON.stringify({ error: String(e?.message ?? e) })); }
     return;
   }
 
@@ -112,7 +123,7 @@ const server = http.createServer(async (req, res) => {
       res.end(JSON.stringify({ error: "Method not allowed" }));
       return;
     }
-    const result = handleWebhook(raw, {
+    const result = await handleWebhook(raw, {
       "webhook-id": req.headers["webhook-id"] ?? "",
       "webhook-signature": req.headers["webhook-signature"] ?? "",
       "webhook-timestamp": req.headers["webhook-timestamp"] ?? "",

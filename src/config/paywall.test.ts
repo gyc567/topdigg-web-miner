@@ -2,10 +2,11 @@ import { describe, expect, it } from "vitest";
 import { ARTICLE_UNLOCK_CREDITS, PAYWALL_SECTIONS, isPaywalled } from "./paywall";
 
 describe("paywall switches", () => {
-  it("gates ai-daily and leaves the other sections public", () => {
+  it("gates ai-daily and money-lab and leaves the other sections public", () => {
     expect(isPaywalled("ai-daily")).toBe(true);
+    expect(isPaywalled("money-lab")).toBe(true);
     for (const section of Object.keys(PAYWALL_SECTIONS)) {
-      if (section === "ai-daily") continue;
+      if (section === "ai-daily" || section === "money-lab") continue;
       expect(isPaywalled(section)).toBe(false);
     }
   });

@@ -25,36 +25,36 @@ beforeEach(() => {
 });
 
 describe("handleWebhook", () => {
-  it("refuses to run when the webhook key is missing", () => {
+  it("refuses to run when the webhook key is missing", async () => {
     delete process.env.DODO_PAYMENTS_WEBHOOK_KEY;
     const raw = '{"type":"payment.succeeded"}';
-    const result = handleWebhook(raw, signed(raw, "msg_missing_key"));
+    const result = await handleWebhook(raw, signed(raw, "msg_missing_key"));
     expect(result.status).toBe(500);
   });
 
-  it("rejects a bad signature", () => {
+  it("rejects a bad signature", async () => {
     const raw = '{"type":"payment.succeeded","data":{}}';
     const headers = signed(raw, "msg_bad_sig");
     headers["webhook-signature"] = "v1,not-a-real-signature";
-    const result = handleWebhook(raw, headers);
+    const result = await handleWebhook(raw, headers);
     expect(result.status).toBe(401);
     expect(result.body).toEqual({ error: "Invalid signature" });
   });
 
-  it("accepts a signed payment.succeeded event", () => {
+  it("accepts a signed payment.succeeded event", async () => {
     const raw = JSON.stringify({
       type: "payment.succeeded",
       data: { payment_id: "pay_1", customer: { email: "member@example.com" }, metadata: { plan: "monthly" } },
     });
-    const result = handleWebhook(raw, signed(raw, "msg_paid_1"));
+    const result = await handleWebhook(raw, signed(raw, "msg_paid_1"));
     expect(result).toEqual({ status: 200, body: { received: true } });
   });
 
-  it("acknowledges a replay of the same webhook-id without processing it twice", () => {
+  it("acknowledges a replay of the same webhook-id without processing it twice", async () => {
     const raw = JSON.stringify({ type: "subscription.active", data: { subscription_id: "sub_1" } });
     const headers = signed(raw, "msg_replay_1");
-    expect(handleWebhook(raw, headers)).toEqual({ status: 200, body: { received: true } });
-    expect(handleWebhook(raw, headers)).toEqual({
+    expect(await handleWebhook(raw, headers)).toEqual({ status: 200, body: { received: true } });
+    expect(await handleWebhook(raw, headers)).toEqual({
       status: 200,
       body: { received: true, duplicate: true },
     });

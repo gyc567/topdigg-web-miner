@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useSession, authClient } from "@/lib/auth-client";
+import { InvitePanel } from "@/components/paywall/InvitePanel";
 
 type AccountData = {
   user: { email: string; name: string; dodoCustomerId: string | null; emailVerified?: boolean };
@@ -143,6 +144,8 @@ export default function Account() {
           </ul>
         </div>
       )}
+
+      <InvitePanel />
 
       <div className="flex flex-wrap gap-3">
         {!activeSub && (

@@ -1,15 +1,6 @@
 /**
- * POST /api/webhooks/dodo — Dodo Payments webhook receiver.
- *
- * Runs on the Edge runtime so the request body arrives as exact raw bytes.
- * This matters: the signature is computed over
- * `webhook-id.webhook-timestamp.<raw body>`, so re-serialising a parsed JSON
- * body breaks verification. The Node runtime parses JSON bodies for you,
- * which is why this handler does NOT use the `dodopayments` SDK's
- * `webhooks.unwrap()` — we verify with `standardwebhooks` directly, exactly
- * as the Dodo guide describes for clients that cannot use the SDK.
- *
- * Docs: https://docs.dodopayments.com/developer-resources/webhooks
+ * POST /api/webhooks/dodo — verify the raw body, then fulfil.
+ * Edge runtime keeps the exact bytes the signature was computed over.
  */
 import { Webhook } from "standardwebhooks";
 
@@ -56,15 +47,31 @@ function claimWebhookId(webhookId: string): boolean {
   return true;
 }
 
-/**
- * Fulfilment seam.
- *
- * There is no database in this repo yet, so there is nowhere durable to
- * record a membership. Until then we only log what *would* be granted —
- * access must never be granted from the return_url query parameters, only
- * from a verified webhook like this one.
- */
-function fulfil(event: any): void {
+async function persistSinglePurchase(event: any): Promise<void> {
+  const { singleUnlockFromPayment } = await import("../../src/lib/membership/access/single-unlock.js");
+  const unlock = singleUnlockFromPayment(event);
+  if (!unlock) {
+    console.log("[dodo-webhook] payment.succeeded — no single-article unlock metadata");
+    return;
+  }
+  if (!process.env.DATABASE_URL) {
+    console.log("[dodo-webhook] DATABASE_URL missing — skip unlock write");
+    return;
+  }
+  const { neon } = await import("@neondatabase/serverless");
+  const sql = neon(process.env.DATABASE_URL);
+  await sql`CREATE UNIQUE INDEX IF NOT EXISTS content_unlock_user_section_slug_idx
+    ON content_unlock (user_id, section, content_slug)`;
+  await sql`DROP INDEX IF EXISTS content_unlock_user_slug_idx`;
+  await sql`INSERT INTO content_unlock (id, user_id, section, content_slug, source, credits_spent)
+    VALUES (${crypto.randomUUID()}, ${unlock.userId}, ${unlock.section}, ${unlock.slug}, ${"purchase"}, ${0})
+    ON CONFLICT (user_id, section, content_slug) DO NOTHING`;
+  console.log(
+    `[dodo-webhook] unlocked ${unlock.section}/${unlock.slug} for ${unlock.userId}`,
+  );
+}
+
+async function fulfil(event: any): Promise<void> {
   const data = event?.data ?? {};
   const customerEmail = data?.customer?.email ?? "(unknown)";
   const plan = data?.metadata?.plan ?? "(unknown)";
@@ -74,6 +81,7 @@ function fulfil(event: any): void {
       console.log(
         `[dodo-webhook] payment.succeeded — grant one-time access to ${customerEmail} (payment ${data.payment_id}, plan ${plan})`,
       );
+      await persistSinglePurchase(event);
       break;
     case "subscription.active":
       console.log(
@@ -119,10 +127,10 @@ function fulfil(event: any): void {
  * Core handler, shared by the Edge entry point and the local dev server.
  * `raw` MUST be the exact bytes Dodo sent.
  */
-export function handleWebhook(
+export async function handleWebhook(
   raw: string,
   headers: { "webhook-id": string; "webhook-signature": string; "webhook-timestamp": string },
-): { status: number; body: Record<string, unknown> } {
+): Promise<{ status: number; body: Record<string, unknown> }> {
   const webhookKey = process.env.DODO_PAYMENTS_WEBHOOK_KEY;
   if (!webhookKey) {
     return { status: 500, body: { error: "DODO_PAYMENTS_WEBHOOK_KEY is not configured" } };
@@ -145,7 +153,7 @@ export function handleWebhook(
 
   try {
     if (HANDLED_TYPES.has(event?.type)) {
-      fulfil(event);
+      await fulfil(event);
     } else {
       console.log(`[dodo-webhook] type ${event?.type} not handled — acknowledged`);
     }
@@ -168,7 +176,7 @@ export default async function handler(request: Request): Promise<Response> {
   // Raw text — never re-serialise a parsed body before verifying.
   const raw = await request.text();
 
-  const result = handleWebhook(raw, {
+  const result = await handleWebhook(raw, {
     "webhook-id": request.headers.get("webhook-id") ?? "",
     "webhook-signature": request.headers.get("webhook-signature") ?? "",
     "webhook-timestamp": request.headers.get("webhook-timestamp") ?? "",

@@ -1,19 +1,15 @@
 /**
- * MoneyLabDataSource — same three-tier strategy as BlogDataSource:
- *
- *   money-lab-meta-{locale}.json  → metadata only, pre-localized (for list page)
- *   money-lab-meta.json           → all languages metadata (for slug lookups)
- *   money-lab-data/{slug}.json    → full content for ONE post (lazy loaded)
- *   money-lab-data.json           → legacy monolith (not used by client)
+ * MoneyLabDataSource
+ *   money-lab-meta-{locale}.json  → list metadata
+ *   money-lab-meta.json           → slug lookups
+ *   /api/content/money-lab/:slug  → gated full content
  */
 import type { MoneyLabPost } from "@/config/site";
-import { normalizeLang, type SupportedLocale } from "@/lib/locale";
+import type { SupportedLocale } from "@/lib/locale";
 import metaDataAll from "./money-lab-meta.json";
 
-// Re-export types for consumers
 export type MoneyLabMeta = Omit<MoneyLabPost, "content">;
 
-// Locale → module map
 const localeMetaModules = {
   "zh-Hans": () => import("./money-lab-meta-zh-Hans.json"),
   "zh-Hant": () => import("./money-lab-meta-zh-Hant.json"),
@@ -21,13 +17,6 @@ const localeMetaModules = {
   ja: () => import("./money-lab-meta-ja.json"),
   vi: () => import("./money-lab-meta-vi.json"),
 } as const;
-
-// Per-slug content loaders
-const slugLoaders = import.meta.glob<{ default: MoneyLabPost }>("./money-lab-data/*.json");
-
-function loaderFor(slug: string): (() => Promise<{ default: MoneyLabPost }>) | undefined {
-  return slugLoaders[`./money-lab-data/${slug}.json`];
-}
 
 export class MoneyLabDataSource {
   private static _instance: MoneyLabDataSource;
@@ -59,16 +48,14 @@ export class MoneyLabDataSource {
   }
 
   async getPostWithContent(slug: string): Promise<MoneyLabPost | undefined> {
-    const loader = loaderFor(slug);
-    if (loader) {
-      try {
-        const mod = await loader();
-        return mod.default;
-      } catch {
-        // Fallback to metadata-only
-      }
+    if (!this.getPostBySlug(slug)) return undefined;
+    try {
+      const res = await fetch(`/api/content/money-lab/${encodeURIComponent(slug)}`);
+      if (!res.ok) return undefined;
+      return (await res.json()) as MoneyLabPost;
+    } catch {
+      return undefined;
     }
-    return this.getPostBySlug(slug);
   }
 }
 

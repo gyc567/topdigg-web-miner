@@ -1,0 +1,37 @@
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { moneyLabDataSource } from "./money-lab-data";
+
+describe("MoneyLabDataSource", () => {
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it("lists metadata without requiring article bodies", () => {
+    const posts = moneyLabDataSource.getPosts();
+    expect(posts.length).toBeGreaterThan(0);
+    expect(posts[0]).not.toHaveProperty("content");
+  });
+
+  it("returns undefined when the content API denies access", async () => {
+    const slug = moneyLabDataSource.getPosts()[0]?.slug;
+    expect(slug).toBeTruthy();
+    vi.stubGlobal(
+      "fetch",
+      vi.fn().mockResolvedValue({ ok: false, status: 401 }),
+    );
+    await expect(moneyLabDataSource.getPostWithContent(slug!)).resolves.toBeUndefined();
+  });
+
+  it("returns API JSON when the reader is entitled", async () => {
+    const slug = moneyLabDataSource.getPosts()[0]?.slug;
+    vi.stubGlobal(
+      "fetch",
+      vi.fn().mockResolvedValue({
+        ok: true,
+        json: async () => ({ slug, content: { "zh-Hans": "body" } }),
+      }),
+    );
+    const post = await moneyLabDataSource.getPostWithContent(slug!);
+    expect(post?.slug).toBe(slug);
+  });
+});
