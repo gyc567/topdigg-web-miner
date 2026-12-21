@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-22-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-22",
+        "ja": "デイリー金融ブリーフ | 2026-12-22",
+        "vi": "Bản tin tài chính hằng ngày | 2026-12-22",
+        "zh-Hans": "每日财经简报 | 2026-12-22",
+        "zh-Hant": "每日財經簡報 | 2026-12-22"
+      },
+      "description": {
+        "en": "US stocks closed higher on December 21, Dow Jones 49799.83 (+0.45%), S&P 500 7349.16 (+0.66%), Nasdaq 25017.28 (+0.52%); A-shares diverged structurally, with the Shenzhen Component and ChiNext up more than 1% and the STAR 50 down 1.04%; gold fell from the intraday high of 3690 to 3619.44 (-1.03%), silver 42.035 (-1.97%), while Brent crude rose against the trend to 88.67 (+0.99%); the Federal Reserve announced on December 21 that additional capital requirements for large banks stay at the 2026 level through end-2027, the European Central Bank updated its macroprudential policy strategy the same day, and China's December LPR was held at 3.0% for the 1-year tenor and 3.5% for over-5-year tenors. EUR/USD 1.0697 (+0.28%), USD/JPY 161.70, offshore yuan 6.7055; AAPL 342.01 (+1.26%), TSLA 391.54 (-0.46%), NVDA 141.44 (+0.16%).",
+        "ja": "米国株は12月21日に上昇し、ダウ 49799.83（+0.45%）、S&P500 7349.16（+0.66%）、ナスダック 25017.28（+0.52%）。A株は明確に分化し、深証成指と創業板は1%超上昇、科創50は1.04%下落。金は日中の高値3690から3619.44（-1.03%）、銀は42.035（-1.97%）へ回落し、Brent原油は88.67（+0.99%）へ逆行上昇。Fedは12月21日に大手銀行の追加資本要件を2026年水準のまま2027年末まで維持すると発表。ECBは同日にマクロ・プルーデンシャル政策戦略を更新。中国の12月LPRは1年期3.0%、5年期超3.5%で据え置き。EUR/USD 1.0697（+0.28%）、USD/JPY 161.70、オフシュア人民元 6.7055。AAPL 342.01（+1.26%）、TSLA 391.54（-0.46%）、NVDA 141.44（+0.16%）。",
+        "vi": "Chứng khoán Mỹ đóng cửa tăng ngày 12 tháng 21, Dow 49799.83 (+0.45%), S&P 500 7349.16 (+0.66%), Nasdaq 25017.28 (+0.52%); cổ phiếu Trung Quốc phân hóa, Shenzhen Component và ChiNext tăng trên 1%, STAR 50 giảm 1.04%; vàng lùi từ đỉnh trong ngày 3690 về 3619.44 (-1.03%), bạc 42.035 (-1.97%), dầu Brent tăng ngược lên 88.67 (+0.99%); Federal Reserve ngày 12 tháng 21 công bố yêu cầu vốn bổ sung của các ngân hàng lớn giữ nguyên mức năm 2026 đến cuối 2027, Ngân hàng Trung ương châu Âu cùng ngày cập nhật chiến lược chính sách thận trọng vĩ mô, LPR tháng 12 của Trung Quốc giữ nguyên kỳ hạn 1 năm 3.0% và trên 5 năm 3.5%. EUR/USD 1.0697 (+0.28%), USD/JPY 161.70, nhân dân tệ ngoại hối 6.7055; AAPL 342.01 (+1.26%), TSLA 391.54 (-0.46%), NVDA 141.44 (+0.16%).",
+        "zh-Hans": "美股 12 月 21 日收涨，道指 49799.83（+0.45%）、标普 7349.16（+0.66%）、纳指 25017.28（+0.52%），A 股结构分化，深成指与创业板涨超 1%、科创 50 跌 1.04%；黄金从日内高点 3690 回落至 3619.44（-1.03%）、白银 42.035（-1.97%），布伦特原油逆势涨至 88.67（+0.99%）；美联储 12 月 21 日宣布大行额外资本要求维持 2026 年水平至 2027 年底，欧洲央行同日更新宏观审慎政策战略，中国 12 月 LPR 维持 1 年期 3.0%、5 年期以上 3.5% 不变。EUR/USD 1.0697（+0.28%）、USD/JPY 161.70，离岸人民币 6.7055；AAPL 342.01（+1.26%）、TSLA 391.54（-0.46%）、NVDA 141.44（+0.16%）。",
+        "zh-Hant": "美股 12 月 21 日收漲，道指 49799.83（+0.45%）、標普 7349.16（+0.66%）、納指 25017.28（+0.52%），A 股結構分化，深成指與創業板漲超 1%、科創 50 跌 1.04%；黃金從日內高點 3690 回落至 3619.44（-1.03%）、白銀 42.035（-1.97%），布倫特原油逆勢漲至 88.67（+0.99%）；美聯儲 12 月 21 日宣布大行額外資本要求維持 2026 年水準至 2027 年底，歐洲央行同日更新宏觀審慎政策戰略，中國 12 月 LPR 維持 1 年期 3.0%、5 年期以上 3.5% 不變。EUR/USD 1.0697（+0.28%）、USD/JPY 161.70，離岸人民幣 6.7055；AAPL 342.01（+1.26%）、TSLA 391.54（-0.46%）、NVDA 141.44（+0.16%）。"
+      },
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-21-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-21",

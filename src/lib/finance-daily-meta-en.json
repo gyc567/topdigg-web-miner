@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-22-finance-daily",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-22",
+      "description": "US stocks closed higher on December 21, Dow Jones 49799.83 (+0.45%), S&P 500 7349.16 (+0.66%), Nasdaq 25017.28 (+0.52%); A-shares diverged structurally, with the Shenzhen Component and ChiNext up more than 1% and the STAR 50 down 1.04%; gold fell from the intraday high of 3690 to 3619.44 (-1.03%), silver 42.035 (-1.97%), while Brent crude rose against the trend to 88.67 (+0.99%); the Federal Reserve announced on December 21 that additional capital requirements for large banks stay at the 2026 level through end-2027, the European Central Bank updated its macroprudential policy strategy the same day, and China's December LPR was held at 3.0% for the 1-year tenor and 3.5% for over-5-year tenors. EUR/USD 1.0697 (+0.28%), USD/JPY 161.70, offshore yuan 6.7055; AAPL 342.01 (+1.26%), TSLA 391.54 (-0.46%), NVDA 141.44 (+0.16%).",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-21-finance-daily",
       "date": "2026-12-21",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Financial Brief | 2026-11-22",
       "description": "Markets are closed for the weekend, with prices at Friday Nov 20 closes: the onshore yuan rose 0.40% to 6.6942 and the offshore yuan to 6.6748; China's three main indices sold off hard on heavy volume with a 313-to-5236 advance-decline ratio; NVIDIA fell more than 43% in a week from $222 to $125.53; gold broke through four round-number levels while silver fell 9.32% in a day; Fed minutes hint the next hike could exceed 25bp; China's LPR has been frozen for 18 months; the EU has switched its EV case to a price-undertaking mechanism; and Iran and Oman have agreed on new Hormuz shipping coordinates.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-21-finance-daily",
-      "date": "2026-11-21",
-      "author": "瑞哥观势",
-      "tags": [
-        "Financial Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Financial Brief"
-      ],
-      "title": "Daily Financial Brief | 2026-11-21",
-      "description": "The SEC opened an accounting probe into NVIDIA, sending NVDA down 14.01% to $125.53 and wiping out roughly $400B in market value as the Nasdaq fell 5.28%. Spot gold dropped 5.38% to $3,539/oz, losing nearly 9% in a week. The probability of a 25bp December Fed hike has climbed to 92.7%, while China's LPR has been frozen for 18 straight months as the PBOC moves toward DR001-linked floating-rate lending.",
       "source": {
         "original": {
           "name": "瑞哥观势",

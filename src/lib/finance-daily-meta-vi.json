@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-22-finance-daily",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2026-12-22",
+      "description": "Chứng khoán Mỹ đóng cửa tăng ngày 12 tháng 21, Dow 49799.83 (+0.45%), S&P 500 7349.16 (+0.66%), Nasdaq 25017.28 (+0.52%); cổ phiếu Trung Quốc phân hóa, Shenzhen Component và ChiNext tăng trên 1%, STAR 50 giảm 1.04%; vàng lùi từ đỉnh trong ngày 3690 về 3619.44 (-1.03%), bạc 42.035 (-1.97%), dầu Brent tăng ngược lên 88.67 (+0.99%); Federal Reserve ngày 12 tháng 21 công bố yêu cầu vốn bổ sung của các ngân hàng lớn giữ nguyên mức năm 2026 đến cuối 2027, Ngân hàng Trung ương châu Âu cùng ngày cập nhật chiến lược chính sách thận trọng vĩ mô, LPR tháng 12 của Trung Quốc giữ nguyên kỳ hạn 1 năm 3.0% và trên 5 năm 3.5%. EUR/USD 1.0697 (+0.28%), USD/JPY 161.70, nhân dân tệ ngoại hối 6.7055; AAPL 342.01 (+1.26%), TSLA 391.54 (-0.46%), NVDA 141.44 (+0.16%).",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-21-finance-daily",
       "date": "2026-12-21",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-22",
       "description": "Cuối tuần đóng cửa, số liệu là giá đóng cửa thứ Sáu ngày 20/11: nhân dân tệ trong nước tăng 0.40% lên 6.6942, nhân dân tệ ngoại hối ở 6.6748; ba chỉ số A-share giảm mạnh trên sàn thanh khoản, tỷ lệ tăng/giảm là 313 trên 5236; NVIDIA mất hơn 43% trong một tuần, từ 222 USD xuống 125.53 USD, vàng phá vỡ liên tiếp bốn mốc tròn 3600, bạc giảm 9.32% trong một phiên; biên bản Fed cho thấy lần tăng tiếp theo có thể vượt 25 điểm cơ bản, LPR giữ nguyên 18 tháng liên tiếp, EU chuyển sang cơ chế cam kết giá cho xe điện Trung Quốc, Iran và Oman thống nhất tuyến hàng hải mới tại eo Hormuz.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-21-finance-daily",
-      "date": "2026-11-21",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-21",
-      "description": "SEC mở cuộc điều tra kế toán của NVIDIA, khiến NVDA giảm 14,01% còn 125,53 USD và bay mất khoảng 400 tỷ USD vốn hóa trong một phiên, Nasdaq mất 5,28%. Vàng giao ngay rớt 5,38% về 3.539 USD/oz, mất gần 9% trong một tuần. Xác suất Fed tăng lãi suất 25 điểm cơ bản vào tháng 12 đã lên 92,7%, còn LPR của Trung Quốc đi ngang 18 tháng liên tiếp khi PBOC thúc đẩy cho vay lãi suất thả nổi gắn với DR001.",
       "source": {
         "original": {
           "name": "瑞哥观势",
