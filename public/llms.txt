@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-20T01:27:14.872Z
+Generated: 2026-12-21T04:24:41.342Z
 
 ## Site Overview
 
@@ -86,6 +86,11 @@ wrong-nebula/forma replaces a 953 MB headless Blender stack with a 2.6 MB pure-R
 
 ## Daily Finance Brief (latest 5)
 
+### Daily Finance Brief | 2026-12-21
+URL: https://topdigg.com/finance-daily/2026-12-21-finance-daily | Date: 2026-12-21 | Author: 瑞哥观势
+
+After the Fed hiked 25 basis points on December 9 by a unanimous vote to 4.00%-4.25%, a softer dollar pushed gold to an intraday high of $3690 on December 21, with traders waiting for this week's key US inflation data; on the same day China published its December LPR at 3.0% for the 1-year tenor and
+
 ### Daily Finance Brief | 2026-12-20
 URL: https://topdigg.com/finance-daily/2026-12-20-finance-daily | Date: 2026-12-20 | Author: 瑞哥观势
 
@@ -105,11 +110,6 @@ Friday edition: NVDA surged 11.75% in a single session to 137.77 USD (static PE 
 URL: https://topdigg.com/finance-daily/2026-12-17-finance-daily | Date: 2026-12-17 | Author: 瑞哥观势
 
 Thursday edition: NVDA rebounded 3.41% to 123.28 (after touching a 52-week low of 118.25 intraday), AAPL at 326.57 (-0.34%), TSLA at 363.56 (-0.72%). EUR/USD broke below 1.07 to 1.0669 (-0.69%), USD/JPY spiked to 162.11, USD/CNH at 6.7191 (+0.32%). Gold 3658.17 (-0.17%), silver 42.391 (+1.10%). A-sh
-
-### Daily Finance Brief | 2026-12-16
-URL: https://topdigg.com/finance-daily/2026-12-16-finance-daily | Date: 2026-12-16 | Author: 瑞哥观势
-
-Wednesday edition: The Federal Reserve raised rates by 25 basis points to 3.75%-4.00% in a unanimous 12-0 vote on December 9, USD/JPY spiked to 161.76, EUR/USD stayed flat at 1.0772 and the offshore yuan stood at 6.7066. Gold fell 0.77% to 3708.97 and silver dropped 2.42% to 42.88, while NVDA lost 3
 
 ## AI Product Analyses (latest 5)
 
