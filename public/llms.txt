@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-18T22:38:39.578Z
+Generated: 2026-12-20T01:27:14.872Z
 
 ## Site Overview
 
@@ -23,6 +23,18 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### Has JEPA Really Been Solved? What Bosses Should Really Look At Is Cost
+URL: https://topdigg.com/blog/2026-12-20-jepa-solved-or-not | Date: 2026-12-20 | Author: 瑞哥观势
+Tags: Embodied AI, World Models, JEPA, Robotics, AI Cost Reduction and Efficiency, Industry Observation
+
+Zhejiang University first-year PhD student Sun Junhan posted on X on December 13 claiming to have completely solved JEPA, and LeCun left an eye emoji, and the Chinese community mocked him for a week. This article checks the real data in two papers, INTACT (arXiv:2607.26056) and SADL (arXiv:2611.2159
+
+### Anthropic Turned Formal Verification Into a Daily Compiler Routine: A Deep Dive Into Rattle
+URL: https://topdigg.com/blog/2026-12-20-rattle-anthropic-verified-language | Date: 2026-12-20 | Author: 瑞哥观势
+Tags: Open Source Project, Formal Verification, Rust, AI Safety, Systems Programming, Cost Reduction and Efficiency Gains
+
+Anthropic open-sourced Rattle, which reached 20,858 stars in three days. It is not a language but three things: the Rattle dependently typed language, the AnTT proof assistant, and a formal model of the x86 instruction set. This article breaks down how requires/ensures contracts change the way you d
 
 ### Writing Video in Rust: fframes Is 30x Faster than Remotion, but Speed Is Not the Real Moat
 URL: https://topdigg.com/blog/2026-12-18-fframes-rust-video-framework | Date: 2026-12-18 | Author: 瑞哥观势
@@ -72,19 +84,12 @@ Tags: AI-native tooling, 3D modeling, CAD, Rust, cost reduction
 
 wrong-nebula/forma replaces a 953 MB headless Blender stack with a 2.6 MB pure-Rust static binary and hit 11,112 GitHub stars in eleven days. This article runs the engine end to end and fact-checks three numbers the README gets wrong: the real binary is 2,671,464 bytes, not 1.7 MB; the measured MCP 
 
-### Sound Is Only 6% of Your Cost: The Money to Save Is Not the Voiceover Bill
-URL: https://topdigg.com/blog/2026-12-05-seed-audio-1-5-audio-cost-not-bottleneck | Date: 2026-12-05 | Author: 瑞哥观势
-Tags: AI audio, Seed Audio, ByteDance, content cost, localization, cost reduction
-
-ByteDance released Seed Audio 1.5 on November 30. This article prices it against the official Volcengine Ark rate card: a 30-second 720p clip costs 29.82 yuan for picture and 2.00 yuan for sound, so sound is 6.3% of the total. It then shows where the real money is, the 2-yuan marginal cost of servin
-
-### Five Hit-Making Themes Named and Downweighted: Short Drama Is Changing the Logic of How Money Is Made
-URL: https://topdigg.com/blog/2026-12-05-short-drama-topics-downweighted | Date: 2026-12-05 | Author: 瑞哥观势
-Tags: micro-short dramas, content regulation, algorithmic distribution, going global, IP operations, business models
-
-NRTA's Dec 1 meeting cut CEO-domance, rebirth, underdog, sweet-romance and time-travel themes. The data, and three bets for operators.
-
 ## Daily Finance Brief (latest 5)
+
+### Daily Finance Brief | 2026-12-20
+URL: https://topdigg.com/finance-daily/2026-12-20-finance-daily | Date: 2026-12-20 | Author: 瑞哥观势
+
+Weekend edition: The Fed hiked 25 basis points on December 9 by a unanimous 12-0 vote to 4.00%-4.25%, with the dot plot pointing to two or three more hikes in 2027; the ECB hiked 25 basis points on December 17, lifting the deposit facility rate to 2.75%. AAPL 337.76 (+2.75%), TSLA 393.33 (+4.60%, PE
 
 ### Daily Finance Brief | 2026-12-19
 URL: https://topdigg.com/finance-daily/2026-12-19-finance-daily | Date: 2026-12-19 | Author: 瑞哥观势
@@ -105,11 +110,6 @@ Thursday edition: NVDA rebounded 3.41% to 123.28 (after touching a 52-week low o
 URL: https://topdigg.com/finance-daily/2026-12-16-finance-daily | Date: 2026-12-16 | Author: 瑞哥观势
 
 Wednesday edition: The Federal Reserve raised rates by 25 basis points to 3.75%-4.00% in a unanimous 12-0 vote on December 9, USD/JPY spiked to 161.76, EUR/USD stayed flat at 1.0772 and the offshore yuan stood at 6.7066. Gold fell 0.77% to 3708.97 and silver dropped 2.42% to 42.88, while NVDA lost 3
-
-### Daily Finance Brief | 2026-12-15
-URL: https://topdigg.com/finance-daily/2026-12-15-finance-daily | Date: 2026-12-15 | Author: 瑞哥观势
-
-Tuesday pre-market edition: The Fed hiked 25bps by a unanimous 12-0 vote on December 9, taking the target range to 3.75%-4.00%. USD/JPY 161.77, EUR/USD slipped back to 1.0743, offshore yuan 6.6983. Gold 3663.11 (-1.84%), silver 41.89 (-4.47%); NVDA 123.62 (-3.07%) with a forward P/E of just 8.59x, R
 
 ## AI Product Analyses (latest 5)
 
@@ -201,4 +201,4 @@ Daily TikTok Shop US bestseller radar — today's bestsellers, why they went vir
 - TK 爆款雷达: https://topdigg.com/tk-radar
 
 ---
-End of llms.txt | 241 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 243 blog posts | 4 Twitter analyses | 7 AI products

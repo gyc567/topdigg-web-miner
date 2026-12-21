@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-20-ai-daily",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Meta open-sources Muse Glimmer 1.5 while Anthropic blocks LLM pretraining research",
+      "description": "Meta releases the 30B open-weight multimodal model Muse Glimmer 1.5, runnable locally on 17GB of memory; the same day Anthropic announces it will block LLM pretraining research requests starting with the next-generation Opus, sparking anti-competitive backlash in the community. Anthropic's stock rose 12.78% in a single day, with market cap breaking the $2 trillion mark for the first time.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-19-ai-daily",
       "date": "2026-12-19",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Anthropic Lists on Nasdaq, Opening at $111, 33% Above the IPO Price",
       "description": "Anthropic completed its IPO on Nasdaq, opening at $111.50 within minutes, 33% above its $83 offering price and raising more than $81 billion, with cash reserves projected at $220 billion and a market cap above $2 trillion. Meanwhile Chinese tech firms took a double hit from chip shipment halts and the closure of overseas cloud access.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-19-ai-daily",
-      "date": "2026-11-19",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Google DeepMind Ships Gemini 4 Neon",
-      "description": "Google DeepMind released Gemini 4 Neon, scoring 61 on the Artificial Analysis Intelligence Index for third place and 1336 on the Agent Arena Index for second worldwide. The same day, Latent Space summarized OpenAI's GPT-6.2 Astra and Sol, noting the new Astra takes second place on the Intelligence Index with 62 points, just behind Fable 5.2 at 65.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

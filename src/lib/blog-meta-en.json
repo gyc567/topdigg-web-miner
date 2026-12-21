@@ -1,6 +1,42 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-jepa-solved-or-not",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Embodied AI",
+        "World Models",
+        "JEPA",
+        "Robotics",
+        "AI Cost Reduction and Efficiency",
+        "Industry Observation"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "Has JEPA Really Been Solved? What Bosses Should Really Look At Is Cost",
+      "description": "Zhejiang University first-year PhD student Sun Junhan posted on X on December 13 claiming to have completely solved JEPA, and LeCun left an eye emoji, and the Chinese community mocked him for a week. This article checks the real data in two papers, INTACT (arXiv:2607.26056) and SADL (arXiv:2611.21596): collapse rate from 50% down to 0%, planning latency from 1.48 seconds down to 4.8 milliseconds, 95.61% success rate without search, and it also explains why the claim of having completely solved it does not hold up (the paper code and weights are still not public, JEPA is a technical direction rather than a single problem, and LLMs and world models are simply division of labour). The real conclusion is that the cost of teaching machines the physical world may have dropped by an order of magnitude, and what bosses should do is break down their own AI cost structure and build an independent evaluation set."
+    },
+    {
+      "slug": "2026-12-20-rattle-anthropic-verified-language",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Formal Verification",
+        "Rust",
+        "AI Safety",
+        "Systems Programming",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Anthropic Turned Formal Verification Into a Daily Compiler Routine: A Deep Dive Into Rattle",
+      "description": "Anthropic open-sourced Rattle, which reached 20,858 stars in three days. It is not a language but three things: the Rattle dependently typed language, the AnTT proof assistant, and a formal model of the x86 instruction set. This article breaks down how requires/ensures contracts change the way you develop, the real performance of a verified zlib and a verified ray tracer, the trust boundary of a five-stage bootstrap, and the six pitfalls the threat model document states outright (silent frontend miscompilation, FFI treated as axioms, stale AnTT caches, and more), plus a reproducible six-step getting-started tutorial and one judgement: the verification layer may be the new moat of the AI era."
+    },
+    {
       "slug": "2026-12-18-fframes-rust-video-framework",
       "date": "2026-12-18",
       "author": "瑞哥观势",

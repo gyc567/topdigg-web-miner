@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-20-finance-daily",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-20",
+      "description": "Weekend edition: The Fed hiked 25 basis points on December 9 by a unanimous 12-0 vote to 4.00%-4.25%, with the dot plot pointing to two or three more hikes in 2027; the ECB hiked 25 basis points on December 17, lifting the deposit facility rate to 2.75%. AAPL 337.76 (+2.75%), TSLA 393.33 (+4.60%, PE 414.0), NVDA 141.22 (+2.50%, PE 14.8). EUR/USD 1.0667 (-0.59%), USD/JPY 161.80, USD/CNH 6.7109. Gold 3656.96 (-0.91%), silver 42.895 (-0.87%). The China-US leaders met for the fourth time this year; the trade truce agreement expires in January 2027 but no official confirmation has been given on an extension; the Strait of Hormuz has still not returned to normal pre-war navigation.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-19-finance-daily",
       "date": "2026-12-19",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Briefing | 2026-11-20",
       "description": "Precious metals fell harder and an AI leader fell despite record results: spot gold dropped 3.48 percent to 3,609.92 dollars, silver fell 5.98 percent to 42.76 dollars, and NVDA closed at 145.98 dollars with an RSI of just 19.64 even as revenue grew 93 percent year on year. The trigger was the October Fed minutes published on November 18, which showed almost all participants judging a further hike likely appropriate, with Waller calling for a 50 basis point move and JPMorgan expecting three consecutive hikes. US stocks fell even on the record 2 trillion dollar Anthropic IPO debut, and the trilateral peace declaration left Ukraine and Iran unmentioned.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-19-finance-daily",
-      "date": "2026-11-19",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-11-19",
-      "description": "Precious metals simply collapsed on rate hike expectations: spot gold fell 2.73 percent to $3,743.88 and silver dropped 3.94 percent to $45.61, while NVDA slipped below $151 with an RSI of just 20.8. The trigger was the October Fed minutes released on November 18, which showed almost all participants judging a further hike likely appropriate, pushing CME FedWatch odds of a 25 basis point hike on December 9 to roughly 95 percent.",
       "source": {
         "original": {
           "name": "瑞哥观势",

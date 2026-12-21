@@ -274,6 +274,9 @@
   "In-Depth AI Tool Analysis": [
    "ai-tools"
   ],
+  "In-Depth AI Industry Analysis": [
+   "deep-analysis"
+  ],
   "Academic Research": [
    "research-paper"
   ],
@@ -673,6 +676,9 @@
   "AIツール深掘り解説": [
    "ai-tools"
   ],
+  "AI業界深掘り解説": [
+   "deep-analysis"
+  ],
   "学術研究": [
    "research-paper"
   ],
@@ -1024,6 +1030,9 @@
   ],
   "Phân tích chuyên sâu công cụ AI": [
    "ai-tools",
+   "deep-analysis"
+  ],
+  "Phân tích chuyên sâu ngành AI": [
    "deep-analysis"
   ],
   "Đánh giá": [
@@ -1474,6 +1483,9 @@
   "运维入门": [
    "software-eng"
   ],
+  "AI 行业深度解析": [
+   "deep-analysis"
+  ],
   "学术研究": [
    "research-paper"
   ],
@@ -1794,6 +1806,9 @@
    "ai-tools",
    "policy-industry"
   ],
+  "AI 行業深度解析": [
+   "deep-analysis"
+  ],
   "學術研究": [
    "research-paper"
   ],
@@ -1986,6 +2001,7 @@
   "Analysis": "policy-industry",
   "Industry Trends": "policy-industry",
   "In-Depth AI Tool Analysis": "ai-tools",
+  "In-Depth AI Industry Analysis": "deep-analysis",
   "Academic Research": "research-paper",
   "Technical Analysis": "deep-analysis",
   "Agent Systems": "ai-agent",
@@ -2104,6 +2120,7 @@
   "業界動向": "policy-industry",
   "技術解析": "deep-analysis",
   "AIツール深掘り解説": "ai-tools",
+  "AI業界深掘り解説": "deep-analysis",
   "学術研究": "research-paper",
   "技術解説": "deep-analysis",
   "深掘り解説": "deep-analysis",
@@ -2203,6 +2220,7 @@
   "Hướng dẫn": "developer-career",
   "Vận hành cơ bản": "software-eng",
   "Xu hướng ngành": "policy-industry",
+  "Phân tích chuyên sâu ngành AI": "deep-analysis",
   "Đánh giá": "review",
   "Công Cụ AI": "ai-tools",
   "Nghiên Cứu Học Thuật": "research-paper",
@@ -2336,6 +2354,7 @@
   "技术研究": "research-paper",
   "转载": "policy-industry",
   "运维入门": "software-eng",
+  "AI 行业深度解析": "deep-analysis",
   "学术研究": "research-paper",
   "编程语言": "software-eng",
   "函数式编程": "software-eng",
@@ -2428,6 +2447,7 @@
   "開源專案分析": "deep-analysis",
   "AI應用": "ai-application",
   "維運入門": "software-eng",
+  "AI 行業深度解析": "deep-analysis",
   "學術研究": "research-paper",
   "編程語言": "software-eng",
   "函數式編程": "software-eng",

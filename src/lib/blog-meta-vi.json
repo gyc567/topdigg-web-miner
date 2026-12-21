@@ -1,6 +1,42 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-jepa-solved-or-not",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Embodied AI",
+        "World Models",
+        "JEPA",
+        "Robotics",
+        "AI Cost Reduction and Efficiency",
+        "Industry Observation"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "JEPA thật sự đã được giải quyết? Thứ sếp thật sự nên nhìn là chi phí",
+      "description": "Sinh viên tiến sĩ năm nhất của Đại học Triệu Châu, Tôn Tuẫn Hàm, ngày 13 tháng 12 đăng bài trên X tuyên bố đã hoàn toàn giải quyết JEPA, LeCun để lại một biểu tượng mắt, cộng đồng Trung Quốc chế giễu suốt một tuần. Bài viết này đối chiếu số liệu thật của hai luận án INTACT (arXiv:2607.26056) và SADL (arXiv:2611.21596): tỷ lệ sụp đổ giảm từ 50% xuống 0%, độ trễ lập kế hoạch bị nén từ 1,48 giây xuống 4,8 mili giây, tỷ lệ thành công không tìm kiếm là 95,61%, đồng thời chỉ ra vì sao tuyên bố "
+    },
+    {
+      "slug": "2026-12-20-rattle-anthropic-verified-language",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Formal Verification",
+        "Rust",
+        "AI Safety",
+        "Systems Programming",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Anthropic biến chứng minh hình thức thành công đoạn làm việc hằng ngày của trình biên dịch: phân tích sâu Rattle",
+      "description": "Anthropic mở mã nguồn Rattle, 20.858 sao trong ba ngày. Đây không phải một ngôn ngữ, mà là ba thứ: ngôn ngữ phụ thuộc kiểu Rattle, trợ giải chứng minh AnTT và mô hình hình thức của tập lệnh x86. Bài viết phân tích cách hợp đồng requires/ensures thay đổi cách phát triển, hiệu năng thực tế của zlib đã kiểm chứng và bộ dò tia, ranh giới tin cậy của quy trình tự sinh năm giai đoạn, cùng sáu cái bẫy được nêu thẳng trong tài liệu mô hình đe doạ (front-end biên dịch sai âm thầm, FFI tương đương định đề, cache AnTT bị lỗi thời...), kèm hướng dẫn sáu bước có thể tái lập ngay và một kết luận: tầng kiểm chứng có thể là hào lũy mới của thời đại AI."
+    },
+    {
       "slug": "2026-12-18-fframes-rust-video-framework",
       "date": "2026-12-18",
       "author": "瑞哥观势",

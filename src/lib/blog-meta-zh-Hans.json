@@ -1,6 +1,42 @@
 {
   "posts": [
     {
+      "slug": "2026-12-20-jepa-solved-or-not",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Embodied AI",
+        "World Models",
+        "JEPA",
+        "Robotics",
+        "AI Cost Reduction and Efficiency",
+        "Industry Observation"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "JEPA 真被解决了？老板真正该看的是成本",
+      "description": "浙大博一学生孙俊涵 12 月 13 日在 X 发帖称彻底解决了 JEPA，LeCun 留下一个眼睛表情，中文社区嘲了一周。本文核对了 INTACT（arXiv:2607.26056）与 SADL（arXiv:2611.21596）两篇论文的真实数据：坍缩率 50% 降到 0%、规划延迟 1.48 秒压到 4.8 毫秒、无搜索成功率 95.61%，也指出「彻底解决」这个说法为何站不住（论文代码权重至今未公开、JEPA 是一条技术方向而非一道题、LLM 与世界模型本就是分工）。真正的结论是：机器学习物理世界的成本可能降了一个数量级，老板该做的是拆自己的 AI 成本结构，并建立独立评测集。"
+    },
+    {
+      "slug": "2026-12-20-rattle-anthropic-verified-language",
+      "date": "2026-12-20",
+      "author": "瑞哥观势",
+      "tags": [
+        "Open Source Project",
+        "Formal Verification",
+        "Rust",
+        "AI Safety",
+        "Systems Programming",
+        "Cost Reduction and Efficiency Gains"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Anthropic 把形式验证做成了编译器的日常工序：Rattle 深度拆解",
+      "description": "Anthropic 开源 Rattle，三天 20,858 star。它不是一个语言，而是三样东西：Rattle 依赖类型语言、AnTT 证明助手、x86 指令集形式模型。本文拆解 requires/ensures 契约如何改变开发方式、验证版 zlib 与光线追踪器的真实性能、五阶段自举的信任边界，以及威胁模型文档里明说的六个坑（前端静默误编译、FFI 等于公理、AnTT 缓存过期等），并给出可直接复现的六步上手教程和一层判断：验证层可能是 AI 时代的新护城河。"
+    },
+    {
       "slug": "2026-12-18-fframes-rust-video-framework",
       "date": "2026-12-18",
       "author": "瑞哥观势",
