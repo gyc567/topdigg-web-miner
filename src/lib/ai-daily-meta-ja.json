@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-21-ai-daily",
+      "date": "2026-12-21",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Hub Labs、モノラル3D知覚モデルHubWorldを発表",
+      "description": "Hub Labsが世界知覚モデルHubWorldを発表し、通常の単一カメラ映像をミリメートル精度の頭部・手部3D軌跡へ変換した。モノラルモードでの手部関節誤差は16.09 mm。同じ日、Anthropicが外部利用者のClaudeによる事前学習研究を制限し、LeCunらから公に反対意見が出るとともに、OpenAIは896ページのBSD予想の位数予想の証明プレプリントを公開した。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-20-ai-daily",
       "date": "2026-12-20",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Thinking Machines Lab、ノートPCで動くオープンウェイトモデル Inkling 2 Mini を発表",
       "description": "Thinking Machines Labは再帰型Transformerアーキテクチャ採用のオープンウェイトモデルInkling 2 Miniを発表。総パラメータ26.4B、活性3.4Bで、32GB以上のメモリを積んだMacでローカル実行できる。Tencent Hunyuanは総パラメータ770B、1Mコンテキスト対応のネイティブマルチモーダルMoEとなるHy4のウェイトを公開した。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-20-ai-daily",
-      "date": "2026-11-20",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Anthropic、ナスダック上場。始値111ドル、発行価格から33%高",
-      "description": "AnthropicがナスダックでIPOを完了。始値111.50ドルで発行価格83ドルを33%上回り、調達額は810億ドル超、現金保有額は2200億ドル、始値ベースの時価額は2兆ドル超。中国のテック企業にはチップ供給停止と海外クラウド遮断の二重打撃。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

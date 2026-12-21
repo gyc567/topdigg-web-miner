@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-21-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-21",
+        "ja": "デイリー市場速報 | 2026-12-21",
+        "vi": "Bản tin tài chính hàng ngày | 2026-12-21",
+        "zh-Hans": "每日财经简报 | 2026-12-21",
+        "zh-Hant": "每日財經簡報 | 2026-12-21"
+      },
+      "description": {
+        "en": "After the Fed hiked 25 basis points on December 9 by a unanimous vote to 4.00%-4.25%, a softer dollar pushed gold to an intraday high of $3690 on December 21, with traders waiting for this week's key US inflation data; on the same day China published its December LPR at 3.0% for the 1-year tenor and 3.5% for over-5-years, set the yuan midpoint at 6.7083, 23 basis points lower, and the central bank ran RMB 396 billion in overnight reverse repos. EUR/USD 1.0682 (+0.14%), USD/JPY 161.74, silver 43.051 (+0.40%); AAPL 337.76, TSLA 393.33, NVDA 141.22, all at the December 18 US Eastern close.",
+        "ja": "FRBは12月9日に全会一致で25ベースポイントの利上げを承認し4.00%-4.25%まで引き上げたあと、ドル安を背景に金は12月21日の取引中に一度3690ドルまで値上がりした。トレーダーは今週の重要な米国インフレデータを待っている。中国は同じ日に12月のLPRを1年物3.0%、5年超3.5%と公表し、人民元の中間レートは6.7083で23ベースポイント引き下げ、PBOCが3960億元のOvernight（終日）逆レポ操作を実施した。EUR/USD 1.0682（+0.14%）、USD/JPY 161.74、銀は43.051（+0.40%）。AAPL 337.76、TSLA 393.33、NVDA 141.22はいずれも12月18日の東部時間終値。",
+        "vi": "Sau khi Fed ngày 9 tháng 12 tăng lãi suất 25 điểm cơ bản thuận tuyệt đối lên 4.00%-4.25%, đồng dollar suy yếu đẩy giá vàng trong phiên 21 tháng 12 có lúc chạm 3690 USD, nhà giao dịch đang chờ dữ liệu lạm phát trọng yếu của Mỹ trong tuần này; cùng ngày Trung Quốc công bố LPR tháng 12 là 3.0% cho kỳ hạn 1 năm và 3.5% cho kỳ hạn trên 5 năm, tỷ giá trung tâm nhân dân tệ ở 6.7083, hạ 23 điểm cơ bản, ngân hàng nhà nước tiến hành 3960 tỷ đồng repo qua đêm. EUR/USD 1.0682 (+0.14%), USD/JPY 161.74, bạc 43.051 (+0.40%); AAPL 337.76, TSLA 393.33, NVDA 141.22, đều là giá đóng cửa theo giờ miền Đông ngày 18 tháng 12.",
+        "zh-Hans": "美联储 12 月 9 日全票加息 25 个基点至 4.00%-4.25% 后，美元走软推动金价 12 月 21 日盘中一度冲到 3690 美元，交易员在等本周关键美国通胀数据；中国同日公布 12 月 LPR 为 1 年期 3.0%、5 年期以上 3.5%，人民币中间价 6.7083、下调 23 个基点，央行开展 3960 亿元隔夜逆回购。EUR/USD 1.0682（+0.14%）、USD/JPY 161.74、白银 43.051（+0.40%）；AAPL 337.76、TSLA 393.33、NVDA 141.22，均为 12 月 18 日美东收盘。",
+        "zh-Hant": "美聯儲 12 月 9 日全票加息 25 個基點至 4.00%-4.25% 後，美元走軟推動金價 12 月 21 日盤中一度衝到 3690 美元，交易員在等本週關鍵美國通脹數據；中國同日公佈 12 月 LPR 為 1 年期 3.0%、5 年期以上 3.5%，人民幣中間價 6.7083、下調 23 個基點，央行開展 3960 億元隔夜逆回購。EUR/USD 1.0682（+0.14%）、USD/JPY 161.74、白銀 43.051（+0.40%）；AAPL 337.76、TSLA 393.33、NVDA 141.22，均為 12 月 18 日美東收盤。"
+      },
+      "date": "2026-12-21",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "市場速報",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "市場速報"
+        ],
+        "vi": [
+          "Tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-20-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-20",

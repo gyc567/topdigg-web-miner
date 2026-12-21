@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-21-ai-daily",
+      "date": "2026-12-21",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Hub Labs 发布 HubWorld 单目 3D 感知模型",
+      "description": "Hub Labs 发布 HubWorld 世界感知模型，把普通单摄像头视频转成毫米级精度的头部与手部 3D 轨迹，单目模式手部关节误差 16.09 mm。同一天 Anthropic 限制外部用户用 Claude 研究预训练引发 LeCun 等公开反对，OpenAI 则放出了 896 页的 BSD 猜想秩猜想证明预印本。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-20-ai-daily",
       "date": "2026-12-20",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Thinking Machines Lab 发布可跑在笔记本上的开源权重模型 Inkling 2 Mini",
       "description": "Thinking Machines Lab 发布开源权重模型 Inkling 2 Mini，循环 Transformer 架构，总参数 26.4B、激活 3.4B，可在 32GB 内存以上的 Mac 本地运行。腾讯混元同步开放 Hy4 权重，770B 总参数、支持 1M 上下文。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-20-ai-daily",
-      "date": "2026-11-20",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Anthropic 登陆纳斯达克，开盘价 111 美元较发行价高出 33%",
-      "description": "Anthropic 在纳斯达克完成 IPO，开盘几分钟内股价达 111.50 美元，较 83 美元发行价高出 33%，募资超 810 亿美元，现金储备预计达 2200 亿美元，开盘市值超 2 万亿美元。同日中国科技公司遭遇芯片停运与海外云通道关闭的双重冲击。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

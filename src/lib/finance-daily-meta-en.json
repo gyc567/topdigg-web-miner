@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-21-finance-daily",
+      "date": "2026-12-21",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-21",
+      "description": "After the Fed hiked 25 basis points on December 9 by a unanimous vote to 4.00%-4.25%, a softer dollar pushed gold to an intraday high of $3690 on December 21, with traders waiting for this week's key US inflation data; on the same day China published its December LPR at 3.0% for the 1-year tenor and 3.5% for over-5-years, set the yuan midpoint at 6.7083, 23 basis points lower, and the central bank ran RMB 396 billion in overnight reverse repos. EUR/USD 1.0682 (+0.14%), USD/JPY 161.74, silver 43.051 (+0.40%); AAPL 337.76, TSLA 393.33, NVDA 141.22, all at the December 18 US Eastern close.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-20-finance-daily",
       "date": "2026-12-20",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Financial Brief | 2026-11-21",
       "description": "The SEC opened an accounting probe into NVIDIA, sending NVDA down 14.01% to $125.53 and wiping out roughly $400B in market value as the Nasdaq fell 5.28%. Spot gold dropped 5.38% to $3,539/oz, losing nearly 9% in a week. The probability of a 25bp December Fed hike has climbed to 92.7%, while China's LPR has been frozen for 18 straight months as the PBOC moves toward DR001-linked floating-rate lending.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-20-finance-daily",
-      "date": "2026-11-20",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Briefing",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Briefing"
-      ],
-      "title": "Daily Finance Briefing | 2026-11-20",
-      "description": "Precious metals fell harder and an AI leader fell despite record results: spot gold dropped 3.48 percent to 3,609.92 dollars, silver fell 5.98 percent to 42.76 dollars, and NVDA closed at 145.98 dollars with an RSI of just 19.64 even as revenue grew 93 percent year on year. The trigger was the October Fed minutes published on November 18, which showed almost all participants judging a further hike likely appropriate, with Waller calling for a 50 basis point move and JPMorgan expecting three consecutive hikes. US stocks fell even on the record 2 trillion dollar Anthropic IPO debut, and the trilateral peace declaration left Ukraine and Iran unmentioned.",
       "source": {
         "original": {
           "name": "瑞哥观势",

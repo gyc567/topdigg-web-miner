@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-21-finance-daily",
+      "date": "2026-12-21",
+      "author": "瑞哥观势",
+      "tags": [
+        "Tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Tin tài chính"
+      ],
+      "title": "Bản tin tài chính hàng ngày | 2026-12-21",
+      "description": "Sau khi Fed ngày 9 tháng 12 tăng lãi suất 25 điểm cơ bản thuận tuyệt đối lên 4.00%-4.25%, đồng dollar suy yếu đẩy giá vàng trong phiên 21 tháng 12 có lúc chạm 3690 USD, nhà giao dịch đang chờ dữ liệu lạm phát trọng yếu của Mỹ trong tuần này; cùng ngày Trung Quốc công bố LPR tháng 12 là 3.0% cho kỳ hạn 1 năm và 3.5% cho kỳ hạn trên 5 năm, tỷ giá trung tâm nhân dân tệ ở 6.7083, hạ 23 điểm cơ bản, ngân hàng nhà nước tiến hành 3960 tỷ đồng repo qua đêm. EUR/USD 1.0682 (+0.14%), USD/JPY 161.74, bạc 43.051 (+0.40%); AAPL 337.76, TSLA 393.33, NVDA 141.22, đều là giá đóng cửa theo giờ miền Đông ngày 18 tháng 12.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-20-finance-daily",
       "date": "2026-12-20",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hàng ngày | 2026-11-21",
       "description": "SEC mở cuộc điều tra kế toán của NVIDIA, khiến NVDA giảm 14,01% còn 125,53 USD và bay mất khoảng 400 tỷ USD vốn hóa trong một phiên, Nasdaq mất 5,28%. Vàng giao ngay rớt 5,38% về 3.539 USD/oz, mất gần 9% trong một tuần. Xác suất Fed tăng lãi suất 25 điểm cơ bản vào tháng 12 đã lên 92,7%, còn LPR của Trung Quốc đi ngang 18 tháng liên tiếp khi PBOC thúc đẩy cho vay lãi suất thả nổi gắn với DR001.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-20-finance-daily",
-      "date": "2026-11-20",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-20",
-      "description": "Kim loại quý tiếp tục lao xuống và trùng dẫn AI tăng trưởng nhưng cổ phiếu vẫn giảm: vàng giao ngay giảm 3,73% về 3.609,92 USD, bạc giảm 5,98% về 42,76 USD, NVDA đóng cửa ở 145,98 USD với chỉ số sức mạnh tương đối chỉ còn 19,64 trong khi doanh thu tăng 93% so với cùng kỳ. Nguyên nhân là biên bản cuộc họp tháng 10 của Fed công bố ngày 18/11 cho thấy gần như mọi thành viên đều cho rằng tăng lãi suất thêm là phù hợp, Waller đề xuất nâng 50 điểm cơ bản và JP Morgan dự báo ba cuộc họp tăng liên tiếp. Cổ phiếu Mỹ vẫn giảm trong ngày Anthropic chào sàn với quy mô kỷ lục 2 nghìn tỷ USD, còn tuyên bố chung hòa bình ba nước không nhắc tới Ukraine và Iran.",
       "source": {
         "original": {
           "name": "瑞哥观势",

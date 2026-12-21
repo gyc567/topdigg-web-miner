@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-21-ai-daily",
+      "date": "2026-12-21",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Hub Labs releases the HubWorld monocular 3D perception model",
+      "description": "Hub Labs releases the HubWorld world perception model, turning ordinary single-camera video into millimeter-accurate 3D head and hand trajectories, with a hand joint error of 16.09 mm in monocular mode. On the same day, Anthropic's restriction on external users doing pretraining research with Claude drew public opposition from LeCun and others, while OpenAI released an 896-page preprint of a proof of the rank conjecture of the BSD conjecture.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-20-ai-daily",
       "date": "2026-12-20",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Thinking Machines Lab Releases Inkling 2 Mini, an Open-Weight Model That Runs on a Laptop",
       "description": "Thinking Machines Lab released Inkling 2 Mini, an open-weight model with a recurrent Transformer architecture, 26.4B total parameters, 3.4B active, runnable locally on a Mac with 32GB of memory. Tencent Hunyuan opened the weights for Hy4, a 770B-parameter native multimodal MoE with 1M context.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-20-ai-daily",
-      "date": "2026-11-20",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Anthropic Lists on Nasdaq, Opening at $111, 33% Above the IPO Price",
-      "description": "Anthropic completed its IPO on Nasdaq, opening at $111.50 within minutes, 33% above its $83 offering price and raising more than $81 billion, with cash reserves projected at $220 billion and a market cap above $2 trillion. Meanwhile Chinese tech firms took a double hit from chip shipment halts and the closure of overseas cloud access.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

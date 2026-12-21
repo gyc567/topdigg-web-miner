@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-21-ai-daily",
+      "date": "2026-12-21",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Hub Labs phát hành mô hình nhận biết 3D một camera HubWorld",
+      "description": "Hub Labs phát hành mô hình nhận biết thế giới HubWorld, biến video camera thường thành quỹ đạo 3D của đầu và tay với độ chính xác cấp milimét, sai số khớp tay ở chế độ đơn camera là 16.09 mm. Cùng ngày đó, việc Anthropic hạn chế người dùng bên ngoài dùng Claude cho nghiên cứu tiền huấn luyện đã gây ra phản đối công khai từ LeCun và nhiều người khác, còn OpenAI thì tung ra bản tiền in 896 trang chứng minh giả thuyết về hạng của BSD.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-20-ai-daily",
       "date": "2026-12-20",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Thinking Machines Lab ra mắt Inkling 2 Mini, mô hình mở trọng số chạy được trên laptop",
       "description": "Thinking Machines Lab công bố Inkling 2 Mini, mô hình mở trọng số dùng kiến trúc Transformer tuần hoàn, tổng 26,4B tham số, kích hoạt 3,4B, chạy cục bộ trên Mac có hơn 32GB bộ nhớ. Tencent Hunyuan đồng thời mở trọng số Hy4, mô hình MoE đa phương thức gốc 770B tham số với ngữ cảnh 1M.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-20-ai-daily",
-      "date": "2026-11-20",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Anthropic niêm yết trên Nasdaq, mở cửa 111 USD, cao hơn 33% giá chào bán",
-      "description": "Anthropic hoàn tất IPO trên Nasdaq, mở cửa tại 111,50 USD, cao hơn 33% so với giá chào bán 83 USD, thu vốn hơn 81 tỷ USD, tiền mặt dự kiến đạt 220 tỷ USD và vốn hóa vượt 2 nghìn tỷ USD. Song song, các công ty công nghệ Trung Quốc chịu đòn kép từ việc chip bị chặn và đường dẫn cloud nước ngoài bị đóng.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

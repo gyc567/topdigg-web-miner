@@ -1280,6 +1280,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://topdigg.com/ai-daily/2026-12-21-ai-daily</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://topdigg.com/ai-daily/2026-12-20-ai-daily</loc>
     <priority>0.6</priority>
   </url>
@@ -1713,6 +1717,10 @@
   </url>
   <url>
     <loc>https://topdigg.com/ai-daily/2026-08-20-ai-daily</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/finance-daily/2026-12-21-finance-daily</loc>
     <priority>0.6</priority>
   </url>
   <url>

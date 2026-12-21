@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-21-ai-daily",
+      "title": {
+        "en": "Hub Labs releases the HubWorld monocular 3D perception model",
+        "ja": "Hub Labs、モノラル3D知覚モデルHubWorldを発表",
+        "vi": "Hub Labs phát hành mô hình nhận biết 3D một camera HubWorld",
+        "zh-Hans": "Hub Labs 发布 HubWorld 单目 3D 感知模型",
+        "zh-Hant": "Hub Labs 發布 HubWorld 單目 3D 感知模型"
+      },
+      "description": {
+        "en": "Hub Labs releases the HubWorld world perception model, turning ordinary single-camera video into millimeter-accurate 3D head and hand trajectories, with a hand joint error of 16.09 mm in monocular mode. On the same day, Anthropic's restriction on external users doing pretraining research with Claude drew public opposition from LeCun and others, while OpenAI released an 896-page preprint of a proof of the rank conjecture of the BSD conjecture.",
+        "ja": "Hub Labsが世界知覚モデルHubWorldを発表し、通常の単一カメラ映像をミリメートル精度の頭部・手部3D軌跡へ変換した。モノラルモードでの手部関節誤差は16.09 mm。同じ日、Anthropicが外部利用者のClaudeによる事前学習研究を制限し、LeCunらから公に反対意見が出るとともに、OpenAIは896ページのBSD予想の位数予想の証明プレプリントを公開した。",
+        "vi": "Hub Labs phát hành mô hình nhận biết thế giới HubWorld, biến video camera thường thành quỹ đạo 3D của đầu và tay với độ chính xác cấp milimét, sai số khớp tay ở chế độ đơn camera là 16.09 mm. Cùng ngày đó, việc Anthropic hạn chế người dùng bên ngoài dùng Claude cho nghiên cứu tiền huấn luyện đã gây ra phản đối công khai từ LeCun và nhiều người khác, còn OpenAI thì tung ra bản tiền in 896 trang chứng minh giả thuyết về hạng của BSD.",
+        "zh-Hans": "Hub Labs 发布 HubWorld 世界感知模型，把普通单摄像头视频转成毫米级精度的头部与手部 3D 轨迹，单目模式手部关节误差 16.09 mm。同一天 Anthropic 限制外部用户用 Claude 研究预训练引发 LeCun 等公开反对，OpenAI 则放出了 896 页的 BSD 猜想秩猜想证明预印本。",
+        "zh-Hant": "Hub Labs 發布 HubWorld 世界感知模型，把普通單攝影機影片轉成毫米級精度的頭部與手部 3D 軌跡，單目模式手部關節誤差 16.09 mm。同一天 Anthropic 限制外部使用者用 Claude 研究預訓練引發 LeCun 等公開反對，OpenAI 則放出了 896 頁的 BSD 猜想秩猜想證明預印本。"
+      },
+      "date": "2026-12-21",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-20-ai-daily",
       "title": {
         "en": "Meta open-sources Muse Glimmer 1.5 while Anthropic blocks LLM pretraining research",
