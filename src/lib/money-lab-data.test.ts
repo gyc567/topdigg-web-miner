@@ -12,6 +12,15 @@ describe("MoneyLabDataSource", () => {
     expect(posts[0]).not.toHaveProperty("content");
   });
 
+  it("keeps the English Paddle title on the English metadata", async () => {
+    const posts = await moneyLabDataSource.getPostsLocalized("en");
+    const paddle = posts.find((post) => post.slug === "paddle-payoneer-full-guide-2026");
+    expect(paddle?.title).toMatch(/Paddle \+ Payoneer/);
+    expect(paddle?.title).not.toMatch(/注册/);
+    const photocraft = posts.find((post) => post.slug === "photocraft-rust-photoshop-alternative");
+    expect(photocraft?.title).toMatch(/Pure-Rust/);
+  });
+
   it("returns undefined when the content API denies access", async () => {
     const slug = moneyLabDataSource.getPosts()[0]?.slug;
     expect(slug).toBeTruthy();

@@ -167,6 +167,7 @@ const MoneyLabIndex = () => {
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           placeholder={t("moneyLab.searchPlaceholder", "搜索案例...")}
+          aria-label={t("moneyLab.searchAriaLabel", "搜索赚钱实验室案例")}
           className="w-full md:w-80 px-4 py-2 rounded-full border border-input bg-card text-sm focus:outline-none focus:ring-2 focus:ring-ring/60"
         />
       </div>
@@ -281,7 +282,7 @@ const MoneyLabIndex = () => {
                     {localizeTimeRequired(post.timeRequired, currentLocale as SupportedLocale)}
                   </span>
                 )}
-                <span className="ml-auto text-muted-foreground">{formatDate(post.date)}</span>
+                <span className="ml-auto text-muted-foreground">{formatDate(post.date, currentLocale as SupportedLocale)}</span>
               </div>
 
               <p className="text-sm text-muted-foreground line-clamp-2 flex-1">

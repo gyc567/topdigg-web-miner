@@ -48,9 +48,11 @@ const Index = () => {
         <img
           src="/cat-logo-hero.webp"
           alt={t("home.heroLogoAlt")}
-          className="mx-auto w-full max-w-md"
+          className="mx-auto h-auto w-full max-w-md"
           width={900}
           height={607}
+          fetchPriority="high"
+          decoding="async"
         />
       </section>
 
@@ -58,7 +60,7 @@ const Index = () => {
         <article className="warm-card p-6 w-full max-w-md">
           <h2 className="text-xl mb-2">{t("home.tkTitle")}</h2>
           <p className="text-sm text-muted-foreground mb-4">{t("home.tkDesc")}</p>
-          <Link to="/tk-radar" className="mt-4 inline-flex text-sm text-[hsl(30_80%_38%)] hover:underline">
+          <Link to="/tk-radar" className="mt-4 inline-flex text-sm text-[hsl(28_55%_28%)] hover:underline">
             {t("common.viewAll")}
           </Link>
         </article>
@@ -68,15 +70,15 @@ const Index = () => {
         <h2 className="text-2xl mb-4">{t("home.latest")}</h2>
         <div className="grid gap-6 md:grid-cols-2">
           {latest.map((post) => (
-            <article key={post.slug} className="warm-card p-6">
+            <article key={post.slug} className="warm-card min-w-0 p-6">
               <h3 className="text-lg">
-                <Link to={`/blog/${post.slug}`} className="hover:text-[hsl(30_80%_38%)] transition-colors">
+                <Link to={`/blog/${post.slug}`} className="hover:text-[hsl(28_55%_28%)] transition-colors">
                   {localizeText(post.title, currentLocale)}
                 </Link>
               </h3>
               <p className="text-sm text-muted-foreground mt-2">{localizeText(post.description, currentLocale)}</p>
               <div className="mt-3 text-xs text-muted-foreground">
-                <time dateTime={post.date}>{formatDate(post.date)}</time> · {post.author}
+                <time dateTime={post.date}>{formatDate(post.date, currentLocale)}</time> · {post.author}
               </div>
             </article>
           ))}
@@ -86,7 +88,7 @@ const Index = () => {
       <section className="mt-12">
         <div className="flex items-baseline justify-between mb-4">
           <h2 className="text-2xl">{t("home.latestAIProducts")}</h2>
-          <Link to="/ai-products" className="text-sm text-[hsl(30_80%_38%)] hover:underline">
+          <Link to="/ai-products" className="text-sm text-[hsl(28_55%_28%)] hover:underline">
             {t("common.viewAll")}
           </Link>
         </div>
@@ -95,9 +97,9 @@ const Index = () => {
             {latestProducts.map((post) => {
               const resolved = aiProductsDataSource.resolve(post, currentLocale);
               return (
-                <article key={post.slug} className="warm-card p-6">
+                <article key={post.slug} className="warm-card min-w-0 p-6">
                   <h3 className="text-lg">
-                    <Link to={`/ai-products/${post.slug}`} className="hover:text-[hsl(30_80%_38%)] transition-colors">
+                    <Link to={`/ai-products/${post.slug}`} className="hover:text-[hsl(28_55%_28%)] transition-colors">
                       {resolved.title}
                     </Link>
                   </h3>
@@ -108,7 +110,7 @@ const Index = () => {
                       <span aria-hidden="true">·</span>
                       <span>{post.product.category}</span>
                       <span aria-hidden="true">·</span>
-                      <time dateTime={post.date} className="tabular-nums">{formatDate(post.date)}</time>
+                      <time dateTime={post.date} className="tabular-nums">{formatDate(post.date, currentLocale)}</time>
                     </div>
                   )}
                 </article>

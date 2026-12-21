@@ -8,6 +8,8 @@ import {
   withLangParam,
   ogLocaleMap,
   htmlLangMap,
+  readLanguagePreference,
+  bootLanguageFromDocument,
   type SupportedLocale,
 } from "./locale";
 
@@ -125,6 +127,31 @@ describe("ogLocaleMap", () => {
     expect(ogLocaleMap.en).toBe("en_US");
     expect(ogLocaleMap.ja).toBe("ja_JP");
     expect(ogLocaleMap.vi).toBe("vi_VN");
+  });
+});
+
+describe("readLanguagePreference", () => {
+  it("prefers the lang query over storage and the browser", () => {
+    expect(readLanguagePreference("?lang=ja", "en", "zh-CN")).toBe("ja");
+  });
+
+  it("falls back to storage, then the browser language", () => {
+    expect(readLanguagePreference("", "zh-Hant", "en-US")).toBe("zh-Hant");
+    expect(readLanguagePreference("", null, "en-US")).toBe("en");
+  });
+});
+
+describe("bootLanguageFromDocument", () => {
+  it("returns undefined when the root is empty", () => {
+    document.documentElement.lang = "en";
+    document.body.innerHTML = '<div id="root"></div>';
+    expect(bootLanguageFromDocument(document)).toBeUndefined();
+  });
+
+  it("reads the prerendered document language", () => {
+    document.documentElement.lang = "zh-Hans";
+    document.body.innerHTML = '<div id="root"><h1>标题</h1></div>';
+    expect(bootLanguageFromDocument(document)).toBe("zh-Hans");
   });
 });
 

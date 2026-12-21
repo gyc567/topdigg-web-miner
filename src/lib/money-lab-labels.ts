@@ -70,12 +70,26 @@ const TAG_LABELS: Record<string, LabelMap> = {
   Retrospective: { "zh-Hans": "复盘", "zh-Hant": "復盤", en: "Retrospective", ja: "振り返り", vi: "Nhìn lại" },
   "Side Income": { "zh-Hans": "副业收入", "zh-Hant": "副業收入", en: "Side Income", ja: "副収入", vi: "Thu nhập phụ" },
   SEA: { "zh-Hans": "东南亚", "zh-Hant": "東南亞", en: "SEA", ja: "東南アジア", vi: "Đông Nam Á" },
+  小红书: { "zh-Hans": "小红书", "zh-Hant": "小紅書", en: "Xiaohongshu", ja: "小紅書", vi: "Xiaohongshu" },
+  副业: { "zh-Hans": "副业", "zh-Hant": "副業", en: "Side hustle", ja: "副業", vi: "Việc phụ" },
+  新手入门: { "zh-Hans": "新手入门", "zh-Hant": "新手入門", en: "Beginner", ja: "初心者", vi: "Người mới" },
+  电商带货: { "zh-Hans": "电商带货", "zh-Hant": "電商帶貨", en: "Social commerce", ja: "EC販売", vi: "Bán hàng TMĐT" },
+  AI图片: { "zh-Hans": "AI图片", "zh-Hant": "AI圖片", en: "AI images", ja: "AI画像", vi: "Ảnh AI" },
+  图库销售: { "zh-Hans": "图库销售", "zh-Hant": "圖庫銷售", en: "Stock sales", ja: "ストック販売", vi: "Bán ảnh stock" },
+  被动收入: { "zh-Hans": "被动收入", "zh-Hant": "被動收入", en: "Passive income", ja: "不労所得", vi: "Thu nhập thụ động" },
+  技能变现: { "zh-Hans": "技能变现", "zh-Hant": "技能變現", en: "Skill monetization", ja: "スキル収益化", vi: "Kiếm tiền từ kỹ năng" },
+  PPT设计: { "zh-Hans": "PPT设计", "zh-Hant": "PPT設計", en: "PPT design", ja: "PPTデザイン", vi: "Thiết kế PPT" },
+  SaaS收款: { "zh-Hans": "SaaS收款", "zh-Hant": "SaaS收款", en: "SaaS payments", ja: "SaaS決済", vi: "Thanh toán SaaS" },
+  跨境支付: { "zh-Hans": "跨境支付", "zh-Hant": "跨境支付", en: "Cross-border payment", ja: "クロスボーダー決済", vi: "Thanh toán xuyên biên giới" },
+  出海: { "zh-Hans": "出海", "zh-Hant": "出海", en: "Going global", ja: "海外展開", vi: "Ra nước ngoài" },
+  注册教程: { "zh-Hans": "注册教程", "zh-Hant": "註冊教程", en: "Registration guide", ja: "登録ガイド", vi: "Hướng dẫn đăng ký" },
 };
 
 const TIME_LABELS: Record<string, LabelMap> = {
   "45 minutes/day × 30 days": { "zh-Hans": "每天 45 分钟 × 30 天", "zh-Hant": "每天 45 分鐘 × 30 天", en: "45 minutes/day × 30 days", ja: "1日45分 × 30日", vi: "45 phút/ngày × 30 ngày" },
   "15-30 minutes": { "zh-Hans": "15-30 分钟", "zh-Hant": "15-30 分鐘", en: "15-30 minutes", ja: "15-30分", vi: "15-30 phút" },
   "2-4h/day × 1 month": { "zh-Hans": "每天 2-4 小时 × 1 个月", "zh-Hant": "每天 2-4 小時 × 1 個月", en: "2-4h/day × 1 month", ja: "1日2-4時間 × 1か月", vi: "2-4 giờ/ngày × 1 tháng" },
+  "约3-7天": { "zh-Hans": "约 3-7 天", "zh-Hant": "約 3-7 天", en: "About 3-7 days", ja: "約3-7日", vi: "Khoảng 3-7 ngày" },
 };
 
 export function canonicalCategory(value: string): string {

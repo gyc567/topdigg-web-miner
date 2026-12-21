@@ -218,6 +218,7 @@
     "indexTitle": "零门槛赚钱实验室",
     "indexDesc": "分享真实可复制的零门槛赚钱案例",
     "searchPlaceholder": "搜索案例...",
+    "searchAriaLabel": "搜索赚钱实验室案例",
     "resultsCount": "找到 {{count}} 个案例",
     "noResults": "未找到案例",
     "noResultsHint": "尝试其他关键词或清除筛选条件",
@@ -401,6 +402,9 @@
   "nav": {
     "more": "更多",
     "menu": "打开菜单",
-    "columns": "栏目"
+    "columns": "栏目",
+    "main": "主导航",
+    "language": "选择语言",
+    "skip": "跳到主要内容"
   }
 }

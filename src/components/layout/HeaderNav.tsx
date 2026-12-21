@@ -19,12 +19,14 @@ export const HeaderContentNav = ({
   items,
   locale,
   className,
+  label,
 }: {
   items: NavItem[];
   locale: string;
   className?: string;
+  label: string;
 }) => (
-  <nav className={className} aria-label="主导航">
+  <nav className={className} aria-label={label}>
     {items.map((item) => (
       <NavLink key={item.href} to={item.href} className={linkClass}>
         {localizeText(item.label, locale)}

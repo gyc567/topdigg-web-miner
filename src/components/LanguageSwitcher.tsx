@@ -1,14 +1,15 @@
 import { useTranslation } from "react-i18next";
-import { supportedLocales } from "@/lib/locale";
+import { normalizeLang, supportedLocales } from "@/lib/locale";
 
 export const LanguageSwitcher = () => {
   const { i18n, t } = useTranslation();
+  const current = normalizeLang(i18n.language);
 
   return (
     <select
-      aria-label="Select language"
+      aria-label={t("nav.language")}
       className="text-sm bg-card border border-border rounded-full px-3 py-1 text-foreground"
-      value={i18n.language}
+      value={current}
       onChange={(e) => {
         const next = e.target.value;
         void i18n.changeLanguage(next);

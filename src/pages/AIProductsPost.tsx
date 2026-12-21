@@ -1,7 +1,7 @@
 /**
  * AI产品分析 详情页
  *
- * 结构：ProductCard（产品速览） + MarkdownContent（正文） + AuthorBio + RelatedPosts + FAQ
+ * 结构：ProductCard（产品速览） + MarkdownContent（正文） + RelatedPosts + FAQ
  * JSON-LD：Article + FAQ + BreadcrumbList + （有 pricing 时）Product offers schema
  */
 import { useEffect, useMemo, useState } from "react";
@@ -13,7 +13,6 @@ import { SEO } from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import MarkdownContent from "@/components/MarkdownContent";
 import { ProductCard } from "@/components/ProductCard";
-import { AuthorBio } from "@/components/AuthorBio";
 import { AdUnit } from "@/components/ads/AdUnit";
 import { siteConfig } from "@/config/site";
 import {
@@ -228,8 +227,6 @@ const AIProductsPost = () => {
 
         <MarkdownContent content={contentStr} className="mb-8" />
         <AdUnit />
-
-        <AuthorBio />
 
         {/* Related Products */}
         <RelatedProducts currentSlug={fullPost.slug} tags={fullPost.tags} />

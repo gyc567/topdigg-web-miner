@@ -5,6 +5,7 @@ import { LanguageSwitcher } from "./LanguageSwitcher";
 import * as reactI18next from "react-i18next";
 
 const changeLanguage = vi.fn();
+let language = "en";
 
 vi.mock("react-i18next", async () => {
   const actual = await vi.importActual<typeof reactI18next>("react-i18next");
@@ -13,7 +14,7 @@ vi.mock("react-i18next", async () => {
     useTranslation: () => ({
       t: (key: string) => key,
       i18n: {
-        language: "en",
+        language,
         changeLanguage,
       },
     }),
@@ -24,12 +25,20 @@ describe("LanguageSwitcher", () => {
   beforeEach(() => {
     changeLanguage.mockClear();
     localStorage.clear();
+    language = "en";
   });
 
   it("renders a select with the current language selected", () => {
     render(<LanguageSwitcher />);
-    const select = screen.getByLabelText("Select language") as HTMLSelectElement;
+    const select = screen.getByLabelText("nav.language") as HTMLSelectElement;
     expect(select).toBeInTheDocument();
+    expect(select.value).toBe("en");
+  });
+
+  it("maps browser tags such as en-US onto a supported option", () => {
+    language = "en-US";
+    render(<LanguageSwitcher />);
+    const select = screen.getByLabelText("nav.language") as HTMLSelectElement;
     expect(select.value).toBe("en");
   });
 
@@ -37,7 +46,7 @@ describe("LanguageSwitcher", () => {
     const user = userEvent.setup();
     render(<LanguageSwitcher />);
 
-    const select = screen.getByLabelText("Select language");
+    const select = screen.getByLabelText("nav.language");
     await user.selectOptions(select, "ja");
 
     expect(changeLanguage).toHaveBeenCalledWith("ja");

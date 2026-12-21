@@ -20,13 +20,13 @@ export function BarChart({ items, barClassName = "bg-primary" }: BarChartProps) 
   return (
     <div className="space-y-3">
       {items.map((item, idx) => (
-        <div key={`${item.name}-${idx}`} className="flex items-center gap-2 text-sm">
+        <div key={`${item.name}-${idx}`} className="flex min-w-0 items-center gap-2 text-sm">
           <span className="w-5 shrink-0 text-right font-semibold text-muted-foreground tabular-nums">
             {idx + 1}
           </span>
           <div className="min-w-0 flex-1">
-            <div className="flex items-baseline justify-between gap-2">
-              <span className="truncate font-medium" title={item.name}>
+            <div className="flex min-w-0 items-baseline justify-between gap-2">
+              <span className="min-w-0 truncate font-medium" title={item.name}>
                 {item.name}
               </span>
               <span className="shrink-0 font-semibold tabular-nums">{item.valueLabel}</span>

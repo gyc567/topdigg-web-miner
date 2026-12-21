@@ -29,8 +29,8 @@ export function ChartPanels({ data }: { data: TkRadarData }) {
   const facts = priceFacts(data);
   const window = data.sources.deviantly_window;
   return (
-    <div className="grid gap-4 md:grid-cols-2">
-      <section className="rounded-xl border bg-card p-5">
+    <div className="grid min-w-0 gap-4 md:grid-cols-2">
+      <section className="min-w-0 rounded-xl border bg-card p-5">
         <h3 className="text-lg font-bold">TikTok 榜 Top 10</h3>
         <p className="mb-4 text-xs text-muted-foreground">按榜单显示销量排序 · 销量为页面显示计数，周期未说明</p>
         <BarChart
@@ -44,7 +44,7 @@ export function ChartPanels({ data }: { data: TkRadarData }) {
         />
       </section>
 
-      <section className="rounded-xl border bg-card p-5">
+      <section className="min-w-0 rounded-xl border bg-card p-5">
         <h3 className="text-lg font-bold">Deviantly 28 天 Top 10</h3>
         <p className="mb-4 text-xs text-muted-foreground">
           按 28 天件数排序 · 窗口 {window.start} 至 {window.end}
@@ -60,7 +60,7 @@ export function ChartPanels({ data }: { data: TkRadarData }) {
         />
       </section>
 
-      <section className="rounded-xl border bg-card p-5">
+      <section className="min-w-0 rounded-xl border bg-card p-5">
         <h3 className="text-lg font-bold">品类分布（Top 20）</h3>
         <p className="mb-4 text-xs text-muted-foreground">Deviantly 28 天商品 Top 20 的品类构成</p>
         <CategoryDonut segments={donut} />
@@ -86,7 +86,7 @@ export function ChartPanels({ data }: { data: TkRadarData }) {
         </div>
       </section>
 
-      <section className="rounded-xl border bg-card p-5">
+      <section className="min-w-0 rounded-xl border bg-card p-5">
         <h3 className="text-lg font-bold">店铺 Top 5（28 天）</h3>
         <p className="mb-4 text-xs text-muted-foreground">按 28 天件数排序 · 收入为销量 × 标价的估算值</p>
         <BarChart

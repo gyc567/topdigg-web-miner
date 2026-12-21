@@ -6,7 +6,24 @@ import zhHant from "./locales/zh-Hant/translation.json";
 import en from "./locales/en/translation.json";
 import ja from "./locales/ja/translation.json";
 import vi from "./locales/vi/translation.json";
-import { defaultLocale } from "./lib/locale";
+import {
+  bootLanguageFromDocument,
+  defaultLocale,
+  readLanguagePreference,
+} from "./lib/locale";
+
+const canUseDom = typeof window !== "undefined" && typeof document !== "undefined";
+
+/** Captured before init so a prerender boot language cannot overwrite the visitor preference. */
+export const bootLanguagePreference = canUseDom
+  ? readLanguagePreference(
+      window.location.search,
+      window.localStorage.getItem("i18nextLng"),
+      window.navigator.language,
+    )
+  : null;
+
+const bootLng = canUseDom ? bootLanguageFromDocument(document) : undefined;
 
 void i18n
   .use(LanguageDetector)
@@ -19,6 +36,7 @@ void i18n
       ja: { translation: ja },
       vi: { translation: vi },
     },
+    ...(bootLng ? { lng: bootLng } : {}),
     fallbackLng: ["en", defaultLocale],
     interpolation: { escapeValue: false },
     detection: {

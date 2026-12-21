@@ -99,7 +99,7 @@ const TwitterPost = () => {
               <div className="flex items-center space-x-4 text-sm text-muted-foreground">
                 <div className="flex items-center">
                   <CalendarIcon className="h-4 w-4 mr-1" />
-                  {formatDate(analysis.date)}
+                  {formatDate(analysis.date, currentLocale)}
                 </div>
                 <div className="flex items-center">
                   <UserIcon className="h-4 w-4 mr-1" />
@@ -188,7 +188,7 @@ const TwitterPost = () => {
                             #{index + 1}
                           </Badge>
                           <span className="text-sm text-muted-foreground">
-                            {formatDate(tweet.date)}
+                            {formatDate(tweet.date, currentLocale)}
                           </span>
                         </div>
                         <a 

@@ -20,11 +20,12 @@ export function PaywallLock({ section, slug, signedIn, onUnlocked }: Props) {
   const [error, setError] = useState("");
 
   useEffect(() => {
+    if (!signedIn) return;
     DodoPayments.Initialize({
       mode: dodoConfig.environment === "live_mode" ? "live" : "test",
       displayType: "overlay",
     });
-  }, []);
+  }, [signedIn]);
 
   async function unlockWithCredits() {
     setBusy("credits");

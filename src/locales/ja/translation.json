@@ -218,6 +218,7 @@
     "indexTitle": "ゼロから始める赚钱ラボ",
     "indexDesc": "実例で実証可能なゼロコスト赚钱術を共有",
     "searchPlaceholder": "ケースを検索...",
+    "searchAriaLabel": "マネーラボのケースを検索",
     "resultsCount": "{{count}} 件のケースが見つかりました",
     "noResults": "ケースが見つかりませんでした",
     "noResultsHint": "別のキーワードを試すか、フィルターをクリアしてください",
@@ -401,6 +402,9 @@
   "nav": {
     "more": "その他",
     "menu": "メニューを開く",
-    "columns": "コラム"
+    "columns": "コラム",
+    "main": "メインナビ",
+    "language": "言語を選択",
+    "skip": "本文へスキップ"
   }
 }

@@ -1,68 +1,19 @@
-import { useParams } from "react-router-dom";
+import { useParams, Link } from "react-router-dom";
 import { useState, useEffect, useMemo } from "react";
-import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft } from "lucide-react";
 import { SEO } from "@/components/SEO";
 import { siteConfig } from "@/config/site";
 import { useTranslation } from "react-i18next";
-import { normalizeLang, localizeText, type SupportedLocale } from "@/lib/locale";
+import { normalizeLang, type SupportedLocale } from "@/lib/locale";
 import { aiDailyDataSource } from "@/lib/ai-daily-data";
 import { useSession } from "@/lib/auth-client";
 import { ARTICLE_UNLOCK_CREDITS } from "@/config/paywall";
-import type { AIDailyMeta } from "@/lib/ai-daily-data";
 import MarkdownContent from "@/components/MarkdownContent";
 import { makeBlogPostingSchema, makeBreadcrumbList, makeFAQPageSchema } from "@/lib/jsonld";
-import { AuthorBio } from "@/components/AuthorBio";
 import { AdUnit } from "@/components/ads/AdUnit";
-import { PhraseText } from "@/components/PhraseText";
-import { Badge } from "@/components/ui/badge";
-import { ExternalLink as ExternalLinkIcon } from "lucide-react";
-import { qrImageUrlWebp, qrImageUrlJpg } from "@/assets/qr";
-
-// Related AI Daily reports: up to 3 sharing at least one tag, excluding current
-function RelatedReports({ currentSlug, tags }: { currentSlug: string; tags: string[] }) {
-  const { t, i18n } = useTranslation();
-  const currentLocale = normalizeLang(i18n.language);
-  const [allReports, setAllReports] = useState<AIDailyMeta[]>([]);
-
-  useEffect(() => {
-    aiDailyDataSource.getReportsLocalized(currentLocale).then(setAllReports);
-  }, [currentLocale]);
-
-  const related = useMemo(() => {
-    return allReports
-      .filter((r) => r.slug !== currentSlug && r.tags.some((tag) => tags.includes(tag)))
-      .sort((a, b) => {
-        const aMatch = a.tags.filter((t) => tags.includes(t)).length;
-        const bMatch = b.tags.filter((t) => tags.includes(t)).length;
-        return bMatch - aMatch;
-      })
-      .slice(0, 3);
-  }, [allReports, currentSlug, tags]);
-
-  if (related.length === 0) return null;
-
-  return (
-    <section className="border-t mt-12 pt-8">
-      <h2 className="text-xl font-semibold mb-4">{t("aiDaily.related", "More AI Daily")}</h2>
-      <div className="grid gap-4 md:grid-cols-3">
-        {related.map((report) => (
-          <Link
-            key={report.slug}
-            to={`/ai-daily/${report.slug}`}
-            className="block rounded-lg border p-4 hover:shadow-sm transition-shadow"
-          >
-            <h3 className="font-medium text-sm line-clamp-2 hover:text-brand transition-colors">
-              {localizeText(report.title, currentLocale)}
-            </h3>
-            <time className="text-xs text-muted-foreground mt-2 block">{report.date}</time>
-          </Link>
-        ))}
-      </div>
-    </section>
-  );
-}
+import { AIDailyPostHeader } from "@/components/ai-daily/AIDailyPostHeader";
+import { AIDailyRelated } from "@/components/ai-daily/AIDailyRelated";
 
 const AIDailyPost = () => {
   const { slug } = useParams();
@@ -126,9 +77,9 @@ const AIDailyPost = () => {
         body: JSON.stringify({ slug, section: "ai-daily" }),
       });
       if (res.ok) {
-        const post = await aiDailyDataSource.getReportWithContent(slug);
-        if (post) {
-          setFullPost(post);
+        const unlocked = await aiDailyDataSource.getReportWithContent(slug);
+        if (unlocked) {
+          setFullPost(unlocked);
           return;
         }
       }
@@ -146,20 +97,14 @@ const AIDailyPost = () => {
   const postPath = `/ai-daily/${post.slug}`;
 
   const jsonLd = makeBlogPostingSchema({
-    title: resolved.title,
-    description: resolved.description,
-    url: postPath,
-    datePublished: post.date,
-    authorName: post.author,
-    tags: post.tags,
+    title: resolved.title, description: resolved.description, url: postPath,
+    datePublished: post.date, authorName: post.author, tags: post.tags,
   });
-
   const breadcrumbs = [
     { name: "Home", url: `${siteConfig.baseUrl}/` },
     { name: t("aiDaily.indexTitle"), url: `${siteConfig.baseUrl}/ai-daily` },
     { name: resolved.title, url: `${siteConfig.baseUrl}${postPath}` },
   ];
-
   const breadcrumbSchema = makeBreadcrumbList(breadcrumbs);
   const faqSchema = makeFAQPageSchema({
     mainEntity: [
@@ -168,15 +113,6 @@ const AIDailyPost = () => {
       { question: "Can I contribute or suggest content?", answer: "Please contact us through our social media channels for contributions and suggestions." },
     ],
   });
-
-  const formatDate = (dateStr: string) => {
-    const d = new Date(dateStr);
-    return d.toLocaleDateString("zh-CN", {
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit",
-    }).replace(/\//g, '-');
-  };
 
   return (
     <>
@@ -192,65 +128,22 @@ const AIDailyPost = () => {
       />
 
       <article className="max-w-none">
-        {/* AI Daily header */}
-        <header className="mb-6 pb-6 border-b">
-          <div className="flex items-center gap-2 text-sm text-muted-foreground mb-3">
-            <span className="text-primary font-medium">{t("aiDaily.indexTitle")}</span>
-            <span>·</span>
-            <time dateTime={post.date}>{formatDate(post.date)}</time>
-          </div>
-
-          {/* Source info */}
-          <div className="flex flex-wrap items-center gap-2 text-sm mb-4">
-            <Badge variant="outline">
-              {t("aiDaily.aggregator")}：
-              {post.source.aggregator_url ? (
-                <a
-                  href={post.source.aggregator_url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-primary ml-1 underline underline-offset-2"
-                >
-                  {post.source.aggregator}
-                  <ExternalLinkIcon className="inline h-3 w-3 ml-0.5" />
-                </a>
-              ) : (
-                <span className="ml-1">{post.source.aggregator}</span>
-              )}
-            </Badge>
-            {resolved.source.original.name && resolved.source.original.name !== resolved.source.aggregator && (
-              <figure className="mt-4 mb-6 max-w-sm">
-                <picture>
-                  <source srcSet={qrImageUrlWebp} type="image/webp" />
-                  <img
-                    src={qrImageUrlJpg}
-                    alt={t("aiDaily.originalHint", "扫码关注公众号获取原文")}
-                    width={1280}
-                    height={467}
-                    loading="eager"
-                    fetchpriority="high"
-                    decoding="async"
-                    className="w-full h-auto rounded-2xl border-[3px] border-[hsl(33_78%_72%)] bg-[hsl(36_100%_96%)] p-2 shadow-sm"
-                  />
-                </picture>
-                <figcaption className="mt-2 text-xs text-muted-foreground">
-                  {t("aiDaily.originalCaption", "原文出处：{{name}}", { name: resolved.source.original.name })}
-                </figcaption>
-              </figure>
-            )}
-          </div>
-
-          <h1 className="text-3xl mb-3 leading-snug"><PhraseText text={resolved.title} locale={currentLocale} /></h1>
-          <p className="text-muted-foreground mb-4">{resolved.description}</p>
-
-          <div className="flex flex-wrap gap-1.5">
-            {post.tags.map((tag) => (
-              <Badge key={tag} variant="secondary" className="text-xs">
-                {tag}
-              </Badge>
-            ))}
-          </div>
-        </header>
+        <AIDailyPostHeader
+          date={post.date}
+          locale={currentLocale}
+          title={resolved.title}
+          description={resolved.description}
+          tags={post.tags}
+          source={{
+            aggregator: post.source.aggregator,
+            aggregator_url: post.source.aggregator_url,
+            originalName: resolved.source.original.name,
+          }}
+          aggregatorLabel={t("aiDaily.aggregator")}
+          originalHint={t("aiDaily.originalHint", "扫码关注公众号获取原文")}
+          originalCaption={t("aiDaily.originalCaption", "原文出处：{{name}}", { name: resolved.source.original.name })}
+          indexTitle={t("aiDaily.indexTitle")}
+        />
 
         {denied ? (
           <div
@@ -298,8 +191,7 @@ const AIDailyPost = () => {
             </Button>
           </Link>
         </div>
-        <AuthorBio />
-        <RelatedReports currentSlug={post.slug} tags={post.tags} />
+        <AIDailyRelated currentSlug={post.slug} tags={post.tags} />
       </article>
     </>
   );

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { normalizeLang, localizeText, type SupportedLocale } from "@/lib/locale";
 import { formatDate } from "@/lib/utils";
@@ -22,6 +23,7 @@ export function MoneyLabHeader({ post }: { post: MoneyLabMeta }) {
   const locale = normalizeLang(i18n.language) as SupportedLocale;
   const title = localizeText(post.title, locale);
   const description = localizeText(post.description, locale);
+  const [coverOk, setCoverOk] = useState(true);
 
   return (
     <header className="mb-8">
@@ -42,12 +44,19 @@ export function MoneyLabHeader({ post }: { post: MoneyLabMeta }) {
         {post.earnings && <span className="text-[hsl(28_70%_32%)] font-semibold text-base">{post.earnings}</span>}
         {post.timeRequired && <span>{localizeTimeRequired(post.timeRequired, locale)}</span>}
         <span>{post.author}</span>
-        <time dateTime={post.date}>{formatDate(post.date)}</time>
+        <time dateTime={post.date}>{formatDate(post.date, locale)}</time>
       </div>
       <p className="text-lg text-muted-foreground mt-4">{description}</p>
-      {post.coverImage && (
+      {post.coverImage && coverOk && (
         <div className="mt-8 mb-8 rounded-xl overflow-hidden">
-          <img src={post.coverImage} alt={title} className="w-full max-h-96 object-cover" />
+          <img
+            src={post.coverImage}
+            alt={title}
+            width={1200}
+            height={post.coverImage.includes("twitter-growth") ? 800 : 630}
+            className="h-auto w-full max-h-96 object-cover"
+            onError={() => setCoverOk(false)}
+          />
         </div>
       )}
       {post.tags.length > 0 && (

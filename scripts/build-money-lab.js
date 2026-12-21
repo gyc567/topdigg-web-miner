@@ -42,6 +42,8 @@ function scanDirectory(dir, locale = null) {
         locale: locale || "zh-Hans",
         title: normalizeLocalized(data.title),
         description: normalizeLocalized(data.description),
+        titleMap: data.title && typeof data.title === "object" ? data.title : null,
+        descriptionMap: data.description && typeof data.description === "object" ? data.description : null,
         content,
         date: data.date || new Date().toISOString().split("T")[0],
         author: data.author || DEFAULT_AUTHOR,
@@ -68,9 +70,29 @@ function generateMoneyLabData() {
         difficulty: file.difficulty, timeRequired: file.timeRequired,
       };
     }
-    posts[file.slug].title[file.locale] = file.title[file.locale] || file.title["zh-Hans"] || "";
+    // A locale folder owns that locale's title. Object frontmatter (used on the
+    // zh-Hans source file) may also supply the other locales, without a plain
+    // string from another folder overwriting them.
+    if (file.titleMap) {
+      for (const locale of ["zh-Hans", "zh-Hant", "en", "ja", "vi"]) {
+        if (file.titleMap[locale]) posts[file.slug].title[locale] = file.titleMap[locale];
+      }
+    }
+    if (file.descriptionMap) {
+      for (const locale of ["zh-Hans", "zh-Hant", "en", "ja", "vi"]) {
+        if (file.descriptionMap[locale]) posts[file.slug].description[locale] = file.descriptionMap[locale];
+      }
+    }
+    posts[file.slug].title[file.locale] =
+      (file.titleMap && file.titleMap[file.locale]) ||
+      file.title[file.locale] ||
+      posts[file.slug].title[file.locale] ||
+      "";
     posts[file.slug].description[file.locale] =
-      file.description[file.locale] || file.description["zh-Hans"] || "";
+      (file.descriptionMap && file.descriptionMap[file.locale]) ||
+      file.description[file.locale] ||
+      posts[file.slug].description[file.locale] ||
+      "";
     posts[file.slug].content[file.locale] = file.content;
   }
 

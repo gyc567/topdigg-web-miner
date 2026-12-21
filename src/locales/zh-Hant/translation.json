@@ -218,6 +218,7 @@
     "indexTitle": "零門檻賺錢實驗室",
     "indexDesc": "分享真實可複製的零門檻賺錢案例",
     "searchPlaceholder": "搜尋案例...",
+    "searchAriaLabel": "搜尋賺錢實驗室案例",
     "resultsCount": "找到 {{count}} 個案例",
     "noResults": "未找到案例",
     "noResultsHint": "嘗試其他關鍵詞或清除篩選條件",
@@ -401,6 +402,9 @@
   "nav": {
     "more": "更多",
     "menu": "打開選單",
-    "columns": "欄目"
+    "columns": "欄目",
+    "main": "主導航",
+    "language": "選擇語言",
+    "skip": "跳到主要內容"
   }
 }
