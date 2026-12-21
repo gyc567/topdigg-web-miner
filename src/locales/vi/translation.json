@@ -13,7 +13,10 @@
     "heroDesc": "Tập trung vào SEO, tăng trưởng kênh và xác thực sản phẩm. Lấy phân tích chuyên sâu Twitter làm cốt lõi — theo dõi nhà sáng tạo hàng đầu và xu hướng.",
     "blogCta": "Đọc blog",
     "latest": "Bài viết mới nhất",
-    "latestAIProducts": "Phân tích sản phẩm AI mới nhất"
+    "latestAIProducts": "Phân tích sản phẩm AI mới nhất",
+    "heroLogoAlt": "Logo mèo đầy đủ của TopDigg",
+    "tkTitle": "Radar Bán Chạy TK",
+    "tkDesc": "Bảng xếp hạng TikTok Shop Mỹ cập nhật mỗi ngày: mặt hàng bán chạy, chủ đề dễ sao chép và lời thoại một chạm."
   },
   "blog": {
     "indexTitle": "Blog",
@@ -98,7 +101,8 @@
     "cryptoGroup": "Nhóm TG Tình báo Crypto",
     "youtube": "Kênh YouTube",
     "personalBlog": "Blog công nghệ cá nhân",
-    "wechatPublic": "Công ty công cộng"
+    "wechatPublic": "Công ty công cộng",
+    "tagline": "Ban biên tập trên giấy ấm, giúp bạn tìm lưu lượng và cơ hội kinh doanh."
   },
   "languages": {
     "zh-Hans": "简体中文",
@@ -384,5 +388,10 @@
     "insufficient": "Không đủ điểm — hãy tích lũy thêm",
     "redeemFailed": "Đổi thưởng thất bại, vui lòng thử lại",
     "orSubscribe": "Hoặc đăng ký để đọc không giới hạn"
+  },
+  "nav": {
+    "more": "Thêm",
+    "menu": "Mở menu",
+    "columns": "Chuyên mục"
   }
 }

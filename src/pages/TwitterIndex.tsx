@@ -115,9 +115,9 @@ const TwitterIndex = () => {
                       </div>
                     </div>
                     
-                    <div className="mt-4 grid grid-cols-3 gap-4 p-4 bg-muted/50 rounded-lg">
+                    <div className="mt-4 grid grid-cols-3 gap-4 rounded-2xl border border-border bg-accent/50 p-4">
                       <div className="text-center">
-                        <div className="text-lg font-semibold">
+                        <div className="text-lg font-semibold tabular-nums text-[hsl(30_80%_34%)]">
                           {analysis.analysisData.totalTweets}
                         </div>
                         <div className="text-xs text-muted-foreground">
@@ -125,7 +125,7 @@ const TwitterIndex = () => {
                         </div>
                       </div>
                       <div className="text-center">
-                        <div className="text-lg font-semibold">
+                        <div className="text-lg font-semibold tabular-nums">
                           {analysis.analysisData.avgLikes}
                         </div>
                         <div className="text-xs text-muted-foreground">
@@ -133,7 +133,7 @@ const TwitterIndex = () => {
                         </div>
                       </div>
                       <div className="text-center">
-                        <div className="text-lg font-semibold">
+                        <div className="text-lg font-semibold tabular-nums">
                           {analysis.analysisData.avgRetweets}
                         </div>
                         <div className="text-xs text-muted-foreground">

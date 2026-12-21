@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { siteConfig } from "@/config/site";
 import { normalizeLang, type SupportedLocale } from "@/lib/locale";
 import { blogDataSource, type BlogMeta } from "@/lib/blog-data";
+import { formatDate } from "@/lib/utils";
 import { useDebouncedValue } from "@/hooks/useDebouncedValue";
 import { BlogSearch } from "@/components/blog/BlogSearch";
 import { TagFilterBar } from "@/components/blog/TagFilterBar";
@@ -195,7 +196,7 @@ const BlogIndex = () => {
         <>
           <div className="grid gap-6 md:grid-cols-2">
             {paginatedPosts.map((post) => (
-              <article key={post.slug} className="rounded-xl border p-6 hover:shadow-sm transition-shadow">
+              <article key={post.slug} className="warm-card p-6">
                 <h2 className="text-xl font-semibold">
                   <Link
                     to={`/blog/${post.slug}`}
@@ -209,7 +210,7 @@ const BlogIndex = () => {
                 </p>
                 <div className="mt-3 text-xs text-muted-foreground">
                   <time dateTime={post.date}>
-                    {new Date(post.date).toLocaleDateString()}
+                    {formatDate(post.date)}
                   </time>
                   {" · "}
                   {post.author}

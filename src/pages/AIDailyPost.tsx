@@ -15,6 +15,7 @@ import MarkdownContent from "@/components/MarkdownContent";
 import { makeBlogPostingSchema, makeBreadcrumbList, makeFAQPageSchema } from "@/lib/jsonld";
 import { AuthorBio } from "@/components/AuthorBio";
 import { AdUnit } from "@/components/ads/AdUnit";
+import { PhraseText } from "@/components/PhraseText";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink as ExternalLinkIcon } from "lucide-react";
 import { qrImageUrlWebp, qrImageUrlJpg } from "@/assets/qr";
@@ -229,7 +230,7 @@ const AIDailyPost = () => {
                     loading="eager"
                     fetchpriority="high"
                     decoding="async"
-                    className="w-full h-auto rounded-md border bg-card"
+                    className="w-full h-auto rounded-2xl border-[3px] border-[hsl(33_78%_72%)] bg-[hsl(36_100%_96%)] p-2 shadow-sm"
                   />
                 </picture>
                 <figcaption className="mt-2 text-xs text-muted-foreground">
@@ -239,7 +240,7 @@ const AIDailyPost = () => {
             )}
           </div>
 
-          <h1 className="text-3xl font-bold mb-3">{resolved.title}</h1>
+          <h1 className="text-3xl mb-3 leading-snug"><PhraseText text={resolved.title} locale={currentLocale} /></h1>
           <p className="text-muted-foreground mb-4">{resolved.description}</p>
 
           <div className="flex flex-wrap gap-1.5">
@@ -254,7 +255,7 @@ const AIDailyPost = () => {
         {denied ? (
           <div
             data-paywall-locked
-            className="my-8 rounded-xl border border-dashed p-8 text-center"
+            className="my-8 rounded-2xl border border-[hsl(33_78%_72%)] bg-card p-8 text-center shadow-sm"
           >
             <p className="text-muted-foreground mb-4">{t("paywall.teaser")}</p>
             {session?.user ? (

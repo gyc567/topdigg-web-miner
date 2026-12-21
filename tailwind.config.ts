@@ -30,7 +30,7 @@ primary: {
 				},
 				brand: {
 					DEFAULT: 'hsl(var(--brand))',
-					foreground: 'hsl(var(--primary-foreground))'
+					foreground: 'hsl(var(--brand-foreground))'
 				},
 				secondary: {
 					DEFAULT: 'hsl(var(--secondary))',
@@ -66,6 +66,10 @@ primary: {
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
 				}
+			},
+			fontFamily: {
+				sans: ['Nunito Sans', 'Noto Sans SC', 'PingFang SC', 'sans-serif'],
+				display: ['ZCOOL XiaoWei', 'Nunito', 'Noto Sans SC', 'sans-serif'],
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

@@ -11,6 +11,8 @@ import { makeBlogPostingSchema, makeFAQPageSchema } from "@/lib/jsonld";
 import type { BlogPost } from "@/config/site";
 import { AuthorBio } from "@/components/AuthorBio";
 import { AdUnit } from "@/components/ads/AdUnit";
+import { formatDate } from "@/lib/utils";
+import { PhraseText } from "@/components/PhraseText";
 
 // Related posts: up to 3 posts sharing at least one tag, excluding current post
 function RelatedPosts({ currentSlug, tags }: { currentSlug: string; tags: string[] }) {
@@ -133,11 +135,11 @@ const BlogPost = () => {
         publishedTime={fullPost.date}
         author={fullPost.author}
       />
-      <article className="max-w-none">
+      <article className="article-body mx-auto">
         <header className="mb-8">
-          <h1 className="text-4xl font-bold mb-4">{localizeText(fullPost.title, currentLocale)}</h1>
+          <h1 className="text-3xl md:text-4xl mb-4 leading-snug"><PhraseText text={localizeText(fullPost.title, currentLocale)} locale={currentLocale} /></h1>
           <div className="text-sm text-muted-foreground mb-6">
-            <time dateTime={fullPost.date}>{new Date(fullPost.date).toLocaleDateString()}</time> · {fullPost.author} · {fullPost.tags.join(" / ")}
+            <time dateTime={fullPost.date}>{formatDate(fullPost.date)}</time> · {fullPost.author} · {fullPost.tags.join(" / ")}
           </div>
         </header>
         <MarkdownContent

@@ -13,7 +13,10 @@
     "heroDesc": "SEO、チャネル成長、プロダクト検証に注力。Twitter 詳細分析を中心に、トップクリエイターとトレンドを継続的に追跡。",
     "blogCta": "ブログを読む",
     "latest": "最新ブログ",
-    "latestAIProducts": "最新 AI 製品分析"
+    "latestAIProducts": "最新 AI 製品分析",
+    "heroLogoAlt": "TopDigg の猫ロゴ",
+    "tkTitle": "TKベストセラーレーダー",
+    "tkDesc": "毎日更新の TikTok Shop 米国店ランキング。今日の売れ筋、再現できる切り口、ワンクリック文案。"
   },
   "blog": {
     "indexTitle": "ブログ",
@@ -98,7 +101,8 @@
     "cryptoGroup": "暗号通貨インテリジェンスTGグループ",
     "youtube": "YouTubeチャンネル",
     "personalBlog": "個人技術ブログ",
-    "wechatPublic": "公式アカウント"
+    "wechatPublic": "公式アカウント",
+    "tagline": "あたたかい紙面で、流入と事業の手がかりを掘り出す編集部。"
   },
   "languages": {
     "zh-Hans": "简体中文",
@@ -384,5 +388,10 @@
     "insufficient": "ポイントが不足しています",
     "redeemFailed": "兌換に失敗しました。再試行してください",
     "orSubscribe": "または購読してすべて読み放題"
+  },
+  "nav": {
+    "more": "その他",
+    "menu": "メニューを開く",
+    "columns": "コラム"
   }
 }

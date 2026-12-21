@@ -123,7 +123,7 @@ const AIDailyIndex = () => {
                 return (
                   <div key={group.date} className="relative pl-8">
                     {/* Timeline dot */}
-                    <div className="absolute left-0 top-[6px] w-4 h-4 rounded-full bg-primary border-2 border-background z-10" />
+                    <div className="absolute left-0 top-[6px] w-4 h-4 rounded-full bg-brand border-2 border-background z-10" />
 
                     {/* Date label */}
                     <div className="text-sm font-semibold text-muted-foreground mb-3 flex items-center gap-2">

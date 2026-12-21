@@ -13,7 +13,10 @@
     "heroDesc": "聚焦 SEO、渠道增長與產品驗證，以 Twitter 深度分析為核心，持續追蹤頭部創作者與趨勢。",
     "blogCta": "閱讀博客",
     "latest": "最新博客",
-    "latestAIProducts": "最新 AI 產品分析"
+    "latestAIProducts": "最新 AI 產品分析",
+    "heroLogoAlt": "TopDigg 完整貓標",
+    "tkTitle": "TK 爆款雷達",
+    "tkDesc": "每天更新的 TikTok Shop 美國店暢銷榜：今日最暢銷、可複製題材與一鍵文案。"
   },
   "blog": {
     "indexTitle": "博客",
@@ -98,7 +101,8 @@
     "cryptoGroup": "加密情報TG群",
     "youtube": "YouTube頻道",
     "personalBlog": "個人技術博客",
-    "wechatPublic": "公眾號"
+    "wechatPublic": "公眾號",
+    "tagline": "暖紙上的內容編輯部，幫你挖到流量和生意機會。"
   },
   "languages": {
     "zh-Hans": "简体中文",
@@ -384,5 +388,10 @@
     "insufficient": "積分不足，先去賺取或購買積分吧",
     "redeemFailed": "兌換失敗，請稍後重試",
     "orSubscribe": "或者訂閱會員，暢讀全部內容"
+  },
+  "nav": {
+    "more": "更多",
+    "menu": "打開選單",
+    "columns": "欄目"
   }
 }

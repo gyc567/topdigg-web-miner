@@ -13,7 +13,10 @@
     "heroDesc": "Focus on SEO, channel growth, and product validation. Centered on deep Twitter analytics — tracking top creators and trends.",
     "blogCta": "Read blog",
     "latest": "Latest posts",
-    "latestAIProducts": "Latest AI Products"
+    "latestAIProducts": "Latest AI Products",
+    "heroLogoAlt": "Full TopDigg cat logo",
+    "tkTitle": "TK Bestseller Radar",
+    "tkDesc": "Daily TikTok Shop US bestsellers: today’s top sellers, copyable angles, and one-click copy."
   },
   "blog": {
     "indexTitle": "Blog",
@@ -98,7 +101,8 @@
     "cryptoGroup": "Crypto Intelligence TG Group",
     "youtube": "YouTube Channel",
     "personalBlog": "Personal Tech Blog",
-    "wechatPublic": "WeChat Public Account"
+    "wechatPublic": "WeChat Public Account",
+    "tagline": "A warm editorial desk for finding traffic and business opportunities."
   },
   "languages": {
     "zh-Hans": "简体中文",
@@ -384,5 +388,10 @@
     "insufficient": "Not enough credits — earn or top up first",
     "redeemFailed": "Redemption failed, please retry",
     "orSubscribe": "Or subscribe for unlimited access"
+  },
+  "nav": {
+    "more": "More",
+    "menu": "Open menu",
+    "columns": "Columns"
   }
 }
