@@ -77,7 +77,7 @@ const AIProductsIndex = () => {
               return (
                 <article
                   key={post.slug}
-                  className="rounded-xl border p-6 hover:shadow-sm transition-shadow bg-card"
+                  className="warm-card p-6"
                 >
                   <h2 className="text-xl font-semibold mb-2">
                     <Link

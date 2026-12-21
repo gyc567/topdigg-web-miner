@@ -8,19 +8,24 @@ import { moneyLabDataSource, type MoneyLabMeta } from "@/lib/money-lab-data";
 import { localizeText } from "@/lib/locale";
 import { SEO } from "@/components/SEO";
 import { makeCollectionPageSchema } from "@/lib/jsonld";
+import { formatDate } from "@/lib/utils";
+import {
+  canonicalCategory,
+  difficultyTone,
+  localizeCategory,
+  localizeDifficulty,
+  localizeTag,
+  localizeTimeRequired,
+} from "@/lib/money-lab-labels";
 
 const POSTS_PER_PAGE = 12;
-
 const CATEGORY_ALL_SLUG = "all";
+const CATEGORY_ORDER = ["commerce", "skill", "tools", "payment", "info", "method", "review"];
 
-const CATEGORIES = ["电商带货", "技能变现", "工具推荐", "信息差"] as const;
-type CategorySlug = (typeof CATEGORIES)[number] | typeof CATEGORY_ALL_SLUG;
-
-// Difficulty badge colors
 const DIFFICULTY_COLORS: Record<string, string> = {
-  "简单": "bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300",
-  "中等": "bg-yellow-100 text-yellow-700 dark:bg-yellow-900 dark:text-yellow-300",
-  "困难": "bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300",
+  easy: "bg-[hsl(42_70%_86%)] text-[hsl(28_55%_28%)]",
+  medium: "bg-[hsl(36_80%_78%)] text-[hsl(24_60%_26%)]",
+  hard: "bg-[hsl(18_55%_82%)] text-[hsl(12_50%_28%)]",
 };
 
 function matchesQuery(post: MoneyLabMeta, query: string): boolean {
@@ -30,7 +35,7 @@ function matchesQuery(post: MoneyLabMeta, query: string): boolean {
     localizeText(post.title, "en").toLowerCase().includes(q) ||
     localizeText(post.description, "zh-Hans").toLowerCase().includes(q) ||
     localizeText(post.description, "en").toLowerCase().includes(q) ||
-    post.tags.some((t) => t.toLowerCase().includes(q))
+    post.tags.some((tag) => tag.toLowerCase().includes(q) || localizeTag(tag, "zh-Hans").toLowerCase().includes(q))
   );
 }
 
@@ -53,19 +58,27 @@ const MoneyLabIndex = () => {
   const debouncedQuery = useDebouncedValue(searchQuery, 150);
   const deferredQuery = useDeferredValue(debouncedQuery);
   const [selectedTags, setSelectedTags] = useState<Set<string>>(new Set());
-  const [selectedCategory, setSelectedCategory] = useState<CategorySlug>(CATEGORY_ALL_SLUG);
+  const [selectedCategory, setSelectedCategory] = useState(CATEGORY_ALL_SLUG);
   const [currentPage, setCurrentPage] = useState(1);
   const resultRef = useRef<HTMLDivElement>(null);
 
   const allTags = useMemo(() => {
     const tagSet = new Set<string>();
-    posts.forEach((p) => p.tags.forEach((t) => tagSet.add(t)));
+    posts.forEach((p) => p.tags.forEach((tag) => tagSet.add(tag)));
     return Array.from(tagSet).sort();
+  }, [posts]);
+
+  const categoryOptions = useMemo(() => {
+    const ids = new Set(posts.flatMap((post) => post.categories.map(canonicalCategory)));
+    return [
+      ...CATEGORY_ORDER.filter((id) => ids.has(id)),
+      ...[...ids].filter((id) => !CATEGORY_ORDER.includes(id)),
+    ];
   }, [posts]);
 
   const filteredPosts = useMemo(() => {
     return posts.filter((post) => {
-      if (selectedCategory !== CATEGORY_ALL_SLUG && !post.categories.includes(selectedCategory)) {
+      if (selectedCategory !== CATEGORY_ALL_SLUG && !post.categories.map(canonicalCategory).includes(selectedCategory)) {
         return false;
       }
       if (selectedTags.size > 0) {
@@ -143,7 +156,7 @@ const MoneyLabIndex = () => {
         }
       />
       <header className="mb-8">
-        <h1 className="text-3xl font-bold">{t("moneyLab.indexTitle", "零门槛赚钱实验室")}</h1>
+        <h1 className="text-3xl">{t("moneyLab.indexTitle", "零门槛赚钱实验室")}</h1>
         <p className="text-muted-foreground mt-2">{t("moneyLab.indexDesc", "分享真实可复制的零门槛赚钱案例")}</p>
       </header>
 
@@ -154,7 +167,7 @@ const MoneyLabIndex = () => {
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           placeholder={t("moneyLab.searchPlaceholder", "搜索案例...")}
-          className="w-full md:w-80 px-4 py-2 rounded-lg border border-input bg-background text-sm focus:outline-none focus:ring-2 focus:ring-primary/50"
+          className="w-full md:w-80 px-4 py-2 rounded-full border border-input bg-card text-sm focus:outline-none focus:ring-2 focus:ring-ring/60"
         />
       </div>
 
@@ -164,23 +177,23 @@ const MoneyLabIndex = () => {
           onClick={() => setSelectedCategory(CATEGORY_ALL_SLUG)}
           className={`px-3 py-1 rounded-full text-sm transition-colors ${
             selectedCategory === CATEGORY_ALL_SLUG
-              ? "bg-primary text-primary-foreground"
+              ? "bg-brand text-brand-foreground"
               : "bg-muted text-muted-foreground hover:bg-muted/80"
           }`}
         >
           {t("blog.allCategories", "全部")}
         </button>
-        {CATEGORIES.map((cat) => (
+        {categoryOptions.map((cat) => (
           <button
             key={cat}
             onClick={() => setSelectedCategory(cat)}
             className={`px-3 py-1 rounded-full text-sm transition-colors ${
               selectedCategory === cat
-                ? "bg-amber-500 text-white"
-                : "bg-amber-100 text-amber-700 dark:bg-amber-900 dark:text-amber-300 hover:bg-amber-200 dark:hover:bg-amber-800"
+                ? "bg-brand text-brand-foreground"
+                : "bg-[hsl(36_80%_88%)] text-[hsl(24_55%_28%)] hover:bg-[hsl(36_80%_82%)]"
             }`}
           >
-            {cat}
+            {localizeCategory(cat, currentLocale as SupportedLocale)}
           </button>
         ))}
       </div>
@@ -194,11 +207,11 @@ const MoneyLabIndex = () => {
               onClick={() => toggleTag(tag)}
               className={`px-2 py-0.5 rounded text-xs transition-colors ${
                 selectedTags.has(tag)
-                  ? "bg-amber-500 text-white"
+                  ? "bg-brand text-brand-foreground"
                   : "bg-muted text-muted-foreground hover:bg-muted/80"
               }`}
             >
-              {tag}
+              {localizeTag(tag, currentLocale as SupportedLocale)}
             </button>
           ))}
         </div>
@@ -228,39 +241,32 @@ const MoneyLabIndex = () => {
             <Link
               key={post.slug}
               to={`/money-lab/${post.slug}`}
-              className="group rounded-xl border p-5 flex flex-col gap-3 hover:shadow-md transition-shadow bg-card"
+              className="group warm-card p-5 flex flex-col gap-3 bg-[hsl(40_100%_98%)]"
             >
               {/* Header: category + difficulty */}
               <div className="flex items-center gap-2 flex-wrap">
                 {post.categories.map((cat) => (
                   <span
                     key={cat}
-                    className="px-2 py-0.5 rounded text-xs font-medium bg-amber-100 text-amber-700 dark:bg-amber-900 dark:text-amber-300"
+                    className="px-2 py-0.5 rounded-full text-xs font-medium bg-[hsl(40_90%_82%)] text-[hsl(24_60%_24%)]"
                   >
-                    {cat}
+                    {localizeCategory(cat, currentLocale as SupportedLocale)}
                   </span>
                 ))}
                 {post.difficulty && (
-                  <span className={`px-2 py-0.5 rounded text-xs ${DIFFICULTY_COLORS[post.difficulty] || "bg-muted text-muted-foreground"}`}>
-                    {post.difficulty}
+                  <span className={`px-2 py-0.5 rounded text-xs ${DIFFICULTY_COLORS[difficultyTone(post.difficulty)] || "bg-muted text-muted-foreground"}`}>
+                    {localizeDifficulty(post.difficulty, currentLocale as SupportedLocale)}
                   </span>
                 )}
               </div>
 
-              {/* Title */}
-              <h2 className="text-lg font-semibold group-hover:text-amber-600 transition-colors line-clamp-2">
+              <h2 className="text-lg group-hover:text-[hsl(30_80%_34%)] transition-colors line-clamp-2">
                 {localizeText(post.title, currentLocale as SupportedLocale)}
               </h2>
 
-              {/* Description */}
-              <p className="text-sm text-muted-foreground line-clamp-2 flex-1">
-                {localizeText(post.description, currentLocale as SupportedLocale)}
-              </p>
-
-              {/* Footer: earnings + time + date */}
-              <div className="flex items-center gap-3 text-xs text-muted-foreground flex-wrap">
+              <div className="flex items-center gap-3 text-xs flex-wrap">
                 {post.earnings && (
-                  <span className="flex items-center gap-1 text-green-600 dark:text-green-400 font-medium">
+                  <span className="flex items-center gap-1 text-[hsl(28_70%_32%)] font-semibold">
                     <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
@@ -272,11 +278,15 @@ const MoneyLabIndex = () => {
                     <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
-                    {post.timeRequired}
+                    {localizeTimeRequired(post.timeRequired, currentLocale as SupportedLocale)}
                   </span>
                 )}
-                <span className="ml-auto">{post.date}</span>
+                <span className="ml-auto text-muted-foreground">{formatDate(post.date)}</span>
               </div>
+
+              <p className="text-sm text-muted-foreground line-clamp-2 flex-1">
+                {localizeText(post.description, currentLocale as SupportedLocale)}
+              </p>
             </Link>
           ))}
         </div>

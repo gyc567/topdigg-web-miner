@@ -34,12 +34,12 @@ const MarkdownContent = ({ content, className = '' }: MarkdownContentProps) => {
   }, [content]);
 
   if (Loading) {
-    return <div className={`prose prose-slate max-w-none dark:prose-invert ${className}`} />;
+    return <div className={`prose prose-stone article-body max-w-none ${className}`} />;
   }
 
   return (
     <div
-      className={`prose prose-slate max-w-none dark:prose-invert ${className}`}
+      className={`prose prose-stone article-body max-w-none ${className}`}
       dangerouslySetInnerHTML={{ __html: htmlContent }}
     />
   );

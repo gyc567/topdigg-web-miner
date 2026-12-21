@@ -17,8 +17,12 @@ const About = () => {
       />
 
       <article className="max-w-3xl mx-auto py-12 space-y-10">
-        <header>
-          <h1 className="text-4xl font-bold mb-4">{t("pages.about.h1")}</h1>
+        <header className="flex items-center gap-3">
+          <img src="/cat-face.webp" alt="" className="h-12 w-12 rounded-full" width={48} height={48} />
+          <div>
+            <p className="font-display text-2xl">Top<span className="text-[hsl(40_94%_42%)]">Digg</span></p>
+            <h1 className="text-4xl mb-0">{t("pages.about.h1")}</h1>
+          </div>
         </header>
 
         <section>

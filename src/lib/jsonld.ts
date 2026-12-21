@@ -70,7 +70,7 @@ export function makeOrganization(lang: SupportedLocale) {
     url: BASE,
     logo: {
       "@type": "ImageObject",
-      url: `${BASE}/logo-header.png`,
+      url: `${BASE}/cat-logo-hero.png`,
     },
     sameAs: [
       "https://twitter.com/topdigg",
@@ -242,7 +242,7 @@ export function makePersonSchema(lang: SupportedLocale) {
     "@type": "Person",
     name: AUTHOR_NAME,
     url: AUTHOR_URL,
-    image: `${BASE}/logo-header.png`,
+    image: `${BASE}/og-image-cat.png`,
     sameAs: AUTHOR_SAME_AS,
     jobTitle: localizeText(
       {

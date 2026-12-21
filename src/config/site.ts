@@ -97,7 +97,7 @@ export type MoneyLabPost = {
 export const siteConfig = {
   siteName: "TopDigg",
   baseUrl: "https://www.topdigg.com",
-  defaultOGImage: "https://www.topdigg.com/og-image.png",
+  defaultOGImage: "https://www.topdigg.com/og-image-cat.png",
   // OG / Twitter card metadata for link previews (added 2026-09-27 per SEO audit).
   // og-image.png is 1200x630 by spec; declared here to avoid relying on crawler inference.
   ogImageWidth: 1200,
@@ -148,10 +148,10 @@ export const siteConfig = {
       },
       { 
         label: {
-          "zh-Hans": "Twitter分析",
-          "zh-Hant": "Twitter分析",
+          "zh-Hans": "Twitter 分析",
+          "zh-Hant": "Twitter 分析",
           "en": "Twitter Analytics",
-          "ja": "Twitter分析",
+          "ja": "Twitter 分析",
           "vi": "Phân tích Twitter"
         }, 
         href: "/twitter" 

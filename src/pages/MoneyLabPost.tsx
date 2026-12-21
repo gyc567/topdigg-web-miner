@@ -9,11 +9,20 @@ import { SEO } from "@/components/SEO";
 import { makeBlogPostingSchema } from "@/lib/jsonld";
 import { siteConfig } from "@/config/site";
 import { AdUnit } from "@/components/ads/AdUnit";
+import { formatDate } from "@/lib/utils";
+import {
+  difficultyTone,
+  localizeCategory,
+  localizeDifficulty,
+  localizeTag,
+  localizeTimeRequired,
+} from "@/lib/money-lab-labels";
+import { PhraseText } from "@/components/PhraseText";
 
 const DIFFICULTY_COLORS: Record<string, string> = {
-  "简单": "bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300",
-  "中等": "bg-yellow-100 text-yellow-700 dark:bg-yellow-900 dark:text-yellow-300",
-  "困难": "bg-red-100 text-red-700 dark:bg-red-900 dark:text-red-300",
+  easy: "bg-[hsl(42_70%_86%)] text-[hsl(28_55%_28%)]",
+  medium: "bg-[hsl(36_80%_78%)] text-[hsl(24_60%_26%)]",
+  hard: "bg-[hsl(18_55%_82%)] text-[hsl(12_50%_28%)]",
 };
 
 const MoneyLabPost = () => {
@@ -107,24 +116,24 @@ const MoneyLabPost = () => {
             {fullPost.categories.map((cat) => (
               <span
                 key={cat}
-                className="px-3 py-1 rounded-full text-sm font-medium bg-amber-100 text-amber-700 dark:bg-amber-900 dark:text-amber-300"
+                className="px-3 py-1 rounded-full text-sm font-medium bg-[hsl(40_90%_82%)] text-[hsl(24_60%_24%)]"
               >
-                {cat}
+                {localizeCategory(cat, currentLocale as SupportedLocale)}
               </span>
             ))}
             {fullPost.difficulty && (
-              <span className={`px-3 py-1 rounded-full text-sm ${DIFFICULTY_COLORS[fullPost.difficulty] || "bg-muted text-muted-foreground"}`}>
-                {fullPost.difficulty}
+              <span className={`px-3 py-1 rounded-full text-sm ${DIFFICULTY_COLORS[difficultyTone(fullPost.difficulty)] || "bg-muted text-muted-foreground"}`}>
+                {localizeDifficulty(fullPost.difficulty, currentLocale as SupportedLocale)}
               </span>
             )}
           </div>
 
-          <h1 className="text-3xl md:text-4xl font-bold mb-4">{title}</h1>
+          <h1 className="text-3xl md:text-4xl mb-4"><PhraseText text={title} locale={currentLocale} /></h1>
 
           {/* Meta row: earnings + time + author + date */}
           <div className="flex items-center gap-4 text-sm text-muted-foreground flex-wrap">
             {fullPost.earnings && (
-              <span className="flex items-center gap-1.5 text-green-600 dark:text-green-400 font-semibold text-base">
+              <span className="flex items-center gap-1.5 text-[hsl(28_70%_32%)] font-semibold text-base">
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
@@ -136,11 +145,11 @@ const MoneyLabPost = () => {
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
-                {fullPost.timeRequired}
+                {localizeTimeRequired(fullPost.timeRequired, currentLocale as SupportedLocale)}
               </span>
             )}
             <span>{fullPost.author}</span>
-            <span>{fullPost.date}</span>
+            <time dateTime={fullPost.date}>{formatDate(fullPost.date)}</time>
           </div>
 
           {/* Description */}
@@ -163,7 +172,7 @@ const MoneyLabPost = () => {
           <div className="flex flex-wrap gap-2 mb-8">
             {fullPost.tags.map((tag) => (
               <span key={tag} className="px-2 py-1 rounded text-xs bg-muted text-muted-foreground">
-                {tag}
+                {localizeTag(tag, currentLocale as SupportedLocale)}
               </span>
             ))}
           </div>

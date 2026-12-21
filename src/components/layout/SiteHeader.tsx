@@ -1,9 +1,15 @@
+import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
+import { Menu } from "lucide-react";
 import { siteConfig } from "@/config/site";
+import { splitSiteNav } from "@/config/site-nav";
 import { LanguageSwitcher } from "../LanguageSwitcher";
 import { localizeText, normalizeLang } from "@/lib/locale";
 import { useTranslation } from "react-i18next";
 import { useSession, authClient } from "@/lib/auth-client";
+import { HeaderContentNav, HeaderMoreMenu } from "./HeaderNav";
+
+const { content, tools } = splitSiteNav(siteConfig.nav.main, siteConfig.nav.mySites);
 
 function AuthNav() {
   const { t } = useTranslation();
@@ -11,19 +17,25 @@ function AuthNav() {
   if (isPending) return null;
   if (!session?.user) {
     return (
-      <NavLink to="/login" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+      <NavLink
+        to="/login"
+        className="rounded-full border border-border bg-card px-3 py-1 text-sm text-foreground hover:bg-accent"
+      >
         {t("auth.login")}
       </NavLink>
     );
   }
   return (
     <>
-      <NavLink to="/account" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+      <NavLink
+        to="/account"
+        className="rounded-full border border-border bg-card px-3 py-1 text-sm text-foreground hover:bg-accent"
+      >
         {t("auth.account")}
       </NavLink>
       <button
         onClick={() => authClient.signOut().then(() => location.assign("/"))}
-        className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+        className="text-sm text-muted-foreground hover:text-foreground"
       >
         {t("auth.logout")}
       </button>
@@ -32,45 +44,99 @@ function AuthNav() {
 }
 
 export const SiteHeader = () => {
-  const { i18n } = useTranslation();
+  const { t, i18n } = useTranslation();
   const currentLocale = normalizeLang(i18n.language);
+  const [open, setOpen] = useState(false);
+
   return (
-    <header className="sticky top-0 z-40 w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container h-16 flex items-center justify-between">
-        <Link to="/" aria-label={siteConfig.siteName}>
-          <img src="/logo-header.png" alt={siteConfig.siteName} className="h-10 w-auto" width="560" height="136" />
+    <header className="sticky top-0 z-40 w-full border-b bg-background/90 backdrop-blur">
+      <div className="container flex min-h-16 items-center justify-between gap-3 py-2">
+        <Link to="/" aria-label={siteConfig.siteName} className="flex items-center gap-2 shrink-0">
+          <img
+            src="/cat-face.webp"
+            alt=""
+            className="h-10 w-10 rounded-full"
+            width={40}
+            height={40}
+          />
+          <span className="font-display text-2xl leading-none text-foreground">
+            Top<span className="text-[hsl(40_94%_42%)]">Digg</span>
+          </span>
         </Link>
-        <nav className="hidden md:flex items-center gap-6" aria-label="主导航">
-          {siteConfig.nav.main.map((item) => (
-            <NavLink
-              key={item.href}
-              to={item.href}
-              className={({ isActive }) =>
-                `text-sm transition-colors ${
-                  isActive ? "text-foreground" : "text-muted-foreground hover:text-foreground"
-                }`
-              }
-            >
-              {localizeText(item.label, currentLocale)}
-            </NavLink>
-          ))}
-        </nav>
-        <nav className="flex items-center gap-4" aria-label="我的站点">
-          {siteConfig.nav.mySites.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-            >
-              {localizeText(item.label, currentLocale)}
-            </a>
-          ))}
+
+        <HeaderContentNav
+          items={content}
+          locale={currentLocale}
+          className="hidden xl:flex flex-1 items-center justify-center gap-1"
+        />
+
+        <div className="hidden md:flex items-center gap-2">
+          <HeaderMoreMenu items={tools} locale={currentLocale} label={t("nav.more")} />
           <AuthNav />
           <LanguageSwitcher />
-        </nav>
+        </div>
+
+        <button
+          type="button"
+          className="md:hidden rounded-full border border-border bg-card p-2"
+          aria-expanded={open}
+          aria-label={t("nav.menu")}
+          onClick={() => setOpen((value) => !value)}
+        >
+          <Menu className="h-5 w-5" />
+        </button>
       </div>
+
+      <div className="xl:hidden hidden md:block border-t">
+        <div className="container py-2">
+          <HeaderContentNav
+            items={content}
+            locale={currentLocale}
+            className="flex flex-wrap items-center gap-1"
+          />
+        </div>
+      </div>
+
+      {open && (
+        <div className="md:hidden border-t bg-card">
+          <div className="container flex flex-col gap-3 py-3">
+            <HeaderContentNav
+              items={content}
+              locale={currentLocale}
+              className="flex flex-col gap-1"
+            />
+            <div className="flex flex-col gap-1">
+              <p className="px-2 text-xs text-muted-foreground">{t("nav.more")}</p>
+              {tools.map((item) =>
+                item.external || item.href.startsWith("http") ? (
+                  <a
+                    key={item.href}
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-lg px-2 py-2 text-sm text-muted-foreground"
+                  >
+                    {localizeText(item.label, currentLocale)}
+                  </a>
+                ) : (
+                  <NavLink
+                    key={item.href}
+                    to={item.href}
+                    onClick={() => setOpen(false)}
+                    className="rounded-lg px-2 py-2 text-sm text-muted-foreground"
+                  >
+                    {localizeText(item.label, currentLocale)}
+                  </NavLink>
+                ),
+              )}
+            </div>
+            <div className="flex items-center gap-3">
+              <AuthNav />
+              <LanguageSwitcher />
+            </div>
+          </div>
+        </div>
+      )}
     </header>
   );
 };

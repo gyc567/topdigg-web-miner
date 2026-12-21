@@ -4,15 +4,15 @@ import { useTranslation } from "react-i18next";
 import { localizeText, normalizeLang } from "@/lib/locale";
 import { blogDataSource } from "@/lib/blog-data";
 import { aiProductsDataSource } from "@/lib/ai-products-data";
+import { formatDate } from "@/lib/utils";
+import { PhraseText } from "@/components/PhraseText";
 import {
   makeSearchActionSchema,
   makeWebsiteSchema,
 } from "@/lib/jsonld";
 
 const Index = () => {
-  // blog-data.json 在构建时已按日期降序排序，直接取前 3 篇，避免原地 sort 修改共享数组
   const latest = blogDataSource.getPosts().slice(0, 3);
-  // 同步拿 AI 产品分析（meta 全语言 ~50KB），与 blog-data 同量级
   const latestProducts = aiProductsDataSource.getPosts().slice(0, 3);
   const { t, i18n } = useTranslation();
   const currentLocale = normalizeLang(i18n.language);
@@ -28,43 +28,55 @@ const Index = () => {
         ]}
       />
 
-      <section className="relative overflow-hidden rounded-2xl border bg-gradient-to-b from-accent to-background p-10 md:p-16 shadow-sm">
-        <h1 className="text-4xl md:text-5xl font-extrabold leading-tight mb-4">
-          {t("home.heroTitle")}
-        </h1>
-        <p className="text-lg text-muted-foreground max-w-2xl">
-          {t("home.heroDesc")}
-        </p>
-        <div className="mt-8 flex flex-wrap gap-4">
-          <Link to="/blog" className="inline-flex items-center rounded-md px-5 py-2.5 bg-brand text-brand-foreground shadow hover:opacity-90 transition-colors">
-            {t("home.blogCta")}
-          </Link>
+      <section className="grid items-center gap-8 rounded-[1.75rem] border bg-card p-5 shadow-sm sm:p-8 md:grid-cols-[1.1fr_0.9fr] md:p-12">
+        <div>
+          <h1 className="text-[1.85rem] sm:text-4xl md:text-5xl leading-snug mb-4">
+            <PhraseText text={t("home.heroTitle")} locale={currentLocale} />
+          </h1>
+          <p className="text-lg text-muted-foreground max-w-2xl">
+            {t("home.heroDesc")}
+          </p>
+          <div className="mt-8">
+            <Link
+              to="/blog"
+              className="inline-flex items-center rounded-full px-5 py-2.5 bg-brand text-brand-foreground shadow hover:opacity-90 transition-colors"
+            >
+              {t("home.blogCta")}
+            </Link>
+          </div>
         </div>
+        <img
+          src="/cat-logo-hero.webp"
+          alt={t("home.heroLogoAlt")}
+          className="mx-auto w-full max-w-md"
+          width={900}
+          height={607}
+        />
       </section>
 
       <section className="mt-12 flex justify-center">
-        <article className="rounded-xl border p-6 hover:shadow-sm transition-shadow w-full max-w-md">
-          <h2 className="text-xl font-bold mb-2">TK 爆款雷达</h2>
-          <p className="text-sm text-muted-foreground mb-4">每天更新的 TikTok Shop 美国店畅销榜：今日最畅销、可复制题材与一键文案。</p>
-          <Link to="/tk-radar" className="mt-4 inline-flex text-sm text-brand hover:underline">
+        <article className="warm-card p-6 w-full max-w-md">
+          <h2 className="text-xl mb-2">{t("home.tkTitle")}</h2>
+          <p className="text-sm text-muted-foreground mb-4">{t("home.tkDesc")}</p>
+          <Link to="/tk-radar" className="mt-4 inline-flex text-sm text-[hsl(30_80%_38%)] hover:underline">
             {t("common.viewAll")}
           </Link>
         </article>
       </section>
 
       <section className="mt-12">
-        <h2 className="text-2xl font-bold mb-4">{t("home.latest")}</h2>
+        <h2 className="text-2xl mb-4">{t("home.latest")}</h2>
         <div className="grid gap-6 md:grid-cols-2">
           {latest.map((post) => (
-            <article key={post.slug} className="rounded-xl border p-6 hover:shadow-sm transition-shadow">
-              <h3 className="text-lg font-semibold">
-                <Link to={`/blog/${post.slug}`} className="hover:text-brand transition-colors">
+            <article key={post.slug} className="warm-card p-6">
+              <h3 className="text-lg">
+                <Link to={`/blog/${post.slug}`} className="hover:text-[hsl(30_80%_38%)] transition-colors">
                   {localizeText(post.title, currentLocale)}
                 </Link>
               </h3>
               <p className="text-sm text-muted-foreground mt-2">{localizeText(post.description, currentLocale)}</p>
               <div className="mt-3 text-xs text-muted-foreground">
-                <time dateTime={post.date}>{new Date(post.date).toLocaleDateString()}</time> · {post.author}
+                <time dateTime={post.date}>{formatDate(post.date)}</time> · {post.author}
               </div>
             </article>
           ))}
@@ -73,8 +85,8 @@ const Index = () => {
 
       <section className="mt-12">
         <div className="flex items-baseline justify-between mb-4">
-          <h2 className="text-2xl font-bold">{t("home.latestAIProducts")}</h2>
-          <Link to="/ai-products" className="text-sm text-brand hover:underline">
+          <h2 className="text-2xl">{t("home.latestAIProducts")}</h2>
+          <Link to="/ai-products" className="text-sm text-[hsl(30_80%_38%)] hover:underline">
             {t("common.viewAll")}
           </Link>
         </div>
@@ -83,9 +95,9 @@ const Index = () => {
             {latestProducts.map((post) => {
               const resolved = aiProductsDataSource.resolve(post, currentLocale);
               return (
-                <article key={post.slug} className="rounded-xl border p-6 hover:shadow-sm transition-shadow bg-card">
-                  <h3 className="text-lg font-semibold">
-                    <Link to={`/ai-products/${post.slug}`} className="hover:text-brand transition-colors">
+                <article key={post.slug} className="warm-card p-6">
+                  <h3 className="text-lg">
+                    <Link to={`/ai-products/${post.slug}`} className="hover:text-[hsl(30_80%_38%)] transition-colors">
                       {resolved.title}
                     </Link>
                   </h3>
@@ -96,7 +108,7 @@ const Index = () => {
                       <span aria-hidden="true">·</span>
                       <span>{post.product.category}</span>
                       <span aria-hidden="true">·</span>
-                      <time dateTime={post.date} className="tabular-nums">{post.date}</time>
+                      <time dateTime={post.date} className="tabular-nums">{formatDate(post.date)}</time>
                     </div>
                   )}
                 </article>
