@@ -4,12 +4,12 @@
 
 ## Active Plans
 
-- [Gate the whole Money Lab column](plans/money-lab-column-gate.md)
 - [修复生产部署使「推文打分器」下线生效](plans/fix-vercel-deploy-tweet-scorer.md)
 - [公众号「瑞哥观势」→「瑞哥观势」重塑品牌 + QR 图替换](plans/rebrand-biticaifu-to-ruige-2026.md)
 
 ## Completed Plans
 
+- [Gate the whole Money Lab column](plans/money-lab-column-gate.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [UI perf deferred follow-ups（TK radar + checkout labels + PhotoCraft）](plans/ui-perf-followups-2026.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [TK 爆款雷达每日数据自动化 + 陈旧度可见](plans/tk-radar-daily-pipeline.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [TK 爆款雷达页面上线 + Twitter 专栏下线](plans/tk-radar.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
