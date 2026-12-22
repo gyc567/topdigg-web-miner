@@ -47,7 +47,8 @@ const App = () => (
     <Analytics />
     <TooltipProvider>
       <Sonner />
-      <BrowserRouter>
+      {/* Keep the current route and its Helmet tags mounted until a lazy navigation commits. */}
+      <BrowserRouter future={{ v7_startTransition: true }}>
         <Layout>
           <Suspense fallback={<div className="container mx-auto px-4 py-16 text-center text-muted-foreground">Loading…</div>}>
             <Routes>

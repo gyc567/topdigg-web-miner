@@ -35,6 +35,7 @@
 
 - [前端优化规范](docs/guidelines/frontend-optimization.md) — 改前端要看着浏览器
 - [性能调优规范](docs/guidelines/performance-tuning.md) — 先测量后优化
+  - [首页标题字体与 LCP 验证](docs/guidelines/homepage-fonts.md) — 字符子集维护、导航中断回归、冷启动对照与[前端验证](docs/guidelines/frontend-optimization.md)
 - [回测评估规范](docs/guidelines/backtest-evaluation.md) — 量化指标验证
 - [SEO/GEO 优化规范](docs/guidelines/seo-geo-optimization.md) — 数据反馈迭代
 
