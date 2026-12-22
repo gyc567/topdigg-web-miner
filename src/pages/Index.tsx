@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import { SEO } from "@/components/SEO";
 import { useTranslation } from "react-i18next";
 import { localizeText, normalizeLang } from "@/lib/locale";
@@ -12,12 +13,30 @@ import {
 } from "@/lib/jsonld";
 
 const Index = () => {
-  const latest = blogDataSource.getPosts().slice(0, 3);
-  const latestProducts = aiProductsDataSource.getPosts().slice(0, 3);
   const { t, i18n } = useTranslation();
   const currentLocale = normalizeLang(i18n.language);
+  const latest = blogDataSource.getPosts().slice(0, 3).map(post => ({
+    ...post, title: localizeText(post.title, currentLocale),
+  }));
+  const latestProducts = aiProductsDataSource.getPosts().slice(0, 3)
+    .map(post => aiProductsDataSource.resolve(post, currentLocale));
+
+  // A single homepage face takes precedence over the many site-wide CJK ranges.
+  // Only public display text belongs in the Google Fonts URL.
+  const displayText = [
+    "TopDigg", t("home.heroTitle"), t("home.tkTitle"), t("home.latest"),
+    t("home.latestAIProducts"), t("footer.aboutAuthor"),
+    ...latest.map(post => post.title), ...latestProducts.map(post => post.title),
+  ].join("");
+  const glyphs = [...new Set(displayText)].sort().join("");
   return (
     <>
+      <Helmet>
+        <link
+          rel="stylesheet"
+          href={`https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&display=swap&text=${encodeURIComponent(glyphs)}`}
+        />
+      </Helmet>
       <SEO
         title={t("home.seoTitle")}
         description={t("home.seoDesc")}
@@ -73,7 +92,7 @@ const Index = () => {
             <article key={post.slug} className="warm-card min-w-0 p-6">
               <h3 className="text-lg">
                 <Link to={`/blog/${post.slug}`} className="hover:text-[hsl(28_55%_28%)] transition-colors">
-                  {localizeText(post.title, currentLocale)}
+                  {post.title}
                 </Link>
               </h3>
               <p className="text-sm text-muted-foreground mt-2">{localizeText(post.description, currentLocale)}</p>
@@ -94,28 +113,25 @@ const Index = () => {
         </div>
         {latestProducts.length === 0 ? null : (
           <div className="grid gap-6 md:grid-cols-2">
-            {latestProducts.map((post) => {
-              const resolved = aiProductsDataSource.resolve(post, currentLocale);
-              return (
-                <article key={post.slug} className="warm-card min-w-0 p-6">
-                  <h3 className="text-lg">
-                    <Link to={`/ai-products/${post.slug}`} className="hover:text-[hsl(28_55%_28%)] transition-colors">
-                      {resolved.title}
-                    </Link>
-                  </h3>
-                  <p className="text-sm text-muted-foreground mt-2 line-clamp-3">{resolved.description}</p>
-                  {post.product && (
-                    <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
-                      <span className="font-medium text-foreground">{post.product.name}</span>
-                      <span aria-hidden="true">·</span>
-                      <span>{post.product.category}</span>
-                      <span aria-hidden="true">·</span>
-                      <time dateTime={post.date} className="tabular-nums">{formatDate(post.date, currentLocale)}</time>
-                    </div>
-                  )}
-                </article>
-              );
-            })}
+            {latestProducts.map((post) => (
+              <article key={post.slug} className="warm-card min-w-0 p-6">
+                <h3 className="text-lg">
+                  <Link to={`/ai-products/${post.slug}`} className="hover:text-[hsl(28_55%_28%)] transition-colors">
+                    {post.title}
+                  </Link>
+                </h3>
+                <p className="text-sm text-muted-foreground mt-2 line-clamp-3">{post.description}</p>
+                {post.product && (
+                  <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground">
+                    <span className="font-medium text-foreground">{post.product.name}</span>
+                    <span aria-hidden="true">·</span>
+                    <span>{post.product.category}</span>
+                    <span aria-hidden="true">·</span>
+                    <time dateTime={post.date} className="tabular-nums">{formatDate(post.date, currentLocale)}</time>
+                  </div>
+                )}
+              </article>
+            ))}
           </div>
         )}
       </section>
