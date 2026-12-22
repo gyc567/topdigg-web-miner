@@ -1,5 +1,5 @@
-import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { useEffect, useState } from "react";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import { Menu } from "lucide-react";
 import { siteConfig } from "@/config/site";
 import { splitSiteNav } from "@/config/site-nav";
@@ -21,7 +21,7 @@ function AuthNav() {
     return (
       <NavLink
         to="/login"
-        className="rounded-full border border-border bg-card px-3 py-1 text-sm text-foreground hover:bg-accent"
+        className="whitespace-nowrap rounded-full border border-border bg-card px-3 py-1 text-sm text-foreground hover:bg-accent"
       >
         {t("auth.login")}
       </NavLink>
@@ -31,13 +31,13 @@ function AuthNav() {
     <>
       <NavLink
         to="/account"
-        className="rounded-full border border-border bg-card px-3 py-1 text-sm text-foreground hover:bg-accent"
+        className="whitespace-nowrap rounded-full border border-border bg-card px-3 py-1 text-sm text-foreground hover:bg-accent"
       >
         {t("auth.account")}
       </NavLink>
       <button
         onClick={() => authClient.signOut().then(() => location.assign("/"))}
-        className="text-sm text-muted-foreground hover:text-foreground"
+        className="whitespace-nowrap text-sm text-muted-foreground hover:text-foreground"
       >
         {t("auth.logout")}
       </button>
@@ -49,11 +49,17 @@ export const SiteHeader = () => {
   const { t, i18n } = useTranslation();
   const currentLocale = normalizeLang(i18n.language);
   const [open, setOpen] = useState(false);
+  const location = useLocation();
+  const closeMenu = () => setOpen(false);
+
+  useEffect(() => {
+    setOpen(false);
+  }, [location.pathname]);
 
   return (
     <header className="sticky top-0 z-40 w-full border-b bg-background/90 backdrop-blur">
-      <div className="container flex min-h-16 items-center justify-between gap-3 py-2">
-        <Link to="/" aria-label={siteConfig.siteName} className="flex items-center gap-2 shrink-0">
+      <div className="container flex min-h-16 items-center justify-between gap-2 py-2">
+        <Link to="/" aria-label={siteConfig.siteName} className="flex items-center gap-2 shrink-0" onClick={closeMenu}>
           <img
             src="/cat-face.webp"
             alt=""
@@ -70,7 +76,7 @@ export const SiteHeader = () => {
           items={content}
           locale={currentLocale}
           label={t("nav.main")}
-          className="hidden xl:flex flex-1 items-center justify-center gap-1"
+          className="hidden xl:flex flex-1 items-center justify-center gap-0.5"
         />
 
         <div className="hidden md:flex items-center gap-2">
@@ -109,6 +115,7 @@ export const SiteHeader = () => {
               locale={currentLocale}
               label={t("nav.main")}
               className="flex flex-col gap-1"
+              onNavigate={closeMenu}
             />
             <div className="flex flex-col gap-1">
               <p className="px-2 text-xs text-muted-foreground">{t("nav.more")}</p>
@@ -127,7 +134,7 @@ export const SiteHeader = () => {
                   <NavLink
                     key={item.href}
                     to={item.href}
-                    onClick={() => setOpen(false)}
+                    onClick={closeMenu}
                     className="rounded-lg px-2 py-2 text-sm text-muted-foreground"
                   >
                     {localizeText(item.label, currentLocale)}

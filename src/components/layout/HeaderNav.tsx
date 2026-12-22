@@ -9,7 +9,7 @@ import {
 import { ChevronDown } from "lucide-react";
 
 const linkClass = ({ isActive }: { isActive: boolean }) =>
-  `rounded-full px-2.5 py-1 text-sm transition-colors ${
+  `whitespace-nowrap rounded-full px-1.5 py-1 text-sm transition-colors ${
     isActive
       ? "bg-brand/25 text-foreground"
       : "text-muted-foreground hover:text-foreground hover:bg-accent"
@@ -20,15 +20,17 @@ export const HeaderContentNav = ({
   locale,
   className,
   label,
+  onNavigate,
 }: {
   items: NavItem[];
   locale: string;
   className?: string;
   label: string;
+  onNavigate?: () => void;
 }) => (
   <nav className={className} aria-label={label}>
     {items.map((item) => (
-      <NavLink key={item.href} to={item.href} className={linkClass}>
+      <NavLink key={item.href} to={item.href} className={linkClass} onClick={onNavigate}>
         {localizeText(item.label, locale)}
       </NavLink>
     ))}

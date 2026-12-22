@@ -80,6 +80,12 @@
     line-break: strict;
   }
 
+  html[lang="ja"] h1,
+  html[lang="ja"] h2,
+  html[lang="ja"] h3 {
+    font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  }
+
   :focus-visible {
     outline: 2px solid hsl(var(--ring));
     outline-offset: 2px;

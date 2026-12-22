@@ -8,7 +8,7 @@ export const LanguageSwitcher = () => {
   return (
     <select
       aria-label={t("nav.language")}
-      className="text-sm bg-card border border-border rounded-full px-3 py-1 text-foreground"
+      className="whitespace-nowrap text-sm bg-card border border-border rounded-full px-2 py-1 text-foreground"
       value={current}
       onChange={(e) => {
         const next = e.target.value;
