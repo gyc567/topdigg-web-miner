@@ -67,3 +67,24 @@ export async function checkGatedAccess(
     return { ok: false, status: 502, error: "Subscription check failed" };
   }
 }
+
+/** Column catalog access: active subscription or invite grant. Per-article unlock is not enough. */
+export async function checkMoneyLabColumnAccess(user: AccessUser): Promise<AccessResult> {
+  try {
+    await ensureMembershipSchema();
+    if (user.dodoCustomerId) {
+      if (await hasActiveSubscription(user.dodoCustomerId)) return { ok: true };
+    }
+    const profiles = await db
+      .select({ accessUntil: inviteProfile.accessUntil })
+      .from(inviteProfile)
+      .where(eq(inviteProfile.userId, user.id))
+      .limit(1);
+    if (hasActiveInviteAccess(profiles[0]?.accessUntil ?? null)) return { ok: true };
+    return { ok: false, status: 403, error: "No active subscription" };
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : String(err);
+    console.error("[entitlement] column access check failed:", message);
+    return { ok: false, status: 502, error: "Subscription check failed" };
+  }
+}

@@ -1,30 +1,17 @@
 /**
  * MoneyLabDataSource
- *   money-lab-meta-{locale}.json  → list metadata
- *   money-lab-meta.json           → slug lookups
- *   /api/content/money-lab/:slug  → gated full content
+ *   money-lab-teaser/{slug}.json     → one public detail teaser
+ *   GET /api/content/money-lab       → gated catalog
+ *   GET /api/content/money-lab/:slug → gated full content
  */
 import type { MoneyLabPost } from "@/config/site";
-import type { SupportedLocale } from "@/lib/locale";
-import metaDataAll from "./money-lab-meta.json";
 
 export type MoneyLabMeta = Omit<MoneyLabPost, "content">;
 
-const localeMetaModules = {
-  "zh-Hans": () => import("./money-lab-meta-zh-Hans.json"),
-  "zh-Hant": () => import("./money-lab-meta-zh-Hant.json"),
-  en: () => import("./money-lab-meta-en.json"),
-  ja: () => import("./money-lab-meta-ja.json"),
-  vi: () => import("./money-lab-meta-vi.json"),
-} as const;
+const teaserModules = import.meta.glob<{ default: MoneyLabMeta }>("./money-lab-teaser/*.json");
 
 export class MoneyLabDataSource {
   private static _instance: MoneyLabDataSource;
-  private _posts: MoneyLabMeta[];
-
-  private constructor() {
-    this._posts = (metaDataAll.posts as MoneyLabMeta[]) ?? [];
-  }
 
   public static getInstance(): MoneyLabDataSource {
     if (!MoneyLabDataSource._instance) {
@@ -33,24 +20,29 @@ export class MoneyLabDataSource {
     return MoneyLabDataSource._instance;
   }
 
-  getPosts(): MoneyLabMeta[] {
-    return this._posts;
-  }
-
-  async getPostsLocalized(locale: SupportedLocale): Promise<MoneyLabMeta[]> {
-    const loader = localeMetaModules[locale] ?? localeMetaModules["zh-Hans"];
+  async getPostTeaser(slug: string): Promise<MoneyLabMeta | undefined> {
+    const loader = teaserModules[`./money-lab-teaser/${slug}.json`];
+    if (!loader) return undefined;
     const module = await loader();
-    return (module.default.posts as MoneyLabMeta[]) ?? [];
+    return module.default;
   }
 
-  getPostBySlug(slug: string): MoneyLabMeta | undefined {
-    return this._posts.find((p) => p.slug === slug);
+  async getCatalog(): Promise<MoneyLabMeta[] | undefined> {
+    try {
+      const res = await fetch("/api/content/money-lab", { credentials: "include" });
+      if (!res.ok) return undefined;
+      const payload = (await res.json()) as { posts?: MoneyLabMeta[] };
+      return payload.posts ?? [];
+    } catch {
+      return undefined;
+    }
   }
 
   async getPostWithContent(slug: string): Promise<MoneyLabPost | undefined> {
-    if (!this.getPostBySlug(slug)) return undefined;
     try {
-      const res = await fetch(`/api/content/money-lab/${encodeURIComponent(slug)}`);
+      const res = await fetch(`/api/content/money-lab/${encodeURIComponent(slug)}`, {
+        credentials: "include",
+      });
       if (!res.ok) return undefined;
       return (await res.json()) as MoneyLabPost;
     } catch {

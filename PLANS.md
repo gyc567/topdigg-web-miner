@@ -4,6 +4,7 @@
 
 ## Active Plans
 
+- [Gate the whole Money Lab column](plans/money-lab-column-gate.md)
 - [修复生产部署使「推文打分器」下线生效](plans/fix-vercel-deploy-tweet-scorer.md)
 - [公众号「瑞哥观势」→「瑞哥观势」重塑品牌 + QR 图替换](plans/rebrand-biticaifu-to-ruige-2026.md)
 

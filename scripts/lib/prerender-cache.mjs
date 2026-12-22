@@ -97,12 +97,13 @@ const DETAIL_CONTENT = {
   blog: ["src/lib/blog-data", "content/blog"],
   "ai-products": ["src/lib/ai-products-data", "content/ai-products"],
   "ai-daily": ["src/lib/ai-daily-data", "content/ai-daily"],
+  "money-lab": ["src/lib/money-lab-teaser", "content/money-lab"],
   twitter: [null, "public/content/twitter"],
 };
 
 /** 取路由自身的内容文件；静态路由返回 []。 */
 export function contentFilesForRoute(projectRoot, route) {
-  const m = route.match(/^\/(blog|ai-products|ai-daily|twitter)\/([^/]+)\/?$/);
+  const m = route.match(/^\/(blog|ai-products|ai-daily|twitter|money-lab)\/([^/]+)\/?$/);
   if (!m) return [];
   const [, section, slug] = m;
   const [builtDir, contentDir] = DETAIL_CONTENT[section];

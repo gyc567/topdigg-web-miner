@@ -386,6 +386,7 @@
   },
   "paywall": {
     "teaser": "Bài viết dành cho hội viên. Đăng nhập và đăng ký để đọc toàn bộ.",
+    "columnTeaser": "Money Lab dành cho hội viên. Đăng nhập và đăng ký để xem danh mục.",
     "login": "Đăng nhập",
     "subscribe": "Đăng ký",
     "unlock": "Mở khóa với {{cost}} điểm",

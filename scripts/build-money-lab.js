@@ -9,6 +9,7 @@ import { fileURLToPath } from "url";
 import matter from "gray-matter";
 import { isPaywalled } from "../src/config/paywall.ts";
 import { writeGatedManifest, removeIfExists } from "./lib/gated-manifest.mjs";
+import { writeMoneyLabTeasers } from "./lib/money-lab-teaser.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const GATED = isPaywalled("money-lab");
@@ -109,6 +110,7 @@ function generateMoneyLabData() {
   const blogData = { posts: sortedPosts };
   const blogMeta = { posts: sortedPosts.map(({ content, ...meta }) => meta) };
   fs.writeFileSync(metaOutputFile, JSON.stringify(blogMeta, null, 2));
+  writeMoneyLabTeasers(path.join(__dirname, "../src/lib/money-lab-teaser"), sortedPosts);
 
   if (GATED) {
     writeGatedManifest({
