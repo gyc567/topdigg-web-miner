@@ -386,6 +386,7 @@
   },
   "paywall": {
     "teaser": "This article is for members. Sign in and subscribe to read the full story.",
+    "columnTeaser": "Money Lab is for members. Sign in and subscribe to browse the catalog.",
     "login": "Sign in",
     "subscribe": "Subscribe",
     "unlock": "Unlock with {{cost}} credits",

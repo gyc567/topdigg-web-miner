@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "slug": "2026-12-22-alien-commerce-skill-tutorial",
+      "title": {
+        "en": "Beginner-Friendly Step-by-Step Guide: Install an Alien Product-Selling Skill for Free and Sell Products Inside a 49-Second Story",
+        "ja": "初心者向け完全ガイド：0円でエイリアン販売 Skill を導入し、49秒のストーリーの中で商品を売る",
+        "vi": "Hướng dẫn chi tiết cho người mới bắt đầu: Cài miễn phí một Skill bán hàng bằng người ngoài hành tinh, dùng cốt truyện 49 giây để bán hàng ngay trong câu chuyện",
+        "zh-Hans": "零基础保姆级教程：0 元装一个外星人带货 Skill，用 49 秒剧情把货卖进故事里",
+        "zh-Hant": "零基礎保姆級教程：0 元裝一個外星人帶貨 Skill，用 49 秒劇情把貨賣進故事裡"
+      },
+      "description": {
+        "en": "A new product-selling format has emerged on WeChat Channels: an alien argues with an earthling, and somewhere in the middle of the argument, the product gets sold. This article turns the alien-commerce Skill shared by @EricBlock2100 into a zero-experience tutorial. It breaks down the six-part structure of the 49-second sample video segment by segment (the product only appears at second 26, 53% of the way in), and provides a five-point product selection filter, a one-line install prompt, character turnaround-sheet prompts, a 49-second script template, a style prefix, the LibTV / Jimeng production workflow, voice reuse, the three must-dos for editing and publishing, and three review metrics, plus a real test run with an electrostatic duster and a business owner's view on cost, timing window, and risk. Sales and cost figures in this article are self-reported or relayed by their authors and have not been independently verified.",
+        "ja": "微信視頻號（WeChat Channels）で新しい商品販売の形が伸びている。エイリアンが地球人と口論し、口論しているうちに商品が売れてしまうのだ。本記事は @EricBlock2100 が公開した alien-commerce Skill を、まったくの初心者向けチュートリアルとして整理する。49秒のサンプル動画の6部構成（商品は26秒、全体の53%の地点で初めて登場）を場面ごとに分解し、5項目の商品選定フィルター、1行で導入できるプロンプト、キャラクター三面図プロンプト、49秒の台詞テンプレート、スタイル接頭辞、LibTV / 即夢（Jimeng）での動画生成フロー、声の使い回し、編集・公開時の3点セット、振り返り用の3指標を示し、静電ホコリ取りでの実走サンプルと、経営者視点でのコスト・タイミング・リスク判断も添える。本文中の販売数とコストの数字は、いずれも作者本人の申告または伝聞であり、独自には検証していない。",
+        "vi": "Trên WeChat Channels (视频号) gần đây xuất hiện một hình thức bán hàng mới: một người ngoài hành tinh cãi nhau với một người Trái Đất, cãi qua cãi lại thì hàng đã bán xong. Bài viết này sắp xếp Skill alien-commerce do @EricBlock2100 công khai thành một hướng dẫn cho người chưa có kinh nghiệm: phân tích từng đoạn cấu trúc 6 phần của video mẫu 49 giây (sản phẩm mãi đến giây thứ 26, tức 53% thời lượng, mới xuất hiện), đưa ra bộ lọc chọn sản phẩm 5 tiêu chí, cách cài bằng một câu prompt, prompt ảnh ba góc nhìn nhân vật, mẫu kịch bản thoại 49 giây, tiền tố phong cách, quy trình tạo video bằng LibTV / Jimeng (即梦), tái sử dụng giọng nói, bộ ba việc khi dựng và đăng, cùng ba chỉ số để đánh giá lại, kèm ví dụ chạy thật với chổi phủi bụi tĩnh điện và góc nhìn của chủ doanh nghiệp về chi phí, thời điểm và rủi ro. Các con số doanh số và chi phí trong bài đều là tác giả tự công bố hoặc được thuật lại, chưa được kiểm chứng độc lập.",
+        "zh-Hans": "视频号上跑出一种新的带货形态：一个外星人陪一个地球人吵架，吵着吵着，货卖了。本文把 @EricBlock2100 公开的 alien-commerce Skill 整理成零基础教程：逐段拆解 49 秒样片的 6 段结构（产品在第 26 秒、全片 53% 处才出现），给出 5 条选品筛子、一句提示词安装方法、角色三视图提示词、49 秒台词稿模板、风格前缀、LibTV / 即梦出片流程、声音复用、剪辑发布三件套和复盘三指标，并附静电除尘掸实跑样例与老板视角的成本、窗口期和风险判断。文中销量与成本数字均为作者自述或转述，未独立核实。",
+        "zh-Hant": "視頻號上跑出一種新的帶貨形態：一個外星人陪一個地球人吵架，吵著吵著，貨賣了。本文把 @EricBlock2100 公開的 alien-commerce Skill 整理成零基礎教程：逐段拆解 49 秒樣片的 6 段結構（產品在第 26 秒、全片 53% 處才出現），給出 5 條選品篩子、一句提示詞安裝方法、角色三視圖提示詞、49 秒台詞稿模板、風格前綴、LibTV / 即夢出片流程、聲音複用、剪輯發布三件套和復盤三指標，並附靜電除塵撣實跑樣例與老闆視角的成本、窗口期和風險判斷。文中銷量與成本數字均為作者自述或轉述，未獨立核實。"
+      },
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Product Selling",
+        "AI Video",
+        "Agent Skill",
+        "alien-commerce",
+        "WeChat Channels",
+        "Story-Driven Selling",
+        "Prompts"
+      ],
+      "categories": [
+        "ai-tools"
+      ]
+    },
+    {
       "slug": "2026-12-22-super-input-minimal-output-ai-apps",
       "title": {
         "en": "Stop Competing on One-Prompt Generation: Why the Next Generation of AI Super Apps Wins with Super Input, Minimal Output",

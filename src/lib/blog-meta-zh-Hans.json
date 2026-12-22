@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-22-alien-commerce-skill-tutorial",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Product Selling",
+        "AI Video",
+        "Agent Skill",
+        "alien-commerce",
+        "WeChat Channels",
+        "Story-Driven Selling",
+        "Prompts"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "零基础保姆级教程：0 元装一个外星人带货 Skill，用 49 秒剧情把货卖进故事里",
+      "description": "视频号上跑出一种新的带货形态：一个外星人陪一个地球人吵架，吵着吵着，货卖了。本文把 @EricBlock2100 公开的 alien-commerce Skill 整理成零基础教程：逐段拆解 49 秒样片的 6 段结构（产品在第 26 秒、全片 53% 处才出现），给出 5 条选品筛子、一句提示词安装方法、角色三视图提示词、49 秒台词稿模板、风格前缀、LibTV / 即梦出片流程、声音复用、剪辑发布三件套和复盘三指标，并附静电除尘掸实跑样例与老板视角的成本、窗口期和风险判断。文中销量与成本数字均为作者自述或转述，未独立核实。"
+    },
+    {
       "slug": "2026-12-22-super-input-minimal-output-ai-apps",
       "date": "2026-12-22",
       "author": "瑞哥观势",

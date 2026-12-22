@@ -1,8 +1,8 @@
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { normalizeLang, type SupportedLocale } from "@/lib/locale";
-import { moneyLabDataSource } from "@/lib/money-lab-data";
+import { moneyLabDataSource, type MoneyLabMeta } from "@/lib/money-lab-data";
 import { localizeText } from "@/lib/locale";
 import MarkdownContent from "@/components/MarkdownContent";
 import { SEO } from "@/components/SEO";
@@ -19,21 +19,25 @@ const MoneyLabPost = () => {
   const { i18n, t } = useTranslation();
   const currentLocale = normalizeLang(i18n.language) as SupportedLocale;
   const { data: session } = useSession();
-  const meta = useMemo(() => (slug ? moneyLabDataSource.getPostBySlug(slug) : undefined), [slug]);
+  const [meta, setMeta] = useState<MoneyLabMeta | null>(null);
   const [fullPost, setFullPost] = useState<MoneyLabPostData | null>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    if (!slug || !meta) {
+    if (!slug) {
       setLoading(false);
       return;
     }
     setLoading(true);
-    moneyLabDataSource.getPostWithContent(slug).then((post) => {
+    Promise.all([
+      moneyLabDataSource.getPostTeaser(slug),
+      moneyLabDataSource.getPostWithContent(slug),
+    ]).then(([teaser, post]) => {
+      setMeta(teaser ?? null);
       setFullPost(post ?? null);
       setLoading(false);
     });
-  }, [slug, meta, session?.user?.id]);
+  }, [slug, session?.user?.id]);
 
   if (loading) {
     return <div className="py-20 text-center text-muted-foreground">{t("post.loading", "Loading…")}</div>;

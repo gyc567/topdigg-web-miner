@@ -94,6 +94,13 @@ const server = http.createServer(async (req, res) => {
   }
 
   // --- Gated content (paywall) ---
+  if (url === "/api/content/money-lab") {
+    req.query = { slug: "__catalog__" };
+    try { await moneyLabHandler(req, vresOf(res)); }
+    catch (e) { console.error("[dev-content]", e); if (!res.headersSent) res.writeHead(500, { "Content-Type": "application/json" }); res.end(JSON.stringify({ error: String(e?.message ?? e) })); }
+    return;
+  }
+
   if (url.startsWith("/api/content/")) {
     req.query = { slug: decodeURIComponent(url.split("/").pop() ?? "") };
     const handlerForContent = url.startsWith("/api/content/money-lab/") ? moneyLabHandler : contentHandler;

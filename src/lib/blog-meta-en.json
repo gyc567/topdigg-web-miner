@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-22-alien-commerce-skill-tutorial",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Product Selling",
+        "AI Video",
+        "Agent Skill",
+        "alien-commerce",
+        "WeChat Channels",
+        "Story-Driven Selling",
+        "Prompts"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Beginner-Friendly Step-by-Step Guide: Install an Alien Product-Selling Skill for Free and Sell Products Inside a 49-Second Story",
+      "description": "A new product-selling format has emerged on WeChat Channels: an alien argues with an earthling, and somewhere in the middle of the argument, the product gets sold. This article turns the alien-commerce Skill shared by @EricBlock2100 into a zero-experience tutorial. It breaks down the six-part structure of the 49-second sample video segment by segment (the product only appears at second 26, 53% of the way in), and provides a five-point product selection filter, a one-line install prompt, character turnaround-sheet prompts, a 49-second script template, a style prefix, the LibTV / Jimeng production workflow, voice reuse, the three must-dos for editing and publishing, and three review metrics, plus a real test run with an electrostatic duster and a business owner's view on cost, timing window, and risk. Sales and cost figures in this article are self-reported or relayed by their authors and have not been independently verified."
+    },
+    {
       "slug": "2026-12-22-super-input-minimal-output-ai-apps",
       "date": "2026-12-22",
       "author": "瑞哥观势",

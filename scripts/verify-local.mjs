@@ -108,6 +108,12 @@ const slug = "2026-11-14-ai-daily";
 let c = await request("GET", `/api/content/ai-daily/${slug}`);
 ok(c.status === 401, "匿名取付费正文 → 401");
 
+c = await request("GET", "/api/content/money-lab");
+ok(c.status === 401, "匿名取赚钱实验室目录 → 401");
+
+c = await request("GET", "/api/content/money-lab", { cookie: V.cookie });
+ok(c.status === 403, "已登录无会员取目录 → 403");
+
 c = await request("GET", `/api/content/ai-daily/${slug}`, { cookie: L.cookie });
 const cj = c.body ?? {};
 ok(c.status === 200, "已解锁用户 → 200");

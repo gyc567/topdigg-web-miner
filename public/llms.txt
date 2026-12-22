@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-22T05:01:11.418Z
+Generated: 2026-12-22T11:16:35.212Z
 
 ## Site Overview
 
@@ -23,6 +23,12 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### Beginner-Friendly Step-by-Step Guide: Install an Alien Product-Selling Skill for Free and Sell Products Inside a 49-Second Story
+URL: https://topdigg.com/blog/2026-12-22-alien-commerce-skill-tutorial | Date: 2026-12-22 | Author: 瑞哥观势
+Tags: AI Product Selling, AI Video, Agent Skill, alien-commerce, WeChat Channels, Story-Driven Selling, Prompts
+
+A new product-selling format has emerged on WeChat Channels: an alien argues with an earthling, and somewhere in the middle of the argument, the product gets sold. This article turns the alien-commerce Skill shared by @EricBlock2100 into a zero-experience tutorial. It breaks down the six-part struct
 
 ### Stop Competing on One-Prompt Generation: Why the Next Generation of AI Super Apps Wins with Super Input, Minimal Output
 URL: https://topdigg.com/blog/2026-12-22-super-input-minimal-output-ai-apps | Date: 2026-12-22 | Author: 瑞哥观势
@@ -77,12 +83,6 @@ URL: https://topdigg.com/blog/2026-12-09-nano-banana-3-image-editing-arbitrage |
 Tags: AI-native tooling, image generation, brand system, cross-border e-commerce, cost reduction
 
 Google released Nano Banana 3 on December 8. It can split layers, edit text, and output SVG, and it landed in Google Ads, Docs, Slides, and Antigravity on the same day. This article digs out three information gaps: the official evaluation section ships four charts with zero citable scores; the only 
-
-### The Moat in AI Video Is Not the Model, It Is Wiring 13 Jobs Into One Pipeline
-URL: https://topdigg.com/blog/2026-12-08-vimax-agentic-video-generation | Date: 2026-12-08 | Author: 瑞哥观势
-Tags: AI-native tooling, video generation, multi-agent, open source projects, cost reduction
-
-HKUDS's open-source ViMax breaks video production into 13 specialist agents handing off to each other: 13k stars, 2009 forks, MIT license, with the paper on arXiv 2606.07649. It generates not a single frame itself, and everything goes through the paid APIs you configure. This article verifies the ke
 
 ## Daily Finance Brief (latest 5)
 
@@ -201,4 +201,4 @@ Daily TikTok Shop US bestseller radar — today's bestsellers, why they went vir
 - TK 爆款雷达: https://topdigg.com/tk-radar
 
 ---
-End of llms.txt | 244 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 245 blog posts | 4 Twitter analyses | 7 AI products
