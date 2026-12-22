@@ -31,7 +31,7 @@ describe("homepage display font", () => {
     const { container, unmount } = renderHome();
     await waitFor(() => expect(subsetLink()).not.toBeNull());
     const url = new URL(subsetLink()!.href);
-    expect(url.searchParams.get("family")).toBe("ZCOOL XiaoWei");
+    expect(url.searchParams.get("family")).toBe(locale === "ja" ? "Noto Serif JP" : "ZCOOL XiaoWei");
     expect(url.searchParams.get("display")).toBe("swap");
     const headings = Array.from(container.querySelectorAll("h1,h2,h3"), el => el.textContent).join("");
     expect(url.searchParams.get("text")).toBe([...new Set("TopDigg" + headings)].sort().join(""));

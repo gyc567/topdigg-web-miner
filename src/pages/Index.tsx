@@ -29,12 +29,14 @@ const Index = () => {
     ...latest.map(post => post.title), ...latestProducts.map(post => post.title),
   ].join("");
   const glyphs = [...new Set(displayText)].sort().join("");
+  // ZCOOL XiaoWei has no kana, so Japanese headings would mix it with fallback.
+  const displayFamily = currentLocale === "ja" ? "Noto Serif JP" : "ZCOOL XiaoWei";
   return (
     <>
       <Helmet>
         <link
           rel="stylesheet"
-          href={`https://fonts.googleapis.com/css2?family=ZCOOL+XiaoWei&display=swap&text=${encodeURIComponent(glyphs)}`}
+          href={`https://fonts.googleapis.com/css2?family=${displayFamily.replaceAll(" ", "+")}&display=swap&text=${encodeURIComponent(glyphs)}`}
         />
       </Helmet>
       <SEO
