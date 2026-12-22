@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-22-super-input-minimal-output-ai-apps",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "Super Input",
+        "AI Super Apps",
+        "AI Agent",
+        "Theory of Mind",
+        "Product Design",
+        "Indie Builders"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "别再卷「一句话生成」了：为什么下一代 AI 超级应用，赢在「超级输入、极简输出」？",
+      "description": "当大模型把「一句话生成」卷到通缩，AI 应用层的真正壁垒已经从 Output 转向 Input。本文基于戴雨森（@yusen）关于 Super Input 的核心洞察，从 AI Builder 实战视角拆解「持续实时智能注意力」「未知的潜在需求」「第三人称事件触发 vs 第一人称心智理论」「长程弱信号与沉默信号」，并给出一套面向下一代 AI 产品的 4 条重构原则。"
+    },
+    {
       "slug": "2026-12-20-jepa-solved-or-not",
       "date": "2026-12-20",
       "author": "瑞哥观势",

@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-22-super-input-minimal-output-ai-apps",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "Super Input",
+        "AI Super Apps",
+        "AI Agent",
+        "Theory of Mind",
+        "Product Design",
+        "Indie Builders"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Stop Competing on One-Prompt Generation: Why the Next Generation of AI Super Apps Wins with Super Input, Minimal Output",
+      "description": "As frontier models drive pure Output toward deflation, the real moat for AI applications is shifting from Output to Input. Inspired by Yusen DAI (@yusen)'s Super Input thesis, this builder's breakdown unpacks Persistent Real-Time Intelligent Attention, Unknown Latent Demand, 3rd-person event triggers vs. 1st-person Theory of Mind, negative triggers, and 4 actionable product-design principles for AI builders."
+    },
+    {
       "slug": "2026-12-20-jepa-solved-or-not",
       "date": "2026-12-20",
       "author": "瑞哥观势",

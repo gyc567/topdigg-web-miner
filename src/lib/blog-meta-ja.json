@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-22-super-input-minimal-output-ai-apps",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "Super Input",
+        "AI Super Apps",
+        "AI Agent",
+        "Theory of Mind",
+        "Product Design",
+        "Indie Builders"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "「一言生成」の消耗戦はもう終わり：次世代AIスーパーアプリが「スーパーインプット、ミニマルアウトプット」で勝つ理由",
+      "description": "基盤モデルの進化で純粋なOutputがデフレ化する中、AIアプリの本当の堀はOutputからInputへ移行しつつあります。戴雨森（@yusen）氏の「Super Input」論に着想を得て、AIビルダーの実践視点から「継続的リアルタイム知能アテンション」「未知の潜在ニーズ」「三人称イベント駆動 vs 一人称の心の理論」「沈黙シグナル」を解体し、プロダクト設計の4原則を提示します。"
+    },
+    {
       "slug": "2026-12-20-jepa-solved-or-not",
       "date": "2026-12-20",
       "author": "瑞哥观势",

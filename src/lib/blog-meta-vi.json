@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "2026-12-22-super-input-minimal-output-ai-apps",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "Super Input",
+        "AI Super Apps",
+        "AI Agent",
+        "Theory of Mind",
+        "Product Design",
+        "Indie Builders"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Đừng đua 'một câu lệnh tạo tất cả' nữa: Vì sao siêu ứng dụng AI thế hệ tiếp theo thắng nhờ 'Super Input, Minimal Output'?",
+      "description": "Khi mô hình nền tảng kéo Output thuần túy vào vòng xoáy giảm phát, hào lũy thật sự của tầng ứng dụng AI đang dịch chuyển từ Output sang Input. Lấy cảm hứng từ bài viết của Yusen DAI (@yusen), bài phân tích từ góc nhìn thực chiến AI Builder mổ xẻ Chú ý thông minh thời gian thực liên tục, Nhu cầu tiềm ẩn chưa từng được gọi tên, Góc nhìn ngôi thứ ba vs Thuyết tâm trí ngôi thứ nhất, tín hiệu im lặng và 4 nguyên tắc tái thiết kế sản phẩm AI."
+    },
+    {
       "slug": "2026-12-20-jepa-solved-or-not",
       "date": "2026-12-20",
       "author": "瑞哥观势",
