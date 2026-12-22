@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-22-alien-commerce-skill-tutorial",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Product Selling",
+        "AI Video",
+        "Agent Skill",
+        "alien-commerce",
+        "WeChat Channels",
+        "Story-Driven Selling",
+        "Prompts"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "零基礎保姆級教程：0 元裝一個外星人帶貨 Skill，用 49 秒劇情把貨賣進故事裡",
+      "description": "視頻號上跑出一種新的帶貨形態：一個外星人陪一個地球人吵架，吵著吵著，貨賣了。本文把 @EricBlock2100 公開的 alien-commerce Skill 整理成零基礎教程：逐段拆解 49 秒樣片的 6 段結構（產品在第 26 秒、全片 53% 處才出現），給出 5 條選品篩子、一句提示詞安裝方法、角色三視圖提示詞、49 秒台詞稿模板、風格前綴、LibTV / 即夢出片流程、聲音複用、剪輯發布三件套和復盤三指標，並附靜電除塵撣實跑樣例與老闆視角的成本、窗口期和風險判斷。文中銷量與成本數字均為作者自述或轉述，未獨立核實。"
+    },
+    {
       "slug": "2026-12-20-jepa-solved-or-not",
       "date": "2026-12-20",
       "author": "瑞哥观势",

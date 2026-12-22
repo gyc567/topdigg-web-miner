@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-21T04:24:41.342Z
+Generated: 2026-12-22T02:13:24.227Z
 
 ## Site Overview
 
@@ -23,6 +23,12 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### Beginner-Friendly Step-by-Step Guide: Install an Alien Product-Selling Skill for Free and Sell Products Inside a 49-Second Story
+URL: https://topdigg.com/blog/2026-12-22-alien-commerce-skill-tutorial | Date: 2026-12-22 | Author: 瑞哥观势
+Tags: AI Product Selling, AI Video, Agent Skill, alien-commerce, WeChat Channels, Story-Driven Selling, Prompts
+
+A new product-selling format has emerged on WeChat Channels: an alien argues with an earthling, and somewhere in the middle of the argument, the product gets sold. This article turns the alien-commerce Skill shared by @EricBlock2100 into a zero-experience tutorial. It breaks down the six-part struct
 
 ### Has JEPA Really Been Solved? What Bosses Should Really Look At Is Cost
 URL: https://topdigg.com/blog/2026-12-20-jepa-solved-or-not | Date: 2026-12-20 | Author: 瑞哥观势
@@ -78,13 +84,12 @@ Tags: AI-native tooling, video generation, multi-agent, open source projects, co
 
 HKUDS's open-source ViMax breaks video production into 13 specialist agents handing off to each other: 13k stars, 2009 forks, MIT license, with the paper on arXiv 2606.07649. It generates not a single frame itself, and everything goes through the paid APIs you configure. This article verifies the ke
 
-### 3D Modeling Just Got Rewritten: A 2.6 MB Pure-Rust Engine With 11,112 Stars in 11 Days
-URL: https://topdigg.com/blog/2026-12-07-forma-3d-engine-design-philosophy | Date: 2026-12-07 | Author: 瑞哥观势
-Tags: AI-native tooling, 3D modeling, CAD, Rust, cost reduction
-
-wrong-nebula/forma replaces a 953 MB headless Blender stack with a 2.6 MB pure-Rust static binary and hit 11,112 GitHub stars in eleven days. This article runs the engine end to end and fact-checks three numbers the README gets wrong: the real binary is 2,671,464 bytes, not 1.7 MB; the measured MCP 
-
 ## Daily Finance Brief (latest 5)
+
+### Daily Finance Brief | 2026-12-22
+URL: https://topdigg.com/finance-daily/2026-12-22-finance-daily | Date: 2026-12-22 | Author: 瑞哥观势
+
+US stocks closed higher on December 21, Dow Jones 49799.83 (+0.45%), S&P 500 7349.16 (+0.66%), Nasdaq 25017.28 (+0.52%); A-shares diverged structurally, with the Shenzhen Component and ChiNext up more than 1% and the STAR 50 down 1.04%; gold fell from the intraday high of 3690 to 3619.44 (-1.03%), s
 
 ### Daily Finance Brief | 2026-12-21
 URL: https://topdigg.com/finance-daily/2026-12-21-finance-daily | Date: 2026-12-21 | Author: 瑞哥观势
@@ -105,11 +110,6 @@ Saturday edition: AAPL 337.76 (+2.75%), TSLA 393.33 (+4.60%, PE 432.2), NVDA 141
 URL: https://topdigg.com/finance-daily/2026-12-18-finance-daily | Date: 2026-12-18 | Author: 瑞哥观势
 
 Friday edition: NVDA surged 11.75% in a single session to 137.77 USD (static PE only 14.80), AAPL at 328.73 (+0.66%, RSI 20.5 oversold), TSLA at 376.03 (+3.43%). EUR/USD 1.0726 (-0.31%), USD/JPY 161.54, USD/CNH 6.7128. Gold 3701.20 (+0.17%), silver 43.52 (+2.41%). A-shares diverged on the December 1
-
-### Daily Finance Brief | 2026-12-17
-URL: https://topdigg.com/finance-daily/2026-12-17-finance-daily | Date: 2026-12-17 | Author: 瑞哥观势
-
-Thursday edition: NVDA rebounded 3.41% to 123.28 (after touching a 52-week low of 118.25 intraday), AAPL at 326.57 (-0.34%), TSLA at 363.56 (-0.72%). EUR/USD broke below 1.07 to 1.0669 (-0.69%), USD/JPY spiked to 162.11, USD/CNH at 6.7191 (+0.32%). Gold 3658.17 (-0.17%), silver 42.391 (+1.10%). A-sh
 
 ## AI Product Analyses (latest 5)
 
@@ -201,4 +201,4 @@ Daily TikTok Shop US bestseller radar — today's bestsellers, why they went vir
 - TK 爆款雷达: https://topdigg.com/tk-radar
 
 ---
-End of llms.txt | 243 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 244 blog posts | 4 Twitter analyses | 7 AI products
