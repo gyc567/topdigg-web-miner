@@ -1,0 +1,32 @@
+{
+  "slug": "ppt-earning-2026",
+  "title": {
+    "zh-Hans": "PPT定制：设计师从兼职到月入3万的变现之路",
+    "zh-Hant": "PPT定制：設計師從兼職到月入3萬的變現之路",
+    "en": "PPT Design: From Side Gig to $4000/mo",
+    "ja": "PPTデザイン：副業から月収3万元へ",
+    "vi": "Thiết kế PPT: Từ việc phụ đến thu nhập 40 triệu/tháng"
+  },
+  "description": {
+    "zh-Hans": "会做PPT就能赚钱。不需要是专业设计师，只要审美过关、肯学肯做。",
+    "zh-Hant": "會做PPT就能賺錢。不需要是專業設計師，只要審美過關、肯學肯做。",
+    "en": "If you can make PPTs, you can earn. No need to be a professional designer.",
+    "ja": "PPTが作れれば赚钱できる。",
+    "vi": "Nếu bạn làm được PPT, bạn có thể kiếm tiền."
+  },
+  "date": "2026-09-05",
+  "author": "TopDigg",
+  "tags": [
+    "技能变现",
+    "PPT设计",
+    "副业",
+    "设计师"
+  ],
+  "categories": [
+    "技能变现"
+  ],
+  "coverImage": "/images/money-lab/ppt-cover.jpg",
+  "earnings": "月入 5000-30000 元",
+  "difficulty": "中等",
+  "timeRequired": "每天 2-3 小时"
+}

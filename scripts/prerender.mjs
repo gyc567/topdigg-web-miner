@@ -242,9 +242,14 @@ async function renderRoute(page, route) {
   try {
     await page.goto(url, { waitUntil: "domcontentloaded", timeout: 60_000 });
     await page.waitForFunction(
-      (isDetail) => {
+      (isDetail, currentRoute) => {
         const hasLoading = document.body && document.body.innerText.includes("Loading…");
         if (hasLoading) return false;
+        const path = (currentRoute || "").replace(/\/$/, "") || "/";
+        if (path === "/money-lab") {
+          return document.querySelector("[data-paywall-locked]") !== null
+            || document.querySelector("[data-money-lab-catalog]") !== null;
+        }
         if (isDetail) return document.querySelector("article") !== null;
         if (!document.querySelector("h1")) return false;
         // Helmet mutates <title> on every page that uses <SEO>.
@@ -260,7 +265,8 @@ async function renderRoute(page, route) {
         return true;
       },
       { timeout: waitTimeout },
-      detail
+      detail,
+      route
     );
     await sleep(READY_WAIT_MS);
     html = await page.content();
