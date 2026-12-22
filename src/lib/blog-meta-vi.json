@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-22-alien-commerce-skill-tutorial",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Product Selling",
+        "AI Video",
+        "Agent Skill",
+        "alien-commerce",
+        "WeChat Channels",
+        "Story-Driven Selling",
+        "Prompts"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Hướng dẫn chi tiết cho người mới bắt đầu: Cài miễn phí một Skill bán hàng bằng người ngoài hành tinh, dùng cốt truyện 49 giây để bán hàng ngay trong câu chuyện",
+      "description": "Trên WeChat Channels (视频号) gần đây xuất hiện một hình thức bán hàng mới: một người ngoài hành tinh cãi nhau với một người Trái Đất, cãi qua cãi lại thì hàng đã bán xong. Bài viết này sắp xếp Skill alien-commerce do @EricBlock2100 công khai thành một hướng dẫn cho người chưa có kinh nghiệm: phân tích từng đoạn cấu trúc 6 phần của video mẫu 49 giây (sản phẩm mãi đến giây thứ 26, tức 53% thời lượng, mới xuất hiện), đưa ra bộ lọc chọn sản phẩm 5 tiêu chí, cách cài bằng một câu prompt, prompt ảnh ba góc nhìn nhân vật, mẫu kịch bản thoại 49 giây, tiền tố phong cách, quy trình tạo video bằng LibTV / Jimeng (即梦), tái sử dụng giọng nói, bộ ba việc khi dựng và đăng, cùng ba chỉ số để đánh giá lại, kèm ví dụ chạy thật với chổi phủi bụi tĩnh điện và góc nhìn của chủ doanh nghiệp về chi phí, thời điểm và rủi ro. Các con số doanh số và chi phí trong bài đều là tác giả tự công bố hoặc được thuật lại, chưa được kiểm chứng độc lập."
+    },
+    {
       "slug": "2026-12-20-jepa-solved-or-not",
       "date": "2026-12-20",
       "author": "瑞哥观势",
