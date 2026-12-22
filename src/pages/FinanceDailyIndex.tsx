@@ -113,7 +113,7 @@ const FinanceDailyIndex = () => {
           {grouped.map((group) => (
             <section key={group.date}>
               <h2 className="text-xl font-bold mb-4 sticky top-16 bg-background/95 backdrop-blur py-2 z-10 border-b">
-                <time dateTime={group.date}>{formatDate(group.date)}</time>
+                <time dateTime={group.date}>{formatDate(group.date, currentLocale)}</time>
               </h2>
               <div className="grid gap-4 md:grid-cols-2">
                 {group.reports.map((report) => (

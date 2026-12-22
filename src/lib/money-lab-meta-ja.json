@@ -10,8 +10,8 @@
       "earnings": null,
       "difficulty": null,
       "timeRequired": null,
-      "title": "PhotoCraft：纯Rust实现的Photoshop开源替代，架构设计与Agent化实践",
-      "description": "深度解析PhotoCraft项目：纯Rust实现的开源Photoshop替代方案，包含架构设计哲学、命令系统、PSD兼容实现、Agent驱动能力，以及详细安装与使用教程。"
+      "title": "PhotoCraft：純Rustで作るPhotoshopオープンソース代替——アーキテクチャとAgent化",
+      "description": "PhotoCraftの深掘り：純RustによるPhotoshopクリーンルーム再実装。アーキテクチャ哲学、コマンド体系、PSD互換、Agent駆動、導入手順まで。"
     },
     {
       "slug": "ai-money-maker-handbook-2026",
@@ -111,8 +111,8 @@
       "earnings": null,
       "difficulty": "中等",
       "timeRequired": "约3-7天",
-      "title": "出海SaaS收款神器！Paddle+Payoneer注册全流程详解（2026最新）",
-      "description": "从零开始详细讲解Paddle和Payoneer的注册、验证、设置每一步，适合国内个人开发者和小团队。整个流程在家用电脑和手机就能完成，预计3-7天。"
+      "title": "出海SaaS収益化！Paddle+Payoneer登録完全ガイド（2026年最新）",
+      "description": "PaddleとPayoneerのアカウント登録から検証、設定までゼロから詳しく解説。中国の個人開発者や小チームに最適。完了まで3-7日。"
     },
     {
       "slug": "paypal-registration-guide-2026",

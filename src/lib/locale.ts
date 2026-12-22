@@ -73,3 +73,20 @@ export const withLangParam = (url: string, lang: SupportedLocale): string => {
  * Self-referencing: the canonical of /blog/slug is /blog/slug (not /blog/slug?lang=en).
  */
 export const canonicalUrl = (url: string): string => url;
+
+/** Query string, then stored i18next language, then the browser language. */
+export const readLanguagePreference = (
+  search: string,
+  stored: string | null,
+  navigatorLang: string,
+): SupportedLocale => {
+  const query = new URLSearchParams(search).get("lang");
+  return normalizeLang(query || stored || navigatorLang);
+};
+
+/** When prerendered HTML is already in #root, start in that document language. */
+export const bootLanguageFromDocument = (doc: Document): SupportedLocale | undefined => {
+  const root = doc.getElementById("root");
+  if (!root || root.childNodes.length === 0) return undefined;
+  return normalizeLang(doc.documentElement.lang || defaultLocale);
+};

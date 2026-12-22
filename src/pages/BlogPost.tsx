@@ -3,13 +3,12 @@ import { useState, useEffect, useMemo } from "react";
 import { SEO } from "@/components/SEO";
 import { siteConfig } from "@/config/site";
 import { useTranslation } from "react-i18next";
-import { localizeText, normalizeLang } from "@/lib/locale";
+import { localizeText, normalizeLang, type SupportedLocale } from "@/lib/locale";
 import { blogDataSource } from "@/lib/blog-data";
 import type { BlogMeta } from "@/lib/blog-data";
 import MarkdownContent from "@/components/MarkdownContent";
 import { makeBlogPostingSchema, makeFAQPageSchema } from "@/lib/jsonld";
 import type { BlogPost } from "@/config/site";
-import { AuthorBio } from "@/components/AuthorBio";
 import { AdUnit } from "@/components/ads/AdUnit";
 import { formatDate } from "@/lib/utils";
 import { PhraseText } from "@/components/PhraseText";
@@ -139,7 +138,7 @@ const BlogPost = () => {
         <header className="mb-8">
           <h1 className="text-3xl md:text-4xl mb-4 leading-snug"><PhraseText text={localizeText(fullPost.title, currentLocale)} locale={currentLocale} /></h1>
           <div className="text-sm text-muted-foreground mb-6">
-            <time dateTime={fullPost.date}>{formatDate(fullPost.date)}</time> · {fullPost.author} · {fullPost.tags.join(" / ")}
+            <time dateTime={fullPost.date}>{formatDate(fullPost.date, currentLocale as SupportedLocale)}</time> · {fullPost.author} · {fullPost.tags.join(" / ")}
           </div>
         </header>
         <MarkdownContent
@@ -162,8 +161,6 @@ const BlogPost = () => {
             ))}
           </div>
         </section>
-        <AuthorBio />
-
         {/* Related Posts */}
         <RelatedPosts currentSlug={fullPost.slug} tags={fullPost.tags} />
       </article>

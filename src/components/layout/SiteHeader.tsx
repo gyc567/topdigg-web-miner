@@ -14,7 +14,9 @@ const { content, tools } = splitSiteNav(siteConfig.nav.main, siteConfig.nav.mySi
 function AuthNav() {
   const { t } = useTranslation();
   const { data: session, isPending } = useSession();
-  if (isPending) return null;
+  if (isPending) {
+    return <span className="inline-flex h-7 w-14 rounded-full border border-transparent" aria-hidden="true" />;
+  }
   if (!session?.user) {
     return (
       <NavLink
@@ -60,13 +62,14 @@ export const SiteHeader = () => {
             height={40}
           />
           <span className="font-display text-2xl leading-none text-foreground">
-            Top<span className="text-[hsl(40_94%_42%)]">Digg</span>
+            Top<span className="text-[hsl(28_70%_28%)]">Digg</span>
           </span>
         </Link>
 
         <HeaderContentNav
           items={content}
           locale={currentLocale}
+          label={t("nav.main")}
           className="hidden xl:flex flex-1 items-center justify-center gap-1"
         />
 
@@ -92,6 +95,7 @@ export const SiteHeader = () => {
           <HeaderContentNav
             items={content}
             locale={currentLocale}
+            label={t("nav.main")}
             className="flex flex-wrap items-center gap-1"
           />
         </div>
@@ -103,6 +107,7 @@ export const SiteHeader = () => {
             <HeaderContentNav
               items={content}
               locale={currentLocale}
+              label={t("nav.main")}
               className="flex flex-col gap-1"
             />
             <div className="flex flex-col gap-1">

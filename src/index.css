@@ -65,18 +65,18 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: "Nunito Sans", "Noto Sans SC", "PingFang SC", sans-serif;
+    font-family: "Nunito Sans", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   }
 
   h1,
   h2,
   h3,
   .font-display {
-    font-family: "ZCOOL XiaoWei", "Nunito", "Noto Sans SC", sans-serif;
+    font-family: "ZCOOL XiaoWei", "Nunito", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
     letter-spacing: 0.01em;
     font-weight: 400;
     word-break: keep-all;
-    overflow-wrap: break-word;
+    overflow-wrap: anywhere;
     line-break: strict;
   }
 
@@ -84,6 +84,25 @@
     outline: 2px solid hsl(var(--ring));
     outline-offset: 2px;
   }
+
+  img[width][height] {
+    height: auto;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 50;
+  border-radius: 999px;
+  background: hsl(var(--card));
+  padding: 0.5rem 0.9rem;
+  color: hsl(var(--foreground));
+}
+
+.skip-link:focus {
+  top: 0.75rem;
 }
 
 @layer components {

@@ -1,15 +1,9 @@
-/**
- * Dodo Payments checkout test page.
- * Route: /checkout
- *
- * The browser asks the server to create a checkout session, then opens it in
- * Dodo's overlay. The API key never leaves the server.
- */
+/** Dodo Payments checkout test page (/checkout). API key stays on the server. */
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { DodoPayments } from "dodopayments-checkout";
-import { dodoConfig, DODO_PLANS, isDodoPlan, type DodoPlan } from "@/lib/dodo-config";
+import { dodoConfig, DODO_PLAN_LABEL_KEYS, DODO_PLANS, isDodoPlan, type DodoPlan } from "@/lib/dodo-config";
 import { useSession } from "@/lib/auth-client";
 
 type CheckoutState = "idle" | "loading" | "ready" | "error";
@@ -157,7 +151,7 @@ export default function DodoCheckout() {
         >
           {DODO_PLANS.map((p) => (
             <option key={p} value={p}>
-              {dodoConfig.planLabels[p]}
+              {t(DODO_PLAN_LABEL_KEYS[p])}
             </option>
           ))}
         </select>

@@ -4,11 +4,17 @@
       "slug": "photocraft-rust-photoshop-alternative",
       "title": {
         "en": "PhotoCraft: A Pure-Rust Open-Source Photoshop Alternative — Architecture & Agent-Driven Design",
-        "zh-Hans": "PhotoCraft：纯Rust实现的Photoshop开源替代，架构设计与Agent化实践"
+        "zh-Hans": "PhotoCraft：纯Rust实现的Photoshop开源替代，架构设计与Agent化实践",
+        "zh-Hant": "PhotoCraft：純 Rust 實作的 Photoshop 開源替代，架構設計與 Agent 化實踐",
+        "ja": "PhotoCraft：純Rustで作るPhotoshopオープンソース代替——アーキテクチャとAgent化",
+        "vi": "PhotoCraft: Thay thế Photoshop mã nguồn mở thuần Rust — Kiến trúc & Agent"
       },
       "description": {
         "en": "An in-depth analysis of PhotoCraft: a clean-room reimplementation of Adobe Photoshop in pure Rust, covering architecture philosophy, command systems, PSD compatibility, agent-driven capabilities, and detailed installation guides.",
-        "zh-Hans": "深度解析PhotoCraft项目：纯Rust实现的开源Photoshop替代方案，包含架构设计哲学、命令系统、PSD兼容实现、Agent驱动能力，以及详细安装与使用教程。"
+        "zh-Hans": "深度解析PhotoCraft项目：纯Rust实现的开源Photoshop替代方案，包含架构设计哲学、命令系统、PSD兼容实现、Agent驱动能力，以及详细安装与使用教程。",
+        "zh-Hant": "深度解析 PhotoCraft：以純 Rust 實作的開源 Photoshop 替代方案，涵蓋架構哲學、命令系統、PSD 相容、Agent 驅動能力，以及安裝與使用教學。",
+        "ja": "PhotoCraftの深掘り：純RustによるPhotoshopクリーンルーム再実装。アーキテクチャ哲学、コマンド体系、PSD互換、Agent駆動、導入手順まで。",
+        "vi": "Phân tích sâu PhotoCraft: tái hiện Photoshop kiểu clean-room bằng thuần Rust, gồm triết lý kiến trúc, hệ lệnh, tương thích PSD, khả năng Agent và hướng dẫn cài đặt."
       },
       "date": "2026-10-07T00:00:00.000Z",
       "author": "瑞哥观势",
@@ -47,18 +53,18 @@
     {
       "slug": "twitter-growth-30day-2026",
       "title": {
+        "zh-Hans": "推特图文起号·30天行动手册",
+        "zh-Hant": "推特圖文起號·30天行動手冊",
         "en": "Twitter Account Growth · 30-Day Action Handbook",
         "ja": "Twitter アカウント成長・30日間アクションハンドブック",
-        "vi": "Phát Triển Tài Khoản Twitter · Cẩm Nang Hành Động 30 Ngày",
-        "zh-Hans": "推特图文起号·30天行动手册",
-        "zh-Hant": "推特圖文起號·30天行動手冊"
+        "vi": "Phát Triển Tài Khoản Twitter · Cẩm Nang Hành Động 30 Ngày"
       },
       "description": {
+        "zh-Hans": "流量漏斗理论在推特场景的破局方法论。基于拜伦·夏普、塞思·高汀、王华三位专家框架的实战指南。",
+        "zh-Hant": "流量漏斗理論在推特場景的破局方法論。基於拜倫·夏普、塞思·高汀、王華三位專家框架的實戰指南。",
         "en": "Breaking through the traffic funnel theory on Twitter. A practical guide based on frameworks from Byron Sharp, Seth Godin, and Eugene Wei.",
         "ja": "Twitterにおけるトラフィックファネル理論の突破口。バイロン・シャープ、セス・ゴディン、ユージン・ウェイの3人の専門家のフレームワークに基づく実践ガイド。",
-        "vi": "Phá vỡ lý thuyết phễu lưu lượng trên Twitter. Hướng dẫn thực chiến dựa trên khung framework của Byron Sharp, Seth Godin và Eugene Wei.",
-        "zh-Hans": "流量漏斗理论在推特场景的破局方法论。基于拜伦·夏普、塞思·高汀、王华三位专家框架的实战指南。",
-        "zh-Hant": "流量漏斗理論在推特場景的破局方法論。基於拜倫·夏普、塞思·高汀、王華三位專家框架的實戰指南。"
+        "vi": "Phá vỡ lý thuyết phễu lưu lượng trên Twitter. Hướng dẫn thực chiến dựa trên khung framework của Byron Sharp, Seth Godin và Eugene Wei."
       },
       "date": "2026-10-03",
       "author": "TopDigg",
@@ -149,10 +155,18 @@
     {
       "slug": "paddle-payoneer-full-guide-2026",
       "title": {
-        "zh-Hans": "出海SaaS收款神器！Paddle+Payoneer注册全流程详解（2026最新）"
+        "zh-Hans": "出海SaaS收款神器！Paddle+Payoneer注册全流程详解（2026最新）",
+        "zh-Hant": "出海SaaS收款神器！Paddle+Payoneer註冊全流程詳解（2026最新）",
+        "en": "Complete Guide: Paddle + Payoneer Registration for SaaS Monetization (2026)",
+        "ja": "出海SaaS収益化！Paddle+Payoneer登録完全ガイド（2026年最新）",
+        "vi": "Hướng Dẫn Đăng Ký Paddle + Payoneer: Cách Nhận Thanh Toán Quốc Tế (2026)"
       },
       "description": {
-        "zh-Hans": "从零开始详细讲解Paddle和Payoneer的注册、验证、设置每一步，适合国内个人开发者和小团队。整个流程在家用电脑和手机就能完成，预计3-7天。"
+        "zh-Hans": "从零开始详细讲解Paddle和Payoneer的注册、验证、设置每一步，适合国内个人开发者和小团队。整个流程在家用电脑和手机就能完成，预计3-7天。",
+        "zh-Hant": "從零開始詳細講解Paddle和Payoneer的註冊、驗證、設定每一步，適合國內個人開發者和小團隊。整個流程在家用電腦和手機就能完成，預計3-7天。",
+        "en": "Step-by-step guide to registering Paddle and Payoneer accounts from scratch, perfect for individual developers and small teams in China. Complete process takes 3-7 days.",
+        "ja": "PaddleとPayoneerのアカウント登録から検証、設定までゼロから詳しく解説。中国の個人開発者や小チームに最適。完了まで3-7日。",
+        "vi": "Hướng dẫn chi tiết từng bước đăng ký Paddle và Payoneer từ đầu, phù hợp cho nhà phát triển cá nhân và đội ngũ nhỏ tại Trung Quốc. Mất 3-7 ngày."
       },
       "date": "2026-10-01",
       "author": "瑞哥观势",
@@ -175,18 +189,18 @@
     {
       "slug": "paypal-registration-guide-2026",
       "title": {
+        "zh-Hans": "PayPal注册全流程详解：从零开始的新手指南（2026年最新）",
+        "zh-Hant": "PayPal註冊全流程詳解：從零開始的新手指南（2026年最新）",
         "en": "Complete PayPal Registration Guide for Beginners (2026 Latest)",
         "ja": "PayPal登録完全ガイド：初心者向け手順解説（2026年最新版）",
-        "vi": "Hướng Dẫn Đăng Ký PayPal Chi Tiết: Từ Đầu Cho Người Mới Bắt Đầu (2026)",
-        "zh-Hans": "PayPal注册全流程详解：从零开始的新手指南（2026年最新）",
-        "zh-Hant": "PayPal註冊全流程詳解：從零開始的新手指南（2026年最新）"
+        "vi": "Hướng Dẫn Đăng Ký PayPal Chi Tiết: Từ Đầu Cho Người Mới Bắt Đầu (2026)"
       },
       "description": {
+        "zh-Hans": "详细讲解PayPal注册账号、验证邮箱、设置密码、完成身份验证的每一步，适合完全零基础的新手用户。",
+        "zh-Hant": "詳細講解PayPal註冊帳號、驗證郵箱、設定密碼、完成身份驗證的每一步，適合完全零基礎的新手用戶。",
         "en": "Step-by-step PayPal registration guide covering account creation, email verification, password setup, and identity verification for complete beginners.",
         "ja": "PayPalアカウント作成からメール認証、パスワード設定、身元確認まで初心者にもわかりやすく詳しく解説。",
-        "vi": "Hướng dẫn chi tiết đăng ký PayPal từ tạo tài khoản, xác minh email, đặt mật khẩu đến xác minh danh tính, phù hợp cho người mới hoàn toàn.",
-        "zh-Hans": "详细讲解PayPal注册账号、验证邮箱、设置密码、完成身份验证的每一步，适合完全零基础的新手用户。",
-        "zh-Hant": "詳細講解PayPal註冊帳號、驗證郵箱、設定密碼、完成身份驗證的每一步，適合完全零基礎的新手用戶。"
+        "vi": "Hướng dẫn chi tiết đăng ký PayPal từ tạo tài khoản, xác minh email, đặt mật khẩu đến xác minh danh tính, phù hợp cho người mới hoàn toàn."
       },
       "date": "2026-09-30",
       "author": "TopDigg",
@@ -208,18 +222,18 @@
     {
       "slug": "niko-sea-retrospective-2026",
       "title": {
+        "zh-Hans": "出海复盘：60 天从 0 到稳定出单——Niko 的 7 个教训与 1 条主线",
+        "zh-Hant": "出海復盤：60 天從 0 到穩定出單——Niko 的 7 個教訓與 1 條主線",
         "en": "Going Global: 60 Days from Zero to Consistent Sales — 7 Lessons and 1 Core Thread",
         "ja": "海外展開の振り返り：60 日で 0 から安定受注へ——Niko の 7 つの教訓と 1 つの主軸",
-        "vi": "Vươn Ra Biển: 60 Ngày Từ 0 Đến Đơn Hàng Ổn Định — 7 Bài Học và 1 Chủ Đề Chính",
-        "zh-Hans": "出海复盘：60 天从 0 到稳定出单——Niko 的 7 个教训与 1 条主线",
-        "zh-Hant": "出海復盤：60 天從 0 到穩定出單——Niko 的 7 個教訓與 1 條主線"
+        "vi": "Vươn Ra Biển: 60 Ngày Từ 0 Đến Đơn Hàng Ổn Định — 7 Bài Học và 1 Chủ Đề Chính"
       },
       "description": {
+        "zh-Hans": "5 个站试水、1 个跑通、最大单 $600 年费。月收入从 0 到稳定出单的完整复盘：7 个具体教训、转化漏斗方法论、定价策略、信息强度设计哲学。",
+        "zh-Hant": "5 個站試水、1 個跑通、最大單 $600 年費。月收入從 0 到穩定出單的完整復盤：7 個具體教訓、轉化漏斗方法論、定價策略、信息強度設計哲學。",
         "en": "5 sites tested, 1 succeeded, max order $600/yr. Full retrospective: 7 lessons, conversion funnel methodology, pricing strategy, information-intensity design philosophy.",
         "ja": "5 サイト試行、1 サイト成功、最大受注 $600/年。0 から安定受注までの完全振り返り：7 つの教訓、コンバージョンファネル方法論、価格戦略、情報強度設計哲学。",
-        "vi": "5 trang thử, 1 trang thành công, đơn lớn nhất $600/năm. Tổng quan đầy đủ: 7 bài học, phương pháp phễu chuyển đổi, chiến lược giá, triết lý thiết kế cường độ thông tin.",
-        "zh-Hans": "5 个站试水、1 个跑通、最大单 $600 年费。月收入从 0 到稳定出单的完整复盘：7 个具体教训、转化漏斗方法论、定价策略、信息强度设计哲学。",
-        "zh-Hant": "5 個站試水、1 個跑通、最大單 $600 年費。月收入從 0 到穩定出單的完整復盤：7 個具體教訓、轉化漏斗方法論、定價策略、信息強度設計哲學。"
+        "vi": "5 trang thử, 1 trang thành công, đơn lớn nhất $600/năm. Tổng quan đầy đủ: 7 bài học, phương pháp phễu chuyển đổi, chiến lược giá, triết lý thiết kế cường độ thông tin."
       },
       "date": "2026-09-27",
       "author": "TopDigg",
@@ -242,18 +256,18 @@
     {
       "slug": "ai-image-selling-2026",
       "title": {
+        "zh-Hans": "AI图片销售：普通人副业月入$300-$3000的完整指南",
+        "zh-Hant": "AI圖片銷售：普通人副業月入$300-$3000的完整指南",
         "en": "AI Image Selling: A Complete Guide to $300-$3000/mo Side Income",
         "ja": "AI画像販売：普通人向け副業月収$300-$3000完全ガイド",
-        "vi": "Bán Ảnh AI: Hướng Dẫn Hoàn Chỉnh Thu Nhập $300-$3000/Tháng",
-        "zh-Hans": "AI图片销售：普通人副业月入$300-$3000的完整指南",
-        "zh-Hant": "AI圖片銷售：普通人副業月入$300-$3000的完整指南"
+        "vi": "Bán Ảnh AI: Hướng Dẫn Hoàn Chỉnh Thu Nhập $300-$3000/Tháng"
       },
       "description": {
+        "zh-Hans": "通过AI工具生成图片，在国外图库平台销售，无需设计基础，月入$300-$3000的实战指南。",
+        "zh-Hant": "通過AI工具生成圖片，在國外圖庫平台銷售，無需設計基礎，月入$300-$3000的實戰指南。",
         "en": "Generate images with AI tools and sell on international stock platforms. No design background needed. $300-$3000/mo实战指南。",
         "ja": "AIツールで画像を生成し、海外ストックプラットフォームで販売。デザイン不要、月収$300-$3000。",
-        "vi": "Tạo ảnh bằng AI và bán trên các nền tảng stock quốc tế. Không cần nền tảng thiết kế. Thu nhập $300-$3000/tháng.",
-        "zh-Hans": "通过AI工具生成图片，在国外图库平台销售，无需设计基础，月入$300-$3000的实战指南。",
-        "zh-Hant": "通過AI工具生成圖片，在國外圖庫平台銷售，無需設計基礎，月入$300-$3000的實戰指南。"
+        "vi": "Tạo ảnh bằng AI và bán trên các nền tảng stock quốc tế. Không cần nền tảng thiết kế. Thu nhập $300-$3000/tháng."
       },
       "date": "2026-09-10",
       "author": "TopDigg",
@@ -275,18 +289,18 @@
     {
       "slug": "ppt-earning-2026",
       "title": {
+        "zh-Hans": "PPT定制：设计师从兼职到月入3万的变现之路",
+        "zh-Hant": "PPT定制：設計師從兼職到月入3萬的變現之路",
         "en": "PPT Design: From Side Gig to $4000/mo",
         "ja": "PPTデザイン：副業から月収3万元へ",
-        "vi": "Thiết kế PPT: Từ việc phụ đến thu nhập 40 triệu/tháng",
-        "zh-Hans": "PPT定制：设计师从兼职到月入3万的变现之路",
-        "zh-Hant": "PPT定制：設計師從兼職到月入3萬的變現之路"
+        "vi": "Thiết kế PPT: Từ việc phụ đến thu nhập 40 triệu/tháng"
       },
       "description": {
+        "zh-Hans": "会做PPT就能赚钱。不需要是专业设计师，只要审美过关、肯学肯做。",
+        "zh-Hant": "會做PPT就能賺錢。不需要是專業設計師，只要審美過關、肯學肯做。",
         "en": "If you can make PPTs, you can earn. No need to be a professional designer.",
         "ja": "PPTが作れれば赚钱できる。",
-        "vi": "Nếu bạn làm được PPT, bạn có thể kiếm tiền.",
-        "zh-Hans": "会做PPT就能赚钱。不需要是专业设计师，只要审美过关、肯学肯做。",
-        "zh-Hant": "會做PPT就能賺錢。不需要是專業設計師，只要審美過關、肯學肯做。"
+        "vi": "Nếu bạn làm được PPT, bạn có thể kiếm tiền."
       },
       "date": "2026-09-05",
       "author": "TopDigg",
@@ -307,18 +321,18 @@
     {
       "slug": "xiaohongshu-daihuo-2026",
       "title": {
+        "zh-Hans": "小红书带货：普通人从0到月入过万",
+        "zh-Hant": "小紅書帶貨：普通人從0到月入過萬",
         "en": "Xiaohongshu Affiliate: From Zero to $1500/mo",
         "ja": "小红书アラフォー：普通人から月収1万元へ",
-        "vi": "Kiếm tiền trên Xiaohongshu: Từ số 0 đến thu nhập 15 triệu/tháng",
-        "zh-Hans": "小红书带货：普通人从0到月入过万",
-        "zh-Hant": "小紅書帶貨：普通人從0到月入過萬"
+        "vi": "Kiếm tiền trên Xiaohongshu: Từ số 0 đến thu nhập 15 triệu/tháng"
       },
       "description": {
+        "zh-Hans": "无需粉丝基础，一部手机就能开始的带货之路。分享真实案例和具体操作步骤。",
+        "zh-Hant": "無需粉絲基礎，一部手機就能開始的帶貨之路。分享真實案例和具體操作步驟。",
         "en": "No follower base needed. Start affiliate marketing with just a phone. Real case study with step-by-step guide.",
         "ja": "フォロワー不要。スマホ一つで始められるアフィリエイト。",
-        "vi": "Không cần follower. Bắt đầu kiếm tiền chỉ với điện thoại.",
-        "zh-Hans": "无需粉丝基础，一部手机就能开始的带货之路。分享真实案例和具体操作步骤。",
-        "zh-Hant": "無需粉絲基礎，一部手機就能開始的帶貨之路。分享真實案例和具體操作步驟。"
+        "vi": "Không cần follower. Bắt đầu kiếm tiền chỉ với điện thoại."
       },
       "date": "2026-09-01",
       "author": "TopDigg",

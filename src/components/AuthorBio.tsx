@@ -17,11 +17,11 @@ export const AuthorBio = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm">
             <div className="flex items-center gap-2">
               <span className="text-muted-foreground">{t("footer.email")}:</span>
-              <a href="mailto:gyc567@gmail.com" className="text-primary hover:underline">gyc567@gmail.com</a>
+              <a href="mailto:gyc567@gmail.com" className="text-[hsl(28_55%_28%)] hover:underline">gyc567@gmail.com</a>
             </div>
             <div className="flex items-center gap-2">
               <span className="text-muted-foreground">{t("footer.twitter")}:</span>
-              <a href="https://twitter.com/EricBlock2100" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">@EricBlock2100 ↗</a>
+              <a href="https://twitter.com/EricBlock2100" target="_blank" rel="noopener noreferrer" className="text-[hsl(28_55%_28%)] hover:underline">@EricBlock2100 ↗</a>
             </div>
             <div className="flex items-center gap-2">
               <span className="text-muted-foreground">{t("footer.wechat")}:</span>
@@ -30,11 +30,11 @@ export const AuthorBio = () => {
 
             <div className="flex items-center gap-2">
               <span className="text-muted-foreground">{t("footer.youtube")}:</span>
-              <a href="https://www.youtube.com/@0XBitFinance" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">@0XBitFinance ↗</a>
+              <a href="https://www.youtube.com/@0XBitFinance" target="_blank" rel="noopener noreferrer" className="text-[hsl(28_55%_28%)] hover:underline">@0XBitFinance ↗</a>
             </div>
             <div className="flex items-center gap-2">
               <span className="text-muted-foreground">{t("footer.personalBlog")}:</span>
-              <a href="https://www.topdigg.com/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">topdigg.com ↗</a>
+              <a href="https://www.topdigg.com/" target="_blank" rel="noopener noreferrer" className="text-[hsl(28_55%_28%)] hover:underline">topdigg.com ↗</a>
             </div>
           </div>
         </div>

@@ -1,8 +1,18 @@
 ---
-title: "PhotoCraft：纯Rust实现的Photoshop开源替代，架构设计与Agent化实践"
+title:
+  zh-Hans: "PhotoCraft：纯Rust实现的Photoshop开源替代，架构设计与Agent化实践"
+  zh-Hant: "PhotoCraft：純 Rust 實作的 Photoshop 開源替代，架構設計與 Agent 化實踐"
+  en: "PhotoCraft: A Pure-Rust Open-Source Photoshop Alternative — Architecture & Agent-Driven Design"
+  ja: "PhotoCraft：純Rustで作るPhotoshopオープンソース代替——アーキテクチャとAgent化"
+  vi: "PhotoCraft: Thay thế Photoshop mã nguồn mở thuần Rust — Kiến trúc & Agent"
 slug: photocraft-rust-photoshop-alternative
 date: 2026-10-07
-description: "深度解析PhotoCraft项目：纯Rust实现的开源Photoshop替代方案，包含架构设计哲学、命令系统、PSD兼容实现、Agent驱动能力，以及详细安装与使用教程。"
+description:
+  zh-Hans: "深度解析PhotoCraft项目：纯Rust实现的开源Photoshop替代方案，包含架构设计哲学、命令系统、PSD兼容实现、Agent驱动能力，以及详细安装与使用教程。"
+  zh-Hant: "深度解析 PhotoCraft：以純 Rust 實作的開源 Photoshop 替代方案，涵蓋架構哲學、命令系統、PSD 相容、Agent 驅動能力，以及安裝與使用教學。"
+  en: "An in-depth analysis of PhotoCraft: a clean-room reimplementation of Adobe Photoshop in pure Rust, covering architecture philosophy, command systems, PSD compatibility, agent-driven capabilities, and detailed installation guides."
+  ja: "PhotoCraftの深掘り：純RustによるPhotoshopクリーンルーム再実装。アーキテクチャ哲学、コマンド体系、PSD互換、Agent駆動、導入手順まで。"
+  vi: "Phân tích sâu PhotoCraft: tái hiện Photoshop kiểu clean-room bằng thuần Rust, gồm triết lý kiến trúc, hệ lệnh, tương thích PSD, khả năng Agent và hướng dẫn cài đặt."
 source: https://github.com/storytold/photocraft
 author: 瑞哥观势
 ---

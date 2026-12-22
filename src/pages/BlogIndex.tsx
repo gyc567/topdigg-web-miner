@@ -210,7 +210,7 @@ const BlogIndex = () => {
                 </p>
                 <div className="mt-3 text-xs text-muted-foreground">
                   <time dateTime={post.date}>
-                    {formatDate(post.date)}
+                    {formatDate(post.date, currentLocale as SupportedLocale)}
                   </time>
                   {" · "}
                   {post.author}

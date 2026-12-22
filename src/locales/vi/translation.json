@@ -218,6 +218,7 @@
     "indexTitle": "Phòng thí nghiệm kiếm tiền",
     "indexDesc": "Chia sẻ các trường hợp kiếm tiền thực tế, không cần vốn",
     "searchPlaceholder": "Tìm kiếm trường hợp...",
+    "searchAriaLabel": "Tìm kiếm trường hợp Money Lab",
     "resultsCount": "Tìm thấy {{count}} trường hợp",
     "noResults": "Không tìm thấy trường hợp nào",
     "noResultsHint": "Thử từ khóa khác hoặc xóa bộ lọc",
@@ -372,6 +373,9 @@
     "unlockedByPurchase": "Đã mua",
     "subscribeNow": "Đăng ký thành viên",
     "loginToCheckout": "Hãy đăng nhập trước. Khoản thanh toán được gắn với tài khoản này; thanh toán khi chưa đăng nhập sẽ không kích hoạt hội viên.",
+    "planMonthly": "Hội viên tháng · $9.90 / tháng",
+    "planYearly": "Hội viên năm · $89.90 / năm",
+    "planSingle": "Mở khóa một bài · $4.90",
     "emailNotVerified": "Email của bạn chưa được xác minh — cổng khách hàng yêu cầu xác minh.",
     "resendVerification": "Gửi lại email xác minh",
     "checkInbox": "Kiểm tra hộp thư của bạn",
@@ -401,6 +405,9 @@
   "nav": {
     "more": "Thêm",
     "menu": "Mở menu",
-    "columns": "Chuyên mục"
+    "columns": "Chuyên mục",
+    "main": "Điều hướng chính",
+    "language": "Chọn ngôn ngữ",
+    "skip": "Chuyển đến nội dung chính"
   }
 }

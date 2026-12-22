@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { CheckIcon, CopyIcon } from "lucide-react";
 
 type CopyButtonProps = {
@@ -6,13 +7,12 @@ type CopyButtonProps = {
   label?: string;
 };
 
-/**
- * 一键复制按钮：优先 navigator.clipboard，失败时用 textarea + execCommand 兜底。
- * 复制成功后 2 秒内显示“已复制”。
- */
-export function CopyButton({ text, label = "一键复制" }: CopyButtonProps) {
+/** Copy button with clipboard API + textarea fallback. */
+export function CopyButton({ text, label }: CopyButtonProps) {
+  const { t } = useTranslation("tkRadar");
   const [copied, setCopied] = useState(false);
   const timer = useRef<number | undefined>(undefined);
+  const shown = label ?? t("copy.copyDefault");
 
   useEffect(() => {
     return () => window.clearTimeout(timer.current);
@@ -22,7 +22,6 @@ export function CopyButton({ text, label = "一键复制" }: CopyButtonProps) {
     try {
       await navigator.clipboard.writeText(text);
     } catch {
-      // 兜底：老浏览器 / 非安全上下文
       const ta = document.createElement("textarea");
       ta.value = text;
       ta.style.position = "fixed";
@@ -48,7 +47,7 @@ export function CopyButton({ text, label = "一键复制" }: CopyButtonProps) {
       }`}
     >
       {copied ? <CheckIcon className="h-4 w-4" /> : <CopyIcon className="h-4 w-4" />}
-      {copied ? "已复制" : label}
+      {copied ? t("copy.copied") : shown}
     </button>
   );
 }

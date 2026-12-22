@@ -25,11 +25,14 @@ describe("money lab labels", () => {
     expect(localizeTag("Content Creation", "zh-Hans")).toBe("内容创作");
     expect(localizeTag("registration guide", "zh-Hans")).toBe("注册教程");
     expect(localizeTag("PayPal", "zh-Hans")).toBe("PayPal");
+    expect(localizeTag("小红书", "en")).toBe("Xiaohongshu");
+    expect(localizeTag("PPT设计", "en")).toBe("PPT design");
     expect(localizeTag("Paddle", "zh-Hans")).toBe("Paddle");
   });
 
   it("localizes English time-required strings", () => {
     expect(localizeTimeRequired("15-30 minutes", "zh-Hans")).toBe("15-30 分钟");
+    expect(localizeTimeRequired("约3-7天", "en")).toBe("About 3-7 days");
   });
 
   it("keeps English labels on the English locale", () => {

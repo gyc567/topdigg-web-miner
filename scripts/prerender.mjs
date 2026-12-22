@@ -65,7 +65,7 @@ async function loadBrowser() {
     const puppeteer = (await import("puppeteer-core")).default;
     const executablePath = await chromium.executablePath();
     return puppeteer.launch({
-      args: chromium.args,
+      args: [...chromium.args, "--lang=zh-CN"],
       defaultViewport: { width: 1280, height: 800 },
       executablePath,
       headless: chromium.headless,
@@ -74,7 +74,7 @@ async function loadBrowser() {
   const puppeteer = (await import("puppeteer")).default;
   const launchArgs = {
     headless: true,
-    args: ["--no-sandbox", "--disable-setuid-sandbox"],
+    args: ["--no-sandbox", "--disable-setuid-sandbox", "--lang=zh-CN"],
   };
   // 本机 puppeteer 自带的 Chrome 目录常为空（未下载成功），
   // launch() 会报 "Could not find Chrome (ver. xxx)"。
@@ -125,6 +125,12 @@ async function preparePage(page) {
   try {
     await page.setCacheEnabled(true);
   } catch { /* older puppeteer */ }
+  await page.evaluateOnNewDocument(() => {
+    try {
+      localStorage.setItem("lang", "zh-Hans");
+      localStorage.setItem("i18nextLng", "zh-Hans");
+    } catch { /* ignore */ }
+  });
   await page.setRequestInterception(true);
   page.on("request", (req) => {
     const type = req.resourceType();

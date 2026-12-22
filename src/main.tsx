@@ -1,6 +1,8 @@
 import { createRoot } from "react-dom/client";
 import App from "./App.tsx";
 import "./index.css";
+import i18n, { bootLanguagePreference } from "./i18n.ts";
+import { normalizeLang } from "./lib/locale.ts";
 import {
   createChunkRecovery,
   stripCacheBuster,
@@ -8,8 +10,68 @@ import {
   CACHE_BUSTER_PARAM,
 } from "./lib/chunk-recovery.ts";
 
-const root = createRoot(document.getElementById("root")!);
-root.render(<App />);
+const LOADING_RE = /Loading|加载中|載入中|読み込み中|Đang tải/;
+
+function mountApp(rootEl: HTMLElement) {
+  createRoot(rootEl).render(<App />);
+}
+
+function pageReady(rootEl: HTMLElement) {
+  if (!rootEl.querySelector("h1")) return false;
+  if (rootEl.querySelector(".animate-pulse")) return false;
+  return !LOADING_RE.test(rootEl.textContent || "");
+}
+
+// createRoot() wipes prerendered HTML and drops the footer (CLS ~0.48 on production).
+// Keep that HTML visible until the client tree has a real heading, then swap.
+function boot() {
+  const rootEl = document.getElementById("root")!;
+  if (!rootEl.hasChildNodes()) {
+    mountApp(rootEl);
+    return;
+  }
+
+  const prerenderLang = normalizeLang(document.documentElement.lang);
+  const mismatch = Boolean(bootLanguagePreference && bootLanguagePreference !== prerenderLang);
+  // A later language swap reflows the page (Money Lab list CLS ~0.65). Hide until the visitor language is ready.
+  if (mismatch) document.documentElement.style.visibility = "hidden";
+
+  const shell = document.createElement("div");
+  shell.id = "prerender-shell";
+  while (rootEl.firstChild) shell.appendChild(rootEl.firstChild);
+  rootEl.before(shell);
+  rootEl.hidden = true;
+  mountApp(rootEl);
+
+  const reveal = () => {
+    rootEl.hidden = false;
+    shell.remove();
+    document.documentElement.style.visibility = "";
+  };
+
+  const started = Date.now();
+  const finish = () => {
+    if (!mismatch) {
+      reveal();
+      return;
+    }
+    void Promise.resolve(i18n.changeLanguage(bootLanguagePreference!)).then(() => {
+      const switchedAt = Date.now();
+      const wait = () => {
+        if (pageReady(rootEl) || Date.now() - switchedAt > 3000) reveal();
+        else requestAnimationFrame(wait);
+      };
+      requestAnimationFrame(wait);
+    });
+  };
+  const check = () => {
+    if (pageReady(rootEl) || Date.now() - started > 5000) finish();
+    else requestAnimationFrame(check);
+  };
+  requestAnimationFrame(check);
+}
+
+boot();
 
 // ---------- Chunk-load error recovery (SOP defense against hash mismatch) ----------
 //

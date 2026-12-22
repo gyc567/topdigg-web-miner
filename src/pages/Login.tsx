@@ -69,7 +69,7 @@ export default function Login() {
         <div data-testid="login-notice" className="mb-4 p-3 bg-primary/10 border border-primary/30 rounded-lg text-sm">
           <p>{notice}</p>
           {unverified && (
-            <button type="button" onClick={handleResend} disabled={resending} className="mt-2 text-primary hover:underline disabled:opacity-50">
+            <button type="button" onClick={handleResend} disabled={resending} className="mt-2 text-[hsl(28_55%_28%)] hover:underline disabled:opacity-50">
               {resending ? t("auth.resending") : t("auth.resendVerification")}
             </button>
           )}
@@ -77,19 +77,22 @@ export default function Login() {
       )}
       <form onSubmit={handleSubmit} className="space-y-4">
         <div>
-          <label className="block text-sm mb-1">{t("auth.email")}</label>
-          <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} className="w-full px-3 py-2 border rounded-lg bg-background" />
+          <label htmlFor="login-email" className="block text-sm mb-1">{t("auth.email")}</label>
+          <input id="login-email" name="email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} className="w-full px-3 py-2 border rounded-lg bg-background" />
         </div>
         <div>
-          <label className="block text-sm mb-1">{t("auth.password")}</label>
-          <input type="password" value={password} onChange={(e) => setPassword(e.target.value)} className="w-full px-3 py-2 border rounded-lg bg-background" />
+          <label htmlFor="login-password" className="block text-sm mb-1">{t("auth.password")}</label>
+          <input id="login-password" name="password" type="password" autoComplete="current-password" value={password} onChange={(e) => setPassword(e.target.value)} className="w-full px-3 py-2 border rounded-lg bg-background" />
         </div>
-        <button disabled={loading} className="w-full px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium disabled:opacity-50">
+        <button type="submit" disabled={loading} className="w-full px-6 py-3 bg-primary text-primary-foreground rounded-lg font-medium disabled:opacity-50">
           {loading ? t("auth.loggingIn") : t("auth.loginBtn")}
         </button>
       </form>
-      <p className="mt-6 text-sm text-muted-foreground">
-        <>{t("auth.noAccount")} <Link to="/register" className="text-primary hover:underline">{t("auth.register")}</Link></>
+      <p className="mt-4 text-sm">
+        <Link to="/forgot-password" className="text-[hsl(28_55%_28%)] hover:underline">{t("auth.forgotTitle")}</Link>
+      </p>
+      <p className="mt-4 text-sm text-muted-foreground">
+        {t("auth.noAccount")} <Link to="/register" className="text-[hsl(28_55%_28%)] hover:underline">{t("auth.register")}</Link>
       </p>
     </div>
   );

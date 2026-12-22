@@ -93,7 +93,7 @@ const TwitterIndex = () => {
                       <div className="flex items-center space-x-4">
                         <div className="flex items-center">
                           <CalendarIcon className="h-4 w-4 mr-1" />
-                          {formatDate(analysis.date)}
+                          {formatDate(analysis.date, currentLocale)}
                         </div>
                         <div className="flex items-center">
                           <UserIcon className="h-4 w-4 mr-1" />

@@ -218,6 +218,7 @@
     "indexTitle": "Zero-Barrier Money Lab",
     "indexDesc": "Real, replicable money-making case studies",
     "searchPlaceholder": "Search cases...",
+    "searchAriaLabel": "Search Money Lab cases",
     "resultsCount": "Found {{count}} cases",
     "noResults": "No cases found",
     "noResultsHint": "Try different keywords or clear filters",
@@ -372,6 +373,9 @@
     "unlockedByPurchase": "Purchased",
     "subscribeNow": "Subscribe",
     "loginToCheckout": "Sign in first. Payment is attached to this account; a checkout without a session does not activate membership.",
+    "planMonthly": "Monthly membership · $9.90 / mo",
+    "planYearly": "Yearly membership · $89.90 / yr",
+    "planSingle": "Single-article unlock · $4.90",
     "emailNotVerified": "Your email is not verified yet — the customer portal requires it.",
     "resendVerification": "Resend the verification email",
     "checkInbox": "Check your inbox",
@@ -401,6 +405,9 @@
   "nav": {
     "more": "More",
     "menu": "Open menu",
-    "columns": "Columns"
+    "columns": "Columns",
+    "main": "Main navigation",
+    "language": "Select language",
+    "skip": "Skip to main content"
   }
 }
