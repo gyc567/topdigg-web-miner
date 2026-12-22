@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-23-ai-daily",
+      "date": "2026-12-23",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Anthropic phát hành Claude Opus 5.6 và Sonnet 5.6, giá không tăng một đồng nào",
+      "description": "Anthropic phát hành Claude Opus 5.6 và Claude Sonnet 5.6 với mức giá giữ nguyên so với thế hệ trước, Opus 5.6 đứng đầu chỉ số Intelligence Index của Artificial Analysis. Cùng ngày đó, OpenAI tung ra GPT-6.2 Cyber, đạt tỷ lệ thành công 82.7% trong việc thực thi mã tùy ý trên ExploitBench Plus.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-22-ai-daily",
       "date": "2026-12-22",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI đề xuất perplexity làm chỉ số chung của ngành và công bố số liệu đo trong huấn luyện tiền xử lý",
       "description": "OpenAI công bố bài viết đề xuất thiết lập perplexity (cross-entropy loss) làm chỉ số chung để so sánh mô hình và làm chuẩn an toàn, đồng thời công khai số liệu đo nội bộ trong huấn luyện tiền xử lý. Cùng ngày, mô hình nhỏ chạy trên thiết bị đã bỏ xa cuộc đua số tham số: bản 8B trở thành mô hình quốc gia của Lào, còn bản 2B hoàn tất phân tích báo cáo khám sức khỏe ngay trên Mac.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-22-ai-daily",
-      "date": "2026-11-22",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Nhà toán học của Anthropic nói Claude đã hoàn thành chứng minh giả thuyết Riemann; Stanford vài giờ sau công bố bản nhápp cạnh tranh hoàn toàn do con người viết",
-      "description": "Nhà toán học Levent Alpöge của Anthropic thông báo đã cùng Claude hoàn thành chứng minh giả thuyết Riemann và giả thuyết Riemann tổng quát, được phát hành dưới dạng 14 gói dữ liệu Lean, in ra hơn 250.000 trang. Together AI công bố sự cố rò rỉ prompt trên dịch vụ suy luận serverless trong giai đoạn tháng 6 và tháng 7 năm 2026.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

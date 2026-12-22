@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-23-ai-daily",
+      "title": {
+        "en": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with prices unchanged",
+        "ja": "Anthropic、Claude Opus 5.6とSonnet 5.6を発表、価格は1セントも上がらず",
+        "vi": "Anthropic phát hành Claude Opus 5.6 và Sonnet 5.6, giá không tăng một đồng nào",
+        "zh-Hans": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格一分未涨",
+        "zh-Hant": "Anthropic 發布 Claude Opus 5.6 與 Sonnet 5.6，價格一分未漲"
+      },
+      "description": {
+        "en": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6 with pricing unchanged from the previous generation, and Opus 5.6 tops the Artificial Analysis Intelligence Index. On the same day OpenAI launched GPT-6.2 Cyber, executing arbitrary code on ExploitBench Plus with an 82.7% success rate.",
+        "ja": "AnthropicはClaude Opus 5.6とClaude Sonnet 5.6を発表し、価格設定は前世代と変わらない。Opus 5.6はArtificial Analysisのインテリジェンス指数で首位に立った。同じ日、OpenAIはGPT-6.2 Cyberをリリースし、ExploitBench Plusで82.7%の成功率で任意のコードを実行した。",
+        "vi": "Anthropic phát hành Claude Opus 5.6 và Claude Sonnet 5.6 với mức giá giữ nguyên so với thế hệ trước, Opus 5.6 đứng đầu chỉ số Intelligence Index của Artificial Analysis. Cùng ngày đó, OpenAI tung ra GPT-6.2 Cyber, đạt tỷ lệ thành công 82.7% trong việc thực thi mã tùy ý trên ExploitBench Plus.",
+        "zh-Hans": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，定价与上一代持平，Opus 5.6 登顶 Artificial Analysis 智能指数。同一天 OpenAI 推出 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 成功率执行任意代码。",
+        "zh-Hant": "Anthropic 發布 Claude Opus 5.6 和 Claude Sonnet 5.6，定價與上一代持平，Opus 5.6 登頂 Artificial Analysis 智能指數。同一天 OpenAI 推出 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 成功率執行任意程式碼。"
+      },
+      "date": "2026-12-23",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-22-ai-daily",
       "title": {
         "en": "OpenAI releases the GPT-6.2 Cyber security model and expands Daybreak access",

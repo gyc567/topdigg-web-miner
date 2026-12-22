@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-23-ai-daily",
+      "date": "2026-12-23",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Anthropic、Claude Opus 5.6とSonnet 5.6を発表、価格は1セントも上がらず",
+      "description": "AnthropicはClaude Opus 5.6とClaude Sonnet 5.6を発表し、価格設定は前世代と変わらない。Opus 5.6はArtificial Analysisのインテリジェンス指数で首位に立った。同じ日、OpenAIはGPT-6.2 Cyberをリリースし、ExploitBench Plusで82.7%の成功率で任意のコードを実行した。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-22-ai-daily",
       "date": "2026-12-22",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI、perplexityを業界共通の指標として提案し、事前学習の計測値を公開",
       "description": "OpenAIがperplexity（交差エントロピー損失）をモデル比較と安全基準の共通指標として確立する提案を公開し、併せて事前学習の計測値も開示した。同日、エッジ実行の小型モデルはパラメータ数の競争を追い越した。8B版はラオス国家モデルとなり、2B版はMac上で健康診断報告の解析を完走した。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-22-ai-daily",
-      "date": "2026-11-22",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Anthropicの数学者がClaudeとの合作的によるリーマン予想の証明を発表、数時間後にスタンフォードが純人間の競合ドラフトを公開",
-      "description": "Anthropicの数学者Levent AlpögeはClaudeと共同でリーマン予想および広義リーマン予想の証明を完成したと発表した。証明は14個のLean形式化データパッケージとして公開され、印刷すると25万ページ超になる。Together AIは2026年6月から7月にかけてのサーバーレス推論サービスのプロンプト漏洩事件を報告した。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

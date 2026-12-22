@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-23-ai-daily",
+      "date": "2026-12-23",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，价格一分未涨",
+      "description": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，定价与上一代持平，Opus 5.6 登顶 Artificial Analysis 智能指数。同一天 OpenAI 推出 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 成功率执行任意代码。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-22-ai-daily",
       "date": "2026-12-22",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "OpenAI 提议以困惑度作为行业共享指标并公开内部预训练测量数据",
       "description": "OpenAI 撰文提议把 perplexity（交叉熵损失）确立为跨模型比较与安全标准的共享指标，并公开内部预训练测量数据。同日，端侧小模型 MiniCPM 的落地速度开始跑赢参数规模：8B 版本成为老挝国家模型，2B 版本在 Mac 上跑通了体检报告解析。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-22-ai-daily",
-      "date": "2026-11-22",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿",
-      "description": "Anthropic 数学家 Levent Alpöge 宣布与 Claude 合作完成黎曼猜想及广义黎曼猜想的证明，证明以 Lean 语言分 14 个数据包发布，打印将超 25 万页。Together AI 通报 2026 年 6-7 月 serverless 推理服务提示词泄露事件。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
