@@ -32,6 +32,36 @@
       ]
     },
     {
+      "slug": "2026-12-22-super-input-minimal-output-ai-apps",
+      "title": {
+        "en": "Stop Competing on One-Prompt Generation: Why the Next Generation of AI Super Apps Wins with Super Input, Minimal Output",
+        "ja": "「一言生成」の消耗戦はもう終わり：次世代AIスーパーアプリが「スーパーインプット、ミニマルアウトプット」で勝つ理由",
+        "vi": "Đừng đua 'một câu lệnh tạo tất cả' nữa: Vì sao siêu ứng dụng AI thế hệ tiếp theo thắng nhờ 'Super Input, Minimal Output'?",
+        "zh-Hans": "别再卷「一句话生成」了：为什么下一代 AI 超级应用，赢在「超级输入、极简输出」？",
+        "zh-Hant": "別再捲「一句話生成」了：為什麼下一代 AI 超級應用，贏在「超級輸入、極簡輸出」？"
+      },
+      "description": {
+        "en": "As frontier models drive pure Output toward deflation, the real moat for AI applications is shifting from Output to Input. Inspired by Yusen DAI (@yusen)'s Super Input thesis, this builder's breakdown unpacks Persistent Real-Time Intelligent Attention, Unknown Latent Demand, 3rd-person event triggers vs. 1st-person Theory of Mind, negative triggers, and 4 actionable product-design principles for AI builders.",
+        "ja": "基盤モデルの進化で純粋なOutputがデフレ化する中、AIアプリの本当の堀はOutputからInputへ移行しつつあります。戴雨森（@yusen）氏の「Super Input」論に着想を得て、AIビルダーの実践視点から「継続的リアルタイム知能アテンション」「未知の潜在ニーズ」「三人称イベント駆動 vs 一人称の心の理論」「沈黙シグナル」を解体し、プロダクト設計の4原則を提示します。",
+        "vi": "Khi mô hình nền tảng kéo Output thuần túy vào vòng xoáy giảm phát, hào lũy thật sự của tầng ứng dụng AI đang dịch chuyển từ Output sang Input. Lấy cảm hứng từ bài viết của Yusen DAI (@yusen), bài phân tích từ góc nhìn thực chiến AI Builder mổ xẻ Chú ý thông minh thời gian thực liên tục, Nhu cầu tiềm ẩn chưa từng được gọi tên, Góc nhìn ngôi thứ ba vs Thuyết tâm trí ngôi thứ nhất, tín hiệu im lặng và 4 nguyên tắc tái thiết kế sản phẩm AI.",
+        "zh-Hans": "当大模型把「一句话生成」卷到通缩，AI 应用层的真正壁垒已经从 Output 转向 Input。本文基于戴雨森（@yusen）关于 Super Input 的核心洞察，从 AI Builder 实战视角拆解「持续实时智能注意力」「未知的潜在需求」「第三人称事件触发 vs 第一人称心智理论」「长程弱信号与沉默信号」，并给出一套面向下一代 AI 产品的 4 条重构原则。",
+        "zh-Hant": "當大模型把「一句話生成」捲到通縮，AI 應用層的真正壁壘已經從 Output 轉向 Input。本文基於戴雨森（@yusen）關於 Super Input 的核心洞察，從 AI Builder 實戰視角拆解「持續即時智慧注意力」「未知的潛在需求」「第三人稱事件觸發 vs 第一人稱心智理論」「長程弱訊號與沉默訊號」，並給出一套面向下一代 AI 產品的 4 條重構原則。"
+      },
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "Super Input",
+        "AI Super Apps",
+        "AI Agent",
+        "Theory of Mind",
+        "Product Design",
+        "Indie Builders"
+      ],
+      "categories": [
+        "ai-tools"
+      ]
+    },
+    {
       "slug": "2026-12-20-jepa-solved-or-not",
       "title": {
         "en": "Has JEPA Really Been Solved? What Bosses Should Really Look At Is Cost",

@@ -20,6 +20,24 @@
       "description": "视频号上跑出一种新的带货形态：一个外星人陪一个地球人吵架，吵着吵着，货卖了。本文把 @EricBlock2100 公开的 alien-commerce Skill 整理成零基础教程：逐段拆解 49 秒样片的 6 段结构（产品在第 26 秒、全片 53% 处才出现），给出 5 条选品筛子、一句提示词安装方法、角色三视图提示词、49 秒台词稿模板、风格前缀、LibTV / 即梦出片流程、声音复用、剪辑发布三件套和复盘三指标，并附静电除尘掸实跑样例与老板视角的成本、窗口期和风险判断。文中销量与成本数字均为作者自述或转述，未独立核实。"
     },
     {
+      "slug": "2026-12-22-super-input-minimal-output-ai-apps",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "Super Input",
+        "AI Super Apps",
+        "AI Agent",
+        "Theory of Mind",
+        "Product Design",
+        "Indie Builders"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "别再卷「一句话生成」了：为什么下一代 AI 超级应用，赢在「超级输入、极简输出」？",
+      "description": "当大模型把「一句话生成」卷到通缩，AI 应用层的真正壁垒已经从 Output 转向 Input。本文基于戴雨森（@yusen）关于 Super Input 的核心洞察，从 AI Builder 实战视角拆解「持续实时智能注意力」「未知的潜在需求」「第三人称事件触发 vs 第一人称心智理论」「长程弱信号与沉默信号」，并给出一套面向下一代 AI 产品的 4 条重构原则。"
+    },
+    {
       "slug": "2026-12-20-jepa-solved-or-not",
       "date": "2026-12-20",
       "author": "瑞哥观势",

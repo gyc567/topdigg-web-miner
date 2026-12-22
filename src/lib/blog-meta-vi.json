@@ -20,6 +20,24 @@
       "description": "Trên WeChat Channels (视频号) gần đây xuất hiện một hình thức bán hàng mới: một người ngoài hành tinh cãi nhau với một người Trái Đất, cãi qua cãi lại thì hàng đã bán xong. Bài viết này sắp xếp Skill alien-commerce do @EricBlock2100 công khai thành một hướng dẫn cho người chưa có kinh nghiệm: phân tích từng đoạn cấu trúc 6 phần của video mẫu 49 giây (sản phẩm mãi đến giây thứ 26, tức 53% thời lượng, mới xuất hiện), đưa ra bộ lọc chọn sản phẩm 5 tiêu chí, cách cài bằng một câu prompt, prompt ảnh ba góc nhìn nhân vật, mẫu kịch bản thoại 49 giây, tiền tố phong cách, quy trình tạo video bằng LibTV / Jimeng (即梦), tái sử dụng giọng nói, bộ ba việc khi dựng và đăng, cùng ba chỉ số để đánh giá lại, kèm ví dụ chạy thật với chổi phủi bụi tĩnh điện và góc nhìn của chủ doanh nghiệp về chi phí, thời điểm và rủi ro. Các con số doanh số và chi phí trong bài đều là tác giả tự công bố hoặc được thuật lại, chưa được kiểm chứng độc lập."
     },
     {
+      "slug": "2026-12-22-super-input-minimal-output-ai-apps",
+      "date": "2026-12-22",
+      "author": "瑞哥观势",
+      "tags": [
+        "Super Input",
+        "AI Super Apps",
+        "AI Agent",
+        "Theory of Mind",
+        "Product Design",
+        "Indie Builders"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Đừng đua 'một câu lệnh tạo tất cả' nữa: Vì sao siêu ứng dụng AI thế hệ tiếp theo thắng nhờ 'Super Input, Minimal Output'?",
+      "description": "Khi mô hình nền tảng kéo Output thuần túy vào vòng xoáy giảm phát, hào lũy thật sự của tầng ứng dụng AI đang dịch chuyển từ Output sang Input. Lấy cảm hứng từ bài viết của Yusen DAI (@yusen), bài phân tích từ góc nhìn thực chiến AI Builder mổ xẻ Chú ý thông minh thời gian thực liên tục, Nhu cầu tiềm ẩn chưa từng được gọi tên, Góc nhìn ngôi thứ ba vs Thuyết tâm trí ngôi thứ nhất, tín hiệu im lặng và 4 nguyên tắc tái thiết kế sản phẩm AI."
+    },
+    {
       "slug": "2026-12-20-jepa-solved-or-not",
       "date": "2026-12-20",
       "author": "瑞哥观势",
