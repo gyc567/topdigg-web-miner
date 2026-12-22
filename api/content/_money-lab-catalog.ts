@@ -1,5 +1,6 @@
 /**
  * GET /api/content/money-lab — gated catalog metadata (no bodies).
+ * Underscore prefix keeps this helper off Vercel's serverless function count.
  * 401 anonymous · 403 no column access · 200 { posts }
  */
 import { auth } from "../../src/lib/auth.js";
@@ -7,6 +8,8 @@ import { fromNodeHeaders } from "better-auth/node";
 import { checkMoneyLabColumnAccess } from "../../src/lib/membership/access/entitlement.js";
 
 type CatalogPost = Record<string, unknown> & { slug: string; content?: unknown };
+
+export const MONEY_LAB_CATALOG_SLUG = "__catalog__";
 
 export async function serveMoneyLabCatalog(req: any, res: any, posts: CatalogPost[]) {
   if (req.method !== "GET") {

@@ -17,7 +17,7 @@ vi.mock("../../src/lib/membership/access/entitlement.js", () => ({
   checkMoneyLabColumnAccess: checkColumn,
 }));
 
-import { serveMoneyLabCatalog } from "./serve-money-lab-catalog";
+import { serveMoneyLabCatalog } from "./_money-lab-catalog";
 
 function mockRes() {
   const res = {
@@ -42,6 +42,12 @@ describe("serveMoneyLabCatalog", () => {
   beforeEach(() => {
     getSession.mockReset();
     checkColumn.mockReset();
+  });
+
+  it("rejects non-GET requests", async () => {
+    const res = mockRes();
+    await serveMoneyLabCatalog({ method: "POST", headers: {} }, res, posts);
+    expect(res.statusCode).toBe(405);
   });
 
   it("returns 401 for anonymous readers", async () => {
