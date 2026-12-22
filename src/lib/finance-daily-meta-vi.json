@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-23-finance-daily",
+      "date": "2026-12-23",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2026-12-23",
+      "description": "Chứng khoán Mỹ đóng cửa giảm nhẹ ngày 12 tháng 22, Dow 49781.23 (-0.04%), S&P 500 7318.07 (-0.42%), Nasdaq 24745.98 (-1.08%); S&P hạ tín năng tín dụng của Nvidia (khả năng vi phạm kiểm soát xuất khẩu tiềm ẩn và thiếu giám sát ban lãnh đạo), NVDA giảm 4.60% trong một phiên xuống 134.93 USD. Cổ phiếu tăng trưởng Trung Quốc bị bán tháo mạnh, ChiNext 2284.84 (-3.40%), STAR 50 1280.35 (-3.73%), trong khi Hang Seng của Hồng Kông ngược lên tăng 0.95%. Vàng giảm 2.02% xuống 3599.81 USD/ounce, bạc giảm 4.33%, dầu thô Brent tăng lên 91.43 USD. Federal Reserve ngày 9 tháng 12 nhất trí tăng 25 điểm cơ bản lên 4.00%–4.25%, Ngân hàng Trung ương châu Âu ngày 17 tháng 12 tăng 25 điểm cơ bản cho cả ba lãi suất chủ chốt, LPR tháng 12 của Trung Quốc giữ nguyên kỳ hạn 1 năm 3.0% và trên 5 năm 3.5%; Thượng viện Mỹ sẽ triệu hồi Bộ trưởng Quốc phòng về cuộc chiến tranh Iran, Nhật Bản thông qua bộ ba tài liệu an ninh mới và nâng chi phí quốc phòng lên 66.3 nghìn tỷ yen. EUR/USD 1.0702 (+0.20%), USD/JPY 161.67, nhân dân tệ ngoại hối 6.7109.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-22-finance-daily",
       "date": "2026-12-22",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hằng ngày | 2026-11-23",
       "description": "Vàng và bạc lập đỉnh mới trong khi cổ phiếu công nghệ Mỹ sụp đổ: NVDA giảm 14,01% và TSLA giảm 7,64% trong một phiên. Biên bản FOMC tháng 10 cho thấy gần như toàn bộ ủy viên nghiêng về tiếp tục tăng lãi suất, bà Lagarde của ECB tuyên bố sẽ từ chức sớm, và Hội đồng Thương mại Trung-Mỹ đã họp video lần đầu ngày 13/11 để thúc đẩy khoản giảm thuế đối ứng 300 tỷ USD. Thị trường đang đánh cược lạm phát và lãi suất tăng, không phải cứu hộ.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-22-finance-daily",
-      "date": "2026-11-22",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hàng ngày | 2026-11-22",
-      "description": "Cuối tuần đóng cửa, số liệu là giá đóng cửa thứ Sáu ngày 20/11: nhân dân tệ trong nước tăng 0.40% lên 6.6942, nhân dân tệ ngoại hối ở 6.6748; ba chỉ số A-share giảm mạnh trên sàn thanh khoản, tỷ lệ tăng/giảm là 313 trên 5236; NVIDIA mất hơn 43% trong một tuần, từ 222 USD xuống 125.53 USD, vàng phá vỡ liên tiếp bốn mốc tròn 3600, bạc giảm 9.32% trong một phiên; biên bản Fed cho thấy lần tăng tiếp theo có thể vượt 25 điểm cơ bản, LPR giữ nguyên 18 tháng liên tiếp, EU chuyển sang cơ chế cam kết giá cho xe điện Trung Quốc, Iran và Oman thống nhất tuyến hàng hải mới tại eo Hormuz.",
       "source": {
         "original": {
           "name": "瑞哥观势",

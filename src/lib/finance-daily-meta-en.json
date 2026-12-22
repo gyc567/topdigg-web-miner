@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-23-finance-daily",
+      "date": "2026-12-23",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-23",
+      "description": "US stocks closed slightly lower on December 22, with the Dow Jones at 49781.23 (-0.04%), the S&P 500 at 7318.07 (-0.42%) and the Nasdaq at 24745.98 (-1.08%); S&P cut NVIDIA's credit rating (potential export control violations and a lack of executive oversight), and NVDA fell 4.60% in a single session to 134.93 USD. A-share growth stocks were crushed, with the ChiNext Index at 2284.84 (-3.40%) and the STAR 50 Index at 1280.35 (-3.73%), while the Hong Kong Hang Seng Index bucked the trend and rose 0.95% to 22214.80. Gold fell 2.02% to 3599.81 USD/oz, silver dropped 4.33%, and Brent crude rose to 91.43 USD. The Federal Reserve hiked by 25 basis points on December 9 in a unanimous vote, taking the target range to 4.00%–4.25%; the European Central Bank raised each of its three key rates by 25 basis points on December 17; China's December LPR was held at 3.0% for the 1-year tenor and 3.5% for over-5-year tenors; the US Senate will subpoena the defense secretary over the Iran war, and Japan adopted new security documents with defense spending raised to 66.3 trillion yen. EUR/USD 1.0702 (+0.20%), USD/JPY 161.67, offshore yuan 6.7109.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-22-finance-daily",
       "date": "2026-12-22",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-23",
       "description": "Gold and silver hit new highs while US tech stocks collapsed: NVDA fell 14.01% and TSLA 7.64% in one session. Fed October minutes show nearly all officials leaning toward further rate hikes, ECB's Lagarde announced early departure, and the China-US Trade Council held its first video meeting on Nov 13 to advance the 30-billion-for-30-billion reciprocal tariff cut. Markets are trading inflation and rate hikes, not a bail-out.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-22-finance-daily",
-      "date": "2026-11-22",
-      "author": "瑞哥观势",
-      "tags": [
-        "Financial Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Financial Brief"
-      ],
-      "title": "Daily Financial Brief | 2026-11-22",
-      "description": "Markets are closed for the weekend, with prices at Friday Nov 20 closes: the onshore yuan rose 0.40% to 6.6942 and the offshore yuan to 6.6748; China's three main indices sold off hard on heavy volume with a 313-to-5236 advance-decline ratio; NVIDIA fell more than 43% in a week from $222 to $125.53; gold broke through four round-number levels while silver fell 9.32% in a day; Fed minutes hint the next hike could exceed 25bp; China's LPR has been frozen for 18 months; the EU has switched its EV case to a price-undertaking mechanism; and Iran and Oman have agreed on new Hormuz shipping coordinates.",
       "source": {
         "original": {
           "name": "瑞哥观势",

@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-23-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-23",
+        "ja": "デイリー金融ブリーフ | 2026-12-23",
+        "vi": "Bản tin tài chính hằng ngày | 2026-12-23",
+        "zh-Hans": "每日财经简报 | 2026-12-23",
+        "zh-Hant": "每日財經簡報 | 2026-12-23"
+      },
+      "description": {
+        "en": "US stocks closed slightly lower on December 22, with the Dow Jones at 49781.23 (-0.04%), the S&P 500 at 7318.07 (-0.42%) and the Nasdaq at 24745.98 (-1.08%); S&P cut NVIDIA's credit rating (potential export control violations and a lack of executive oversight), and NVDA fell 4.60% in a single session to 134.93 USD. A-share growth stocks were crushed, with the ChiNext Index at 2284.84 (-3.40%) and the STAR 50 Index at 1280.35 (-3.73%), while the Hong Kong Hang Seng Index bucked the trend and rose 0.95% to 22214.80. Gold fell 2.02% to 3599.81 USD/oz, silver dropped 4.33%, and Brent crude rose to 91.43 USD. The Federal Reserve hiked by 25 basis points on December 9 in a unanimous vote, taking the target range to 4.00%–4.25%; the European Central Bank raised each of its three key rates by 25 basis points on December 17; China's December LPR was held at 3.0% for the 1-year tenor and 3.5% for over-5-year tenors; the US Senate will subpoena the defense secretary over the Iran war, and Japan adopted new security documents with defense spending raised to 66.3 trillion yen. EUR/USD 1.0702 (+0.20%), USD/JPY 161.67, offshore yuan 6.7109.",
+        "ja": "米国株は12月22日に小幅安。ダウ 49781.23（-0.04%）、S&P500 7318.07（-0.42%）、ナスダック 24745.98（-1.08%）。S&PはNVIDIAの信用格付けを引き下げ、理由は潜在的な輸出規制違反と経営陣の監督欠如。NVDAは終日 4.60% 下落の134.93ドル。A株の成長株は重挫し、創業板指数 2284.84（-3.40%）、科創50指数 1280.35（-3.73%）。香港の恒生指数は 22214.80 と逆向きに 0.95% 上昇。金は 2.02% 下落の3599.81ドル/オンス、銀は 4.33% 下落、Brent原油は91.43ドルへ上昇。米連邦準備理事会（Fed）は12月9日に全員一致で25bp利上げ、4.00%–4.25%へ。欧州中央銀行（ECB）は12月17日に三つの主要金利を各25bp引き上げ。中国の12月LPRは1年期3.0%、5年期超3.5%で据え置き。米国上院はイラン戦争について国防長官を召喚、日本は新たな安全保障三文書を承認し防衛費を66.3兆円へ引き上げ。EUR/USD 1.0702（+0.20%）、USD/JPY 161.67、オフシュア人民元 6.7109。",
+        "vi": "Chứng khoán Mỹ đóng cửa giảm nhẹ ngày 12 tháng 22, Dow 49781.23 (-0.04%), S&P 500 7318.07 (-0.42%), Nasdaq 24745.98 (-1.08%); S&P hạ tín năng tín dụng của Nvidia (khả năng vi phạm kiểm soát xuất khẩu tiềm ẩn và thiếu giám sát ban lãnh đạo), NVDA giảm 4.60% trong một phiên xuống 134.93 USD. Cổ phiếu tăng trưởng Trung Quốc bị bán tháo mạnh, ChiNext 2284.84 (-3.40%), STAR 50 1280.35 (-3.73%), trong khi Hang Seng của Hồng Kông ngược lên tăng 0.95%. Vàng giảm 2.02% xuống 3599.81 USD/ounce, bạc giảm 4.33%, dầu thô Brent tăng lên 91.43 USD. Federal Reserve ngày 9 tháng 12 nhất trí tăng 25 điểm cơ bản lên 4.00%–4.25%, Ngân hàng Trung ương châu Âu ngày 17 tháng 12 tăng 25 điểm cơ bản cho cả ba lãi suất chủ chốt, LPR tháng 12 của Trung Quốc giữ nguyên kỳ hạn 1 năm 3.0% và trên 5 năm 3.5%; Thượng viện Mỹ sẽ triệu hồi Bộ trưởng Quốc phòng về cuộc chiến tranh Iran, Nhật Bản thông qua bộ ba tài liệu an ninh mới và nâng chi phí quốc phòng lên 66.3 nghìn tỷ yen. EUR/USD 1.0702 (+0.20%), USD/JPY 161.67, nhân dân tệ ngoại hối 6.7109.",
+        "zh-Hans": "美股 12 月 22 日小幅收跌，道指 49781.23（-0.04%）、标普 500 报 7318.07（-0.42%）、纳指 24745.98（-1.08%）；标普下调英伟达信用评级（潜在出口管制违规与高管监督缺位），NVDA 单日跌 4.60% 至 134.93 美元。A 股成长股重挫，创业板指 2284.84（-3.40%）、科创 50 指数 1280.35（-3.73%），港股恒生指数 22214.80 逆势涨 0.95%。黄金跌 2.02% 至 3599.81 美元/盎司、白银跌 4.33%，布伦特原油涨至 91.43 美元。美联储 12 月 9 日全票加息 25 个基点至 4.00%–4.25%，欧洲央行 12 月 17 日三大关键利率各上调 25 个基点，中国 12 月 LPR 维持 1 年期 3.0%、5 年期以上 3.5% 不变；美国参议院将就伊朗战争传唤国防部长，日本通过新版安保三文件、防卫开支提至 66.3 万亿日元。EUR/USD 1.0702（+0.20%）、USD/JPY 161.67，离岸人民币 6.7109。",
+        "zh-Hant": "美股 12 月 22 日小幅收跌，道指 49781.23（-0.04%）、標普 500 報 7318.07（-0.42%）、納指 24745.98（-1.08%）；標普下調英偉達信用評級（潛在出口管制違規與高管監督缺位），NVDA 單日跌 4.60% 至 134.93 美元。A 股成長股重挫，創業板指 2284.84（-3.40%）、科創 50 指數 1280.35（-3.73%），港股恆生指數 22214.80 逆勢漲 0.95%。黃金跌 2.02% 至 3599.81 美元/盎司、白銀跌 4.33%，布倫特原油漲至 91.43 美元。美聯儲 12 月 9 日全票加息 25 個基點至 4.00%–4.25%，歐洲央行 12 月 17 日三大關鍵利率各上調 25 個基點，中國 12 月 LPR 維持 1 年期 3.0%、5 年期以上 3.5% 不變；美國參議院將就伊朗戰爭傳喚國防部長，日本通過新版安保三文件、防衛開支提至 66.3 萬億日元。EUR/USD 1.0702（+0.20%）、USD/JPY 161.67，離岸人民幣 6.7109。"
+      },
+      "date": "2026-12-23",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-22-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-22",
