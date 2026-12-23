@@ -15,6 +15,7 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | AI Daily | https://topdigg.com/ai-daily | Daily AI industry news digest |
 | AI Products | https://topdigg.com/ai-products | Deep analyses of profitable AI products |
 | Blog | https://topdigg.com/blog | All articles |
+| Workflows | https://topdigg.com/workflows | Installable workflows sold separately from reading membership |
 | TK Bestseller Radar | https://topdigg.com/tk-radar | Daily TikTok Shop US bestseller radar |
 | Twitter Analytics | https://topdigg.com/twitter | In-depth Twitter account analysis reports |
 | Money Lab | https://topdigg.com/money-lab | Zero-barrier money-making case studies |
