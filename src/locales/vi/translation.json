@@ -16,7 +16,10 @@
     "latestAIProducts": "Phân tích sản phẩm AI mới nhất",
     "heroLogoAlt": "Logo mèo đầy đủ của TopDigg",
     "tkTitle": "Radar Bán Chạy TK",
-    "tkDesc": "Bảng xếp hạng TikTok Shop Mỹ cập nhật mỗi ngày: mặt hàng bán chạy, chủ đề dễ sao chép và lời thoại một chạm."
+    "tkDesc": "Bảng xếp hạng TikTok Shop Mỹ cập nhật mỗi ngày: mặt hàng bán chạy, chủ đề dễ sao chép và lời thoại một chạm.",
+    "workflowTitle": "Quy trình",
+    "workflowDesc": "Bài viết miễn phí giải thích cách làm. Gói quy trình bán riêng và không nằm trong gói đọc.",
+    "workflowCta": "Xem quy trình"
   },
   "blog": {
     "indexTitle": "Blog",
@@ -77,7 +80,7 @@
       "h1": "Chính sách quyền riêng tư",
       "lastUpdated": "Cập nhật lần cuối: tháng 12 năm 2026",
       "collectTitle": "Thông tin chúng tôi thu thập",
-      "collectDesc": "TopDigg là nền tảng tổng hợp nội dung hiển thị thông tin công khai. Chúng tôi không yêu cầu đăng ký tài khoản và không chủ động thu thập thông tin cá nhân. Khi bạn truy cập trang web, chúng tôi có thể thu thập thông tin duyệt web cơ bản như địa chỉ IP, loại trình duyệt và trang đã truy cập, chỉ dùng cho phân tích và cải thiện trang web.",
+      "collectDesc": "TopDigg đăng bài viết công khai và bán gói đọc cùng quy trình làm việc. Cần có tài khoản để đăng nhập, thanh toán và lưu nội dung đã mua. Chúng tôi lưu email và thông tin tài khoản cần cho đăng nhập và thanh toán. Khi bạn truy cập, chúng tôi cũng có thể thu thập thông tin duyệt web cơ bản như địa chỉ IP, loại trình duyệt và trang đã xem, dùng cho phân tích và cải thiện trang.",
       "cookieTitle": "Sử dụng Cookie",
       "cookieDesc": "Chúng tôi sử dụng cookie để ghi nhớ tùy chọn ngôn ngữ của bạn. Tập lệnh quảng cáo hiển thị Google AdSense chỉ được tải sau khi đã cấu hình publisher ID. Khi quảng cáo được bật, Google có thể đặt cookie theo chính sách công nghệ quảng cáo của Google (https://policies.google.com/technologies/ads). Khi publisher ID để trống, trang này không tải tập lệnh quảng cáo.",
       "thirdTitle": "Liên kết bên thứ ba",
@@ -415,5 +418,44 @@
     "main": "Điều hướng chính",
     "language": "Chọn ngôn ngữ",
     "skip": "Chuyển đến nội dung chính"
+  },
+  "workflows": {
+    "seoTitle": "Quy trình",
+    "seoDesc": "Quy trình TopDigg có thể cài đặt. Xem trước miễn phí. Gói đầy đủ bán riêng.",
+    "title": "Quy trình",
+    "lead": "Bài viết vẫn miễn phí. Quy trình cài đặt đầy đủ được bán riêng. Gói đọc không mở quy trình.",
+    "price": "Mua đứt một gói: ${{usd}} hoặc ¥{{cny}}. Gồm 12 tháng cập nhật. Bản đã tải vẫn dùng được sau hạn đó.",
+    "rmbNote": "¥199 là giá niêm yết. Chưa xác minh kênh nhân dân tệ thì không hiện Alipay hay WeChat Pay.",
+    "membershipSeparate": "Gói tháng $9.90 và gói năm $89.90 vẫn chỉ mở Money Lab và AI Daily. Điểm và lời mời không mở quy trình.",
+    "empty": "Chưa có quy trình nào được niêm yết. Chỉ gói đã qua mẫu và kiểm tra đầu ra mới được đưa lên. Thư mục MIT công khai alien-commerce không phải gói trả phí.",
+    "rulesTitle": "Quy tắc mua",
+    "loginRule": "Đăng nhập trước khi thanh toán. Khoản thanh toán gắn với tài khoản đó.",
+    "refundRule": "Lần mua đầu được hoàn trong 7 ngày chỉ khi chưa tải gói và chưa hiện gói đầy đủ. Sau khi tải, đổi ý không được hoàn. Lỗi và trừ tiền trùng có thể được xem xét.",
+    "licenseRule": "Gói đã mua được dùng để làm ảnh hoặc video thương mại. Không được bán lại hoặc chia sẻ chính gói đó.",
+    "outputRule": "Khi công cụ đã nêu sẵn sàng, cam kết là tệp ảnh hoặc video. Nếu thiếu công cụ, quy trình dừng và nói rõ thiếu gì. TopDigg không chạy hộ và không trả phí công cụ.",
+    "purchaseClosed": "Việc mua quy trình hiện đang đóng.",
+    "buyDisabled": "Chưa thể mua",
+    "block": {
+      "no_accepted_workflow": "Chưa có quy trình nào qua kiểm tra mẫu và đầu ra.",
+      "checkout_not_verified": "Thanh toán quy trình thật chưa được xác minh, nên không tạo phiên thanh toán."
+    },
+    "missingTitle": "Quy trình chưa được niêm yết",
+    "missingDesc": "Quy trình này không có trên kệ. Ứng viên chưa đạt không được bán.",
+    "back": "Quay lại quy trình",
+    "previewTitle": "Xem trước",
+    "tools": "Công cụ cần có: {{tools}}",
+    "buyerPaysTools": "Người mua tự trả phí tạo nội dung. Đừng gửi khóa công cụ cho TopDigg.",
+    "installLink": "Hướng dẫn cài đặt",
+    "installTitle": "Cài đặt quy trình",
+    "installLead": "Sau khi mua, tải gói và đặt thư mục Skill vào thư mục kỹ năng của công cụ.",
+    "installLogin": "Đăng nhập để xem quyền cài đặt của tài khoản này.",
+    "installLocked": "Tài khoản này không có gói đã phát hành để cài. Việc mua đang đóng.",
+    "installStep1": "Đăng nhập và tải gói đã mua.",
+    "installStep2": "Giải nén thư mục Skill vào thư mục kỹ năng của công cụ.",
+    "installStep3": "Chạy quy trình. Nếu thiếu công cụ đã nêu, nó dừng và báo chỗ thiếu.",
+    "accountTitle": "Quy trình đã mua",
+    "accountEmpty": "Tài khoản này chưa mua quy trình.",
+    "updatesUntil": "Cập nhật đến {{date}}",
+    "checkoutNote": "Trang này chỉ thanh toán gói đọc. Mua đứt quy trình là mặt hàng khác và hiện đang đóng."
   }
 }

@@ -5,6 +5,7 @@ export const CONTENT_NAV_HREFS = [
   "/ai-daily",
   "/ai-products",
   "/blog",
+  "/workflows",
   "/tk-radar",
   "/twitter",
   "/money-lab",

@@ -138,6 +138,16 @@ export const siteConfig = {
       },
       {
         label: {
+          "zh-Hans": "工作流",
+          "zh-Hant": "工作流",
+          "en": "Workflows",
+          "ja": "ワークフロー",
+          "vi": "Quy trình"
+        },
+        href: "/workflows"
+      },
+      {
+        label: {
           "zh-Hans": "TK 爆款雷达",
           "zh-Hant": "TK 爆款雷達",
           "en": "TK Bestseller Radar",

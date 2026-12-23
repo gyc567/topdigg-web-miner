@@ -27,6 +27,25 @@ export const contentUnlock = pgTable(
   ],
 );
 
+/** One workflow buyout. Reading membership does not write this row. */
+export const workflowPurchase = pgTable(
+  "workflow_purchase",
+  {
+    id: text("id").primaryKey(),
+    userId: text("user_id")
+      .notNull()
+      .references(() => user.id, { onDelete: "cascade" }),
+    workflowSlug: text("workflow_slug").notNull(),
+    purchasedAt: timestamp("purchased_at").defaultNow().notNull(),
+    updatesUntil: timestamp("updates_until").notNull(),
+    downloadedAt: timestamp("downloaded_at"),
+    refundedAt: timestamp("refunded_at"),
+  },
+  (table) => [
+    uniqueIndex("workflow_purchase_user_slug_idx").on(table.userId, table.workflowSlug),
+  ],
+);
+
 /** One invite code per user, plus the 7-day grant earned from verified invitees. */
 export const inviteProfile = pgTable("invite_profile", {
   userId: text("user_id")

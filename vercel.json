@@ -11,6 +11,10 @@
       "destination": "/api/content/money-lab/__catalog__"
     },
     {
+      "source": "/api/workflows",
+      "destination": "/api/account?workflow=1"
+    },
+    {
       "source": "/((?!api/.*|.*\\.[a-zA-Z0-9]{2,5}$).*)",
       "destination": "/index.html"
     }

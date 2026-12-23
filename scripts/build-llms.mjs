@@ -188,6 +188,7 @@ function buildLlmsTxt() {
         const descMap = {
           "/": "Discover Web Traffic & Business Opportunities",
           "/blog": "All articles",
+          "/workflows": "Installable workflows sold separately from reading membership",
           "/ai-products": "Deep analyses of profitable AI products",
           "/ai-daily": "Daily AI industry news digest",
           "/finance-daily": "Daily macro and cross-border finance briefing",

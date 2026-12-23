@@ -11,6 +11,7 @@
 - [AI 产品分析 多语言工作流](docs/ai-products-workflow.md) — 新增一篇产品拆解的 SOP：frontmatter 模板 + 翻译规范（数据字段跨 5 文件一致）+ 数据准确性巡检
 - [TK 爆款雷达每日数据更新](docs/tk-radar-daily-update.md) — 数据源在 VM 的 cron，自动更新/校验规则/过期告警/排障
 - [赚钱实验室会员锁](docs/money-lab-membership.md) — 详情上锁、单篇/积分/邀请权益与构建注意
+- [工作流商店](docs/workflow-store.md) — 首发货架、购买关闭原因、权益与阅读会员分离
 
 ## 优化方案
 

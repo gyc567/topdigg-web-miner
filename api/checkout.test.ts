@@ -82,6 +82,15 @@ describe("POST /api/checkout", () => {
     expect(createMock).not.toHaveBeenCalled();
   });
 
+  it("rejects a workflow plan without creating a payment session", async () => {
+    getSession.mockResolvedValue({ user });
+    const r = res();
+    await handler({ method: "POST", body: { plan: "workflow", workflow_slug: "alien-commerce" }, headers: {} }, r);
+    expect(r.statusCode).toBe(400);
+    expect(r.body).toEqual({ error: "Unknown plan" });
+    expect(createMock).not.toHaveBeenCalled();
+  });
+
   it("rejects a logged-out caller before creating a session", async () => {
     getSession.mockResolvedValue(null);
     const r = res();

@@ -117,6 +117,15 @@ const server = http.createServer(async (req, res) => {
     return;
   }
 
+  // --- Workflow download gate, rewritten onto the account function in production ---
+  if (url.startsWith("/api/workflows")) {
+    const slug = new URL(req.url ?? "", "http://127.0.0.1").searchParams.get("slug") ?? "";
+    req.query = { workflow: "1", slug };
+    try { await accountHandler(req, vresOf(res)); }
+    catch (e) { console.error("[dev-workflows]", e); if (!res.headersSent) res.writeHead(500, { "Content-Type": "application/json" }); res.end(JSON.stringify({ error: String(e?.message ?? e) })); }
+    return;
+  }
+
   // --- Account aggregation ---
   if (url.startsWith("/api/account")) {
     try { await accountHandler(req, vresOf(res)); } catch (e) { console.error(e); if(!res.headersSent){res.writeHead(500,{"Content-Type":"application/json"});} res.end(JSON.stringify({error:String(e?.message??e)})); }

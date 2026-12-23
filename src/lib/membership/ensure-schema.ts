@@ -24,6 +24,17 @@ const STATEMENTS = [
   `CREATE UNIQUE INDEX IF NOT EXISTS content_unlock_user_section_slug_idx
     ON content_unlock (user_id, section, content_slug)`,
   `DROP INDEX IF EXISTS content_unlock_user_slug_idx`,
+  `CREATE TABLE IF NOT EXISTS workflow_purchase (
+    id TEXT PRIMARY KEY,
+    user_id TEXT NOT NULL REFERENCES "user"(id) ON DELETE CASCADE,
+    workflow_slug TEXT NOT NULL,
+    purchased_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    updates_until TIMESTAMPTZ NOT NULL,
+    downloaded_at TIMESTAMPTZ,
+    refunded_at TIMESTAMPTZ
+  )`,
+  `CREATE UNIQUE INDEX IF NOT EXISTS workflow_purchase_user_slug_idx
+    ON workflow_purchase (user_id, workflow_slug)`,
 ];
 
 export function ensureMembershipSchema(): Promise<void> {

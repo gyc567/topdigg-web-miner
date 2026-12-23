@@ -82,6 +82,10 @@ async function fulfil(event: any): Promise<void> {
         `[dodo-webhook] payment.succeeded — grant one-time access to ${customerEmail} (payment ${data.payment_id}, plan ${plan})`,
       );
       await persistSinglePurchase(event);
+      {
+        const { persistWorkflowPurchase } = await import("../../src/lib/workflows/server/fulfill.js");
+        await persistWorkflowPurchase(event);
+      }
       break;
     case "subscription.active":
       console.log(

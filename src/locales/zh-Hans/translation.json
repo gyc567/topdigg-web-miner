@@ -16,7 +16,10 @@
     "latestAIProducts": "最新 AI 产品分析",
     "heroLogoAlt": "TopDigg 完整猫标",
     "tkTitle": "TK 爆款雷达",
-    "tkDesc": "每天更新的 TikTok Shop 美国店畅销榜：今日最畅销、可复制题材与一键文案。"
+    "tkDesc": "每天更新的 TikTok Shop 美国店畅销榜：今日最畅销、可复制题材与一键文案。",
+    "workflowTitle": "工作流",
+    "workflowDesc": "文章免费讲方法。完整工作流单独购买，阅读会员不包含工作流。",
+    "workflowCta": "查看工作流"
   },
   "blog": {
     "indexTitle": "博客",
@@ -95,7 +98,7 @@
       "h1": "隐私政策",
       "lastUpdated": "最后更新：2026年12月",
       "collectTitle": "我们收集什么信息",
-      "collectDesc": "TopDigg 是一个内容聚合平台，主要展示公开可获取的信息。我们不要求用户注册账号，也不主动收集个人信息。当您访问我们的网站时，我们可能会收集基本的浏览信息，如 IP 地址、浏览器类型和访问页面，这些信息仅用于网站分析和改进。",
+      "collectDesc": "TopDigg 发布公开文章，并出售阅读会员和工作流。登录、付款和保存已购内容需要账号。我们会保存登录和结算所需的邮箱与账号信息。访问网站时，我们也可能收集 IP 地址、浏览器类型和访问页面等基本浏览信息，用于网站分析和改进。",
       "cookieTitle": "Cookie 使用",
       "cookieDesc": "我们使用 Cookie 来记住您的语言偏好设置（如您选择的站点语言）。Google AdSense 展示广告脚本仅在配置了发布商 ID 后加载；启用后，Google 可能按其广告技术政策（https://policies.google.com/technologies/ads）设置 Cookie。未配置发布商 ID 时，本站不加载广告脚本。",
       "thirdTitle": "第三方链接",
@@ -415,5 +418,44 @@
     "main": "主导航",
     "language": "选择语言",
     "skip": "跳到主要内容"
+  },
+  "workflows": {
+    "seoTitle": "工作流",
+    "seoDesc": "可安装的 TopDigg 工作流。预览免费，完整包单独购买。",
+    "title": "工作流",
+    "lead": "文章继续免费。完整可安装工作流单独出售。阅读会员不能打开工作流。",
+    "price": "单品买断：${{usd}} 或 ¥{{cny}}。含 12 个月更新。更新期结束后，已下载版本仍可继续使用。",
+    "rmbNote": "¥199 是标价。人民币支付通道核实前，结账不提供支付宝或微信支付。",
+    "membershipSeparate": "月付会员 $9.90、年付会员 $89.90 仍只打开赚钱实验室和 AI Daily。积分和邀请不能打开工作流。",
+    "empty": "目前没有上架的工作流。只有通过样片和出片验收的包才会列出。公开的 MIT alien-commerce 目录不是付费包。",
+    "rulesTitle": "购买规则",
+    "loginRule": "先登录再付款。付款记到该账号。",
+    "refundRule": "首次购买后 7 天内，且安装包未下载、完整包未展示，可退款。下载后改变主意不退。故障和重复扣款可人工审核。",
+    "licenseRule": "已购工作流可用于制作可商用的图片或视频。工作流包本身不可转售或分享。",
+    "outputRule": "在写明的工具可用时，承诺交出图片或视频文件。缺少工具时，工作流停下来并说明缺什么。TopDigg 不代跑生成，也不代付工具费用。",
+    "purchaseClosed": "工作流购买目前关闭。",
+    "buyDisabled": "暂不可购买",
+    "block": {
+      "no_accepted_workflow": "还没有工作流通过样片和出片验收。",
+      "checkout_not_verified": "工作流真实结账尚未核实，因此不会创建付款会话。"
+    },
+    "missingTitle": "工作流未上架",
+    "missingDesc": "这个工作流不在货架上。未通过验收的候选不会出售。",
+    "back": "返回工作流",
+    "previewTitle": "预览",
+    "tools": "所需工具：{{tools}}",
+    "buyerPaysTools": "生成费用由买家承担。不要把工具密钥交给 TopDigg。",
+    "installLink": "安装说明",
+    "installTitle": "安装工作流",
+    "installLead": "购买后下载安装包，并把 Skill 文件夹放进工具的技能目录。",
+    "installLogin": "登录后才能查看这个账号的安装权限。",
+    "installLocked": "这个账号没有可安装的已发布工作流包。购买目前关闭。",
+    "installStep1": "登录并下载已购安装包。",
+    "installStep2": "把 Skill 文件夹解压到工具的技能目录。",
+    "installStep3": "运行工作流。若缺少写明的工具，它会停下来并说明缺口。",
+    "accountTitle": "已购工作流",
+    "accountEmpty": "这个账号还没有购买工作流。",
+    "updatesUntil": "更新截止 {{date}}",
+    "checkoutNote": "这里只结账阅读会员。工作流买断是另一笔商品，目前关闭。"
   }
 }
