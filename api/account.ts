@@ -28,6 +28,13 @@ async function getSessionUser(req: any): Promise<SessionUser | null> {
 }
 
 export default async function handler(req: any, res: any) {
+  // /api/workflows is rewritten here so Hobby stays within 12 functions.
+  if (req.query?.workflow === "1") {
+    const { default: downloadWorkflow } = await import("../src/lib/workflows/server/download.js");
+    await downloadWorkflow(req, res);
+    return;
+  }
+
   if (req.method !== "GET") {
     res.status(405).json({ error: "Method not allowed" });
     return;

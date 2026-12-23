@@ -1,6 +1,6 @@
 /** Persist a workflow buyout from a verified payment. Does not open checkout. */
-import { workflowPurchaseFromPayment } from "../src/lib/workflows/purchase-record.js";
-import { updatesUntilFrom } from "../src/lib/workflows/entitlement.js";
+import { workflowPurchaseFromPayment } from "../purchase-record.js";
+import { updatesUntilFrom } from "../entitlement.js";
 
 export async function persistWorkflowPurchase(event: unknown): Promise<void> {
   const purchase = workflowPurchaseFromPayment(event as Parameters<typeof workflowPurchaseFromPayment>[0]);

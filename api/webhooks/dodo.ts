@@ -83,7 +83,7 @@ async function fulfil(event: any): Promise<void> {
       );
       await persistSinglePurchase(event);
       {
-        const { persistWorkflowPurchase } = await import("../workflow-fulfill.js");
+        const { persistWorkflowPurchase } = await import("../../src/lib/workflows/server/fulfill.js");
         await persistWorkflowPurchase(event);
       }
       break;

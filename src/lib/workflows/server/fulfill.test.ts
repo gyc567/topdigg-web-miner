@@ -8,7 +8,7 @@ vi.mock("@neondatabase/serverless", () => ({
   neon: () => sql,
 }));
 
-import { persistWorkflowPurchase } from "./workflow-fulfill";
+import { persistWorkflowPurchase } from "./fulfill";
 
 describe("persistWorkflowPurchase", () => {
   afterEach(() => {

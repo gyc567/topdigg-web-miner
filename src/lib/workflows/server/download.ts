@@ -1,16 +1,16 @@
 /**
  * GET /api/workflows?slug= — download gate for a purchased workflow pack.
- * First ship publishes no pack and does not create checkout sessions.
+ * Served through /api/account so the Hobby function count stays at 12.
  */
 import { fromNodeHeaders } from "better-auth/node";
 import { and, eq } from "drizzle-orm";
-import { auth } from "../src/lib/auth.js";
-import { db } from "../src/lib/db.js";
-import { workflowPurchase } from "../src/db/app-schema.js";
-import { listedWorkflow } from "../src/lib/workflows/catalog.js";
-import { canDownloadWorkflowPack } from "../src/lib/workflows/entitlement.js";
-import { workflowPurchaseGate } from "../src/lib/workflows/purchase-gate.js";
-import { ensureMembershipSchema } from "../src/lib/membership/ensure-schema.js";
+import { auth } from "../../auth.js";
+import { db } from "../../db.js";
+import { workflowPurchase } from "../../../db/app-schema.js";
+import { listedWorkflow } from "../catalog.js";
+import { canDownloadWorkflowPack } from "../entitlement.js";
+import { workflowPurchaseGate } from "../purchase-gate.js";
+import { ensureMembershipSchema } from "../../membership/ensure-schema.js";
 
 type SessionUser = { id: string };
 
@@ -25,7 +25,7 @@ type WorkflowResponse = {
   json: (payload: unknown) => void;
 };
 
-export default async function handler(
+export default async function downloadWorkflow(
   req: { method?: string; query?: { slug?: unknown }; headers?: Record<string, string | string[] | undefined> },
   res: WorkflowResponse,
 ) {

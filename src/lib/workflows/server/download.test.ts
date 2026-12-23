@@ -7,16 +7,16 @@ const { getSession, listedWorkflow, limit, ensureMembershipSchema } = vi.hoisted
   ensureMembershipSchema: vi.fn(),
 }));
 
-vi.mock("../src/lib/auth.js", () => ({
+vi.mock("../../auth.js", () => ({
   auth: { api: { getSession } },
 }));
 
-vi.mock("../src/lib/workflows/catalog.js", async (importOriginal) => {
-  const actual = await importOriginal<typeof import("../src/lib/workflows/catalog.js")>();
+vi.mock("../catalog.js", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("../catalog.js")>();
   return { ...actual, listedWorkflow };
 });
 
-vi.mock("../src/lib/db.js", () => ({
+vi.mock("../../db.js", () => ({
   db: {
     select: () => ({
       from: () => ({
@@ -26,11 +26,11 @@ vi.mock("../src/lib/db.js", () => ({
   },
 }));
 
-vi.mock("../src/lib/membership/ensure-schema.js", () => ({
+vi.mock("../../membership/ensure-schema.js", () => ({
   ensureMembershipSchema,
 }));
 
-import handler from "./workflows";
+import handler from "./download";
 
 function res() {
   return {
