@@ -22,6 +22,9 @@ const AIProductsIndex = lazy(() => import("./pages/AIProductsIndex"));
 const AIProductsPost = lazy(() => import("./pages/AIProductsPost"));
 const MoneyLabIndex = lazy(() => import("./pages/MoneyLabIndex"));
 const MoneyLabPost = lazy(() => import("./pages/MoneyLabPost"));
+const WorkflowIndex = lazy(() => import("./pages/workflows/WorkflowIndex"));
+const WorkflowPost = lazy(() => import("./pages/workflows/WorkflowPost"));
+const WorkflowInstall = lazy(() => import("./pages/workflows/WorkflowInstall"));
 const FinanceDailyIndex = lazy(() => import("./pages/FinanceDailyIndex"));
 const FinanceDailyPost = lazy(() => import("./pages/FinanceDailyPost"));
 const AuraWorkbench = lazy(() => import("./pages/AuraWorkbench"));
@@ -55,6 +58,9 @@ const App = () => (
               <Route path="/" element={<Index />} />
               <Route path="/blog" element={<BlogIndex />} />
               <Route path="/blog/:slug" element={<BlogPost />} />
+              <Route path="/workflows" element={<WorkflowIndex />} />
+              <Route path="/workflows/:slug" element={<WorkflowPost />} />
+              <Route path="/workflows/:slug/install" element={<WorkflowInstall />} />
               <Route path="/ai-daily" element={<AIDailyIndex />} />
               <Route path="/ai-daily/:slug" element={<AIDailyPost />} />
           <Route path="/ai-products" element={<AIProductsIndex />} />

@@ -9,7 +9,7 @@ import { auth } from "../src/lib/auth.js";
 import { fromNodeHeaders } from "better-auth/node";
 import { dodo, DODO_ENVIRONMENT } from "../src/lib/dodo.js";
 import { db } from "../src/lib/db.js";
-import { contentUnlock } from "../src/db/app-schema.js";
+import { contentUnlock, workflowPurchase } from "../src/db/app-schema.js";
 import { desc, eq } from "drizzle-orm";
 
 /** The Dodo plugin adds dodoCustomerId to the user row at runtime. */
@@ -51,6 +51,7 @@ export default async function handler(req: any, res: any) {
     subscriptions: [],
     credits: [],
     unlocks: [],
+    workflows: [],
   };
 
   // Unlocked content (purchase or credit redemption).
@@ -77,6 +78,33 @@ export default async function handler(req: any, res: any) {
     }));
   } catch (err: any) {
     console.error("[api/account] unlocks failed:", err?.message ?? err);
+  }
+
+  try {
+    const { ensureMembershipSchema } = await import("../src/lib/membership/ensure-schema.js");
+    await ensureMembershipSchema();
+    const rows = await db
+      .select({
+        id: workflowPurchase.id,
+        workflowSlug: workflowPurchase.workflowSlug,
+        purchasedAt: workflowPurchase.purchasedAt,
+        updatesUntil: workflowPurchase.updatesUntil,
+        downloadedAt: workflowPurchase.downloadedAt,
+        refundedAt: workflowPurchase.refundedAt,
+      })
+      .from(workflowPurchase)
+      .where(eq(workflowPurchase.userId, user.id))
+      .orderBy(desc(workflowPurchase.purchasedAt));
+    result.workflows = rows.map((row) => ({
+      id: row.id,
+      workflowSlug: row.workflowSlug,
+      purchasedAt: row.purchasedAt,
+      updatesUntil: row.updatesUntil,
+      downloadedAt: row.downloadedAt,
+      refundedAt: row.refundedAt,
+    }));
+  } catch (err: any) {
+    console.error("[api/account] workflows failed:", err?.message ?? err);
   }
 
   if (user.dodoCustomerId) {

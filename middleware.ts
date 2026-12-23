@@ -21,6 +21,7 @@ import { next } from "@vercel/functions";
 const VALID_ROUTES = new Set([
   "/",
   "/blog",
+  "/workflows",
   "/ai-daily",
   "/ai-products",
   "/finance-daily",

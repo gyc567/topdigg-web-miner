@@ -11,6 +11,7 @@ const BASE = 'https://topdigg.com';
 const staticRoutes = [
   { loc: '/', priority: '1.0' },
   { loc: '/blog', priority: '0.9' },
+  { loc: '/workflows', priority: '0.8' },
   { loc: '/ai-products', priority: '0.9' },
   { loc: '/ai-daily', priority: '0.8' },
   { loc: '/finance-daily', priority: '0.8' },

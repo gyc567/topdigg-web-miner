@@ -29,6 +29,7 @@ const projectRoot = path.join(__dirname, "..");
 const STATIC_PATHS = [
   "/",
   "/blog",
+  "/workflows",
   "/ai-products",
   "/ai-daily",
   "/finance-daily",

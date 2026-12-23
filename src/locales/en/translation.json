@@ -16,7 +16,10 @@
     "latestAIProducts": "Latest AI Products",
     "heroLogoAlt": "Full TopDigg cat logo",
     "tkTitle": "TK Bestseller Radar",
-    "tkDesc": "Daily TikTok Shop US bestsellers: today’s top sellers, copyable angles, and one-click copy."
+    "tkDesc": "Daily TikTok Shop US bestsellers: today’s top sellers, copyable angles, and one-click copy.",
+    "workflowTitle": "Workflows",
+    "workflowDesc": "Free articles explain the method. A workflow pack is a separate purchase, and reading membership does not include it.",
+    "workflowCta": "See workflows"
   },
   "blog": {
     "indexTitle": "Blog",
@@ -77,7 +80,7 @@
       "h1": "Privacy Policy",
       "lastUpdated": "Last updated: December 2026",
       "collectTitle": "What Information We Collect",
-      "collectDesc": "TopDigg is a content aggregation platform that surfaces publicly available information. We do not require user registration or actively collect personal information. When you visit our site, we may collect basic browsing information such as IP address, browser type, and pages visited, used solely for site analytics and improvement.",
+      "collectDesc": "TopDigg publishes public articles and sells reading membership and workflow packs. An account is required to sign in, pay, and keep purchases. We store the email and account details needed for login and billing. When you visit the site, we may also collect basic browsing information such as IP address, browser type, and pages visited, used for site analytics and improvement.",
       "cookieTitle": "Cookie Usage",
       "cookieDesc": "We use cookies to remember your language preference. The Google AdSense display-ad script loads only after a publisher ID is configured. When ads are enabled, Google may set cookies under its advertising policies (https://policies.google.com/technologies/ads). When the publisher ID is empty, this site does not load an ad script.",
       "thirdTitle": "Third-Party Links",
@@ -415,5 +418,44 @@
     "main": "Main navigation",
     "language": "Select language",
     "skip": "Skip to main content"
+  },
+  "workflows": {
+    "seoTitle": "Workflows",
+    "seoDesc": "Installable TopDigg workflows. Preview stays free. The complete pack is a separate purchase.",
+    "title": "Workflows",
+    "lead": "Articles stay free. A complete installable workflow is sold on its own. Reading membership does not unlock a workflow.",
+    "price": "Single buyout: ${{usd}} or ¥{{cny}}. Includes 12 months of updates. A downloaded version stays usable after that window.",
+    "rmbNote": "¥199 is the list price. Checkout does not offer Alipay or WeChat Pay until that channel is verified.",
+    "membershipSeparate": "Monthly membership $9.90 and yearly membership $89.90 still cover Money Lab and AI Daily only. Credits and invites do not open a workflow.",
+    "empty": "No workflow is listed yet. A pack is listed only after a sample and an output check. The public MIT alien-commerce folder is not the paid pack.",
+    "rulesTitle": "Purchase rules",
+    "loginRule": "Sign in before paying. Payment is attached to that account.",
+    "refundRule": "A first purchase can be refunded within 7 days only if the pack has not been downloaded or the full pack has not been shown. After download, a change of mind is not refunded. Faults and duplicate charges can be reviewed.",
+    "licenseRule": "A purchased pack may be used to make commercial images or videos. The pack itself may not be resold or shared.",
+    "outputRule": "The promise is an image or video file when the named tools are available. If those tools are missing, the workflow stops and says what is missing. TopDigg does not run generation or pay tool fees.",
+    "purchaseClosed": "Workflow purchase is closed.",
+    "buyDisabled": "Purchase unavailable",
+    "block": {
+      "no_accepted_workflow": "No workflow has passed the sample and output checks.",
+      "checkout_not_verified": "A live workflow checkout has not been verified, so no payment session is created."
+    },
+    "missingTitle": "Workflow not listed",
+    "missingDesc": "This workflow is not on the shelf. Unaccepted candidates are not sold.",
+    "back": "Back to workflows",
+    "previewTitle": "Preview",
+    "tools": "Required tools: {{tools}}",
+    "buyerPaysTools": "Generation fees are paid by the buyer. Do not send tool keys to TopDigg.",
+    "installLink": "Install instructions",
+    "installTitle": "Install a workflow",
+    "installLead": "After purchase, download the pack and place the Skill folder in your tool's skill directory.",
+    "installLogin": "Sign in to see install access for this account.",
+    "installLocked": "This account does not have a published pack to install. Purchase is closed.",
+    "installStep1": "Sign in and download the purchased pack.",
+    "installStep2": "Unpack the Skill folder into the tool's skill directory.",
+    "installStep3": "Run the workflow. If a named tool is missing, it stops and reports the gap.",
+    "accountTitle": "Purchased workflows",
+    "accountEmpty": "No workflow purchase on this account.",
+    "updatesUntil": "Updates until {{date}}",
+    "checkoutNote": "This checkout is for reading membership only. Workflow buyout is separate and currently closed."
   }
 }

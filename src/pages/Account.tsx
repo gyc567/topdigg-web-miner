@@ -6,12 +6,14 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { useSession, authClient } from "@/lib/auth-client";
 import { InvitePanel } from "@/components/paywall/InvitePanel";
+import { AccountWorkflows, type AccountWorkflow } from "@/components/workflows/AccountWorkflows";
 
 type AccountData = {
   user: { email: string; name: string; dodoCustomerId: string | null; emailVerified?: boolean };
   subscriptions: Array<{ subscriptionId: string; status: string; nextBillingDate?: string; amount?: number; currency?: string }>;
   credits: Array<{ creditEntitlementId: string; name?: string; balance?: string }>;
   unlocks: Array<{ id: string; section: string; contentSlug: string; source: string; creditsSpent: number; createdAt: string }>;
+  workflows?: AccountWorkflow[];
   creditsStale?: boolean;
 };
 
@@ -144,6 +146,8 @@ export default function Account() {
           </ul>
         </div>
       )}
+
+      <AccountWorkflows items={data?.workflows ?? []} />
 
       <InvitePanel />
 

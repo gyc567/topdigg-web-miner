@@ -24,7 +24,7 @@ const Index = () => {
   // A single homepage face takes precedence over the many site-wide CJK ranges.
   // Only public display text belongs in the Google Fonts URL.
   const displayText = [
-    "TopDigg", t("home.heroTitle"), t("home.tkTitle"), t("home.latest"),
+    "TopDigg", t("home.heroTitle"), t("home.tkTitle"), t("home.workflowTitle"), t("home.latest"),
     t("home.latestAIProducts"), t("footer.aboutAuthor"),
     ...latest.map(post => post.title), ...latestProducts.map(post => post.title),
   ].join("");
@@ -83,6 +83,16 @@ const Index = () => {
           <p className="text-sm text-muted-foreground mb-4">{t("home.tkDesc")}</p>
           <Link to="/tk-radar" className="mt-4 inline-flex text-sm text-[hsl(28_55%_28%)] hover:underline">
             {t("common.viewAll")}
+          </Link>
+        </article>
+      </section>
+
+      <section className="mt-12">
+        <article className="warm-card p-6">
+          <h2 className="text-xl mb-2">{t("home.workflowTitle")}</h2>
+          <p className="text-sm text-muted-foreground mb-4">{t("home.workflowDesc")}</p>
+          <Link to="/workflows" className="inline-flex text-sm text-[hsl(28_55%_28%)] hover:underline">
+            {t("home.workflowCta")}
           </Link>
         </article>
       </section>

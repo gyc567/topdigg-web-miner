@@ -96,6 +96,8 @@ export default function DodoCheckout() {
         </div>
       )}
 
+      <p className="mb-4 text-sm text-muted-foreground">{t("workflows.checkoutNote")}</p>
+
       <div className="flex flex-wrap gap-3">
         <select
           value={plan}
