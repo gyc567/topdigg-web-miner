@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-24-finance-daily",
+      "date": "2026-12-24",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2026-12-24",
+      "description": "Phố Wall hồi phục ngày 23 tháng 12, Nvidia tăng 4.36% lên 140.81 USD, Apple 342.43 USD (+0.26%), Tesla 394.02 USD (+0.47%); cổ phiếu tăng trưởng tại A-share tiếp tục điều chỉnh, chỉ số ChiNext 2227.33 (-2.52%), chỉ số STAR 50 ở 1246.21 (-2.67%). Trump loại trừ khả năng tấn công Iran ngay lập tức, dầu WTI giảm 3.7% khi chốt phiên xuống 81.21 USD, vàng giao ngay 3621.62 USD/ounce, sau lần Fed tăng lãi suất trong tháng 12 thị trường đã định giá tới 88% cho một lần tăng tiếp vào tháng 1, lãi suất tiền gửi của ECB tăng lên 2.75%, LPR tháng 12 của Trung Quốc giữ nguyên liên tiếp lần thứ 19; thỏa thuận tạm dừng thương mại Mỹ - Trung được kéo dài thêm 6 tháng.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-23-finance-daily",
       "date": "2026-12-23",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hằng ngày | 2026-11-24",
       "description": "Hội đồng quản trị Nvidia nhất trí bầu lại Jensen Huang vào vị trí CEO chỉ 11 ngày sau khi ông từ chức, NVDA tăng 31.48% và Nasdaq bật 6.51%. Nhưng RSI chỉ 42.9 và giá vẫn nằm dưới đường trung bình 20/50 ngày, nên đây là nhịp hồi phục sau bán quá độ chứ không phải đảo chiều xu hướng. Biên bản tháng 10 của Fed cho thấy gần như toàn bộ ủy viên cho rằng cần tiếp tục tăng lãi suất, trong khi Bộ trưởng Tài chính Bessent cảnh báo việc siết quá mức có thể đe dọa nền kinh tế Mỹ, khiến cuộc họp tháng 12 trở thành mốc then chốt.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-23-finance-daily",
-      "date": "2026-11-23",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hằng ngày | 2026-11-23",
-      "description": "Vàng và bạc lập đỉnh mới trong khi cổ phiếu công nghệ Mỹ sụp đổ: NVDA giảm 14,01% và TSLA giảm 7,64% trong một phiên. Biên bản FOMC tháng 10 cho thấy gần như toàn bộ ủy viên nghiêng về tiếp tục tăng lãi suất, bà Lagarde của ECB tuyên bố sẽ từ chức sớm, và Hội đồng Thương mại Trung-Mỹ đã họp video lần đầu ngày 13/11 để thúc đẩy khoản giảm thuế đối ứng 300 tỷ USD. Thị trường đang đánh cược lạm phát và lãi suất tăng, không phải cứu hộ.",
       "source": {
         "original": {
           "name": "瑞哥观势",

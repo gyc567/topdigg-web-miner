@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-24-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-24",
+        "ja": "デイリー金融ブリーフ | 2026-12-24",
+        "vi": "Bản tin tài chính hằng ngày | 2026-12-24",
+        "zh-Hans": "每日财经简报 | 2026-12-24",
+        "zh-Hant": "每日財經簡報 | 2026-12-24"
+      },
+      "description": {
+        "en": "US stocks rebounded on December 23, with Nvidia up 4.36% to $140.81, Apple at $342.43 (+0.26%) and Tesla at $394.02 (+0.47%); A-share growth names kept correcting, with the ChiNext at 2227.33 (-2.52%) and the STAR 50 Index at 1246.21 (-2.67%). Trump ruled out immediate military action against Iran, WTI crude settled 3.7% lower at $81.21, spot gold stood at $3,621.62/oz, and after the Fed's December rate hike the market priced a January hike at as high as 88%; the ECB deposit rate rose to 2.75%, China's LPR was unchanged for the 19th consecutive month in December, and the China-US trade truce was extended by 6 months.",
+        "ja": "米国株は12月23日に反発し、NVIDIAは4.36%高の140.81ドル、Appleは342.43ドル（+0.26%）、Teslaは394.02ドル（+0.47%）。A株の成長株は調整が続き、創業板指数は2227.33（-2.52%）、科創50指数は1246.21（-2.67%）。トランプ大統領はイランへの即時攻撃を否定し、WTI原油は清算値で3.7%安の81.21ドル、金のスポットは3621.62ドル/オンス。米連邦準備理事会（Fed）が12月に利上げした後、市場は1月追加利上げを88%まで織り込んでいる。欧州中央銀行（ECB）の預金金利は2.75%へ上昇。中国の12月LPRは19カ月連続で据え置き。中米の貿易休戦は6カ月延長。",
+        "vi": "Phố Wall hồi phục ngày 23 tháng 12, Nvidia tăng 4.36% lên 140.81 USD, Apple 342.43 USD (+0.26%), Tesla 394.02 USD (+0.47%); cổ phiếu tăng trưởng tại A-share tiếp tục điều chỉnh, chỉ số ChiNext 2227.33 (-2.52%), chỉ số STAR 50 ở 1246.21 (-2.67%). Trump loại trừ khả năng tấn công Iran ngay lập tức, dầu WTI giảm 3.7% khi chốt phiên xuống 81.21 USD, vàng giao ngay 3621.62 USD/ounce, sau lần Fed tăng lãi suất trong tháng 12 thị trường đã định giá tới 88% cho một lần tăng tiếp vào tháng 1, lãi suất tiền gửi của ECB tăng lên 2.75%, LPR tháng 12 của Trung Quốc giữ nguyên liên tiếp lần thứ 19; thỏa thuận tạm dừng thương mại Mỹ - Trung được kéo dài thêm 6 tháng.",
+        "zh-Hans": "美股 12 月 23 日反弹，英伟达涨 4.36% 至 140.81 美元，苹果 342.43 美元（+0.26%），特斯拉 394.02 美元（+0.47%）；A 股成长股继续回调，创业板指 2227.33（-2.52%）、科创 50 指数 1246.21（-2.67%）。特朗普排除立即对伊朗动武，WTI 原油结算跌 3.7% 至 81.21 美元，黄金现货 3621.62 美元/盎司，美联储 12 月加息后市场对 1 月再加息定价高达 88%，欧洲央行存款利率升至 2.75%，中国 12 月 LPR 连续第 19 个月不变；中美贸易休战延长 6 个月。",
+        "zh-Hant": "美股 12 月 23 日反彈，英偉達漲 4.36% 至 140.81 美元，蘋果 342.43 美元（+0.26%），特斯拉 394.02 美元（+0.47%）；A 股成長股繼續回調，創業板指 2227.33（-2.52%）、科創 50 指數 1246.21（-2.67%）。特朗普排除立即對伊朗動武，WTI 原油結算跌 3.7% 至 81.21 美元，黃金現貨 3621.62 美元/盎司，美聯儲 12 月加息後市場對 1 月再加息定價高達 88%，歐洲央行存款利率升至 2.75%，中國 12 月 LPR 連續第 19 個月不變；中美貿易休戰延長 6 個月。"
+      },
+      "date": "2026-12-24",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥觀勢"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-23-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-23",

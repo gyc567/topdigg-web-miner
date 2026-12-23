@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-24-finance-daily",
+      "date": "2026-12-24",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-24",
+      "description": "US stocks rebounded on December 23, with Nvidia up 4.36% to $140.81, Apple at $342.43 (+0.26%) and Tesla at $394.02 (+0.47%); A-share growth names kept correcting, with the ChiNext at 2227.33 (-2.52%) and the STAR 50 Index at 1246.21 (-2.67%). Trump ruled out immediate military action against Iran, WTI crude settled 3.7% lower at $81.21, spot gold stood at $3,621.62/oz, and after the Fed's December rate hike the market priced a January hike at as high as 88%; the ECB deposit rate rose to 2.75%, China's LPR was unchanged for the 19th consecutive month in December, and the China-US trade truce was extended by 6 months.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-23-finance-daily",
       "date": "2026-12-23",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Financial Brief | 2026-11-24",
       "description": "Nvidia's board unanimously reinstated Jensen Huang as CEO, eleven days after his resignation. NVDA closed up 31.48% and the Nasdaq surged 6.51%. But RSI at 42.9 with the stock still below its 20-day and 50-day moving averages makes this an oversold repair, not a trend reversal. Meanwhile the Fed's October minutes point to further rate hikes while Treasury Secretary Bessent warns that over-tightening endangers the US economy.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-23-finance-daily",
-      "date": "2026-11-23",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-11-23",
-      "description": "Gold and silver hit new highs while US tech stocks collapsed: NVDA fell 14.01% and TSLA 7.64% in one session. Fed October minutes show nearly all officials leaning toward further rate hikes, ECB's Lagarde announced early departure, and the China-US Trade Council held its first video meeting on Nov 13 to advance the 30-billion-for-30-billion reciprocal tariff cut. Markets are trading inflation and rate hikes, not a bail-out.",
       "source": {
         "original": {
           "name": "瑞哥观势",
