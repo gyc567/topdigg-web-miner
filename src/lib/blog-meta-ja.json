@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-bob-3d-agent-engine",
+      "date": "2026-12-23",
+      "author": "ERIC",
+      "tags": [
+        "Bob",
+        "AI Agent",
+        "3D Modeling",
+        "Open Source",
+        "Rattle",
+        "Blender",
+        "Embodied AI"
+      ],
+      "categories": [
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
+      ],
+      "title": "3D モデリングの実行層は AI に吸収され、残るのは検証",
+      "description": "Bob は AI agent 向けに設計された 3D モデリング／レンダリングエンジンである。単一の 1.16MB 静的バイナリ、依存関係ゼロ、ミリ秒級のモデリングで、リリースから 5 日目で 3284 星を獲得した。本質的な価値は速度ではなく、「ジオメトリが正しいか」を agent が読み解ける検証レシートに変えた点にある。ソースコード、ベンチマーク方法、既知の制約を出発点として、3D モデリングの実行層を agent が吸収する動きを分解し、経営者がどの段階で活用すべきかを示す。"
+    },
+    {
       "slug": "2026-12-23-sota-two-markets",
       "date": "2026-12-23",
       "author": "TopDigg",

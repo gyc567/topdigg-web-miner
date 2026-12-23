@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-bob-3d-agent-engine",
+      "date": "2026-12-23",
+      "author": "ERIC",
+      "tags": [
+        "Bob",
+        "AI Agent",
+        "3D Modeling",
+        "Open Source",
+        "Rattle",
+        "Blender",
+        "Embodied AI"
+      ],
+      "categories": [
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
+      ],
+      "title": "Lớp thực thi của dựng mô hình 3D bị AI nuốt hết, chỉ còn lại kiểm nghiệm",
+      "description": "Bob là một công cụ dựng mô hình và kết xuất 3D được thiết kế cho AI agent: một tệp nhị phân tĩnh 1.16MB, không phụ thuộc, dựng mô hình trong vài mili giây, 5 ngày sau khi ra mắt đã gom được 3284 sao. Thứ đáng giá không phải là tốc độ, mà là cách nó biến «hình học này có đúng không» thành một biên nhận mà agent đọc hiểu được. Bài viết này đi từ mã nguồn, phương pháp benchmark và các giới hạn đã biết, để phân tích việc lớp thực thi của dựng mô hình 3D bị agent nuốt hết, cũng như chủ doanh nghiệp nên dùng nó ở ô nào."
+    },
+    {
       "slug": "2026-12-23-sota-two-markets",
       "date": "2026-12-23",
       "author": "TopDigg",

@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-bob-3d-agent-engine",
+      "date": "2026-12-23",
+      "author": "ERIC",
+      "tags": [
+        "Bob",
+        "AI Agent",
+        "3D Modeling",
+        "Open Source",
+        "Rattle",
+        "Blender",
+        "Embodied AI"
+      ],
+      "categories": [
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
+      ],
+      "title": "AI Eats the Execution Layer of 3D Modeling; What Is Left Is Validation",
+      "description": "Bob is a 3D modeling and rendering engine built for AI agents: a single 1.16MB static binary, zero dependencies, millisecond modeling, and 3284 stars within 5 days of launch. The valuable part is not the speed — it is that Bob turns \"is the geometry right\" into a receipt an agent can read. Starting from the source code, the benchmark methodology, and the known limitations, this piece breaks down how AI agents are eating the execution layer of 3D modeling, and which slot a business owner should use it in."
+    },
+    {
       "slug": "2026-12-23-sota-two-markets",
       "date": "2026-12-23",
       "author": "TopDigg",

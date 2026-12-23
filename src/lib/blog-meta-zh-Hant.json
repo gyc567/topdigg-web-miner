@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-bob-3d-agent-engine",
+      "date": "2026-12-23",
+      "author": "ERIC",
+      "tags": [
+        "Bob",
+        "AI Agent",
+        "3D Modeling",
+        "Open Source",
+        "Rattle",
+        "Blender",
+        "Embodied AI"
+      ],
+      "categories": [
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
+      ],
+      "title": "3D 建模的執行層被 AI 吃掉，剩下的是驗收",
+      "description": "Bob 是一個為 AI agent 設計的 3D 建模與渲染引擎：單一 1.16MB 靜態二進位檔、零相依、毫秒級建模，上線 5 天拿到 3284 星。真正值錢的不是速度，而是它把「幾何對不對」做成了 agent 能讀懂的回執。本文從原始碼、基準方法與已知限制出發，拆解 3D 建模執行層被 agent 吃掉這件事，以及經營者該在哪一格用上它。"
+    },
+    {
       "slug": "2026-12-23-sota-two-markets",
       "date": "2026-12-23",
       "author": "TopDigg",

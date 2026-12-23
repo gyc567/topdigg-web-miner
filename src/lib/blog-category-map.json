@@ -682,6 +682,9 @@
   "AI業界深掘り解説": [
    "deep-analysis"
   ],
+  "詳細解説": [
+   "deep-analysis"
+  ],
   "AI 分析": [
    "ai-analysis"
   ],
@@ -2137,6 +2140,7 @@
   "技術解析": "deep-analysis",
   "AIツール深掘り解説": "ai-tools",
   "AI業界深掘り解説": "deep-analysis",
+  "詳細解説": "deep-analysis",
   "AI 分析": "ai-analysis",
   "業界分析": "policy-industry",
   "学術研究": "research-paper",

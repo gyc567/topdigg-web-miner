@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-bob-3d-agent-engine",
+      "title": {
+        "en": "AI Eats the Execution Layer of 3D Modeling; What Is Left Is Validation",
+        "ja": "3D モデリングの実行層は AI に吸収され、残るのは検証",
+        "vi": "Lớp thực thi của dựng mô hình 3D bị AI nuốt hết, chỉ còn lại kiểm nghiệm",
+        "zh-Hans": "3D 建模的执行层被 AI 吃掉，剩下的是验收",
+        "zh-Hant": "3D 建模的執行層被 AI 吃掉，剩下的是驗收"
+      },
+      "description": {
+        "en": "Bob is a 3D modeling and rendering engine built for AI agents: a single 1.16MB static binary, zero dependencies, millisecond modeling, and 3284 stars within 5 days of launch. The valuable part is not the speed — it is that Bob turns \"is the geometry right\" into a receipt an agent can read. Starting from the source code, the benchmark methodology, and the known limitations, this piece breaks down how AI agents are eating the execution layer of 3D modeling, and which slot a business owner should use it in.",
+        "ja": "Bob は AI agent 向けに設計された 3D モデリング／レンダリングエンジンである。単一の 1.16MB 静的バイナリ、依存関係ゼロ、ミリ秒級のモデリングで、リリースから 5 日目で 3284 星を獲得した。本質的な価値は速度ではなく、「ジオメトリが正しいか」を agent が読み解ける検証レシートに変えた点にある。ソースコード、ベンチマーク方法、既知の制約を出発点として、3D モデリングの実行層を agent が吸収する動きを分解し、経営者がどの段階で活用すべきかを示す。",
+        "vi": "Bob là một công cụ dựng mô hình và kết xuất 3D được thiết kế cho AI agent: một tệp nhị phân tĩnh 1.16MB, không phụ thuộc, dựng mô hình trong vài mili giây, 5 ngày sau khi ra mắt đã gom được 3284 sao. Thứ đáng giá không phải là tốc độ, mà là cách nó biến «hình học này có đúng không» thành một biên nhận mà agent đọc hiểu được. Bài viết này đi từ mã nguồn, phương pháp benchmark và các giới hạn đã biết, để phân tích việc lớp thực thi của dựng mô hình 3D bị agent nuốt hết, cũng như chủ doanh nghiệp nên dùng nó ở ô nào.",
+        "zh-Hans": "Bob 是一个为 AI agent 设计的 3D 建模与渲染引擎：单个 1.16MB 静态二进制、零依赖、毫秒级建模，上线 5 天拿到 3284 星。真正值钱的不是速度，而是它把「几何对不对」做成了 agent 能读懂的回执。本文从源码、基准方法与已知限制出发，拆解 3D 建模执行层被 agent 吃掉这件事，以及老板该在哪一格用上它。",
+        "zh-Hant": "Bob 是一個為 AI agent 設計的 3D 建模與渲染引擎：單一 1.16MB 靜態二進位檔、零相依、毫秒級建模，上線 5 天拿到 3284 星。真正值錢的不是速度，而是它把「幾何對不對」做成了 agent 能讀懂的回執。本文從原始碼、基準方法與已知限制出發，拆解 3D 建模執行層被 agent 吃掉這件事，以及經營者該在哪一格用上它。"
+      },
+      "date": "2026-12-23",
+      "author": "ERIC",
+      "tags": [
+        "Bob",
+        "AI Agent",
+        "3D Modeling",
+        "Open Source",
+        "Rattle",
+        "Blender",
+        "Embodied AI"
+      ],
+      "categories": [
+        "ai-agent",
+        "deep-analysis",
+        "open-source"
+      ]
+    },
+    {
       "slug": "2026-12-23-sota-two-markets",
       "title": {
         "en": "After Frontier Models (SOTA) Are Locked in the Labs, Only Two Kinds of Business Are Worth Buying Them",
