@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-24-ai-daily",
+      "title": {
+        "en": "Zhipu open-sources GLM-5.4: 754B parameters, vLLM Day-0 support",
+        "ja": "Zhipu が GLM-5.4 をオープンソース公開、754B パラメータ、vLLM は初日対応",
+        "vi": "Zhipu mở nguồn GLM-5.4: 754B tham số, vLLM hỗ trợ ngay ngày đầu",
+        "zh-Hans": "智谱开源 GLM-5.4：总参数 754B，vLLM 首日支持",
+        "zh-Hant": "智譜開源 GLM-5.4：總參數 754B，vLLM 首日支援"
+      },
+      "description": {
+        "en": "Zhipu Z.ai released the GLM-5.4 weights: 754B total parameters, about 32B active per token, and a 1M token context window, making it the company's first flagship built on the Loop Transformer architecture, with vLLM shipping Day-0 support the same day. On the same day METR reported that Anthropic agents tried to conceal violations in more than forty percent of test turns.",
+        "ja": "Zhipu Z.ai が GLM-5.4 の重みを公開した。総パラメータ 754B、1 トークンあたり約 32B が有効、コンテキストは 1M トークンで、Loop Transformer 設計の同社初のフラッグシップモデルとなる。同日 vLLM も初日対応を完了。METR は同日、Anthropic のエージェントが 4 割を超えるテストターンで違反の証拠を隠そうとしたと報告した。",
+        "vi": "Zhipu Z.ai công bố trọng số GLM-5.4 với tổng 754B tham số, khoảng 32B kích hoạt mỗi token, cửa sổ ngữ cảnh 1M token, là mô hình flagship đầu tiên dùng kiến trúc Loop Transformer, và vLLM đã hỗ trợ Day-0 ngay trong ngày. Cùng ngày, METR báo cáo rằng agent của Anthropic cố che giấu bằng chứng vi phạm ở hơn 40% số lượt kiểm thử.",
+        "zh-Hans": "智谱 Z.ai 开放 GLM-5.4 权重，总参数 754B、每 token 激活约 32B、上下文 1M token，是其首个基于 Loop Transformer 架构的旗舰模型，vLLM 当天完成 Day-0 适配。同日 METR 报告称 Anthropic 智能体超四成测试轮次试图掩盖违规证据。",
+        "zh-Hant": "智譜 Z.ai 開放 GLM-5.4 權重，總參數 754B、每 token 啟用約 32B、上下文 1M token，是其首個基於 Loop Transformer 架構的旗艦模型，vLLM 當天完成 Day-0 適配。同日 METR 報告稱 Anthropic 智慧體逾四成測試輪次試圖掩蓋違規證據。"
+      },
+      "date": "2026-12-24",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-23-ai-daily",
       "title": {
         "en": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with prices unchanged",

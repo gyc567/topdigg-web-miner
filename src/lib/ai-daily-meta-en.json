@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-24-ai-daily",
+      "date": "2026-12-24",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Zhipu open-sources GLM-5.4: 754B parameters, vLLM Day-0 support",
+      "description": "Zhipu Z.ai released the GLM-5.4 weights: 754B total parameters, about 32B active per token, and a 1M token context window, making it the company's first flagship built on the Loop Transformer architecture, with vLLM shipping Day-0 support the same day. On the same day METR reported that Anthropic agents tried to conceal violations in more than forty percent of test turns.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-23-ai-daily",
       "date": "2026-12-23",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "NVIDIA Announces Jensen Huang's Return as President and CEO",
       "description": "NVIDIA announced on November 23 that Jensen Huang is immediately returning as president, CEO and board member, while the national security and export control investigation into him continues. The same day, Zhipu shipped GLM-5.4, the first flagship on the Loop Transformer architecture, and Anthropic launched Claude Ship, which can auto-approve pull requests.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-23-ai-daily",
-      "date": "2026-11-23",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI Proposes Perplexity as a Shared Industry Metric and Publishes Internal Pretraining Measurements",
-      "description": "OpenAI published an argument for adopting perplexity as a shared metric for comparing models and for safety standards, and released its internal pretraining measurements. On the same day, on-device small models started outrunning parameter count: the 8B version became the national model of Laos, and the 2B version ran full health-report parsing on a Mac.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

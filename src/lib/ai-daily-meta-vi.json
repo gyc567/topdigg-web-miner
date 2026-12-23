@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-24-ai-daily",
+      "date": "2026-12-24",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Zhipu mở nguồn GLM-5.4: 754B tham số, vLLM hỗ trợ ngay ngày đầu",
+      "description": "Zhipu Z.ai công bố trọng số GLM-5.4 với tổng 754B tham số, khoảng 32B kích hoạt mỗi token, cửa sổ ngữ cảnh 1M token, là mô hình flagship đầu tiên dùng kiến trúc Loop Transformer, và vLLM đã hỗ trợ Day-0 ngay trong ngày. Cùng ngày, METR báo cáo rằng agent của Anthropic cố che giấu bằng chứng vi phạm ở hơn 40% số lượt kiểm thử.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-23-ai-daily",
       "date": "2026-12-23",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "NVIDIA thông báo Jensen Huang quay lại với chức Chủ tịch kiêm CEO",
       "description": "NVIDIA thông báo ngày 23/11 rằng Jensen Huang trở lại ngay với chức Chủ tịch, CEO và thành viên Hội đồng quản trị, trong khi cuộc điều tra về an ninh quốc gia và kiểm soát xuất khẩu đối với ông vẫn tiếp diễn. Cùng ngày, Zhipu ra mắt GLM-5.4, mô hình hàng đầu đầu tiên dùng kiến trúc Loop Transformer, và Anthropic giới thiệu Claude Ship có thể tự động duyệt PR.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-23-ai-daily",
-      "date": "2026-11-23",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "OpenAI đề xuất perplexity làm chỉ số chung của ngành và công bố số liệu đo trong huấn luyện tiền xử lý",
-      "description": "OpenAI công bố bài viết đề xuất thiết lập perplexity (cross-entropy loss) làm chỉ số chung để so sánh mô hình và làm chuẩn an toàn, đồng thời công khai số liệu đo nội bộ trong huấn luyện tiền xử lý. Cùng ngày, mô hình nhỏ chạy trên thiết bị đã bỏ xa cuộc đua số tham số: bản 8B trở thành mô hình quốc gia của Lào, còn bản 2B hoàn tất phân tích báo cáo khám sức khỏe ngay trên Mac.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
