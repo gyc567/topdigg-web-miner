@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-sota-two-markets",
+      "title": {
+        "en": "After Frontier Models (SOTA) Are Locked in the Labs, Only Two Kinds of Business Are Worth Buying Them",
+        "ja": "最強モデル（SOTA）が実験室に封じ込められたあと、高く買う価値のあるビジネスは 2 種類だけ",
+        "vi": "Sau khi mô hình mạnh nhất bị nhốt trong phòng thí nghiệm, chỉ có hai loại ngành kinh doanh đáng mua nó",
+        "zh-Hans": "最强模型锁进实验室后，只有两类生意值得买它",
+        "zh-Hant": "最強模型被鎖進實驗室後，只有兩類生意值得買它"
+      },
+      "description": {
+        "en": "Anthropic locked two generations of frontier models (SOTA) inside the lab and postponed next-generation pretraining, while OpenAI suspended its largest-scale frontier reinforcement learning run. Frontier models (SOTA) are shifting from a tool into a strategic resource, and only two kinds of business are genuinely worth paying a long-term premium for: adversarial, game-theoretic markets, and intellect-intensive growth markets where capability can be converted into assets.",
+        "ja": "Anthropic は 2 世代の最強モデルを実験室に封じ込め、次世代の事前学習を先送りし、OpenAI は最大規模の前沿強化学習訓練を保留した。最強モデルはツールから戦略資源へ移り、企業が長期的に高値を支払って得られる価値があるのは 2 種類のビジネスだけだ。攻防の博弈型（相手も同じ武器を持つ市場）と、能力を資産として蓄積できる知的密集型の増分市場である。",
+        "vi": "Anthropic nhốt hai thế hệ mô hình mạnh nhất trong phòng thí nghiệm, trì hoãn việc tiền huấn luyện thế hệ kế tiếp, OpenAI treo quy mô huấn luyện học tăng cường tiên tiến lớn nhất. Mô hình mạnh nhất chuyển từ công cụ thành tài nguyên chiến lược, và chỉ có hai loại ngành kinh doanh thực sự đáng trả giá cao dài hạn: loại thị trường đối kháng, đối thủ cũng dùng cùng một vũ khí, và thị trường tăng trưởng dựa trên tri thức dày đặc, nơi năng lực chuyển hóa thành tài sản.",
+        "zh-Hans": "Anthropic 把两代最强模型锁进实验室、推迟下一代预训练，OpenAI 挂起最大规模前沿强化学习训练。最强模型从工具变成战略资源，企业真正值得长期付高价的只有两类生意：攻防博弈型，和能把能力沉淀成资产的智力密集型增量市场。",
+        "zh-Hant": "Anthropic 把兩代最強模型鎖進實驗室、推遲下一代預訓練，OpenAI 掛起最大規模前沿強化學習訓練。最強模型從工具變成戰略資源，企業真正值得長期付高價的只有兩類生意：攻防博弈型，和能把能力沉澱成資產的智識密集型增量市場。"
+      },
+      "date": "2026-12-23",
+      "author": "TopDigg",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "SOTA",
+        "Superintelligence",
+        "Cybersecurity",
+        "Biopharma",
+        "AI Governance"
+      ],
+      "categories": [
+        "ai-analysis",
+        "deep-analysis",
+        "policy-industry"
+      ]
+    },
+    {
       "slug": "2026-12-22-alien-commerce-skill-tutorial",
       "title": {
         "en": "Beginner-Friendly Step-by-Step Guide: Install an Alien Product-Selling Skill for Free and Sell Products Inside a 49-Second Story",

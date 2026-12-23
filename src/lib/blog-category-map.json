@@ -277,6 +277,12 @@
   "In-Depth AI Industry Analysis": [
    "deep-analysis"
   ],
+  "AI Analysis": [
+   "ai-analysis"
+  ],
+  "Industry Analysis": [
+   "policy-industry"
+  ],
   "Academic Research": [
    "research-paper"
   ],
@@ -290,9 +296,6 @@
    "dev-efficiency"
   ],
   "AI & ML": [
-   "ai-analysis"
-  ],
-  "AI Analysis": [
    "ai-analysis"
   ],
   "Programming Languages": [
@@ -679,6 +682,12 @@
   "AI業界深掘り解説": [
    "deep-analysis"
   ],
+  "AI 分析": [
+   "ai-analysis"
+  ],
+  "業界分析": [
+   "policy-industry"
+  ],
   "学術研究": [
    "research-paper"
   ],
@@ -687,9 +696,6 @@
   ],
   "深掘り解説": [
    "deep-analysis"
-  ],
-  "AI 分析": [
-   "ai-analysis"
   ],
   "プログラミング言語": [
    "software-eng"
@@ -1035,6 +1041,15 @@
   "Phân tích chuyên sâu ngành AI": [
    "deep-analysis"
   ],
+  "Phân tích AI": [
+   "ai-analysis"
+  ],
+  "Phân tích ngành": [
+   "policy-industry"
+  ],
+  "Quan điểm": [
+   "deep-analysis"
+  ],
   "Đánh giá": [
    "review"
   ],
@@ -1046,9 +1061,6 @@
   ],
   "Giải thích kỹ thuật": [
    "deep-analysis"
-  ],
-  "Phân tích AI": [
-   "ai-analysis"
   ],
   "Ngôn Ngữ Lập Trình": [
    "software-eng"
@@ -1809,6 +1821,9 @@
   "AI 行業深度解析": [
    "deep-analysis"
   ],
+  "行業分析": [
+   "policy-industry"
+  ],
   "學術研究": [
    "research-paper"
   ],
@@ -2002,12 +2017,13 @@
   "Industry Trends": "policy-industry",
   "In-Depth AI Tool Analysis": "ai-tools",
   "In-Depth AI Industry Analysis": "deep-analysis",
+  "AI Analysis": "ai-analysis",
+  "Industry Analysis": "policy-industry",
   "Academic Research": "research-paper",
   "Technical Analysis": "deep-analysis",
   "Agent Systems": "ai-agent",
   "Developer Experience": "dev-efficiency",
   "AI & ML": "ai-analysis",
-  "AI Analysis": "ai-analysis",
   "Programming Languages": "software-eng",
   "Functional Programming": "software-eng",
   "Scripting Tools": "ai-tools",
@@ -2121,10 +2137,11 @@
   "技術解析": "deep-analysis",
   "AIツール深掘り解説": "ai-tools",
   "AI業界深掘り解説": "deep-analysis",
+  "AI 分析": "ai-analysis",
+  "業界分析": "policy-industry",
   "学術研究": "research-paper",
   "技術解説": "deep-analysis",
   "深掘り解説": "deep-analysis",
-  "AI 分析": "ai-analysis",
   "プログラミング言語": "software-eng",
   "関数型プログラミング": "software-eng",
   "スクリプトツール": "ai-tools",
@@ -2221,11 +2238,13 @@
   "Vận hành cơ bản": "software-eng",
   "Xu hướng ngành": "policy-industry",
   "Phân tích chuyên sâu ngành AI": "deep-analysis",
+  "Phân tích AI": "ai-analysis",
+  "Phân tích ngành": "policy-industry",
+  "Quan điểm": "deep-analysis",
   "Đánh giá": "review",
   "Công Cụ AI": "ai-tools",
   "Nghiên Cứu Học Thuật": "research-paper",
   "Giải thích kỹ thuật": "deep-analysis",
-  "Phân tích AI": "ai-analysis",
   "Ngôn Ngữ Lập Trình": "software-eng",
   "Lập Trình Hàm": "software-eng",
   "Công Cụ Scripting": "ai-tools",
@@ -2448,6 +2467,7 @@
   "AI應用": "ai-application",
   "維運入門": "software-eng",
   "AI 行業深度解析": "deep-analysis",
+  "行業分析": "policy-industry",
   "學術研究": "research-paper",
   "編程語言": "software-eng",
   "函數式編程": "software-eng",

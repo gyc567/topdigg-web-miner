@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-sota-two-markets",
+      "date": "2026-12-23",
+      "author": "TopDigg",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "SOTA",
+        "Superintelligence",
+        "Cybersecurity",
+        "Biopharma",
+        "AI Governance"
+      ],
+      "categories": [
+        "ai-analysis",
+        "deep-analysis",
+        "policy-industry"
+      ],
+      "title": "最强模型锁进实验室后，只有两类生意值得买它",
+      "description": "Anthropic 把两代最强模型锁进实验室、推迟下一代预训练，OpenAI 挂起最大规模前沿强化学习训练。最强模型从工具变成战略资源，企业真正值得长期付高价的只有两类生意：攻防博弈型，和能把能力沉淀成资产的智力密集型增量市场。"
+    },
+    {
       "slug": "2026-12-22-alien-commerce-skill-tutorial",
       "date": "2026-12-22",
       "author": "瑞哥观势",

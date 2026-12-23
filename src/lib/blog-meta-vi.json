@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-sota-two-markets",
+      "date": "2026-12-23",
+      "author": "TopDigg",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "SOTA",
+        "Superintelligence",
+        "Cybersecurity",
+        "Biopharma",
+        "AI Governance"
+      ],
+      "categories": [
+        "ai-analysis",
+        "deep-analysis",
+        "policy-industry"
+      ],
+      "title": "Sau khi mô hình mạnh nhất bị nhốt trong phòng thí nghiệm, chỉ có hai loại ngành kinh doanh đáng mua nó",
+      "description": "Anthropic nhốt hai thế hệ mô hình mạnh nhất trong phòng thí nghiệm, trì hoãn việc tiền huấn luyện thế hệ kế tiếp, OpenAI treo quy mô huấn luyện học tăng cường tiên tiến lớn nhất. Mô hình mạnh nhất chuyển từ công cụ thành tài nguyên chiến lược, và chỉ có hai loại ngành kinh doanh thực sự đáng trả giá cao dài hạn: loại thị trường đối kháng, đối thủ cũng dùng cùng một vũ khí, và thị trường tăng trưởng dựa trên tri thức dày đặc, nơi năng lực chuyển hóa thành tài sản."
+    },
+    {
       "slug": "2026-12-22-alien-commerce-skill-tutorial",
       "date": "2026-12-22",
       "author": "瑞哥观势",

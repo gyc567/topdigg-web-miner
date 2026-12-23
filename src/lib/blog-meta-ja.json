@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-sota-two-markets",
+      "date": "2026-12-23",
+      "author": "TopDigg",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "SOTA",
+        "Superintelligence",
+        "Cybersecurity",
+        "Biopharma",
+        "AI Governance"
+      ],
+      "categories": [
+        "ai-analysis",
+        "deep-analysis",
+        "policy-industry"
+      ],
+      "title": "最強モデル（SOTA）が実験室に封じ込められたあと、高く買う価値のあるビジネスは 2 種類だけ",
+      "description": "Anthropic は 2 世代の最強モデルを実験室に封じ込め、次世代の事前学習を先送りし、OpenAI は最大規模の前沿強化学習訓練を保留した。最強モデルはツールから戦略資源へ移り、企業が長期的に高値を支払って得られる価値があるのは 2 種類のビジネスだけだ。攻防の博弈型（相手も同じ武器を持つ市場）と、能力を資産として蓄積できる知的密集型の増分市場である。"
+    },
+    {
       "slug": "2026-12-22-alien-commerce-skill-tutorial",
       "date": "2026-12-22",
       "author": "瑞哥观势",

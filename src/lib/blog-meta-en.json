@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "slug": "2026-12-23-sota-two-markets",
+      "date": "2026-12-23",
+      "author": "TopDigg",
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "SOTA",
+        "Superintelligence",
+        "Cybersecurity",
+        "Biopharma",
+        "AI Governance"
+      ],
+      "categories": [
+        "ai-analysis",
+        "deep-analysis",
+        "policy-industry"
+      ],
+      "title": "After Frontier Models (SOTA) Are Locked in the Labs, Only Two Kinds of Business Are Worth Buying Them",
+      "description": "Anthropic locked two generations of frontier models (SOTA) inside the lab and postponed next-generation pretraining, while OpenAI suspended its largest-scale frontier reinforcement learning run. Frontier models (SOTA) are shifting from a tool into a strategic resource, and only two kinds of business are genuinely worth paying a long-term premium for: adversarial, game-theoretic markets, and intellect-intensive growth markets where capability can be converted into assets."
+    },
+    {
       "slug": "2026-12-22-alien-commerce-skill-tutorial",
       "date": "2026-12-22",
       "author": "瑞哥观势",
