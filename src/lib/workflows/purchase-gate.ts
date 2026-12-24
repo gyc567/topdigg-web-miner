@@ -1,4 +1,4 @@
-import { listedWorkflows, type WorkflowRecord } from "./catalog";
+import { listedWorkflows, type WorkflowRecord } from "./catalog.js";
 
 export type PurchaseBlock = "no_accepted_workflow" | "checkout_not_verified";
 
