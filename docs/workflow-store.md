@@ -24,6 +24,7 @@
 - 表：`workflow_purchase`
 - 阅读会员、积分、邀请、单篇解锁都不能打开工作流
 - `GET /api/workflows?slug=` 先要求登录，再检查未退款的购买记录。该路径改写到现有的 `/api/account` 函数，避免 Hobby 部署超过 12 个 Serverless Function
+- Node 函数走到的相对导入必须带 `.js` 或 `.json`。Vercel 把 TypeScript 编成 Node ESM 后，`./catalog` 会在运行时找不到模块
 - 当前没有已发布安装包，通过权益检查后仍返回未发布
 
 ## 账户与退款文案
