@@ -91,7 +91,7 @@ Three calls:
 
 **Takeaway:** Europe is switching from "catching-up hikes" to "watchful pauses," forming a mirror-image combination against the Fed continuing to press the brake on hikes. The direction of the dollar against the euro will most likely be determined by this interest-rate differential, not by any single economic data release. Businesses on the European side with euro FX exposure can start locking in exchange-rate ranges for the first half of 2027; the period of volatility convergence is the window for doing that locking.
 
-U0001F1E8U0001F1F3 **PBOC**: On December 25 the central bank conducted RMB 200 billion in 1-year MLF operations. On the same day, PBOC Governor Pan Gongsheng held talks with CSRC Chairman Wu Qing, discussing how to refine capital-market reform and ensure ample liquidity support. On December 24 the USD/CNY central parity rate was set at 6.7040, versus the previous 6.7081.
+🇨🇳 **PBOC**: On December 25 the central bank conducted RMB 200 billion in 1-year MLF operations. On the same day, PBOC Governor Pan Gongsheng held talks with CSRC Chairman Wu Qing, discussing how to refine capital-market reform and ensure ample liquidity support. On December 24 the USD/CNY central parity rate was set at 6.7040, versus the previous 6.7081.
 
 **Takeaway:** MLF injection plus a meeting between the heads of the central bank and the securities regulator is a market-stabilization signal, not an easing signal. The distinction matters: the policy objective right now is to hold up market risk appetite, not to push the price of money down.
 
