@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-25-finance-daily",
+      "date": "2026-12-25",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2026-12-25",
+      "description": "Phố Wall đóng cửa tăng trong ngày 24 tháng 12, với S&P 500 ở 7.430,93 (+0,71%) và Nasdaq Composite ở 25.187,15 (+0,63%); Apple đóng ở 345,67 USD (+0,95%), Nvidia ở 141,83 USD (+0,72%) và Tesla ở 393,52 USD (-0,13%). Cổ phiếu A-share phục hồi nhẹ, chỉ số STAR 50 ở 1.263,06 (+1,35%) và ChiNext ở 2.238,04 (+0,48%). USD/CNY giảm 0,39% xuống 6,6693, vàng giữ ở 3.636,67 USD/ounce, bạc tăng 2,37% lên 42,63 USD/ounce và dầu WTI chốt ở 80,93 USD. Dữ liệu giá tháng 11 vẫn dai dẳng buộc thị trường định giá lại lộ trình lãi suất 2027 của Fed, ECB nhiều khả năng tạm dừng vào tháng 2, Ngân hàng Nhân dân Trung Quốc tiến hành 2.000 tỷ nhân dân tệ MLF ngày 25 tháng 12, thỏa thuận tạm dừng thương mại Mỹ-Trung được kéo dài thêm 6 tháng, và 12 tàu chạm thủy lý ở eo Hormuz trong hai ngày.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-24-finance-daily",
       "date": "2026-12-24",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hằng ngày | 2026-11-25",
       "description": "Lợi suất trái phiếu Mỹ 10 năm phá vỡ mốc 5%, cao nhất kể từ năm 2007, kéo tỷ lệ chiết khấu của mọi tài sản đi lên: NVDA giảm mạnh 5.86% còn 155.38 USD, vàng bạc cùng giảm với bạc mất 5.19%. Chu kỳ siết tiền tệ của Fed đã đi hết 25 điểm cơ bản, LPR Trung Quốc giữ nguyên tháng thứ 18 liên tiếp, và căng thẳng Mỹ - Iran quanh eo Hormuz tiếp tục leo thang.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-24-finance-daily",
-      "date": "2026-11-24",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hằng ngày | 2026-11-24",
-      "description": "Hội đồng quản trị Nvidia nhất trí bầu lại Jensen Huang vào vị trí CEO chỉ 11 ngày sau khi ông từ chức, NVDA tăng 31.48% và Nasdaq bật 6.51%. Nhưng RSI chỉ 42.9 và giá vẫn nằm dưới đường trung bình 20/50 ngày, nên đây là nhịp hồi phục sau bán quá độ chứ không phải đảo chiều xu hướng. Biên bản tháng 10 của Fed cho thấy gần như toàn bộ ủy viên cho rằng cần tiếp tục tăng lãi suất, trong khi Bộ trưởng Tài chính Bessent cảnh báo việc siết quá mức có thể đe dọa nền kinh tế Mỹ, khiến cuộc họp tháng 12 trở thành mốc then chốt.",
       "source": {
         "original": {
           "name": "瑞哥观势",

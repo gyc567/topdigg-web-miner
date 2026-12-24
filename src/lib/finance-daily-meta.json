@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-25-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-25",
+        "ja": "デイリー金融ブリーフ | 2026-12-25",
+        "vi": "Bản tin tài chính hằng ngày | 2026-12-25",
+        "zh-Hans": "每日财经简报 | 2026-12-25",
+        "zh-Hant": "每日財經簡報 | 2026-12-25"
+      },
+      "description": {
+        "en": "US stocks closed higher on December 24, with the S&P 500 at 7,430.93 (+0.71%) and the Nasdaq Composite at 25,187.15 (+0.63%); Apple finished at $345.67 (+0.95%), Nvidia at $141.83 (+0.72%) and Tesla at $393.52 (-0.13%). A-shares saw a measured repair, with the STAR 50 Index at 1,263.06 (+1.35%) and the ChiNext at 2,238.04 (+0.48%). USD/CNY slipped 0.39% to 6.6693, gold held $3,636.67/oz, silver rallied 2.37% to $42.63/oz, and WTI crude settled at $80.93. Sticky November price data forced a repricing of the Fed's 2027 rate path, ECB policymakers signalled a likely pause in February, the PBOC ran a 200 billion yuan MLF operation on December 25, the US-China trade truce was extended by six months, and twelve vessels struck mines in the Strait of Hormuz in two days.",
+        "ja": "米国株は12月24日に上昇して引けた。S&P500は7430.93（+0.71%）、ナスダック総合指数は25187.15（+0.63%）。Appleは345.67ドル（+0.95%）、NVIDIAは141.83ドル（+0.72%）、Teslaは393.52Dol（-0.13%）。A株は緩やかに反発し、科創50指数は1263.06（+1.35%）、創業板指数は2238.04（+0.48%）。ドル/人民元は6.6693（-0.39%）、金は3636.67ドル/オンス、銀は2.37%高の42.63Dol/オンス、WTI原油は80.93Dol。11月の価格データが残膠着くなり、FEDの2027年の金利パスが再定价された。ECBは2月に利上げを休止する可能性が高いと信号。人民銀行は12月25日に2000億元のMLFを実施。米中貿易休戦は6カ月延長。ホルムズ海峡では2日間に12隻が触雷した。",
+        "vi": "Phố Wall đóng cửa tăng trong ngày 24 tháng 12, với S&P 500 ở 7.430,93 (+0,71%) và Nasdaq Composite ở 25.187,15 (+0,63%); Apple đóng ở 345,67 USD (+0,95%), Nvidia ở 141,83 USD (+0,72%) và Tesla ở 393,52 USD (-0,13%). Cổ phiếu A-share phục hồi nhẹ, chỉ số STAR 50 ở 1.263,06 (+1,35%) và ChiNext ở 2.238,04 (+0,48%). USD/CNY giảm 0,39% xuống 6,6693, vàng giữ ở 3.636,67 USD/ounce, bạc tăng 2,37% lên 42,63 USD/ounce và dầu WTI chốt ở 80,93 USD. Dữ liệu giá tháng 11 vẫn dai dẳng buộc thị trường định giá lại lộ trình lãi suất 2027 của Fed, ECB nhiều khả năng tạm dừng vào tháng 2, Ngân hàng Nhân dân Trung Quốc tiến hành 2.000 tỷ nhân dân tệ MLF ngày 25 tháng 12, thỏa thuận tạm dừng thương mại Mỹ-Trung được kéo dài thêm 6 tháng, và 12 tàu chạm thủy lý ở eo Hormuz trong hai ngày.",
+        "zh-Hans": "美股 12 月 24 日反弹，标普 500 收 7430.93（+0.71%）、纳指 25187.15（+0.63%），苹果 345.67 美元（+0.95%）、英伟达 141.83 美元（+0.72%）、特斯拉 393.52 美元（-0.13%）；A 股温和修复，科创 50 指数 1263.06（+1.35%）、创业板指 2238.04（+0.48%）。美元兑人民币 6.6693（-0.39%），黄金 3636.67 美元/盎司，白银 42.63 美元/盎司（+2.37%），WTI 原油 80.93 美元/桶。11 月价格数据偏黏，美联储 2027 年利率路径被重新定价，欧洲央行 2 月大概率暂停加息，中国央行 12 月 25 日开展 2000 亿元 MLF。中美贸易休战延长 6 个月，霍尔木兹海峡两天内 12 艘船触雷。",
+        "zh-Hant": "美股 12 月 24 日反彈，標普 500 收 7430.93（+0.71%）、納指 25187.15（+0.63%），蘋果 345.67 美元（+0.95%）、英偉達 141.83 美元（+0.72%）、特斯拉 393.52 美元（-0.13%）；A 股溫和修復，科創 50 指數 1263.06（+1.35%）、創業板指 2238.04（+0.48%）。美元兌人民幣 6.6693（-0.39%），黃金 3636.67 美元/盎司，白銀 42.63 美元/盎司（+2.37%），WTI 原油 80.93 美元/桶。11 月價格數據偏黏，美聯儲 2027 年利率路徑被重新定價，歐洲央行 2 月大概率暫停加息，中國央行 12 月 25 日開展 2000 億元 MLF。中美貿易休戰延長 6 個月，霍為木茲海峽兩天內 12 艘船觸雷。"
+      },
+      "date": "2026-12-25",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "宏觀經濟"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-24-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-24",

@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-25-finance-daily",
+      "date": "2026-12-25",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-25",
+      "description": "US stocks closed higher on December 24, with the S&P 500 at 7,430.93 (+0.71%) and the Nasdaq Composite at 25,187.15 (+0.63%); Apple finished at $345.67 (+0.95%), Nvidia at $141.83 (+0.72%) and Tesla at $393.52 (-0.13%). A-shares saw a measured repair, with the STAR 50 Index at 1,263.06 (+1.35%) and the ChiNext at 2,238.04 (+0.48%). USD/CNY slipped 0.39% to 6.6693, gold held $3,636.67/oz, silver rallied 2.37% to $42.63/oz, and WTI crude settled at $80.93. Sticky November price data forced a repricing of the Fed's 2027 rate path, ECB policymakers signalled a likely pause in February, the PBOC ran a 200 billion yuan MLF operation on December 25, the US-China trade truce was extended by six months, and twelve vessels struck mines in the Strait of Hormuz in two days.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-24-finance-daily",
       "date": "2026-12-24",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Financial Brief | 2026-11-25",
       "description": "The 10-year Treasury yield broke above 5%, the highest since 2007, pushing the discount rate anchor higher: NVDA slumped 5.86% to $155.38, gold and silver fell together with silver down 5.19%. The Fed tightening cycle has delivered 25 basis points, China's LPR stayed flat for an 18th month, and US-Iran tensions around the Strait of Hormuz escalated.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-24-finance-daily",
-      "date": "2026-11-24",
-      "author": "瑞哥观势",
-      "tags": [
-        "Financial Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Financial Brief"
-      ],
-      "title": "Daily Financial Brief | 2026-11-24",
-      "description": "Nvidia's board unanimously reinstated Jensen Huang as CEO, eleven days after his resignation. NVDA closed up 31.48% and the Nasdaq surged 6.51%. But RSI at 42.9 with the stock still below its 20-day and 50-day moving averages makes this an oversold repair, not a trend reversal. Meanwhile the Fed's October minutes point to further rate hikes while Treasury Secretary Bessent warns that over-tightening endangers the US economy.",
       "source": {
         "original": {
           "name": "瑞哥观势",
