@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-25-ai-daily",
+      "date": "2026-12-25",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google 发布 Gemini Helium：1M 上下文，$1.50/$7.50 定价",
+      "description": "Google 发布闭源多模态模型 Gemini Helium，1M 上下文，定价 $1.50/$7.50 每百万 token。同日腾讯混元开源 Hy4.1 flash，在 Agent Arena 以每任务 0.06 美元进入帕累托前沿。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-24-ai-daily",
       "date": "2026-12-24",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
       "description": "Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用。Cognition 同期发布基于 Kimi K3 纯强化学习训练的 SWE-2.1，网络安全能力显著增强。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-24-ai-daily",
-      "date": "2026-11-24",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "NVIDIA 宣布黄仁勋复任总裁兼 CEO 并重回董事会",
-      "description": "NVIDIA 于 11 月 23 日宣布黄仁勋即刻复任总裁、CEO 与董事会成员，但针对他的国家安全与出口管制调查并未结束。同日智谱发布首个 Loop Transformer 架构旗舰模型 GLM-5.4，Anthropic 推出可自动审批 PR 的 Claude Ship。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

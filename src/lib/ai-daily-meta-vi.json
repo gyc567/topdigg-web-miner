@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-25-ai-daily",
+      "date": "2026-12-25",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google phát hành Gemini Helium: ngữ cảnh 1M, giá $1.50/$7.50",
+      "description": "Google phát hành mô hình đa phương thức đóng nguồn Gemini Helium với ngữ cảnh 1M, giá $1.50/$7.50 mỗi triệu token. Cùng ngày, Tencent Hunyuan mở nguồn Hy4.1 flash, gia nhập đường biên Pareto trên Agent Arena với $0.06 mỗi tác vụ.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-24-ai-daily",
       "date": "2026-12-24",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Claude ra mắt Install as app: Artifact trở thành ứng dụng máy tính cho Mac và Windows",
       "description": "Anthropic tung tính năng Install as app dưới dạng beta cho Claude trên Mac và Windows, cho phép tạo, chạy và chia sẻ artifact như một ứng dụng độc lập. Song song đó, Cognition phát hành SWE-2.1 được huấn luyện bằng học tăng cường thuần trên Kimi K3, với năng lực an ninh mạng tăng vượt bậc.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-24-ai-daily",
-      "date": "2026-11-24",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "NVIDIA thông báo Jensen Huang quay lại với chức Chủ tịch kiêm CEO",
-      "description": "NVIDIA thông báo ngày 23/11 rằng Jensen Huang trở lại ngay với chức Chủ tịch, CEO và thành viên Hội đồng quản trị, trong khi cuộc điều tra về an ninh quốc gia và kiểm soát xuất khẩu đối với ông vẫn tiếp diễn. Cùng ngày, Zhipu ra mắt GLM-5.4, mô hình hàng đầu đầu tiên dùng kiến trúc Loop Transformer, và Anthropic giới thiệu Claude Ship có thể tự động duyệt PR.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

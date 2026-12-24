@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-25-ai-daily",
+      "date": "2026-12-25",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Google Releases Gemini Helium: 1M Context, $1.50/$7.50 Pricing",
+      "description": "Google releases the closed source multimodal model Gemini Helium, with 1M context and pricing of $1.50/$7.50 per million tokens. On the same day, Tencent Hunyuan open sourced Hy4.1 flash, which entered the Pareto frontier of Agent Arena at $0.06 per task.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-24-ai-daily",
       "date": "2026-12-24",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Claude Ships Install as app: Artifacts Become Standalone Mac and Windows Desktop Apps",
       "description": "Anthropic is rolling out Install as app in beta for Claude on Mac and Windows, letting artifacts be created, run and shared as standalone desktop apps with their own icons and windows. Cognition, meanwhile, released SWE-2.1, trained with pure reinforcement learning on Kimi K3, with a sharp jump in cybersecurity capability.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-24-ai-daily",
-      "date": "2026-11-24",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "NVIDIA Announces Jensen Huang's Return as President and CEO",
-      "description": "NVIDIA announced on November 23 that Jensen Huang is immediately returning as president, CEO and board member, while the national security and export control investigation into him continues. The same day, Zhipu shipped GLM-5.4, the first flagship on the Loop Transformer architecture, and Anthropic launched Claude Ship, which can auto-approve pull requests.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

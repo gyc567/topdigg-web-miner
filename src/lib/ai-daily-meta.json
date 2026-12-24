@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-25-ai-daily",
+      "title": {
+        "en": "Google Releases Gemini Helium: 1M Context, $1.50/$7.50 Pricing",
+        "ja": "Google が Gemini Helium を発表、1M コンテキスト、$1.50/$7.50 価格",
+        "vi": "Google phát hành Gemini Helium: ngữ cảnh 1M, giá $1.50/$7.50",
+        "zh-Hans": "Google 发布 Gemini Helium：1M 上下文，$1.50/$7.50 定价",
+        "zh-Hant": "Google 發布 Gemini Helium：1M 上下文，$1.50/$7.50 定價"
+      },
+      "description": {
+        "en": "Google releases the closed source multimodal model Gemini Helium, with 1M context and pricing of $1.50/$7.50 per million tokens. On the same day, Tencent Hunyuan open sourced Hy4.1 flash, which entered the Pareto frontier of Agent Arena at $0.06 per task.",
+        "ja": "Google がクローズドソースのマルチモーダルモデル Gemini Helium を発表。コンテキストは 1M、価格は 100万トークンあたり $1.50/$7.50。同日 Tencent Hunyuan は Hy4.1 flash をオープンソース化し、Agent Arena でタスクあたり 0.06 ドルというコストでパレートフロンティアに到達した。",
+        "vi": "Google phát hành mô hình đa phương thức đóng nguồn Gemini Helium với ngữ cảnh 1M, giá $1.50/$7.50 mỗi triệu token. Cùng ngày, Tencent Hunyuan mở nguồn Hy4.1 flash, gia nhập đường biên Pareto trên Agent Arena với $0.06 mỗi tác vụ.",
+        "zh-Hans": "Google 发布闭源多模态模型 Gemini Helium，1M 上下文，定价 $1.50/$7.50 每百万 token。同日腾讯混元开源 Hy4.1 flash，在 Agent Arena 以每任务 0.06 美元进入帕累托前沿。",
+        "zh-Hant": "Google 發布閉源多模態模型 Gemini Helium，1M 上下文，定價 $1.50/$7.50 每百萬 token。同日騰訊混元開源 Hy4.1 flash，在 Agent Arena 以每任務 0.06 美元進入帕累托前沿。"
+      },
+      "date": "2026-12-25",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-24-ai-daily",
       "title": {
         "en": "Zhipu open-sources GLM-5.4: 754B parameters, vLLM Day-0 support",
