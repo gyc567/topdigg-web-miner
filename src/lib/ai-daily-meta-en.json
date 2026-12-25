@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-26-ai-daily",
+      "date": "2026-12-26",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Liability Is Turning Into Concrete Clauses: A Dutch Court Halts Meta AI Glasses, and Nearly 30% of Agent Tasks Fail Because the Agent Never Asks",
+      "description": "A Dutch court ruled that Meta must immediately stop selling its AI smart glasses and may not train models on the footage they record; Google DeepMind's MultiVerse benchmark shows that nearly 30% of the strongest agents fail because they never ask the user for missing information; Nvidia's open-source nano-code2video puts a real price tag on multi-agent work: 515 agents, 33 hours, about $4,500.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-25-ai-daily",
       "date": "2026-12-25",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Anthropic Explains How It Validated the Migration of the Messages API from Python to Rust",
       "description": "Anthropic details how it moved the Messages API from Python to Rust and used the production system itself as the validator, cutting per-request CPU by about 70 percent. Meanwhile Sand.ai released the 480B video model MAGI-2 and Tencent's open-source Hy4 Flash landed on Fireworks serverless.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-25-ai-daily",
-      "date": "2026-11-25",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Claude Ships Install as app: Artifacts Become Standalone Mac and Windows Desktop Apps",
-      "description": "Anthropic is rolling out Install as app in beta for Claude on Mac and Windows, letting artifacts be created, run and shared as standalone desktop apps with their own icons and windows. Cognition, meanwhile, released SWE-2.1, trained with pure reinforcement learning on Kimi K3, with a sharp jump in cybersecurity capability.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

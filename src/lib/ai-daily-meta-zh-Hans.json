@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-26-ai-daily",
+      "date": "2026-12-26",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "责任开始变成条款：荷兰法院叫停 Meta AI 眼镜，近三成智能体任务败在不会问",
+      "description": "荷兰法院裁定 Meta 立即停售 AI 智能眼镜并禁止用录像训练模型；Google DeepMind 的 MultiVerse 基准显示最强智能体近三成失败原因是不会向用户追问；Nvidia 开源 nano-code2video 给出多智能体真实账单：515 个智能体、33 小时、约 4500 美元。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-25-ai-daily",
       "date": "2026-12-25",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Anthropic 复盘 Messages API 从 Python 迁移到 Rust 的校验方法",
       "description": "Anthropic 介绍如何把 Messages API 从 Python 迁移到 Rust，并把生产系统本身当作校验器，迁移后每请求 CPU 降低约 70%。同时 Sand.ai 发布 480B 视频模型 MAGI-2，腾讯开源模型 Hy4 Flash 上线 Fireworks serverless。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-25-ai-daily",
-      "date": "2026-11-25",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Claude 推出 Install as app：artifacts 可安装为 Mac 和 Windows 桌面应用",
-      "description": "Anthropic 在 Mac 和 Windows 版 Claude 中以 beta 形式推出 Install as app，artifacts 可创建、运行并分享为独立桌面应用。Cognition 同期发布基于 Kimi K3 纯强化学习训练的 SWE-2.1，网络安全能力显著增强。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

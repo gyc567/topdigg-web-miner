@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-26-ai-daily",
+      "date": "2026-12-26",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Trách nhiệm bắt đầu trở thành điều khoản: Tòa án Hà Lan cấm Meta bán kính thông minh AI, gần 30% tác vụ agent thất bại vì không biết hỏi",
+      "description": "Tòa án Hà Lan ra lệnh cho Meta ngừng bán kính thông minh AI ngay lập tức và cấm dùng hình ảnh ghi hình để huấn luyện mô hình; bộ benchmark MultiVerse của Google DeepMind cho thấy agent mạnh nhất thất bại gần 30% vì không hỏi thêm người dùng; Nvidia mở mã nano-code2video với hóa đơn thực tế cho đa agent: 515 agent, 33 giờ, khoảng 4500 USD.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-25-ai-daily",
       "date": "2026-12-25",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Anthropic chia sẻ cách kiểm chứng khi chuyển Messages API từ Python sang Rust",
       "description": "Anthropic giải thích cách chuyển Messages API từ Python sang Rust và dùng chính hệ thống production làm bộ kiểm chứng, giúp giảm ~70% CPU mỗi request sau khi chuyển đổi. Song song, Sand.ai ra mắt mô hình video 480B MAGI-2, còn model mã nguồn mở Hy4 Flash của Tencent ra mắt trên Fireworks serverless.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-25-ai-daily",
-      "date": "2026-11-25",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Claude ra mắt Install as app: Artifact trở thành ứng dụng máy tính cho Mac và Windows",
-      "description": "Anthropic tung tính năng Install as app dưới dạng beta cho Claude trên Mac và Windows, cho phép tạo, chạy và chia sẻ artifact như một ứng dụng độc lập. Song song đó, Cognition phát hành SWE-2.1 được huấn luyện bằng học tăng cường thuần trên Kimi K3, với năng lực an ninh mạng tăng vượt bậc.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
