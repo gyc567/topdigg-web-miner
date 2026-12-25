@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-25-superheat-ai-water-heater",
+      "date": "2026-12-25",
+      "author": "ERIC",
+      "tags": [
+        "Superheat",
+        "RTX 4090",
+        "AI Compute",
+        "Data Center Waste Heat",
+        "Liquid Cooling",
+        "Business Model",
+        "CES 2027"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "顯卡燒水的生意：AI 算力開始自己交電費了",
+      "description": "Superheat I2C 是一台塞了兩張 RTX 4090 的 50 加侖熱水器：跑 AI 任務，熱量直接加熱水，訂閱 799 美元一個月，官方稱算力收益最高可抵掉每月 600 美元。真正值得關注的不是顯卡燒水有多妙，而是 AI 算力的成本結構正在從電費變成可以被重新定價的熱。本文拆解這台機器的商業帳、可遷移的邏輯，以及消費卡當工業設備、收益不保證等硬傷。"
+    },
+    {
       "slug": "2026-12-23-bob-3d-agent-engine",
       "date": "2026-12-23",
       "author": "ERIC",

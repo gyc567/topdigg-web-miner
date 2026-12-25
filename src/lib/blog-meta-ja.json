@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-25-superheat-ai-water-heater",
+      "date": "2026-12-25",
+      "author": "ERIC",
+      "tags": [
+        "Superheat",
+        "RTX 4090",
+        "AI Compute",
+        "Data Center Waste Heat",
+        "Liquid Cooling",
+        "Business Model",
+        "CES 2027"
+      ],
+      "categories": [
+        "deep-analysis"
+      ],
+      "title": "GPU でお湯を沸かすビジネス：AI コンピューティングが自分の電気代を払い始める",
+      "description": "Superheat I2C は RTX 4090 カードを 2 枚積んだ 50 ガロンの給湯器です。AI ジョブを走らせ、その熱で水を温め、月額 799 ドル。演算収益で月 600 ドル分を相殺しうるとしています。見どころはカードで沸かす巧妙さではなく、AI コンピューティングのコストが電気代から再価格付けできる札へ変わっていくという点です。"
+    },
+    {
       "slug": "2026-12-23-bob-3d-agent-engine",
       "date": "2026-12-23",
       "author": "ERIC",

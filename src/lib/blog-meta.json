@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "slug": "2026-12-25-superheat-ai-water-heater",
+      "title": {
+        "en": "The Business of GPUs Heating Water: AI Compute Is Starting to Pay Its Own Power Bill",
+        "ja": "GPU でお湯を沸かすビジネス：AI コンピューティングが自分の電気代を払い始める",
+        "vi": "Ngành làm ăn GPU hâm nước: sức tính toán AI bắt đầu tự trả tiền điện",
+        "zh-Hans": "显卡烧水的生意：AI 算力开始自己交电费了",
+        "zh-Hant": "顯卡燒水的生意：AI 算力開始自己交電費了"
+      },
+      "description": {
+        "en": "Superheat I2C is a 50-gallon water heater with two RTX 4090 GPUs inside: it runs AI workloads and uses the heat to heat water, on a subscription of $799 per month, with the company saying compute revenue can offset up to $600 per month. What is really worth watching is not how clever GPUs heating water is, but that the cost structure of AI compute is shifting from an electricity bill into heat that can be repriced. This article breaks down the business math of this machine, the logic that transfers to other settings, and the hard problems: consumer cards used as industrial equipment, and revenue that is not guaranteed.",
+        "ja": "Superheat I2C は RTX 4090 カードを 2 枚積んだ 50 ガロンの給湯器です。AI ジョブを走らせ、その熱で水を温め、月額 799 ドル。演算収益で月 600 ドル分を相殺しうるとしています。見どころはカードで沸かす巧妙さではなく、AI コンピューティングのコストが電気代から再価格付けできる札へ変わっていくという点です。",
+        "vi": "Superheat I2C là một bình nước nóng 50 gallon nhồi hai card RTX 4090: chạy tác vụ AI, nhiệt sinh ra hâm thẳng nước, thuê bao 799 USD mỗi tháng, hãng nói kho tính toán compute có thể tạo doanh thu cao nhất bù được 600 USD mỗi tháng. Điều đáng chú ý không phải là cách GPU hâm nước hay hấp dẫn đến đâu, mà là cơ cấu chi phí của sức tính toán AI đang chuyển từ tiền điện thành nhiệt, một thứ có thể được định giá lại. Bài viết này mổ xẻ bài toán kinh doanh của cỗ máy, phần logic có thể mang đi, cùng những điểm yếu cứng nhắc như dùng card tiêu dùng như thiết bị công nghiệp và doanh thu không được bảo đảm.",
+        "zh-Hans": "Superheat I2C 是一台塞了两张 RTX 4090 的 50 加仑热水器：跑 AI 任务，热量直接加热水，订阅 799 美元一个月，官方称算力收益最高可抵掉每月 600 美元。真正值得关注的不是显卡烧水有多妙，而是 AI 算力的成本结构正在从电费变成可以被重新定价的热。本文拆解这台机器的商业账、可迁移的逻辑，以及消费卡当工业设备、收益不保证等硬伤。",
+        "zh-Hant": "Superheat I2C 是一台塞了兩張 RTX 4090 的 50 加侖熱水器：跑 AI 任務，熱量直接加熱水，訂閱 799 美元一個月，官方稱算力收益最高可抵掉每月 600 美元。真正值得關注的不是顯卡燒水有多妙，而是 AI 算力的成本結構正在從電費變成可以被重新定價的熱。本文拆解這台機器的商業帳、可遷移的邏輯，以及消費卡當工業設備、收益不保證等硬傷。"
+      },
+      "date": "2026-12-25",
+      "author": "ERIC",
+      "tags": [
+        "Superheat",
+        "RTX 4090",
+        "AI Compute",
+        "Data Center Waste Heat",
+        "Liquid Cooling",
+        "Business Model",
+        "CES 2027"
+      ],
+      "categories": [
+        "deep-analysis"
+      ]
+    },
+    {
       "slug": "2026-12-23-bob-3d-agent-engine",
       "title": {
         "en": "AI Eats the Execution Layer of 3D Modeling; What Is Left Is Validation",
