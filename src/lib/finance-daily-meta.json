@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-26-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-26",
+        "ja": "デイリー金融ブリーフ | 2026-12-26",
+        "vi": "Bản tin tài chính hằng ngày | 2026-12-26",
+        "zh-Hans": "每日财经简报 | 2026-12-26",
+        "zh-Hant": "每日財經簡報 | 2026-12-26"
+      },
+      "description": {
+        "en": "US stocks were closed on December 25 for the Christmas holiday, so the numbers are the December 24 close: the S&P 500 at 7,430.93 (+0.71%), the Nasdaq Composite at 25,187.15 (+0.63%) and the Dow Jones at 50,539.15 (+0.86%), with Apple at $345.67 (+0.95%), Nvidia at $141.83 (+0.72%) and Tesla at $393.52 (-0.13%). A-shares fell across the board on December 25, the STAR 50 Index at 1,234.62 (-2.25%) and the ChiNext at 2,189.33 (-2.18%). USD/CNY was 6.6809 onshore, gold $3,636.67/oz (+0.84%), silver $42.63/oz (+2.37%) and WTI crude $80.60/barrel (-0.85%). Core PCE rose to a three-year high of 3.41%, keeping a January Fed hike in view, while the US chip export control bill awaits Trump's signature between January 1 and 2, and oil has fallen despite ten months of war in the Strait of Hormuz.",
+        "ja": "米国株は12月25日のクリスマス休暇で休場となり、数値は12月24日の終値を採用した。S&P500は7430.93（+0.71%）、ナスダック総合指数は25187.15（+0.63%）、ダウ工業指数は50539.15（+0.86%）。Appleは345.67ドル（+0.95%）、NVIDIAは141.83ドル（+0.72%）、Teslaは393.52ドル（-0.13%）。中国株は12月25日に全面安で、科創50指数は1234.62（-2.25%）、創業板指数は2189.33（-2.18%）。ドル/人民元は6.6809、金は3636.67ドル/オンス（+0.84%）、銀は42.63ドル/オンス（+2.37%）、WTI原油は80.60ドル/バレル（-0.85%）。中核PCEは3.41%で3年ぶり高値となり、1月のFRB利上げ観測が一段と強まる。米国の半導体輸出規制法案はトランプ大統領の署名待ちで、ホルムズ海峡の戦争は10か月続くのに原油は下落した。",
+        "vi": "Chứng khoán Mỹ nghỉ Tết Giáng sinh ngày 25 tháng 12, nên số liệu lấy theo phiên đóng cửa ngày 24 tháng 12: S&P 500 ở 7.430,93 (+0,71%), Nasdaq Composite ở 25.187,15 (+0,63%), Dow Jones ở 50.539,15 (+0,86%), Apple đóng cửa ở 345,67 USD (+0,95%), Nvidia ở 141,83 USD (+0,72%), Tesla ở 393,52 USD (-0,13%). Cổ phiếu A-share giảm đồng loạt ngày 25 tháng 12, chỉ số STAR 50 ở 1.234,62 (-2,25%), ChiNext ở 2.189,33 (-2,18%). USD/CNY ở 6,6809, vàng 3.636,67 USD/ounce (+0,84%), bạc 42,63 USD/ounce (+2,37%), dầu WTI ở 80,60 USD/thùng (-0,85%). PCE lõi tăng lên 3,41%, cao nhất ba năm, khiến thị trường đặt cược Fed nâng lãi suất trong tháng 1; dự thảo kiểm soát xuất khẩu chip của Mỹ đang chờ Trump ký trước ngày 1 hoặc 2 tháng 1, còn dầu vẫn giảm dù cuộc chiến ở eo Hormuz đã kéo dài mười tháng.",
+        "zh-Hans": "美股 12 月 25 日因圣诞休市，数据沿用 12 月 24 日收盘：标普 500 收 7430.93（+0.71%）、纳指 25187.15（+0.63%）、道指 50539.15（+0.86%），苹果 345.67 美元（+0.95%）、英伟达 141.83 美元（+0.72%）、特斯拉 393.52 美元（-0.13%）；A 股 12 月 25 日全线走弱，科创 50 指数 1234.62（-2.25%）、创业板指 2189.33（-2.18%）。美元兑人民币 6.6809，黄金 3636.67 美元/盎司（+0.84%），白银 42.63 美元/盎司（+2.37%），WTI 原油 80.60 美元/桶（-0.85%）。核心 PCE 升至 3.41% 创三年新高，美联储 1 月加息预期升温；美国芯片出口管制法案待特朗普 1 月 1 至 2 日签字，霍尔木兹海峡战争打了十个月，油价反而回落。",
+        "zh-Hant": "美股 12 月 25 日因聖誕休市，數據沿用 12 月 24 日收盤：標普 500 收 7430.93（+0.71%）、納指 25187.15（+0.63%）、道指 50539.15（+0.86%），蘋果 345.67 美元（+0.95%）、英偉達 141.83 美元（+0.72%）、特斯拉 393.52 美元（-0.13%）；A 股 12 月 25 日全線走弱，科創 50 指數 1234.62（-2.25%）、創業板指 2189.33（-2.18%）。美元兌人民幣 6.6809，黃金 3636.67 美元/盎司（+0.84%），白銀 42.63 美元/盎司（+2.37%），WTI 原油 80.60 美元/桶（-0.85%）。核心 PCE 升至 3.41% 創三年新高，美聯儲 1 月加息預期升溫；美國芯片出口管制法案待特朗普 1 月 1 至 2 日簽字，霍爾木茲海峽戰爭打了十個月，油價反而回落。"
+      },
+      "date": "2026-12-26",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "宏觀經濟"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-25-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-25",

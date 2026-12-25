@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-26-finance-daily",
+      "date": "2026-12-26",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-26",
+      "description": "US stocks were closed on December 25 for the Christmas holiday, so the numbers are the December 24 close: the S&P 500 at 7,430.93 (+0.71%), the Nasdaq Composite at 25,187.15 (+0.63%) and the Dow Jones at 50,539.15 (+0.86%), with Apple at $345.67 (+0.95%), Nvidia at $141.83 (+0.72%) and Tesla at $393.52 (-0.13%). A-shares fell across the board on December 25, the STAR 50 Index at 1,234.62 (-2.25%) and the ChiNext at 2,189.33 (-2.18%). USD/CNY was 6.6809 onshore, gold $3,636.67/oz (+0.84%), silver $42.63/oz (+2.37%) and WTI crude $80.60/barrel (-0.85%). Core PCE rose to a three-year high of 3.41%, keeping a January Fed hike in view, while the US chip export control bill awaits Trump's signature between January 1 and 2, and oil has fallen despite ten months of war in the Strait of Hormuz.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-25-finance-daily",
       "date": "2026-12-25",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Financial Brief | 2026-11-26",
       "description": "Currencies and precious metals drifted in narrow ranges: EUR/USD at 1.0972 (+0.09%), gold at $3572.40 (+0.60%), silver outperforming at +1.32%. Chinese A-shares fell sharply on higher turnover, with the Shanghai Composite down 2.03% and small caps hit hardest while main funds saw roughly RMB 49 billion of outflows. The Fed holds 3.75%-4.00%, the ECB hiked its deposit rate to 2.50% in September, and China's LPR has been unchanged for 18 straight months.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-25-finance-daily",
-      "date": "2026-11-25",
-      "author": "瑞哥观势",
-      "tags": [
-        "Financial Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Financial Brief"
-      ],
-      "title": "Daily Financial Brief | 2026-11-25",
-      "description": "The 10-year Treasury yield broke above 5%, the highest since 2007, pushing the discount rate anchor higher: NVDA slumped 5.86% to $155.38, gold and silver fell together with silver down 5.19%. The Fed tightening cycle has delivered 25 basis points, China's LPR stayed flat for an 18th month, and US-Iran tensions around the Strait of Hormuz escalated.",
       "source": {
         "original": {
           "name": "瑞哥观势",
