@@ -39,6 +39,8 @@
   - [首页标题字体与 LCP 验证](docs/guidelines/homepage-fonts.md) — 字符子集维护、导航中断回归、冷启动对照与[前端验证](docs/guidelines/frontend-optimization.md)
 - [回测评估规范](docs/guidelines/backtest-evaluation.md) — 量化指标验证
 - [SEO/GEO 优化规范](docs/guidelines/seo-geo-optimization.md) — 数据反馈迭代
+- [发货迭代流程](docs/guidelines/ship-iteration.md) — 方案、本地全测、预览、等 Eric 同意后再合并；生产 READY 后做 API 和页面检查
+  - [开发复盘](docs/guidelines/development-retrospective.md) — 近期发货坑、原因和对应流程改法
 
 ---
-_Last updated: 2026-12-08_
+_Last updated: 2026-12-25_

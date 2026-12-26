@@ -9,6 +9,7 @@
 
 ## Completed Plans
 
+- [把发货迭代流程写入仓库代理说明](plans/ship-workflow-docs.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [工作流商店首发](plans/workflow-store-first-ship.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [Clean leftover checkout test UI](plans/checkout-cleanup.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [Gate the whole Money Lab column](plans/money-lab-column-gate.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
