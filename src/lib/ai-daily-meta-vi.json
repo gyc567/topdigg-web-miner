@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-30-ai-daily",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Tài khoản niềm tin của Anthropic bắt đầu âm vào, trong khi mô hình mã nguồn mở đẩy chi phí agent xuống 0.31 USD mỗi tác vụ",
+      "description": "Kimi K3.2 Flash đạt 1224 điểm trên Agent Arena Index, chi phí trung vị 0.31 USD mỗi tác vụ, đứng trên đường biên Pareto; MiniMax M4 lên sóng benchmark InferenceX, MoE 2.74T tham số, kích hoạt 66B mỗi token, trọng số mở sắp được phát hành.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-26-ai-daily",
       "date": "2026-12-26",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "FT đưa tin Nvidia tạm dừng giao máy chủ tới bốn nước Đông Nam Á",
       "description": "Nvidia đã thông báo cho Dell, Supermicro dừng giao máy chủ tới Malaysia, Singapore, Thái Lan và Indonesia, trong khi xuất khẩu chip AI tiên tiến chuyển sang chế độ cấp phép. Ant inclusionAI mở mã nguồn mô hình tạo ảnh Ming-Image-0.2-Design trên Hugging Face, OpenAI bắt đầu thử nghiệm tính năng suy luận riêng tư.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-26-ai-daily",
-      "date": "2026-11-26",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Anthropic chia sẻ cách kiểm chứng khi chuyển Messages API từ Python sang Rust",
-      "description": "Anthropic giải thích cách chuyển Messages API từ Python sang Rust và dùng chính hệ thống production làm bộ kiểm chứng, giúp giảm ~70% CPU mỗi request sau khi chuyển đổi. Song song, Sand.ai ra mắt mô hình video 480B MAGI-2, còn model mã nguồn mở Hy4 Flash của Tencent ra mắt trên Fireworks serverless.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

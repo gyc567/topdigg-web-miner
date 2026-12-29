@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-30-ai-daily",
+      "title": {
+        "en": "Anthropic's Trust Account Is Being Drawn Down, While Open-Source Models Push Agent Cost to $0.31 Per Task",
+        "ja": "Anthropic の信頼度スコアが割れ始め、オープンソース模型はエージェントのコストを 1 タスク 0.31 ドルまで押し下げる",
+        "vi": "Tài khoản niềm tin của Anthropic bắt đầu âm vào, trong khi mô hình mã nguồn mở đẩy chi phí agent xuống 0.31 USD mỗi tác vụ",
+        "zh-Hans": "Anthropic 的信任账户开始透支，同时开源模型把智能体成本压到每次任务 0.31 美元",
+        "zh-Hant": "Anthropic 的信任帳號開始透支，同時開源模型把智能體成本壓到每次任務 0.31 美元"
+      },
+      "description": {
+        "en": "Kimi K3.2 Flash scores 1224 on the Agent Arena Index with a median cost of $0.31 per task and takes the Pareto frontier; MiniMax M4 debuts on the InferenceX benchmark, a 2.74T-parameter MoE that activates 66B per token, with open weights coming soon.",
+        "ja": "Kimi K3.2 Flash が Agent Arena Index で 1224 点を獲得、タスクあたりの中央値コスト 0.31 ドルでパレートフロンティアに到達。MiniMax M4 が InferenceX ベンチマークに登場、2.74T パラメータの MoE で token あたり 66B のみを有効化、オープンウェイトは近日公開予定。",
+        "vi": "Kimi K3.2 Flash đạt 1224 điểm trên Agent Arena Index, chi phí trung vị 0.31 USD mỗi tác vụ, đứng trên đường biên Pareto; MiniMax M4 lên sóng benchmark InferenceX, MoE 2.74T tham số, kích hoạt 66B mỗi token, trọng số mở sắp được phát hành.",
+        "zh-Hans": "Kimi K3.2 Flash 在 Agent Arena Index 得分 1224，每任务中位成本 0.31 美元，登上帕累托前沿；MiniMax M4 上线 InferenceX 基准，2.74T 参数 MoE、每 token 激活 66B，开放权重即将发布。",
+        "zh-Hant": "Kimi K3.2 Flash 在 Agent Arena Index 得分 1224，每任務中位成本 0.31 美元，登上帕累托前沿；MiniMax M4 上線 InferenceX 基準，2.74T 參數 MoE、每 token 激活 66B，開放權重即將發布。"
+      },
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-26-ai-daily",
       "title": {
         "en": "Liability Is Turning Into Concrete Clauses: A Dutch Court Halts Meta AI Glasses, and Nearly 30% of Agent Tasks Fail Because the Agent Never Asks",

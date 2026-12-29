@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-30-ai-daily",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Anthropic 的信任帳號開始透支，同時開源模型把智能體成本壓到每次任務 0.31 美元",
+      "description": "Kimi K3.2 Flash 在 Agent Arena Index 得分 1224，每任務中位成本 0.31 美元，登上帕累托前沿；MiniMax M4 上線 InferenceX 基準，2.74T 參數 MoE、每 token 激活 66B，開放權重即將發布。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-26-ai-daily",
       "date": "2026-12-26",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "FT 報導 Nvidia 暫停向東南亞四國發運伺服器",
       "description": "Nvidia 通知 Dell、Supermicro 停止向馬來西亞、新加坡、泰國和印尼發運伺服器，先進 AI 晶片出口改為許可制。螞蟻 inclusionAI 在 Hugging Face 開源 Ming-Image-0.2-Design 圖像生成模型，OpenAI 開始測試私有推理功能。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-26-ai-daily",
-      "date": "2026-11-26",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Anthropic 復盤 Messages API 從 Python 遷移到 Rust 的校驗方法",
-      "description": "Anthropic 介紹如何把 Messages API 從 Python 遷移到 Rust，並把生產系統本身當作校驗器，遷移後每請求 CPU 降低約 70%。同時 Sand.ai 發表 480B 影片模型 MAGI-2，騰訊開源模型 Hy4 Flash 上線 Fireworks serverless。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
