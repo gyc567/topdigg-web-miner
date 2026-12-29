@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-30-finance-daily",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "Bản tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Bản tin tài chính"
+      ],
+      "title": "Bản tin kinh tế hằng ngày | 2026-12-30",
+      "description": "Chỉ số đô la lập đỉnh mới kể từ tháng 3 năm 2025 ở mức 106.78, ba chỉ số lớn của Mỹ đóng cửa giảm trong ngày thứ hai liên tiếp (S&P 500 ở 7393.40, -0.35%, Nasdaq ở 24936.33, -0.62%), NVIDIA từ đỉnh 52 tuần 243.37 rơi về 140.11 và PE giảm còn 15.05 lần, giá vàng giao ngay 3539.87 USD/ounce (-2.28%), dầu WTI 78.93 USD/thùng (-1.20%). Fed ngày 9 tháng 12 tăng 25 điểm cơ bản lên 4.00%~4.25%, ECB ngày 17 tháng 12 tăng 25 điểm cơ bản đưa lãi suất tiền gửi lên 2.75%, LPR của PBoC tháng 12 giữ nguyên 19 tháng liên tiếp ở kỳ hạn 1 năm 3.0% và kỳ hạn 5 năm 3.5%. Mỹ không kích Cuba gây nhiều phê phán tại Hội đồng Bảo an LHQ, phía Trung Quốc phê phán mạnh, Trump vẫn đang cân nhắc hành động quân sự với Iran trong những tuần tới.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-26-finance-daily",
       "date": "2026-12-26",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hằng ngày | 2026-11-27",
       "description": "Ngoại hệ và kim loại quý đi ngang: EUR/USD ở 1.0962 (-0.07%), vàng 3558.95 USD/oz (-0.49%), bạc 41.40 USD. Chứng khoán Mỹ phân hóa, NVIDIA giảm 3.91% còn 149.30 USD dù P/E chỉ 16.04 và giá mục tiêu phân tích cao hơn 62%. Thị trường A ngày 26/11 có bốn chỉ số chạm đáy 52 tuần trong phiên rồi hồi lại lúc đóng cửa, Shanghain Composite tăng 0.01%, thanh khoản co tiếp còn 1.32 nghìn tỷ. Fed giữ nguyên 3.75%-4.00%, cuộc họp FOMC cuối năm 8-9 tháng 12 đang đến gần.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-26-finance-daily",
-      "date": "2026-11-26",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hằng ngày | 2026-11-26",
-      "description": "Tiền tệ và kim loại quý dao động trong biên hẹp: EUR/USD ở 1.0972 (+0.09%), vàng ở 3572.40 USD (+0.60%), bạc vượt trội với mức tăng 1.32%. A-share Trung Quốc giảm mạnh trong phiên tăng thanh khoản, Shanghai Composite mất 2.03%, cổ phiếu vốn hóa nhỏ chịu giảm nặng nhất và dòng tiền chính ròng rỉ khoảng 49 tỷ tệ. Fed giữ nguyên 3.75%-4.00%, ECB đã tăng lãi suất tiền gửi lên 2.50% trong tháng 9, LPR của Trung Quốc giữ nguyên 18 tháng liên tiếp.",
       "source": {
         "original": {
           "name": "瑞哥观势",

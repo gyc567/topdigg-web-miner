@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-30-finance-daily",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-30",
+      "description": "The Dollar Index hit a new high since March 2025 at 106.78, and the three major US indices closed lower for a second straight day (S&P 500 at 7393.40, -0.35%; Nasdaq at 24936.33, -0.62%). NVIDIA fell from its 52-week high of 243.37 to 140.11, with the PE down to 15.05x. Spot gold traded at $3539.87/oz (-2.28%) and WTI crude at $78.93/barrel (-1.20%). The Fed raised rates by 25 basis points on December 9 to 4.00%~4.25%, the ECB raised by 25 basis points on December 17 to a 2.75% deposit facility rate, and the PBoC held the December LPR unchanged for the 19th consecutive month at 3.0% for the 1-year tenor and 3.5% for the 5-year tenor. US airstrikes on Cuba drew condemnation from multiple UN Security Council members, with China condemning them strongly, while Trump is still weighing military action against Iran in the coming weeks.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-26-finance-daily",
       "date": "2026-12-26",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-27",
       "description": "Currencies and precious metals traded flat: EUR/USD at 1.0962 (-0.07%), gold at $3558.95/oz (-0.49%), silver at $41.40. US equities diverged overnight with NVIDIA down 3.91% to $149.30, yet its P/E is only 16.04 and the analyst target sits 62% above spot. In China, four major indexes printed fresh 52-week lows intraday on Nov 26 before recovering into the close, Shanghai Composite up 0.01% with turnover shrinking to 1.32 trillion yuan. The Fed holds at 3.75%-4.00% ahead of the final 2026 FOMC meeting on Dec 8-9.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-26-finance-daily",
-      "date": "2026-11-26",
-      "author": "瑞哥观势",
-      "tags": [
-        "Financial Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Financial Brief"
-      ],
-      "title": "Daily Financial Brief | 2026-11-26",
-      "description": "Currencies and precious metals drifted in narrow ranges: EUR/USD at 1.0972 (+0.09%), gold at $3572.40 (+0.60%), silver outperforming at +1.32%. Chinese A-shares fell sharply on higher turnover, with the Shanghai Composite down 2.03% and small caps hit hardest while main funds saw roughly RMB 49 billion of outflows. The Fed holds 3.75%-4.00%, the ECB hiked its deposit rate to 2.50% in September, and China's LPR has been unchanged for 18 straight months.",
       "source": {
         "original": {
           "name": "瑞哥观势",

@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2026-12-30-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2026-12-30",
+        "ja": "デイリー金融ブリーフ | 2026-12-30",
+        "vi": "Bản tin kinh tế hằng ngày | 2026-12-30",
+        "zh-Hans": "每日财经简报 | 2026-12-30",
+        "zh-Hant": "每日財經簡報 | 2026-12-30"
+      },
+      "description": {
+        "en": "The Dollar Index hit a new high since March 2025 at 106.78, and the three major US indices closed lower for a second straight day (S&P 500 at 7393.40, -0.35%; Nasdaq at 24936.33, -0.62%). NVIDIA fell from its 52-week high of 243.37 to 140.11, with the PE down to 15.05x. Spot gold traded at $3539.87/oz (-2.28%) and WTI crude at $78.93/barrel (-1.20%). The Fed raised rates by 25 basis points on December 9 to 4.00%~4.25%, the ECB raised by 25 basis points on December 17 to a 2.75% deposit facility rate, and the PBoC held the December LPR unchanged for the 19th consecutive month at 3.0% for the 1-year tenor and 3.5% for the 5-year tenor. US airstrikes on Cuba drew condemnation from multiple UN Security Council members, with China condemning them strongly, while Trump is still weighing military action against Iran in the coming weeks.",
+        "ja": "ドル指数が2025年3月以来となる高値106.78を付け、米国株は2日続けて下落（S&P500は7393.40、-0.35%、ナスダックは24936.33、-0.62%）。NVIDIAは52週高値243.37から140.11へ下落し、PERは15.05倍まで低下した。現物ゴールドは3539.87ドル/オンス（-2.28%）、WTI原油は78.93ドル/バレル（-1.20%）。FRBは12月9日に25bp引き上げ、政策金利レンジを4.00%〜4.25%に。欧州中央銀行も12月17日に25bp引き上げ、預金施設金利を2.75%に。中国人民銀行は12月のLPRを19か月連続で据え置き、1年期3.0%、5年期3.5%を維持した。米国によるキューバへの軍事攻撃は国連安全保障理事会で非難され、中国も強く非難した。トランプ大統領はいまだ数週間以内のイランへの軍事行動を検討中。",
+        "vi": "Chỉ số đô la lập đỉnh mới kể từ tháng 3 năm 2025 ở mức 106.78, ba chỉ số lớn của Mỹ đóng cửa giảm trong ngày thứ hai liên tiếp (S&P 500 ở 7393.40, -0.35%, Nasdaq ở 24936.33, -0.62%), NVIDIA từ đỉnh 52 tuần 243.37 rơi về 140.11 và PE giảm còn 15.05 lần, giá vàng giao ngay 3539.87 USD/ounce (-2.28%), dầu WTI 78.93 USD/thùng (-1.20%). Fed ngày 9 tháng 12 tăng 25 điểm cơ bản lên 4.00%~4.25%, ECB ngày 17 tháng 12 tăng 25 điểm cơ bản đưa lãi suất tiền gửi lên 2.75%, LPR của PBoC tháng 12 giữ nguyên 19 tháng liên tiếp ở kỳ hạn 1 năm 3.0% và kỳ hạn 5 năm 3.5%. Mỹ không kích Cuba gây nhiều phê phán tại Hội đồng Bảo an LHQ, phía Trung Quốc phê phán mạnh, Trump vẫn đang cân nhắc hành động quân sự với Iran trong những tuần tới.",
+        "zh-Hans": "美元指数创2025年3月以来新高至106.78，美股三大指数连续第二日收跌（标普500报7393.40、-0.35%，纳指24936.33、-0.62%），英伟达从52周高点243.37跌至140.11、市盈率降至15.05倍，现货黄金3539.87美元/盎司（-2.28%），WTI原油78.93美元/桶（-1.20%）。美联储12月9日加息25个基点至4.00%~4.25%，欧洲央行12月17日加息25个基点至存款便利利率2.75%，中国央行12月LPR连续第19个月持平于1年期3.0%、5年期3.5%。美国空袭古巴引发联合国安理会多方谴责，中方强烈谴责，特朗普仍在考虑未来数周对伊朗采取军事行动。",
+        "zh-Hant": "美元指數創2025年3月以來新高至106.78，美股三大指數連續第二日收跌（標普500報7393.40、-0.35%，納指24936.33、-0.62%），英偉達從52周高點243.37跌至140.11、市盈率降至15.05倍，現貨黃金3539.87美元/盎司（-2.28%），WTI原油78.93美元/桶（-1.20%）。美聯儲12月9日加息25個基點至4.00%~4.25%，歐洲央行12月17日加息25個基點至存款便利利率2.75%，中國央行12月LPR連續第19個月持平於1年期3.0%、5年期3.5%。美國空襲古巴引發聯合國安理會多方譴責，中方強烈譴責，特朗普仍在考慮未來數週對伊朗採取軍事行動。"
+      },
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Bản tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Bản tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-26-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-26",
