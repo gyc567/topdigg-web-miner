@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2026-12-31-finance-daily",
+      "date": "2026-12-31",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2026-12-31",
+      "description": "The Dollar Index hit a new high since March 2025 at 106.98, and the three major US indices closed lower (S&P 500 at 7331.44, -0.84%, Nasdaq at 24729.82, -0.83%, Dow at 49962.51, -0.98%), with VIX rising to 16.86. NVIDIA traded at $136.67 (-2.46%), its PE at only 14.68x while analyst price targets still sit at $231.90. Spot gold was $3521.85/oz and WTI crude $77.07/barrel. The Fed published the minutes of its December 8 to 9 meeting, with the rate range held at 4.00%~4.25%. The ECB deposit facility rate is 2.75%, and China's December LPR was unchanged for the 19th consecutive month. Trump spoke with Putin about the war in Ukraine, and talks could restart in January. US strikes on Cuba spilled over into Colombia.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-30-finance-daily",
       "date": "2026-12-30",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-28",
       "description": "China's A-shares were repriced after the State Council named the national team for market support, with the ChiNext index up more than 11% and the STAR 50 up more than 15%. Gold rebounded 2.4% to $3,653 and silver gained 5.24%. The Fed holds at 3.75%-4.00% as hike tail risks get priced in, and the Strait of Hormuz remains blocked.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-27-finance-daily",
-      "date": "2026-11-27",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-11-27",
-      "description": "Currencies and precious metals traded flat: EUR/USD at 1.0962 (-0.07%), gold at $3558.95/oz (-0.49%), silver at $41.40. US equities diverged overnight with NVIDIA down 3.91% to $149.30, yet its P/E is only 16.04 and the analyst target sits 62% above spot. In China, four major indexes printed fresh 52-week lows intraday on Nov 26 before recovering into the close, Shanghai Composite up 0.01% with turnover shrinking to 1.32 trillion yuan. The Fed holds at 3.75%-4.00% ahead of the final 2026 FOMC meeting on Dec 8-9.",
       "source": {
         "original": {
           "name": "瑞哥观势",
