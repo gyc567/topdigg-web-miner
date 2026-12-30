@@ -1,6 +1,35 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-kernel-engineer-teach-ai",
+      "title": {
+        "en": "The Blade Is Still Sharp, But the Era No Longer Uses Blades: A DeepSeek Kernel Engineer's 2026 Lesson for Every AI Builder",
+        "ja": "宝刀はまだ錆びていない、だが時代はもう刀を使わない：DeepSeekカーネルエンジニアの2026年が、すべてのAIビルダーに教えること",
+        "vi": "Bảo đao chưa cùn, nhưng thời đại không còn dùng đao: Năm 2026 của kỹ sư kernel DeepSeek và bài học cho mọi AI Builder",
+        "zh-Hans": "宝刀未老，时代不用刀了：DeepSeek 算子工程师的 2026，给每个 AI Builder 的一堂课",
+        "zh-Hant": "寶刀未老，時代不用刀了：DeepSeek 算子工程師的 2026，給每個 AI Builder 的一堂課"
+      },
+      "description": {
+        "en": "DeepSeek kernel engineer Liu Shengyu's 2026 year-end review went viral: in the first half he pushed Huawei-platform Attention kernel utilization past 98%; in the second half he began teaching AI to write kernels himself. Based on MadōFish🐟 (@Felixfisher20)'s six-point summary, this piece unpacks 'self-revolution', why the 'Big Sleep Theory' breaks down for model builders, intelligence and energy outscaling, 2027 predictions, and 4 independent takeaways for AI builders.",
+        "ja": "DeepSeekの低レイヤー・カーネルエンジニア劉勝与氏の2026年年末総括が話題に。上半期はHuaweiプラットフォームのAttentionカーネル利用率を98%以上まで引き上げ、下半期は自らAIにカーネルの書き方を教え始めた。MadōFish🐟（@Felixfisher20）氏による6つの要点を手がかりに、AIビルダーの視点から「自己革命」、モデルを作る側に「大睡理論」が当てはまらない理由、知能とスタミナの二重の圧倒、2027年の展望、そして4つの独自の見解を整理します。",
+        "vi": "Bản tổng kết năm 2026 của kỹ sư kernel tầng thấp tại DeepSeek, Lưu Thắng Dữ, gây bão: nửa đầu năm anh đưa mức sử dụng kernel Attention trên nền tảng Huawei lên trên 98%, nửa cuối năm anh tự tay dạy AI viết kernel. Dựa trên 6 ý chính do MadōFish🐟 (@Felixfisher20) tóm lược, bài viết nhìn từ góc độ AI Builder để phân tích 'tự cách mạng', vì sao 'thuyết ngủ dài' không đúng với người làm mô hình, sự áp đảo kép về trí tuệ và năng lượng, triển vọng 2027, cùng 4 nhận định riêng.",
+        "zh-Hans": "DeepSeek 底层算子工程师刘胜与的 2026 年终总结刷屏：上半年把华为平台 Attention 算子利用率做到 98%+，下半年亲手教 AI 写算子。本文基于 MadōFish🐟（@Felixfisher20）的六点梳理，从 AI Builder 视角拆解「自我革命」、为什么「大睡理论」对造模型的人不成立、智力与精力的双重碾压、2027 展望与行业秩序混乱，并给出 4 条独立看法。",
+        "zh-Hant": "DeepSeek 底層算子工程師劉勝與的 2026 年終總結刷屏：上半年把華為平台 Attention 算子利用率做到 98%+，下半年親手教 AI 寫算子。本文基於 MadōFish🐟（@Felixfisher20）的六點梳理，從 AI Builder 視角拆解「自我革命」、為什麼「大睡理論」對造模型的人不成立、智力與精力的雙重碾壓、2027 展望與行業秩序混亂，並給出 4 條獨立看法。"
+      },
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "DeepSeek",
+        "AI Infra",
+        "Kernel Optimization",
+        "Big Sleep Theory",
+        "Recursive Self-Improvement",
+        "AI Builder",
+        "AI and Careers"
+      ],
+      "categories": []
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "title": {
         "en": "The Business of GPUs Heating Water: AI Compute Is Starting to Pay Its Own Power Bill",

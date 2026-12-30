@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-kernel-engineer-teach-ai",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "DeepSeek",
+        "AI Infra",
+        "Kernel Optimization",
+        "Big Sleep Theory",
+        "Recursive Self-Improvement",
+        "AI Builder",
+        "AI and Careers"
+      ],
+      "categories": [],
+      "title": "宝刀未老，时代不用刀了：DeepSeek 算子工程师的 2026，给每个 AI Builder 的一堂课",
+      "description": "DeepSeek 底层算子工程师刘胜与的 2026 年终总结刷屏：上半年把华为平台 Attention 算子利用率做到 98%+，下半年亲手教 AI 写算子。本文基于 MadōFish🐟（@Felixfisher20）的六点梳理，从 AI Builder 视角拆解「自我革命」、为什么「大睡理论」对造模型的人不成立、智力与精力的双重碾压、2027 展望与行业秩序混乱，并给出 4 条独立看法。"
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "date": "2026-12-25",
       "author": "ERIC",

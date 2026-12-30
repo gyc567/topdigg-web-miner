@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-kernel-engineer-teach-ai",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "DeepSeek",
+        "AI Infra",
+        "Kernel Optimization",
+        "Big Sleep Theory",
+        "Recursive Self-Improvement",
+        "AI Builder",
+        "AI and Careers"
+      ],
+      "categories": [],
+      "title": "The Blade Is Still Sharp, But the Era No Longer Uses Blades: A DeepSeek Kernel Engineer's 2026 Lesson for Every AI Builder",
+      "description": "DeepSeek kernel engineer Liu Shengyu's 2026 year-end review went viral: in the first half he pushed Huawei-platform Attention kernel utilization past 98%; in the second half he began teaching AI to write kernels himself. Based on MadōFish🐟 (@Felixfisher20)'s six-point summary, this piece unpacks 'self-revolution', why the 'Big Sleep Theory' breaks down for model builders, intelligence and energy outscaling, 2027 predictions, and 4 independent takeaways for AI builders."
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "date": "2026-12-25",
       "author": "ERIC",
