@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-31-ai-daily",
+      "date": "2026-12-31",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Qwen 把圖像編輯打到每千張 12 美元，同一週 Gemini 的程式碼被搬走了",
+      "description": "阿里 Qwen-Image-3.5 圖像編輯榜從第 31 名升到第 5 名，百輪編輯保持像素級一致，1K 輸出價降至 12 美元；谷歌確認 Gemini 4 Hydrogen 與 Carbon 部分程式碼被竊，FBI 介入調查。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-30-ai-daily",
       "date": "2026-12-30",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "實測支付寶 SkillPay：手把手教你怎麼把 Skill 掛上去賣錢",
       "description": "支付寶 SkillPay 平台實測：Skill 支援買斷與訂閱兩種售賣模式，買斷 0.01-50 元、訂閱上限 50 元，免費試用最低 5 次。OpenBMB 點評 InternLM 開源全雙工語音影片模型 Sage-Interaction，Microsoft 向 60000 名員工提供自願離職計畫。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-27-ai-daily",
-      "date": "2026-11-27",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "FT 報導 Nvidia 暫停向東南亞四國發運伺服器",
-      "description": "Nvidia 通知 Dell、Supermicro 停止向馬來西亞、新加坡、泰國和印尼發運伺服器，先進 AI 晶片出口改為許可制。螞蟻 inclusionAI 在 Hugging Face 開源 Ming-Image-0.2-Design 圖像生成模型，OpenAI 開始測試私有推理功能。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-31-ai-daily",
+      "date": "2026-12-31",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Qwen Pushes Image Editing to $12 per 1,000 Images, While Gemini's Code Was Carried Off in the Same Week",
+      "description": "Alibaba's Qwen-Image-3.5 climbed the image-editing leaderboard from No. 31 to No. 5, held pixel-level consistency across a hundred rounds of editing, and cut the 1K output price to $12; Google confirms that part of the Gemini 4 Hydrogen and Carbon code was stolen, and the FBI is now involved.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-30-ai-daily",
       "date": "2026-12-30",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Alipay SkillPay Hands-On: How to Put Your Skill Up for Sale",
       "description": "A hands-on test of Alipay's SkillPay platform: Skills support both outright purchase and subscription sales, with one-time pricing from 0.01 to 50 yuan and subscription capped at 50 yuan, plus a minimum of 5 free trial runs. OpenBMB reviews InternLM's open-source full-duplex speech and video model Sage-Interaction, and Microsoft offers a voluntary resignation plan to 60000 employees.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-27-ai-daily",
-      "date": "2026-11-27",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "FT Reports Nvidia Suspends Server Shipments to Four Southeast Asian Countries",
-      "description": "Nvidia told Dell, Supermicro and other manufacturing partners to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia, as advanced AI chip exports now require a license. Ant's inclusionAI open-sourced the Ming-Image-0.2-Design image generation model on Hugging Face, and OpenAI began testing private inference.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

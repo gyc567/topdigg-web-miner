@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2026-12-31-ai-daily",
+      "title": {
+        "en": "Qwen Pushes Image Editing to $12 per 1,000 Images, While Gemini's Code Was Carried Off in the Same Week",
+        "ja": "Qwen が画像編集を 1 千枚あたり 12 ドルまで押し下げ、同一週に Gemini のコードが持ち去られた",
+        "vi": "Qwen đẩy giá chỉnh sửa ảnh xuống 12 USD mỗi nghìn ảnh, cùng tuần mã nguồn Gemini bị lấy đi",
+        "zh-Hans": "Qwen 把图像编辑打到每千张 12 美元，同一周 Gemini 的代码被搬走了",
+        "zh-Hant": "Qwen 把圖像編輯打到每千張 12 美元，同一週 Gemini 的程式碼被搬走了"
+      },
+      "description": {
+        "en": "Alibaba's Qwen-Image-3.5 climbed the image-editing leaderboard from No. 31 to No. 5, held pixel-level consistency across a hundred rounds of editing, and cut the 1K output price to $12; Google confirms that part of the Gemini 4 Hydrogen and Carbon code was stolen, and the FBI is now involved.",
+        "ja": "Alibaba の Qwen-Image-3.5 が画像編集ランキングで 31 位から 5 位へ上昇し、100 回の編集でもピクセル単位で一致、1K 出力価格は 12 ドルへ。Google は Gemini 4 Hydrogen と Carbon の一部コードが盗まれたと認め、FBI が調査に着手。",
+        "vi": "Qwen-Image-3.5 của Alibaba leo từ hạng 31 lên hạng 5 trên bảng xếp hạng chỉnh sửa ảnh, giữ tính nhất quán ở mức pixel sau 100 lượt chỉnh sửa, giá xuất 1K giảm còn 12 USD; Google xác nhận một phần mã nguồn của Gemini 4 Hydrogen và Carbon đã bị đánh cắp, FBI vào cuộc điều tra.",
+        "zh-Hans": "阿里 Qwen-Image-3.5 图像编辑榜从第 31 名升到第 5 名，百轮编辑保持像素级一致，1K 输出价降至 12 美元；谷歌确认 Gemini 4 Hydrogen 与 Carbon 部分代码被窃，FBI 介入调查。",
+        "zh-Hant": "阿里 Qwen-Image-3.5 圖像編輯榜從第 31 名升到第 5 名，百輪編輯保持像素級一致，1K 輸出價降至 12 美元；谷歌確認 Gemini 4 Hydrogen 與 Carbon 部分程式碼被竊，FBI 介入調查。"
+      },
+      "date": "2026-12-31",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-30-ai-daily",
       "title": {
         "en": "Anthropic's Trust Account Is Being Drawn Down, While Open-Source Models Push Agent Cost to $0.31 Per Task",

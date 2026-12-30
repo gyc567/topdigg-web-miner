@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2026-12-31-ai-daily",
+      "date": "2026-12-31",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Qwen đẩy giá chỉnh sửa ảnh xuống 12 USD mỗi nghìn ảnh, cùng tuần mã nguồn Gemini bị lấy đi",
+      "description": "Qwen-Image-3.5 của Alibaba leo từ hạng 31 lên hạng 5 trên bảng xếp hạng chỉnh sửa ảnh, giữ tính nhất quán ở mức pixel sau 100 lượt chỉnh sửa, giá xuất 1K giảm còn 12 USD; Google xác nhận một phần mã nguồn của Gemini 4 Hydrogen và Carbon đã bị đánh cắp, FBI vào cuộc điều tra.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-30-ai-daily",
       "date": "2026-12-30",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Thử nghiệm SkillPay của Alipay: cách đưa Skill lên bán",
       "description": "Thử nghiệm nền tảng SkillPay của Alipay: Skill hỗ trợ cả hai mô hình bán theo bản quyền và theo thuê bao, giá mua đứt từ 0,01 đến 50 tệ, thuê bao trần 50 tệ, dùng thử miễn phí tối thiểu 5 lượt. OpenBMB đánh giá mô hình âm thanh và hình ảnh toàn phát nguồn mở Sage-Interaction của InternLM, Microsoft đề nghị chương trình từ chức tự nguyện cho 60000 nhân viên.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-27-ai-daily",
-      "date": "2026-11-27",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI日报"
-      ],
-      "categories": [
-        "AI日报"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "FT đưa tin Nvidia tạm dừng giao máy chủ tới bốn nước Đông Nam Á",
-      "description": "Nvidia đã thông báo cho Dell, Supermicro dừng giao máy chủ tới Malaysia, Singapore, Thái Lan và Indonesia, trong khi xuất khẩu chip AI tiên tiến chuyển sang chế độ cấp phép. Ant inclusionAI mở mã nguồn mô hình tạo ảnh Ming-Image-0.2-Design trên Hugging Face, OpenAI bắt đầu thử nghiệm tính năng suy luận riêng tư.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
