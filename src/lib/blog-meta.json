@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-video-hook-copy-playbook",
+      "title": {
+        "en": "Most Content Dies in the First 3 Seconds: A Bilingual Hook Playbook You Can Use Right Away",
+        "ja": "ほとんどのコンテンツは最初の3秒で死ぬ：すぐ使える中英フックの型",
+        "vi": "Phần lớn nội dung chết trong 3 giây đầu: Một cách làm hook song ngữ Trung-Anh dùng được ngay",
+        "zh-Hans": "大多数内容死在前 3 秒：一套能直接套用的中英钩子打法",
+        "zh-Hant": "大多數內容死在前 3 秒：一套能直接套用的中英鉤子打法"
+      },
+      "description": {
+        "en": "Short-form and social content often dies in the first 3 seconds. From an AI builder's practical angle, this piece turns the 3C questions, the inverted-U curiosity gap, five primal hook triggers with opening-plus-midpoint placement, non-duplicating visual, spoken, and on-screen tracks, copyable Chinese and English hook templates, Douyin vs TikTok tone and compliance differences, and 70/20/10 testing plus three post-click retention diagnoses into a playbook you can use immediately.",
+        "ja": "ショート動画やSNSのコンテンツは、最初の3秒で終わることが多い。AIビルダーの実務視点から、3Cの3つの問い、好奇心ギャップの逆U字、5つの本能フックと冒頭・中盤の二か所配置、画面・音声・テロップの三トラックを重ねない設計、すぐ書き換えられる中英フックテンプレート、抖音とTikTokの言い回しとコンプライアンスの違い、70/20/10のテストとクリック後の3種類の視聴維持診断を、すぐ使える型として整理します。",
+        "vi": "Nội dung video ngắn và mạng xã hội thường chết trong 3 giây đầu. Từ góc nhìn thực chiến của một AI builder, bài viết gom ba câu hỏi 3C, đường cong chữ U ngược của khoảng trống tò mò, năm kiểu hook bản năng cùng cách đặt ở cả mở đầu và đoạn giữa, ba lớp hình ảnh, lời nói và chữ trên màn hình không lặp lại nhau, các mẫu hook Trung-Anh có thể sửa ngay, khác biệt về giọng điệu và tuân thủ giữa Douyin và TikTok, cùng nhịp thử 70/20/10 và ba kiểu chẩn đoán giữ chân sau khi nhấp, thành một cách làm dùng được ngay.",
+        "zh-Hans": "短视频和社媒内容常常死在前 3 秒。本文从 AI Builder 的实战视角，把 3C 三问、好奇缺口倒 U 曲线、五类本能钩子与开头加中段的双位置部署、画面口播大字三轨不重复、可直接改写的中英钩子模板、抖音与 TikTok 的表达和合规差异，以及 70/20/10 测试和点击后的三类留存诊断，整理成一套能马上用的钩子打法。",
+        "zh-Hant": "短影片和社媒內容常常死在前 3 秒。本文從 AI Builder 的實戰視角，把 3C 三問、好奇缺口倒 U 曲線、五類本能鉤子與開頭加中段的雙位置部署、畫面口播大字三軌不重複、可直接改寫的中英鉤子模板、抖音與 TikTok 的表達和合規差異，以及 70/20/10 測試和點擊後的三類留存診斷，整理成一套能馬上用的鉤子打法。"
+      },
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "Short-form hooks",
+        "Hook copy",
+        "Content growth",
+        "3C model",
+        "Curiosity gap",
+        "Completion rate",
+        "TikTok",
+        "Douyin"
+      ],
+      "categories": []
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "title": {
         "en": "The Business of GPUs Heating Water: AI Compute Is Starting to Pay Its Own Power Bill",
