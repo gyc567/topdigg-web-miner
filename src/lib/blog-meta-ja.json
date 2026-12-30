@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-kernel-engineer-teach-ai",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "DeepSeek",
+        "AI Infra",
+        "Kernel Optimization",
+        "Big Sleep Theory",
+        "Recursive Self-Improvement",
+        "AI Builder",
+        "AI and Careers"
+      ],
+      "categories": [],
+      "title": "宝刀はまだ錆びていない、だが時代はもう刀を使わない：DeepSeekカーネルエンジニアの2026年が、すべてのAIビルダーに教えること",
+      "description": "DeepSeekの低レイヤー・カーネルエンジニア劉勝与氏の2026年年末総括が話題に。上半期はHuaweiプラットフォームのAttentionカーネル利用率を98%以上まで引き上げ、下半期は自らAIにカーネルの書き方を教え始めた。MadōFish🐟（@Felixfisher20）氏による6つの要点を手がかりに、AIビルダーの視点から「自己革命」、モデルを作る側に「大睡理論」が当てはまらない理由、知能とスタミナの二重の圧倒、2027年の展望、そして4つの独自の見解を整理します。"
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "date": "2026-12-25",
       "author": "ERIC",

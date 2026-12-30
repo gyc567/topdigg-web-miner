@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-kernel-engineer-teach-ai",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "DeepSeek",
+        "AI Infra",
+        "Kernel Optimization",
+        "Big Sleep Theory",
+        "Recursive Self-Improvement",
+        "AI Builder",
+        "AI and Careers"
+      ],
+      "categories": [],
+      "title": "Bảo đao chưa cùn, nhưng thời đại không còn dùng đao: Năm 2026 của kỹ sư kernel DeepSeek và bài học cho mọi AI Builder",
+      "description": "Bản tổng kết năm 2026 của kỹ sư kernel tầng thấp tại DeepSeek, Lưu Thắng Dữ, gây bão: nửa đầu năm anh đưa mức sử dụng kernel Attention trên nền tảng Huawei lên trên 98%, nửa cuối năm anh tự tay dạy AI viết kernel. Dựa trên 6 ý chính do MadōFish🐟 (@Felixfisher20) tóm lược, bài viết nhìn từ góc độ AI Builder để phân tích 'tự cách mạng', vì sao 'thuyết ngủ dài' không đúng với người làm mô hình, sự áp đảo kép về trí tuệ và năng lượng, triển vọng 2027, cùng 4 nhận định riêng."
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "date": "2026-12-25",
       "author": "ERIC",
