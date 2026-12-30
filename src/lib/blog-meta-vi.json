@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-nvlabs-nanolize",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "nanolize",
+        "NVIDIA",
+        "coding agent",
+        "token efficiency",
+        "Code2Video",
+        "code simplification",
+        "harness engineering"
+      ],
+      "categories": [
+        "open-source"
+      ],
+      "title": "Code càng viết càng phình, Agent càng đọc càng tốn: NVIDIA mở mã nguồn nanolize để viết lại kho mã cho nhỏ",
+      "description": "Phòng nghiên cứu của NVIDIA mở mã nguồn nanolize với khẩu hiệu Start nano. Stay nano. Bài viết nhìn từ góc AI Builder: cách nó tách việc viết lại khỏi việc nghiệm thu, cách nano-coding viết code gọn ngay từ lượt đầu, cách Nano Code2Video biến một brief bằng chữ thành phim, và đối chiếu tỷ lệ rút gọn, các kiểm tra đã đóng băng cùng cách tính chi phí phim trong bài báo và README."
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "date": "2026-12-25",
       "author": "ERIC",
