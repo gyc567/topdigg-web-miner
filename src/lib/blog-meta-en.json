@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-nvlabs-nanolize",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "nanolize",
+        "NVIDIA",
+        "coding agent",
+        "token efficiency",
+        "Code2Video",
+        "code simplification",
+        "harness engineering"
+      ],
+      "categories": [
+        "open-source"
+      ],
+      "title": "Code keeps getting fatter, and agents pay more to read it: NVIDIA open-sources nanolize to shrink repositories again",
+      "description": "NVIDIA Research open-sourced nanolize under the slogan Start nano. Stay nano. From an AI Builder’s perspective, this article explains how it separates rewriting from verification, how nano-coding keeps the first pass lean, how Nano Code2Video turns a written brief into a film, and checks the reduction ratios, frozen checks, and film-cost definitions in the paper and README."
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "date": "2026-12-25",
       "author": "ERIC",

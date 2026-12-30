@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-nvlabs-nanolize",
+      "title": {
+        "en": "Code keeps getting fatter, and agents pay more to read it: NVIDIA open-sources nanolize to shrink repositories again",
+        "ja": "コードは書くほど太り、Agent が読むほど高くつく：NVIDIA が nanolize を公開し、リポジトリを小さく書き直す",
+        "vi": "Code càng viết càng phình, Agent càng đọc càng tốn: NVIDIA mở mã nguồn nanolize để viết lại kho mã cho nhỏ",
+        "zh-Hans": "代码越写越胖，Agent 越读越贵：NVIDIA 开源 nanolize，要把仓库重新写小",
+        "zh-Hant": "程式碼越寫越胖，Agent 越讀越貴：NVIDIA 開源 nanolize，要把倉庫重新寫小"
+      },
+      "description": {
+        "en": "NVIDIA Research open-sourced nanolize under the slogan Start nano. Stay nano. From an AI Builder’s perspective, this article explains how it separates rewriting from verification, how nano-coding keeps the first pass lean, how Nano Code2Video turns a written brief into a film, and checks the reduction ratios, frozen checks, and film-cost definitions in the paper and README.",
+        "ja": "NVIDIA の研究所が nanolize を公開した。スローガンは Start nano. Stay nano.。本稿は AI Builder の視点から、書き換えと検証を分ける仕組み、nano-coding が最初の一回から簡潔なコードを書く方法、Nano Code2Video が文章の brief を映像にする流れを整理し、論文と README にある削減率、凍結チェック、制作コストの定義を照合する。",
+        "vi": "Phòng nghiên cứu của NVIDIA mở mã nguồn nanolize với khẩu hiệu Start nano. Stay nano. Bài viết nhìn từ góc AI Builder: cách nó tách việc viết lại khỏi việc nghiệm thu, cách nano-coding viết code gọn ngay từ lượt đầu, cách Nano Code2Video biến một brief bằng chữ thành phim, và đối chiếu tỷ lệ rút gọn, các kiểm tra đã đóng băng cùng cách tính chi phí phim trong bài báo và README.",
+        "zh-Hans": "NVIDIA 实验室开源 nanolize，口号是 Start nano. Stay nano.。本文从 AI Builder 视角拆解它如何把重写和验收分开、nano-coding 如何从第一遍就写精简代码、Nano Code2Video 如何把文字 brief 变成影片，并核对论文与 README 中的精简比例、冻结检查和成片成本口径。",
+        "zh-Hant": "NVIDIA 實驗室開源 nanolize，口號是 Start nano. Stay nano.。本文從 AI Builder 視角拆解它如何把重寫和驗收分開、nano-coding 如何從第一遍就寫精簡程式碼、Nano Code2Video 如何把文字 brief 變成影片，並核對論文與 README 中的精簡比例、凍結檢查和成片成本口徑。"
+      },
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "nanolize",
+        "NVIDIA",
+        "coding agent",
+        "token efficiency",
+        "Code2Video",
+        "code simplification",
+        "harness engineering"
+      ],
+      "categories": [
+        "open-source"
+      ]
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "title": {
         "en": "The Business of GPUs Heating Water: AI Compute Is Starting to Pay Its Own Power Bill",

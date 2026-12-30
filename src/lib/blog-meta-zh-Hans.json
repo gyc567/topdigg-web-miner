@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-30-nvlabs-nanolize",
+      "date": "2026-12-30",
+      "author": "瑞哥观势",
+      "tags": [
+        "nanolize",
+        "NVIDIA",
+        "coding agent",
+        "token efficiency",
+        "Code2Video",
+        "code simplification",
+        "harness engineering"
+      ],
+      "categories": [
+        "open-source"
+      ],
+      "title": "代码越写越胖，Agent 越读越贵：NVIDIA 开源 nanolize，要把仓库重新写小",
+      "description": "NVIDIA 实验室开源 nanolize，口号是 Start nano. Stay nano.。本文从 AI Builder 视角拆解它如何把重写和验收分开、nano-coding 如何从第一遍就写精简代码、Nano Code2Video 如何把文字 brief 变成影片，并核对论文与 README 中的精简比例、冻结检查和成片成本口径。"
+    },
+    {
       "slug": "2026-12-25-superheat-ai-water-heater",
       "date": "2026-12-25",
       "author": "ERIC",
