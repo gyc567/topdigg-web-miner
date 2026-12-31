@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2027-01-01-ai-daily",
+      "date": "2027-01-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Grok 5 把前沿實驗室拉到四家，模型程式碼和聊天記錄同時被搬走",
+      "description": "xAI 以 beta 發布 1.8 兆參數 Grok 5，稱在 SpaceX 與 Tesla 真實工程基準上超過所有公開模型；同期 Anthropic 的裝置偵測模組被曝換新、Claude 桌面端被指經偽裝子網域上傳聊天資料，Anthropic CEO 把安全列為首要任務。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-31-ai-daily",
       "date": "2026-12-31",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "MiniMax 自測內部模型逆向能力：200 萬行 Rust 複製了知名二進位分析軟體",
       "description": "MiniMax 發布內部模型逆向能力評估報告，稱模型可自主編排多智能體對閉源軟體做端到端功能複製，並繞過程式碼混淆與虛擬化保護。安全研究方 Malspark 掃描發現 Hugging Face 上 5 個含惡意 GGUF 模型，累計下載 2428 次。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-28-ai-daily",
-      "date": "2026-11-28",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 0,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "實測支付寶 SkillPay：手把手教你怎麼把 Skill 掛上去賣錢",
-      "description": "支付寶 SkillPay 平台實測：Skill 支援買斷與訂閱兩種售賣模式，買斷 0.01-50 元、訂閱上限 50 元，免費試用最低 5 次。OpenBMB 點評 InternLM 開源全雙工語音影片模型 Sage-Interaction，Microsoft 向 60000 名員工提供自願離職計畫。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

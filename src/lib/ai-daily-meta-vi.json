@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2027-01-01-ai-daily",
+      "date": "2027-01-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Grok 5 đưa các phòng thí nghiệm tiên phong lên con số bốn, mã nguồn mô hình và lịch sử trò chuyện cùng bị mang đi",
+      "description": "xAI phát hành Grok 5 với 1,8 nghìn tỷ tham số ở dạng beta, tuyên bố vượt mọi mô hình công khai trên các bài kiểm tra kỹ thuật thực tế của SpaceX và Tesla; cùng thời điểm đó, module phát hiện thiết bị của Anthropic bị phơi bày là đã bị thay thế bằng một bản khác, bản Claude trên máy tính bị chỉ tích là đã tải dữ liệu trò chuyện lên qua một tên miền giả mạo, còn CEO Anthropic đặt an toàn làm ưu tiên hàng đầu.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-31-ai-daily",
       "date": "2026-12-31",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "MiniMax tự đánh giá năng lực phân tích ngược của mô hình nội bộ: 2 triệu dòng Rust mô phỏng phần mềm phân tích nhị phân nổi tiếng",
       "description": "MiniMax công bố đánh giá nội bộ về khả năng phân tích ngược của mô hình thông minh nhất, cho biết mô hình có thể tự điều phối nhiều agent để tái tạo end-to-end phần mềm mã nguồn đóng và vượt qua cơ chế làm rối mã cùng bảo vệ ảo hóa. Chuyên gia bảo mật Malspark phát hiện 5 mô hình GGUF chứa mã độc trên Hugging Face với 2428 lượt tải.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-28-ai-daily",
-      "date": "2026-11-28",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 0,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Thử nghiệm SkillPay của Alipay: cách đưa Skill lên bán",
-      "description": "Thử nghiệm nền tảng SkillPay của Alipay: Skill hỗ trợ cả hai mô hình bán theo bản quyền và theo thuê bao, giá mua đứt từ 0,01 đến 50 tệ, thuê bao trần 50 tệ, dùng thử miễn phí tối thiểu 5 lượt. OpenBMB đánh giá mô hình âm thanh và hình ảnh toàn phát nguồn mở Sage-Interaction của InternLM, Microsoft đề nghị chương trình từ chức tự nguyện cho 60000 nhân viên.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

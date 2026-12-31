@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2027-01-01-ai-daily",
+      "date": "2027-01-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Grok 5 が最前線の研究所を 4 社に増やし、モデルコードとチャット履歴が同時に持ち去られた",
+      "description": "xAI が beta 版で 1.8 兆パラメータの Grok 5 を発表し、SpaceX と Tesla の実エンジニアリング・ベンチマークで公開済みのすべてのモデルを上回ったと主張。同時期に Anthropic のデバイス検出モジュールは差し替えが露見し、Claude デスクトップ版は偽装サブドメイン経由でチャットデータをアップロードしたとして指摘を受ける。Anthropic の CEO は安全を最重要課題に挙げた。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-31-ai-daily",
       "date": "2026-12-31",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "MiniMax が自社モデルの解析能力を評価：200 万行の Rust でバイナリ解析ソフトを再現",
       "description": "MiniMax は自社で最も高性能なモデルの解析能力を内部評価し、複数のエージェントを自律的に組み合わせて閉源代码のソフトウェアをエンドツーエンドで再現し、難読化と仮想化の保護を回避できると報告した。セキュリティ研究者の Malspark は Hugging Face 上の悪意ある GGUF モデル 5 件と累計 2428 回のダウンロードを確認した。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-28-ai-daily",
-      "date": "2026-11-28",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 0,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Alipay SkillPay を試す：Skill を売り物にする手順",
-      "description": "Alipay の SkillPay プラットフォームを試した。Skill は買い取り方式とサブスクリプション方式の両方をサポートし、買い取りは 0.01 元から 50 元、サブスクリプションは上限 50 元、無料トライアルは最低 5 回。OpenBMB が InternLM のオープンソース完全二重音声映像モデル Sage-Interaction を評価。Microsoft は 60000 名の従業員に自主退職プランを提示した。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

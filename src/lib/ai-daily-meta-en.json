@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2027-01-01-ai-daily",
+      "date": "2027-01-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Grok 5 Pushes the Frontier Lab Count to Four, While Model Code and Chat Records Are Carried Off at the Same Time",
+      "description": "xAI released the 1.8-trillion-parameter Grok 5 in beta, claiming it beats every public model on SpaceX and Tesla real-world engineering benchmarks; at the same time Anthropic's device-detection module was exposed as having been swapped out, the Claude desktop app was accused of uploading chat data through a disguised subdomain, and the Anthropic CEO put security first.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-31-ai-daily",
       "date": "2026-12-31",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "MiniMax's Internal Report on Its Model's Reverse Engineering Ability: 2 Million Lines of Rust Cloning a Well-Known Binary Analysis Tool",
       "description": "MiniMax published an internal evaluation of its most intelligent model's reverse engineering capability, claiming it can orchestrate multiple agents to replicate closed-source software end to end and bypass code obfuscation and virtualization protection. Security researcher Malspark found 5 malicious GGUF models on Hugging Face with 2,428 downloads.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-28-ai-daily",
-      "date": "2026-11-28",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 0,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "Alipay SkillPay Hands-On: How to Put Your Skill Up for Sale",
-      "description": "A hands-on test of Alipay's SkillPay platform: Skills support both outright purchase and subscription sales, with one-time pricing from 0.01 to 50 yuan and subscription capped at 50 yuan, plus a minimum of 5 free trial runs. OpenBMB reviews InternLM's open-source full-duplex speech and video model Sage-Interaction, and Microsoft offers a voluntary resignation plan to 60000 employees.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

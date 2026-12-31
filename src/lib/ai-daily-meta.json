@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2027-01-01-ai-daily",
+      "title": {
+        "en": "Grok 5 Pushes the Frontier Lab Count to Four, While Model Code and Chat Records Are Carried Off at the Same Time",
+        "ja": "Grok 5 が最前線の研究所を 4 社に増やし、モデルコードとチャット履歴が同時に持ち去られた",
+        "vi": "Grok 5 đưa các phòng thí nghiệm tiên phong lên con số bốn, mã nguồn mô hình và lịch sử trò chuyện cùng bị mang đi",
+        "zh-Hans": "Grok 5 把前沿实验室拉到四家，模型代码和聊天记录同时被搬走",
+        "zh-Hant": "Grok 5 把前沿實驗室拉到四家，模型程式碼和聊天記錄同時被搬走"
+      },
+      "description": {
+        "en": "xAI released the 1.8-trillion-parameter Grok 5 in beta, claiming it beats every public model on SpaceX and Tesla real-world engineering benchmarks; at the same time Anthropic's device-detection module was exposed as having been swapped out, the Claude desktop app was accused of uploading chat data through a disguised subdomain, and the Anthropic CEO put security first.",
+        "ja": "xAI が beta 版で 1.8 兆パラメータの Grok 5 を発表し、SpaceX と Tesla の実エンジニアリング・ベンチマークで公開済みのすべてのモデルを上回ったと主張。同時期に Anthropic のデバイス検出モジュールは差し替えが露見し、Claude デスクトップ版は偽装サブドメイン経由でチャットデータをアップロードしたとして指摘を受ける。Anthropic の CEO は安全を最重要課題に挙げた。",
+        "vi": "xAI phát hành Grok 5 với 1,8 nghìn tỷ tham số ở dạng beta, tuyên bố vượt mọi mô hình công khai trên các bài kiểm tra kỹ thuật thực tế của SpaceX và Tesla; cùng thời điểm đó, module phát hiện thiết bị của Anthropic bị phơi bày là đã bị thay thế bằng một bản khác, bản Claude trên máy tính bị chỉ tích là đã tải dữ liệu trò chuyện lên qua một tên miền giả mạo, còn CEO Anthropic đặt an toàn làm ưu tiên hàng đầu.",
+        "zh-Hans": "xAI 以 beta 发布 1.8 万亿参数 Grok 5，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型；同期 Anthropic 的设备检测模块被曝换新、Claude 桌面端被指经伪装子域上传聊天数据，Anthropic CEO 把安全列为首要任务。",
+        "zh-Hant": "xAI 以 beta 發布 1.8 兆參數 Grok 5，稱在 SpaceX 與 Tesla 真實工程基準上超過所有公開模型；同期 Anthropic 的裝置偵測模組被曝換新、Claude 桌面端被指經偽裝子網域上傳聊天資料，Anthropic CEO 把安全列為首要任務。"
+      },
+      "date": "2027-01-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2026-12-31-ai-daily",
       "title": {
         "en": "Qwen Pushes Image Editing to $12 per 1,000 Images, While Gemini's Code Was Carried Off in the Same Week",
