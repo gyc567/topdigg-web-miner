@@ -87,6 +87,8 @@
 
 > 新增改进领域时：先写规范文档 → 在 `DOCS.md` 建索引 → 在本文表格补一行。
 
+发货步骤见 [docs/guidelines/ship-iteration.md](docs/guidelines/ship-iteration.md)。配套复盘见 [docs/guidelines/development-retrospective.md](docs/guidelines/development-retrospective.md)。Eric 要方案时先写计划并等他同意；没有他明确同意，不合并，不部署。工作流购买保持关闭，直到他打开。
+
 ---
 
 ## 北极星指标（North Star Metrics）

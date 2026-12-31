@@ -63,6 +63,7 @@ This is a React-based content website built with Vite, TypeScript, and shadcn/ui
 - Server runs on port 8080 (configured in vite.config.ts:10)
 - ESLint is configured with TypeScript and React rules, unused vars warning disabled
 - Uses Lovable component tagger in development mode for enhanced development experience
+- Ship steps: follow [`docs/guidelines/ship-iteration.md`](docs/guidelines/ship-iteration.md). Do not merge or deploy without Eric's explicit yes.
 Code Architecture Guidelines
 
 ────────────────────────────────────────
