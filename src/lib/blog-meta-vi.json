@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-31-ai-animation-content-factory",
+      "date": "2026-12-31",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI animation",
+        "Kling 4.5",
+        "Higgsfield",
+        "Claude",
+        "anime-pipeline",
+        "content factory",
+        "AI Builder"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Một tập 4 phút, người chỉ duyệt hai lần: phần khó của hoạt hình AI không phải là tạo ra, mà là đừng để nó lệch đi",
+      "description": "Một Claude Artifact công khai, The AI Animation Content Factory, biến hoạt hình AI thành dây chuyền có thể dùng lại: Claude Opus 5.6 làm đạo diễn, Kling 4.5 lo chuyển động, con người chỉ giữ hai lần duyệt. Bài viết nhìn từ góc AI Builder, phân tích style bible, câu khóa nhân vật, bảng cảnh, bản nháp 480p, sửa từng đoạn, hàng rào credit và chạy ban đêm, đồng thời đối chiếu nhật ký sản xuất của series mẫu RONIN."
+    },
+    {
       "slug": "2026-12-30-nvlabs-nanolize",
       "date": "2026-12-30",
       "author": "瑞哥观势",

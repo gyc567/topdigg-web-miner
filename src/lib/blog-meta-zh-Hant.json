@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-31-ai-animation-content-factory",
+      "date": "2026-12-31",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI animation",
+        "Kling 4.5",
+        "Higgsfield",
+        "Claude",
+        "anime-pipeline",
+        "content factory",
+        "AI Builder"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "一集 4 分鐘動畫，人只批兩次：AI 動畫真正難的不是生成，是別讓它跑偏",
+      "description": "一份公開的 Claude Artifact《The AI Animation Content Factory》把 AI 動畫做成可複用的生產線：Claude Opus 5.6 負責導演，Kling 4.5 負責運動，人只保留兩次審批。本文從 AI Builder 視角拆解風格聖經、角色鎖定句、分鏡表、480p 草稿、局部修復、積分護欄和夜間批次處理，並核對示例系列 RONIN 的真實製作記錄。"
+    },
+    {
       "slug": "2026-12-30-nvlabs-nanolize",
       "date": "2026-12-30",
       "author": "瑞哥观势",
