@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2027-01-01-finance-daily",
+      "date": "2027-01-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "Tin tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Tin tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2027-01-01",
+      "description": "EUR/USD giảm về 1.0540 (-0.82%), USD/JPY ở 162.98 (+0.15%), nhân dân tế ngoại giữ ổn định ở 6.6690. Chứng khoán Mỹ đóng phiên cuối năm 2026 giảm gần 1% đồng loạt (S&P 500 ở 7265.61, -0.90%), trong khi cổ phiếu Trung Quốc tăng (CSI 300 ở 3985.80, +0.89%). Vàng giao ngay tăng 0.98% lên 3575.81 USD/ounce, bạc tăng 2.87% lên 42.30 USD/ounce. Fed tăng 25 điểm cơ sở lên 4.00%-4.25% ngày 9/12, biên bản ngày 30/12 cho thấy lo ngại lạm phát sâu hơn; ECB tăng 25 điểm cơ sở lên 2.75% ngày 17/12; LPR Trung Quốc giữ nguyên lần thứ 19 tháng liên tiếp. Nvidia giảm 44,6% so với đỉnh 52 tuần xuống 134.85 USD, mức giá mục tiêu thấp nhất của analyst là 135 USD, gần như bằng giá hiện tại.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-31-finance-daily",
       "date": "2026-12-31",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Bản tin tài chính hằng ngày | 2026-11-29",
       "description": "Cuối tuần thị trường đóng cửa, giá tham chiếu là phiên 27/11. Vàng tăng 3,36% lên 3.684 USD/oz, bạc tăng mạnh 8,70%, dầu WTI lùi về 83,25 USD. Fed giữ nguyên 3,50%-3,75% và thị trường bắt đầu định giá rủi ro tăng lãi suất trước quyết định ngày 8-9 tháng 12. Thị trường chứng khoán Trung Quốc được định giá lại theo tín hiệu ổn định của Chính phủ, chỉ số ChiNext tăng hơn 11%, STAR 50 tăng hơn 15%.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-28-finance-daily",
-      "date": "2026-11-28",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hằng ngày | 2026-11-28",
-      "description": "Thị trường cổ phiếu Trung Quốc được định giá lại sau khi Quốc vụ điểm lần đầu nhắc tới đội quốc gia hỗ trợ thị trường, với chỉ số ChiNext tăng hơn 11% và STAR 50 tăng hơn 15%. Vàng tăng 2,4% lên 3.653 USD, bạc tăng 5,24%. Fed giữ nguyên lãi suất 3,75%-4,00% trong khi rủi ro tăng lãi suất được thị trường đánh giá, và eo Hormuz vẫn bị phong tỏa nên tuyến hàng hải chưa được khôi phục.",
       "source": {
         "original": {
           "name": "瑞哥观势",

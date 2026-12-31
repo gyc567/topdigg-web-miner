@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2027-01-01-finance-daily",
+      "title": {
+        "en": "Daily Finance Brief | 2027-01-01",
+        "ja": "デイリー金融ブリーフ | 2027-01-01",
+        "vi": "Bản tin tài chính hằng ngày | 2027-01-01",
+        "zh-Hans": "每日财经简报 | 2027-01-01",
+        "zh-Hant": "每日財經簡報 | 2027-01-01"
+      },
+      "description": {
+        "en": "EUR/USD fell to 1.0540 (-0.82%) and USD/JPY stood at 162.98 (+0.15%) while the offshore yuan held at 6.6690. US stocks closed the final session of 2026 down almost 1% across the board (S&P 500 at 7265.61, -0.90%) while Chinese equities rallied (CSI 300 at 3985.80, +0.89%). Spot gold rose 0.98% to 3575.81 USD/oz and silver jumped 2.87% to 42.30 USD/oz. The Fed hiked 25 basis points to 4.00%-4.25% on December 9 and its December 30 minutes showed deepening inflation concerns; the ECB hiked 25 basis points to 2.75% on December 17; China LPR stayed unchanged for a 19th straight month. Nvidia has retraced 44.6% from its 52-week high to 134.85 USD, and the lowest analyst price target of 135 USD is essentially the current price.",
+        "ja": "ドル/ユーロは1.0540（-0.82%）、ドル/円は162.98（+0.15%）まで下落し、離岸人民元は6.6690で安定。米株は2026年最終営業日となる12月31日に主要3指数がそろって約1%下落（S&P 500は7265.61、-0.90%）、中国株は上昇（滬深300は3985.80、+0.89%）。現物ゴールドは3575.81ドル/オンス（+0.98%）、シルバーは42.30ドル/オンス（+2.87%）。米連邦公開委員会（Fed）は12月9日に25bp加息して4.00%〜4.25%とし、12月30日の議事要旨ではインフレ懸念が深まった。欧州中央銀行（ECB）は12月17日に25bp加息して2.75%。中国（PBoC）の12月LPRは19か月連続で据え置き。NVIDIAは52週高値から44.6%下落し134.85ドル、アナリストの目標株価の下限135ドルは現値とほぼ同じ水準。",
+        "vi": "EUR/USD giảm về 1.0540 (-0.82%), USD/JPY ở 162.98 (+0.15%), nhân dân tế ngoại giữ ổn định ở 6.6690. Chứng khoán Mỹ đóng phiên cuối năm 2026 giảm gần 1% đồng loạt (S&P 500 ở 7265.61, -0.90%), trong khi cổ phiếu Trung Quốc tăng (CSI 300 ở 3985.80, +0.89%). Vàng giao ngay tăng 0.98% lên 3575.81 USD/ounce, bạc tăng 2.87% lên 42.30 USD/ounce. Fed tăng 25 điểm cơ sở lên 4.00%-4.25% ngày 9/12, biên bản ngày 30/12 cho thấy lo ngại lạm phát sâu hơn; ECB tăng 25 điểm cơ sở lên 2.75% ngày 17/12; LPR Trung Quốc giữ nguyên lần thứ 19 tháng liên tiếp. Nvidia giảm 44,6% so với đỉnh 52 tuần xuống 134.85 USD, mức giá mục tiêu thấp nhất của analyst là 135 USD, gần như bằng giá hiện tại.",
+        "zh-Hans": "美元兑欧元跌至 1.0540（-0.82%）、美元兑日元 162.98（+0.15%）、离岸人民币 6.6690；美股 12 月 31 日收盘三大指数齐跌近 1%（标普 500 报 7265.61、-0.90%），A 股同日走强（沪深 300 报 3985.80、+0.89%）；现货黄金 3575.81 美元/盎司（+0.98%）、白银 42.30 美元/盎司（+2.87%）。美联储 12 月 9 日加息 25 个基点至 4.00%~4.25%、12 月 30 日会议纪要显示通胀担忧加深；欧洲央行 12 月 17 日加息 25 个基点至 2.75%；中国 12 月 LPR 连续第 19 个月持平。英伟达自 52 周高点回撤 44.6% 至 134.85 美元，分析师目标价区间下沿 135 美元几乎等于现价。",
+        "zh-Hant": "美元兌歐元跌至 1.0540（-0.82%）、美元兌日元 162.98（+0.15%）、離岸人民幣 6.6690；美股 12 月 31 日收盤三大指數齊跌近 1%（標普 500 報 7265.61、-0.90%），A 股同日走強（滬深 300 報 3985.80、+0.89%）；現貨黃金 3575.81 美元/盎司（+0.98%）、白銀 42.30 美元/盎司（+2.87%）。美聯儲 12 月 9 日加息 25 個基點至 4.00%~4.25%、12 月 30 日會議紀要顯示通脹憂慮加深；歐洲央行 12 月 17 日加息 25 個基點至 2.75%；中國 12 月 LPR 連續第 19 個月持平。英偉達自 52 週高點回撤 44.6% 至 134.85 美元，分析師目標價區間下沿 135 美元幾乎等於現價。"
+      },
+      "date": "2027-01-01",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Brief",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "金融ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Tin tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Brief"
+        ],
+        "ja": [
+          "金融ブリーフ"
+        ],
+        "vi": [
+          "Tin tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-31-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2026-12-31",

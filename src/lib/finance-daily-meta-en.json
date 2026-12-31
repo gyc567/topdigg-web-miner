@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2027-01-01-finance-daily",
+      "date": "2027-01-01",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Brief",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Brief"
+      ],
+      "title": "Daily Finance Brief | 2027-01-01",
+      "description": "EUR/USD fell to 1.0540 (-0.82%) and USD/JPY stood at 162.98 (+0.15%) while the offshore yuan held at 6.6690. US stocks closed the final session of 2026 down almost 1% across the board (S&P 500 at 7265.61, -0.90%) while Chinese equities rallied (CSI 300 at 3985.80, +0.89%). Spot gold rose 0.98% to 3575.81 USD/oz and silver jumped 2.87% to 42.30 USD/oz. The Fed hiked 25 basis points to 4.00%-4.25% on December 9 and its December 30 minutes showed deepening inflation concerns; the ECB hiked 25 basis points to 2.75% on December 17; China LPR stayed unchanged for a 19th straight month. Nvidia has retraced 44.6% from its 52-week high to 134.85 USD, and the lowest analyst price target of 135 USD is essentially the current price.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2026-12-31-finance-daily",
       "date": "2026-12-31",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-29",
       "description": "Weekend close: markets shut, prices are Friday's 11-27 reference. Gold rose 3.36% to $3,684/oz, silver jumped 8.70%, WTI crude slipped to $83.25. The Fed held 3.50%-3.75%, and the market has started pricing hike tail risk ahead of the December 8-9 decision. China's A-shares were repriced by official stabilization signals, with the ChiNext index up over 11% and STAR 50 up over 15%.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-28-finance-daily",
-      "date": "2026-11-28",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-11-28",
-      "description": "China's A-shares were repriced after the State Council named the national team for market support, with the ChiNext index up more than 11% and the STAR 50 up more than 15%. Gold rebounded 2.4% to $3,653 and silver gained 5.24%. The Fed holds at 3.75%-4.00% as hike tail risks get priced in, and the Strait of Hormuz remains blocked.",
       "source": {
         "original": {
           "name": "瑞哥观势",
