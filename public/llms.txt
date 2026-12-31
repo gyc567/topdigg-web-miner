@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-30T15:30:34.821Z
+Generated: 2026-12-31T03:33:26.956Z
 
 ## Site Overview
 
@@ -24,6 +24,12 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### A 4-minute episode, two human approvals: the hard part of AI animation is not generation, it is keeping the film from drifting
+URL: https://topdigg.com/blog/2026-12-31-ai-animation-content-factory | Date: 2026-12-31 | Author: 瑞哥观势
+Tags: AI animation, Kling 4.5, Higgsfield, Claude, anime-pipeline, content factory, AI Builder
+
+A public Claude Artifact, The AI Animation Content Factory, turns AI animation into a reusable production line: Claude Opus 5.6 directs, Kling 4.5 animates, and a person keeps only two approvals. From an AI Builder’s view, this article unpacks the style bible, locked character sentences, shot tables
 
 ### Code keeps getting fatter, and agents pay more to read it: NVIDIA open-sources nanolize to shrink repositories again
 URL: https://topdigg.com/blog/2026-12-30-nvlabs-nanolize | Date: 2026-12-30 | Author: 瑞哥观势
@@ -79,13 +85,12 @@ Tags: Open Source Project, Rust, AI Video, Video Generation, Remotion, Cost Redu
 
 fframes is a framework for rendering video with Rust code, with 7,286 GitHub stars and official measurements showing it is 17 to 30 times faster than Remotion. This article breaks down its SVG tree rendering pipeline, compile-time hash cache, native preview and AI review JSON channel, and also verif
 
-### 2,810 Stars in One Night: The True Dividing Line for an Open-Source Skydive Alternative
-URL: https://topdigg.com/blog/2026-12-15-freefall-open-source-computer-agent | Date: 2026-12-15 | Author: 瑞哥观势
-Tags: Open Source, Computer Agents, AI Safety, Agents, MCP, Cost Efficiency
-
-Hours after OpenAI locked a screen-reading, mouse-clicking computer agent into the ChatGPT Pro subscription, an MIT-licensed alternative named Freefall appeared on GitHub. This piece breaks down its safety-gate design, its four operating modes, its model-agnostic architecture and MCP integration, ve
-
 ## Daily Finance Brief (latest 5)
+
+### Daily Finance Brief | 2026-12-31
+URL: https://topdigg.com/finance-daily/2026-12-31-finance-daily | Date: 2026-12-31 | Author: 瑞哥观势
+
+The Dollar Index hit a new high since March 2025 at 106.98, and the three major US indices closed lower (S&P 500 at 7331.44, -0.84%, Nasdaq at 24729.82, -0.83%, Dow at 49962.51, -0.98%), with VIX rising to 16.86. NVIDIA traded at $136.67 (-2.46%), its PE at only 14.68x while analyst price targets st
 
 ### Daily Finance Brief | 2026-12-30
 URL: https://topdigg.com/finance-daily/2026-12-30-finance-daily | Date: 2026-12-30 | Author: 瑞哥观势
@@ -106,11 +111,6 @@ US stocks closed higher on December 24, with the S&P 500 at 7,430.93 (+0.71%) an
 URL: https://topdigg.com/finance-daily/2026-12-24-finance-daily | Date: 2026-12-24 | Author: 瑞哥观势
 
 US stocks rebounded on December 23, with Nvidia up 4.36% to $140.81, Apple at $342.43 (+0.26%) and Tesla at $394.02 (+0.47%); A-share growth names kept correcting, with the ChiNext at 2227.33 (-2.52%) and the STAR 50 Index at 1246.21 (-2.67%). Trump ruled out immediate military action against Iran, 
-
-### Daily Finance Brief | 2026-12-23
-URL: https://topdigg.com/finance-daily/2026-12-23-finance-daily | Date: 2026-12-23 | Author: 瑞哥观势
-
-US stocks closed slightly lower on December 22, with the Dow Jones at 49781.23 (-0.04%), the S&P 500 at 7318.07 (-0.42%) and the Nasdaq at 24745.98 (-1.08%); S&P cut NVIDIA's credit rating (potential export control violations and a lack of executive oversight), and NVDA fell 4.60% in a single sessio
 
 ## AI Product Analyses (latest 5)
 
@@ -202,4 +202,4 @@ Daily TikTok Shop US bestseller radar — today's bestsellers, why they went vir
 - TK 爆款雷达: https://topdigg.com/tk-radar
 
 ---
-End of llms.txt | 249 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 250 blog posts | 4 Twitter analyses | 7 AI products

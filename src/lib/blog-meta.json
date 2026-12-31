@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "slug": "2026-12-31-ai-animation-content-factory",
+      "title": {
+        "en": "A 4-minute episode, two human approvals: the hard part of AI animation is not generation, it is keeping the film from drifting",
+        "ja": "4分の1話で、人が承認するのは2回だけ：AIアニメで本当に難しいのは生成ではなく、作品を崩さないこと",
+        "vi": "Một tập 4 phút, người chỉ duyệt hai lần: phần khó của hoạt hình AI không phải là tạo ra, mà là đừng để nó lệch đi",
+        "zh-Hans": "一集 4 分钟动画，人只批两次：AI 动画真正难的不是生成，是别让它跑偏",
+        "zh-Hant": "一集 4 分鐘動畫，人只批兩次：AI 動畫真正難的不是生成，是別讓它跑偏"
+      },
+      "description": {
+        "en": "A public Claude Artifact, The AI Animation Content Factory, turns AI animation into a reusable production line: Claude Opus 5.6 directs, Kling 4.5 animates, and a person keeps only two approvals. From an AI Builder’s view, this article unpacks the style bible, locked character sentences, shot tables, 480p drafts, segment fixes, credit guardrails and overnight batches, and checks the production log of the example series RONIN.",
+        "ja": "公開された Claude Artifact「The AI Animation Content Factory」は、AIアニメを再利用できる制作ラインにする。Claude Opus 5.6 が監督し、Kling 4.5 が動きを担当し、人は承認を2回だけ残す。本稿は AI Builder の視点から、スタイルバイブル、キャラクターの固定文、ショット表、480p 下書き、部分修正、クレジットの歯止め、夜間バッチを整理し、作例シリーズ RONIN の制作記録を照合する。",
+        "vi": "Một Claude Artifact công khai, The AI Animation Content Factory, biến hoạt hình AI thành dây chuyền có thể dùng lại: Claude Opus 5.6 làm đạo diễn, Kling 4.5 lo chuyển động, con người chỉ giữ hai lần duyệt. Bài viết nhìn từ góc AI Builder, phân tích style bible, câu khóa nhân vật, bảng cảnh, bản nháp 480p, sửa từng đoạn, hàng rào credit và chạy ban đêm, đồng thời đối chiếu nhật ký sản xuất của series mẫu RONIN.",
+        "zh-Hans": "一份公开的 Claude Artifact《The AI Animation Content Factory》把 AI 动画做成可复用的生产线：Claude Opus 5.6 负责导演，Kling 4.5 负责运动，人只保留两次审批。本文从 AI Builder 视角拆解风格圣经、角色锁定句、分镜表、480p 草稿、局部修复、积分护栏和夜间批处理，并核对示例系列 RONIN 的真实制作记录。",
+        "zh-Hant": "一份公開的 Claude Artifact《The AI Animation Content Factory》把 AI 動畫做成可複用的生產線：Claude Opus 5.6 負責導演，Kling 4.5 負責運動，人只保留兩次審批。本文從 AI Builder 視角拆解風格聖經、角色鎖定句、分鏡表、480p 草稿、局部修復、積分護欄和夜間批次處理，並核對示例系列 RONIN 的真實製作記錄。"
+      },
+      "date": "2026-12-31",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI animation",
+        "Kling 4.5",
+        "Higgsfield",
+        "Claude",
+        "anime-pipeline",
+        "content factory",
+        "AI Builder"
+      ],
+      "categories": [
+        "ai-tools"
+      ]
+    },
+    {
       "slug": "2026-12-30-nvlabs-nanolize",
       "title": {
         "en": "Code keeps getting fatter, and agents pay more to read it: NVIDIA open-sources nanolize to shrink repositories again",

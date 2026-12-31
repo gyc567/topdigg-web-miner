@@ -1,6 +1,25 @@
 {
   "posts": [
     {
+      "slug": "2026-12-31-ai-animation-content-factory",
+      "date": "2026-12-31",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI animation",
+        "Kling 4.5",
+        "Higgsfield",
+        "Claude",
+        "anime-pipeline",
+        "content factory",
+        "AI Builder"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "4分の1話で、人が承認するのは2回だけ：AIアニメで本当に難しいのは生成ではなく、作品を崩さないこと",
+      "description": "公開された Claude Artifact「The AI Animation Content Factory」は、AIアニメを再利用できる制作ラインにする。Claude Opus 5.6 が監督し、Kling 4.5 が動きを担当し、人は承認を2回だけ残す。本稿は AI Builder の視点から、スタイルバイブル、キャラクターの固定文、ショット表、480p 下書き、部分修正、クレジットの歯止め、夜間バッチを整理し、作例シリーズ RONIN の制作記録を照合する。"
+    },
+    {
       "slug": "2026-12-30-nvlabs-nanolize",
       "date": "2026-12-30",
       "author": "瑞哥观势",
