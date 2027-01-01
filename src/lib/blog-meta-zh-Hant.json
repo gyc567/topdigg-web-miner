@@ -36,6 +36,24 @@
       "description": "普通排行榜考 AI 會不會答題，FrontierRSI 考 AI 能不能把下一代 AI 做得更好。本文拆解它的 24 道開放式研究題、計分規則，並附一張可套用到任何 AI 排行榜的 5 項看榜清單。"
     },
     {
+      "slug": "meshy-tutorial-guide",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Meshy",
+        "Image to 3D",
+        "AI 3D",
+        "3D Modeling",
+        "Game Assets"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "零基礎保姆級教學｜Meshy 一張圖變3D：8步上手清單+5種匯出格式",
+      "description": "不會建模也能把一張照片變成能轉、能列印、能進遊戲引擎的 3D 模型。本文梳理 Meshy 官方教學體系，給出可直接抄的 8 步上手清單、圖像轉3D避坑要點與 5 種匯出格式選法。未登入實測，數字均為官方頁面口徑。"
+    },
+    {
       "slug": "openfilm-review",
       "date": "2027-01-01",
       "author": "ERIC",
@@ -596,6 +614,7 @@
         "Tutorial"
       ],
       "categories": [
+        "developer-career",
         "software-eng"
       ],
       "title": "小白也能懂：雲伺服器從零上手教學（含購買與 SSH 連線）",

@@ -36,6 +36,24 @@
       "description": "Ordinary leaderboards test whether AI can answer questions; FrontierRSI tests whether AI can build a better next-generation AI. Here is a breakdown of its 24 open-ended research tasks, its scoring rules, and a 5-point checklist you can apply to any AI leaderboard."
     },
     {
+      "slug": "meshy-tutorial-guide",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Meshy",
+        "Image to 3D",
+        "AI 3D",
+        "3D Modeling",
+        "Game Assets"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "Beginner-Friendly Guide | Meshy: One Image to 3D — 8-Step Starter Checklist + 5 Export Formats",
+      "description": "No modeling skills needed: turn one photo into a 3D model you can rotate, print, and drop into a game engine. A walkthrough of Meshy's official tutorial library with a copy-ready 8-step checklist, image-to-3D pitfalls, and how to pick among 5 export formats. Not hands-on tested; all numbers are from official pages."
+    },
+    {
       "slug": "openfilm-review",
       "date": "2027-01-01",
       "author": "ERIC",
@@ -596,6 +614,7 @@
         "Tutorial"
       ],
       "categories": [
+        "developer-career",
         "software-eng"
       ],
       "title": "Cloud Server for Absolute Beginners: Buy, Connect with SSH, and Get Running",

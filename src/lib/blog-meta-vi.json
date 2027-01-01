@@ -36,6 +36,24 @@
       "description": "Bảng xếp hạng thông thường kiểm tra AI có trả lời được câu hỏi hay không; FrontierRSI kiểm tra AI có tạo ra thế hệ AI tiếp theo tốt hơn hay không. Bài viết phân tích 24 bài toán nghiên cứu mở, quy tắc chấm điểm, kèm checklist 5 mục áp dụng được cho mọi bảng xếp hạng AI."
     },
     {
+      "slug": "meshy-tutorial-guide",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Meshy",
+        "Image to 3D",
+        "AI 3D",
+        "3D Modeling",
+        "Game Assets"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "Hướng Dẫn Tận Tình Cho Người Mới | Meshy: Một Ảnh Thành 3D — Checklist 8 Bước + 5 Định Dạng Xuất",
+      "description": "Không biết dựng hình vẫn biến được một bức ảnh thành mô hình 3D xoay được, in được, đưa vào engine game được. Bài viết hệ thống lại thư viện hướng dẫn chính thức của Meshy với checklist 8 bước chép theo là dùng, các bẫy khi chuyển ảnh thành 3D và cách chọn 5 định dạng xuất. Chưa kiểm chứng thực tế; mọi con số đều theo trang chính thức."
+    },
+    {
       "slug": "openfilm-review",
       "date": "2027-01-01",
       "author": "ERIC",
@@ -596,6 +614,7 @@
         "Tutorial"
       ],
       "categories": [
+        "developer-career",
         "software-eng"
       ],
       "title": "Hướng dẫn cloud server cho người mới: mua máy, SSH và thiết lập ngày đầu",

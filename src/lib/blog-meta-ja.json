@@ -36,6 +36,24 @@
       "description": "普通のランキングはAIが質問に答えられるかを測りますが、FrontierRSIはAIが次世代のAIをより良く作れるかを測ります。本記事では24問のオープンエンドな研究課題と採点ルールを解説し、あらゆるAIランキングに使える5項目チェックリストを紹介します。"
     },
     {
+      "slug": "meshy-tutorial-guide",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Meshy",
+        "Image to 3D",
+        "AI 3D",
+        "3D Modeling",
+        "Game Assets"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "初心者向け完全ガイド｜Meshy 画像1枚で3D化：8ステップ入門チェックリスト＋5つの書き出し形式",
+      "description": "モデリングができなくても、写真1枚を回転・印刷・ゲームエンジン投入できる3Dモデルに変えられます。Meshy公式チュートリアル体系を整理し、そのまま使える8ステップチェックリスト、画像→3Dの落とし穴、5つの書き出し形式の選び方を紹介。未実測で、数字はすべて公式ページの表記です。"
+    },
+    {
       "slug": "openfilm-review",
       "date": "2027-01-01",
       "author": "ERIC",
@@ -596,6 +614,7 @@
         "Tutorial"
       ],
       "categories": [
+        "developer-career",
         "software-eng"
       ],
       "title": "初心者向けクラウドサーバー入門：購入からSSH接続まで",

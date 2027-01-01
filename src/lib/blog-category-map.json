@@ -262,6 +262,9 @@
   "AI应用": [
    "ai-application"
   ],
+  "Tutorial": [
+   "developer-career"
+  ],
   "DevOps Basics": [
    "software-eng"
   ],
@@ -352,6 +355,9 @@
   ],
   "Open Source Projects": [
    "open-source"
+  ],
+  "Tutorials": [
+   "developer-career"
   ],
   "AI Datasets": [
    "ai-analysis"
@@ -662,6 +668,9 @@
   ],
   "ソフトウェアアーキテクチャ": [
    "software-eng"
+  ],
+  "チュートリアル": [
+   "developer-career"
   ],
   "運用入門": [
    "software-eng"
@@ -1131,6 +1140,9 @@
   "Dự Án Mã Nguồn Mở": [
    "open-source"
   ],
+  "Hướng Dẫn": [
+   "developer-career"
+  ],
   "AI Dataset": [
    "ai-analysis"
   ],
@@ -1513,6 +1525,9 @@
   "转载": [
    "policy-industry"
   ],
+  "教程": [
+   "developer-career"
+  ],
   "运维入门": [
    "software-eng"
   ],
@@ -1835,6 +1850,9 @@
   "AI應用": [
    "ai-application"
   ],
+  "教學": [
+   "developer-career"
+  ],
   "維運入門": [
    "software-eng"
   ],
@@ -2042,6 +2060,7 @@
   "企业合规": "policy-industry",
   "software architecture": "software-eng",
   "AI应用": "ai-application",
+  "Tutorial": "developer-career",
   "DevOps Basics": "software-eng",
   "Analysis": "policy-industry",
   "Industry Trends": "policy-industry",
@@ -2071,6 +2090,7 @@
   "Workflow": "ai-application",
   "Product Analysis": "deep-analysis",
   "Open Source Projects": "open-source",
+  "Tutorials": "developer-career",
   "AI Datasets": "ai-analysis",
   "Large Language Models": "ai-analysis",
   "Web Agents": "ai-agent",
@@ -2162,6 +2182,7 @@
   "業界観察": "policy-industry",
   "開発者ツール": "ai-tools",
   "ソフトウェアアーキテクチャ": "software-eng",
+  "チュートリアル": "developer-career",
   "運用入門": "software-eng",
   "産業トレンド": "policy-industry",
   "業界動向": "policy-industry",
@@ -2298,6 +2319,7 @@
   "Công Cụ Cộng Tác Đội Nhóm": "dev-efficiency",
   "Phân Tích Sản Phẩm": "deep-analysis",
   "Dự Án Mã Nguồn Mở": "open-source",
+  "Hướng Dẫn": "developer-career",
   "AI Dataset": "ai-analysis",
   "Tập Dữ Liệu AI": "ai-analysis",
   "Mô Hình Ngôn Ngữ Lớn": "ai-analysis",
@@ -2409,6 +2431,7 @@
   "技术工具": "ai-tools",
   "技术研究": "research-paper",
   "转载": "policy-industry",
+  "教程": "developer-career",
   "运维入门": "software-eng",
   "AI 行业深度解析": "deep-analysis",
   "学术研究": "research-paper",
@@ -2503,6 +2526,7 @@
   "深度觀察": "deep-analysis",
   "開源專案分析": "deep-analysis",
   "AI應用": "ai-application",
+  "教學": "developer-career",
   "維運入門": "software-eng",
   "AI 行業深度解析": "deep-analysis",
   "行業分析": "policy-industry",

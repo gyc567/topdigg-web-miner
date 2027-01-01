@@ -60,6 +60,36 @@
       ]
     },
     {
+      "slug": "meshy-tutorial-guide",
+      "title": {
+        "en": "Beginner-Friendly Guide | Meshy: One Image to 3D — 8-Step Starter Checklist + 5 Export Formats",
+        "ja": "初心者向け完全ガイド｜Meshy 画像1枚で3D化：8ステップ入門チェックリスト＋5つの書き出し形式",
+        "vi": "Hướng Dẫn Tận Tình Cho Người Mới | Meshy: Một Ảnh Thành 3D — Checklist 8 Bước + 5 Định Dạng Xuất",
+        "zh-Hans": "零基础保姆级教程｜Meshy 一张图变3D：8步上手清单+5种导出格式",
+        "zh-Hant": "零基礎保姆級教學｜Meshy 一張圖變3D：8步上手清單+5種匯出格式"
+      },
+      "description": {
+        "en": "No modeling skills needed: turn one photo into a 3D model you can rotate, print, and drop into a game engine. A walkthrough of Meshy's official tutorial library with a copy-ready 8-step checklist, image-to-3D pitfalls, and how to pick among 5 export formats. Not hands-on tested; all numbers are from official pages.",
+        "ja": "モデリングができなくても、写真1枚を回転・印刷・ゲームエンジン投入できる3Dモデルに変えられます。Meshy公式チュートリアル体系を整理し、そのまま使える8ステップチェックリスト、画像→3Dの落とし穴、5つの書き出し形式の選び方を紹介。未実測で、数字はすべて公式ページの表記です。",
+        "vi": "Không biết dựng hình vẫn biến được một bức ảnh thành mô hình 3D xoay được, in được, đưa vào engine game được. Bài viết hệ thống lại thư viện hướng dẫn chính thức của Meshy với checklist 8 bước chép theo là dùng, các bẫy khi chuyển ảnh thành 3D và cách chọn 5 định dạng xuất. Chưa kiểm chứng thực tế; mọi con số đều theo trang chính thức.",
+        "zh-Hans": "不会建模也能把一张照片变成能转、能打印、能进游戏引擎的 3D 模型。本文梳理 Meshy 官方教程体系，给出可直接抄的 8 步上手清单、图像转3D避坑要点与 5 种导出格式选法。未登录实测，数字均为官方页面口径。",
+        "zh-Hant": "不會建模也能把一張照片變成能轉、能列印、能進遊戲引擎的 3D 模型。本文梳理 Meshy 官方教學體系，給出可直接抄的 8 步上手清單、圖像轉3D避坑要點與 5 種匯出格式選法。未登入實測，數字均為官方頁面口徑。"
+      },
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Meshy",
+        "Image to 3D",
+        "AI 3D",
+        "3D Modeling",
+        "Game Assets"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ]
+    },
+    {
       "slug": "openfilm-review",
       "title": {
         "en": "OpenFilm Hands-On: A 6-Second Clip Rendered in 28 Seconds, Plus a 7-Item Pre-Flight Checklist",
@@ -1006,6 +1036,7 @@
         "Tutorial"
       ],
       "categories": [
+        "developer-career",
         "software-eng"
       ]
     },
