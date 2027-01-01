@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "slug": "2027-01-01-grok5-looped-transformer",
+      "title": {
+        "en": "Grok 5 got smaller but stronger: the compute dividend is shifting from buying more GPUs to squeezing more out of the GPUs you already have",
+        "ja": "Grok 5 は小さくても強くなった：計算資源の恩恵は「GPU を足す」から「手元の GPU を使い切る」へ",
+        "vi": "Grok 5 nhỏ hơn nhưng mạnh hơn: lợi ích hiệu năng tính toán chuyển từ mua thêm GPU sang tận dụng tối đa GPU đã có",
+        "zh-Hans": "Grok 5 变小了却更强：算力红利从堆卡转向榨卡",
+        "zh-Hant": "Grok 5 變小了卻更強：算力紅利從買 GPU 轉向把既有的 GPU 用滿"
+      },
+      "description": {
+        "en": "Grok 5 uses a 1.8 trillion parameter looped transformer, smaller than the previous 2.1 trillion generation, yet beats every public model on real engineering benchmarks. The real change is not the parameter count but the in-house C++ training stack and the pure CUDA/PTX inference engine: 5x more tokens per GPU, a 10x faster data pipeline, and supervised fine-tuning (SFT) experiments finished in under 30 minutes. For business owners, the point is that added compute no longer comes mainly from buying more GPUs, but from squeezing more useful output out of the GPUs you already have.",
+        "ja": "Grok 5 は1.8兆パラメータのループ型トランスフォーマー（looped transformer）を採用し、前世代の2.1兆より小さいにもかかわらず、実運用のエンジニアリング・ベンチマークで公開済みのすべてのモデルを上回った。変化の本体はパラメータではなく、SpaceX が自社開発した C++ 学習スタックと、純 CUDA/PTX で書かれた推論エンジンにある。GPU 1枚あたりのトークン出力は5倍、データパイプラインは10倍高速化し、教師ありファインチューニング（SFT）の実験は30分以内に収まる。経営者（オーナー）にとっての意味は、計算資源の増分がこれ以上カード購入からではなく、手元の GPU からより多くの有効産出を引き出すことに由来する点だ。",
+        "vi": "Grok 5 dùng transformer lặp (looped transformer) 1.8 nghìn tỉ tham số, nhỏ hơn thế hệ trước 2.1 nghìn tỉ, nhưng lại vượt mọi mô hình công khai trên các benchmark kỹ thuật thực tế. Thay đổi thật sự không nằm ở số tham số mà nằm ở hạ tầng huấn luyện C++ tự phát triển của SpaceX và động cơ suy luận (inference engine) viết thuần CUDA/PTX: mỗi GPU cho ra nhiều token hơn 5 lần, đường ống dữ liệu nhanh hơn 10 lần, các thí nghiệm tinh chỉnh có giám sát (SFT) rút xuống còn 30 phút. Ý nghĩa với chủ doanh nghiệp là phần hiệu năng tính toán tăng thêm không còn đến chủ yếu từ việc mua thêm GPU, mà từ việc tận dụng tối đa GPU đã có để tạo ra nhiều sản phẩm hiệu quả hơn.",
+        "zh-Hans": "Grok 5 用 1.8 万亿参数的循环式 Transformer，比上一代 2.1 万亿更小，却在真实工程基准上超过所有公开模型。真正的变化不在参数，而在 SpaceX 自研的 C++ 训练栈、纯 CUDA/PTX 推理引擎：每 GPU 出 token 提 5 倍、数据管线快 10 倍、监督微调实验压到 30 分钟。对老板的意义是，算力增量不再主要来自买更多卡，而来自把已有卡榨出更多有效产出。",
+        "zh-Hant": "Grok 5 用 1.8 萬億參數的迴圈式 Transformer，比上一代 2.1 萬億更小，卻在真實工程基準上超過所有公開模型。真正的變化不在參數，而在 SpaceX 自研的 C++ 訓練堆疊、純 CUDA/PTX 推論引擎：每張 GPU 出 token 提 5 倍、資料管線快 10 倍、監督式微調（SFT）實驗壓到 30 分鐘。對老闆的意義是，算力增量不再主要來自買更多卡，而來自把既有的 GPU 用滿。"
+      },
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Grok 5",
+        "xAI",
+        "looped transformer",
+        "compute efficiency",
+        "inference engine",
+        "reinforcement learning",
+        "AI infrastructure"
+      ],
+      "categories": [
+        "ai-analysis",
+        "ai-application"
+      ]
+    },
+    {
       "slug": "character-3d-checklist",
       "title": {
         "en": "One Character Illustration to a Movable 3D Character: Run This 7-Point Checklist Before Modeling",

@@ -286,6 +286,9 @@
   "Industry Analysis": [
    "policy-industry"
   ],
+  "AI Infrastructure": [
+   "ai-application"
+  ],
   "Academic Research": [
    "research-paper"
   ],
@@ -703,6 +706,9 @@
   "業界分析": [
    "policy-industry"
   ],
+  "AI インフラストラクチャ": [
+   "ai-application"
+  ],
   "学術研究": [
    "research-paper"
   ],
@@ -1070,6 +1076,9 @@
   ],
   "Quan điểm": [
    "deep-analysis"
+  ],
+  "Hạ tầng AI": [
+   "ai-application"
   ],
   "Đánh giá": [
    "review"
@@ -1534,6 +1543,9 @@
   "AI 行业深度解析": [
    "deep-analysis"
   ],
+  "AI 基础设施": [
+   "ai-application"
+  ],
   "学术研究": [
    "research-paper"
   ],
@@ -1866,6 +1878,9 @@
   "行業分析": [
    "policy-industry"
   ],
+  "AI 基礎設施": [
+   "ai-application"
+  ],
   "學術研究": [
    "research-paper"
   ],
@@ -2068,6 +2083,7 @@
   "In-Depth AI Industry Analysis": "deep-analysis",
   "AI Analysis": "ai-analysis",
   "Industry Analysis": "policy-industry",
+  "AI Infrastructure": "ai-application",
   "Academic Research": "research-paper",
   "Technical Analysis": "deep-analysis",
   "Agent Systems": "ai-agent",
@@ -2192,6 +2208,7 @@
   "詳細解説": "deep-analysis",
   "AI 分析": "ai-analysis",
   "業界分析": "policy-industry",
+  "AI インフラストラクチャ": "ai-application",
   "学術研究": "research-paper",
   "技術解説": "deep-analysis",
   "深掘り解説": "deep-analysis",
@@ -2296,6 +2313,7 @@
   "Phân tích AI": "ai-analysis",
   "Phân tích ngành": "policy-industry",
   "Quan điểm": "deep-analysis",
+  "Hạ tầng AI": "ai-application",
   "Đánh giá": "review",
   "Công Cụ AI": "ai-tools",
   "Nghiên Cứu Học Thuật": "research-paper",
@@ -2434,6 +2452,7 @@
   "教程": "developer-career",
   "运维入门": "software-eng",
   "AI 行业深度解析": "deep-analysis",
+  "AI 基础设施": "ai-application",
   "学术研究": "research-paper",
   "编程语言": "software-eng",
   "函数式编程": "software-eng",
@@ -2530,6 +2549,7 @@
   "維運入門": "software-eng",
   "AI 行業深度解析": "deep-analysis",
   "行業分析": "policy-industry",
+  "AI 基礎設施": "ai-application",
   "學術研究": "research-paper",
   "編程語言": "software-eng",
   "函數式編程": "software-eng",

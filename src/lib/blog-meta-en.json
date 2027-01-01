@@ -1,6 +1,26 @@
 {
   "posts": [
     {
+      "slug": "2027-01-01-grok5-looped-transformer",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Grok 5",
+        "xAI",
+        "looped transformer",
+        "compute efficiency",
+        "inference engine",
+        "reinforcement learning",
+        "AI infrastructure"
+      ],
+      "categories": [
+        "ai-analysis",
+        "ai-application"
+      ],
+      "title": "Grok 5 got smaller but stronger: the compute dividend is shifting from buying more GPUs to squeezing more out of the GPUs you already have",
+      "description": "Grok 5 uses a 1.8 trillion parameter looped transformer, smaller than the previous 2.1 trillion generation, yet beats every public model on real engineering benchmarks. The real change is not the parameter count but the in-house C++ training stack and the pure CUDA/PTX inference engine: 5x more tokens per GPU, a 10x faster data pipeline, and supervised fine-tuning (SFT) experiments finished in under 30 minutes. For business owners, the point is that added compute no longer comes mainly from buying more GPUs, but from squeezing more useful output out of the GPUs you already have."
+    },
+    {
       "slug": "character-3d-checklist",
       "date": "2027-01-01",
       "author": "ERIC",

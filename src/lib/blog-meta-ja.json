@@ -1,6 +1,26 @@
 {
   "posts": [
     {
+      "slug": "2027-01-01-grok5-looped-transformer",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Grok 5",
+        "xAI",
+        "looped transformer",
+        "compute efficiency",
+        "inference engine",
+        "reinforcement learning",
+        "AI infrastructure"
+      ],
+      "categories": [
+        "ai-analysis",
+        "ai-application"
+      ],
+      "title": "Grok 5 は小さくても強くなった：計算資源の恩恵は「GPU を足す」から「手元の GPU を使い切る」へ",
+      "description": "Grok 5 は1.8兆パラメータのループ型トランスフォーマー（looped transformer）を採用し、前世代の2.1兆より小さいにもかかわらず、実運用のエンジニアリング・ベンチマークで公開済みのすべてのモデルを上回った。変化の本体はパラメータではなく、SpaceX が自社開発した C++ 学習スタックと、純 CUDA/PTX で書かれた推論エンジンにある。GPU 1枚あたりのトークン出力は5倍、データパイプラインは10倍高速化し、教師ありファインチューニング（SFT）の実験は30分以内に収まる。経営者（オーナー）にとっての意味は、計算資源の増分がこれ以上カード購入からではなく、手元の GPU からより多くの有効産出を引き出すことに由来する点だ。"
+    },
+    {
       "slug": "character-3d-checklist",
       "date": "2027-01-01",
       "author": "ERIC",

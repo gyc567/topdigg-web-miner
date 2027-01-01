@@ -1,6 +1,26 @@
 {
   "posts": [
     {
+      "slug": "2027-01-01-grok5-looped-transformer",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Grok 5",
+        "xAI",
+        "looped transformer",
+        "compute efficiency",
+        "inference engine",
+        "reinforcement learning",
+        "AI infrastructure"
+      ],
+      "categories": [
+        "ai-analysis",
+        "ai-application"
+      ],
+      "title": "Grok 5 变小了却更强：算力红利从堆卡转向榨卡",
+      "description": "Grok 5 用 1.8 万亿参数的循环式 Transformer，比上一代 2.1 万亿更小，却在真实工程基准上超过所有公开模型。真正的变化不在参数，而在 SpaceX 自研的 C++ 训练栈、纯 CUDA/PTX 推理引擎：每 GPU 出 token 提 5 倍、数据管线快 10 倍、监督微调实验压到 30 分钟。对老板的意义是，算力增量不再主要来自买更多卡，而来自把已有卡榨出更多有效产出。"
+    },
+    {
       "slug": "character-3d-checklist",
       "date": "2027-01-01",
       "author": "ERIC",

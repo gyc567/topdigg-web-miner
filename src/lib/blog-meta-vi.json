@@ -1,6 +1,26 @@
 {
   "posts": [
     {
+      "slug": "2027-01-01-grok5-looped-transformer",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "Grok 5",
+        "xAI",
+        "looped transformer",
+        "compute efficiency",
+        "inference engine",
+        "reinforcement learning",
+        "AI infrastructure"
+      ],
+      "categories": [
+        "ai-analysis",
+        "ai-application"
+      ],
+      "title": "Grok 5 nhỏ hơn nhưng mạnh hơn: lợi ích hiệu năng tính toán chuyển từ mua thêm GPU sang tận dụng tối đa GPU đã có",
+      "description": "Grok 5 dùng transformer lặp (looped transformer) 1.8 nghìn tỉ tham số, nhỏ hơn thế hệ trước 2.1 nghìn tỉ, nhưng lại vượt mọi mô hình công khai trên các benchmark kỹ thuật thực tế. Thay đổi thật sự không nằm ở số tham số mà nằm ở hạ tầng huấn luyện C++ tự phát triển của SpaceX và động cơ suy luận (inference engine) viết thuần CUDA/PTX: mỗi GPU cho ra nhiều token hơn 5 lần, đường ống dữ liệu nhanh hơn 10 lần, các thí nghiệm tinh chỉnh có giám sát (SFT) rút xuống còn 30 phút. Ý nghĩa với chủ doanh nghiệp là phần hiệu năng tính toán tăng thêm không còn đến chủ yếu từ việc mua thêm GPU, mà từ việc tận dụng tối đa GPU đã có để tạo ra nhiều sản phẩm hiệu quả hơn."
+    },
+    {
       "slug": "character-3d-checklist",
       "date": "2027-01-01",
       "author": "ERIC",
