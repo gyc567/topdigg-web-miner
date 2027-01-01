@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2027-01-02-finance-daily",
+      "date": "2027-01-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "Tóm tắt tài chính",
+        "Kinh tế vĩ mô"
+      ],
+      "categories": [
+        "Tóm tắt tài chính"
+      ],
+      "title": "Bản tin tài chính hằng ngày | 2027-01-02",
+      "description": "EUR/USD giảm còn 1.0541 (-0,81%), USD/JPY ở 162,99 (+0,16%), nhân dân tệ ngoại hối gần như đi ngang tại 6,6670. Chứng khoán Mỹ đóng cửa 31/12 với AAPL 337,33 USD (-0,78%), TSLA 389,99 USD (+0,63%), NVDA 134,85 USD (-1,33%); S&P 500 giảm 0,90% xuống 7265,61 trong khi cổ phiếu Trung Quốc tăng, CSI 300 tăng 0,89% lên 3985,80. Vàng giao ngay tăng 1,01% lên 3576,89 USD/ounce, bạc tăng 2,75% lên 42,25 USD/ounce. Fed nâng 25 điểm cơ bản lên 4,00%-4,25% ngày 9/12 và biên bản ngày 30/12 cho thấy lo ngại lạm phát sâu hơn; ECB nâng 25 điểm cơ bản lên 2,75% ngày 17/12; LPR của Trung Quốc giữ nguyên lần thứ 19 tháng liên tiếp. NVDA giảm 27,69% trong năm 2026 và giá mục tiêu bình quân của analyst vẫn cao hơn giá hiện tại 72%, trong khi Bộ Quốc phòng Mỹ nói Trung Quốc đã diễn tập cách loại trừ quân đôi Mỹ khỏi một cuộc xung đột ở Đài Loan.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2027-01-01-finance-daily",
       "date": "2027-01-01",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Báo cáo tài chính hằng ngày | 2026-11-30",
       "description": "Ngoại hối đi ngang, vàng vượt 3680 USD: EUR/USD ở 1.0928 (-0.06%), vàng 3681.26 USD/oz (+0.74%), bạc 44.20 USD/oz (+1.01%). Chứng khoán Mỹ phân hóa trong phiên 27/11, Tesla tăng 5.22% lên 400 USD, NVIDIA giảm về 150.49 USD với RSI chỉ 38. Biên bản FOMC tháng 10 cho thấy gần như toàn bộ thành viên nghiêng về tăng lãi suất thêm, ECB tạm dừng sau hai lần tăng, và thỏa thuận ngừng áp thuế Mỹ-Trung có thể bị nhân đôi khi hết hạn vào tháng 1 năm 2027.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-29-finance-daily",
-      "date": "2026-11-29",
-      "author": "瑞哥观势",
-      "tags": [
-        "Bản tin tài chính",
-        "Kinh tế vĩ mô"
-      ],
-      "categories": [
-        "Bản tin tài chính"
-      ],
-      "title": "Bản tin tài chính hằng ngày | 2026-11-29",
-      "description": "Cuối tuần thị trường đóng cửa, giá tham chiếu là phiên 27/11. Vàng tăng 3,36% lên 3.684 USD/oz, bạc tăng mạnh 8,70%, dầu WTI lùi về 83,25 USD. Fed giữ nguyên 3,50%-3,75% và thị trường bắt đầu định giá rủi ro tăng lãi suất trước quyết định ngày 8-9 tháng 12. Thị trường chứng khoán Trung Quốc được định giá lại theo tín hiệu ổn định của Chính phủ, chỉ số ChiNext tăng hơn 11%, STAR 50 tăng hơn 15%.",
       "source": {
         "original": {
           "name": "瑞哥观势",

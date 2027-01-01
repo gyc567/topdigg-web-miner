@@ -1,6 +1,26 @@
 {
   "reports": [
     {
+      "slug": "2027-01-02-finance-daily",
+      "date": "2027-01-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "Finance Briefing",
+        "Macroeconomics"
+      ],
+      "categories": [
+        "Finance Briefing"
+      ],
+      "title": "Daily Finance Briefing | 2027-01-02",
+      "description": "EUR/USD slipped to 1.0541 (-0.81%), USD/JPY to 162.99 (+0.16%), and the offshore yuan stayed flat at 6.6670. US stocks closed 31 December with AAPL at $337.33 (-0.78%), TSLA at $389.99 (+0.63%) and NVDA at $134.85 (-1.33%), while the S&P 500 fell 0.90% to 7265.61 and Chinese equities strengthened, the CSI 300 up 0.89% at 3985.80. Spot gold rose 1.01% to $3576.89/oz and silver gained 2.75% to $42.25/oz. The Fed hiked 25bp to 4.00%-4.25% on 9 December and its 30 December minutes showed deeper inflation concern; the ECB hiked 25bp to 2.75% on 17 December; China's LPR was unchanged for a 19th month. NVIDIA fell 27.69% in 2026 and the average analyst target still sits 72% above the current price, while the Pentagon says China has rehearsed ways to keep US forces out of a Taiwan conflict.",
+      "source": {
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2027-01-01-finance-daily",
       "date": "2027-01-01",
       "author": "瑞哥观势",
@@ -573,26 +593,6 @@
       ],
       "title": "Daily Finance Brief | 2026-11-30",
       "description": "Currencies went nowhere and gold cleared 3680: EUR/USD at 1.0928 (-0.06%), gold at $3681.26/oz (+0.74%), silver at $44.20/oz (+1.01%). US equities split on Nov 27, with Tesla up 5.22% to $400 and NVIDIA slipping to $150.49 with RSI at just 38. October Fed minutes show nearly all officials lean toward further hikes, the ECB paused after two hikes, and the US-China tariff truce could double when it expires in January 2027.",
-      "source": {
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-29-finance-daily",
-      "date": "2026-11-29",
-      "author": "瑞哥观势",
-      "tags": [
-        "Finance Brief",
-        "Macroeconomics"
-      ],
-      "categories": [
-        "Finance Brief"
-      ],
-      "title": "Daily Finance Brief | 2026-11-29",
-      "description": "Weekend close: markets shut, prices are Friday's 11-27 reference. Gold rose 3.36% to $3,684/oz, silver jumped 8.70%, WTI crude slipped to $83.25. The Fed held 3.50%-3.75%, and the market has started pricing hike tail risk ahead of the December 8-9 decision. China's A-shares were repriced by official stabilization signals, with the ChiNext index up over 11% and STAR 50 up over 15%.",
       "source": {
         "original": {
           "name": "瑞哥观势",

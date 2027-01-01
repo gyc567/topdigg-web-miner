@@ -1,6 +1,76 @@
 {
   "reports": [
     {
+      "slug": "2027-01-02-finance-daily",
+      "title": {
+        "en": "Daily Finance Briefing | 2027-01-02",
+        "ja": "デイリー・ファイナンス・ブリーフ | 2027-01-02",
+        "vi": "Bản tin tài chính hằng ngày | 2027-01-02",
+        "zh-Hans": "每日财经简报 | 2027-01-02",
+        "zh-Hant": "每日財經簡報 | 2027-01-02"
+      },
+      "description": {
+        "en": "EUR/USD slipped to 1.0541 (-0.81%), USD/JPY to 162.99 (+0.16%), and the offshore yuan stayed flat at 6.6670. US stocks closed 31 December with AAPL at $337.33 (-0.78%), TSLA at $389.99 (+0.63%) and NVDA at $134.85 (-1.33%), while the S&P 500 fell 0.90% to 7265.61 and Chinese equities strengthened, the CSI 300 up 0.89% at 3985.80. Spot gold rose 1.01% to $3576.89/oz and silver gained 2.75% to $42.25/oz. The Fed hiked 25bp to 4.00%-4.25% on 9 December and its 30 December minutes showed deeper inflation concern; the ECB hiked 25bp to 2.75% on 17 December; China's LPR was unchanged for a 19th month. NVIDIA fell 27.69% in 2026 and the average analyst target still sits 72% above the current price, while the Pentagon says China has rehearsed ways to keep US forces out of a Taiwan conflict.",
+        "ja": "ユーロは 1.0541（-0.81%）、ドル/円は 162.99（+0.16%）、オフショア人民元は 6.6670 でほぼ横ばい。米株は 12 月 31 日を終値で、AAPL 337.33 ドル（-0.78%）、TSLA 389.99 ドル（+0.63%）、NVDA 134.85 ドル（-1.33%）。S&P500 は 7265.61（-0.90%）、中国株は CSI300 が 3985.80（+0.89%）で上昇。金は 1 オンス当たり 3576.89 ドル（+1.01%）、銀は 42.25 ドル（+2.75%）。FRB は 12 月 9 日に 25bp 利上げして 4.00%〜4.25%、12 月 30 日の議事要録で懸念が深まった。ECB は 12 月 17 日に 25bp 利上げして 2.75%、中国は LPR が 19 か月連続で据え置き。NVDA は 2026 年に 27.69% 下落し、平均目標株価は現在値より 72% 高い水準にある。",
+        "vi": "EUR/USD giảm còn 1.0541 (-0,81%), USD/JPY ở 162,99 (+0,16%), nhân dân tệ ngoại hối gần như đi ngang tại 6,6670. Chứng khoán Mỹ đóng cửa 31/12 với AAPL 337,33 USD (-0,78%), TSLA 389,99 USD (+0,63%), NVDA 134,85 USD (-1,33%); S&P 500 giảm 0,90% xuống 7265,61 trong khi cổ phiếu Trung Quốc tăng, CSI 300 tăng 0,89% lên 3985,80. Vàng giao ngay tăng 1,01% lên 3576,89 USD/ounce, bạc tăng 2,75% lên 42,25 USD/ounce. Fed nâng 25 điểm cơ bản lên 4,00%-4,25% ngày 9/12 và biên bản ngày 30/12 cho thấy lo ngại lạm phát sâu hơn; ECB nâng 25 điểm cơ bản lên 2,75% ngày 17/12; LPR của Trung Quốc giữ nguyên lần thứ 19 tháng liên tiếp. NVDA giảm 27,69% trong năm 2026 và giá mục tiêu bình quân của analyst vẫn cao hơn giá hiện tại 72%, trong khi Bộ Quốc phòng Mỹ nói Trung Quốc đã diễn tập cách loại trừ quân đôi Mỹ khỏi một cuộc xung đột ở Đài Loan.",
+        "zh-Hans": "美元兑欧元跌至 1.0541（-0.81%）、美元兑日元 162.99（+0.16%）、离岸人民币 6.6670 基本持平；美股 12 月 31 日收盘 AAPL 337.33（-0.78%）、TSLA 389.99（+0.63%）、NVDA 134.85（-1.33%），标普 500 报 7265.61（-0.90%），A 股走强（沪深 300 报 3985.80、+0.89%）；现货黄金 3576.89 美元/盎司（+1.01%）、白银 42.25 美元/盎司（+2.75%）。美联储 12 月 9 日加息 25 个基点至 4.00%~4.25%、12 月 30 日会议纪要显示通胀担忧加深；欧洲央行 12 月 17 日加息 25 个基点至 2.75%；中国 12 月 LPR 连续第 19 个月持平。英伟达 2026 年跌 27.69%，分析师目标价均值仍比现价高 72%；五角大楼称中国演练过台海冲突中排除美军的方案。",
+        "zh-Hant": "美元兌歐元跌至 1.0541（-0.81%）、美元兌日元 162.99（+0.16%）、離岸人民幣 6.6670 基本持平；美股 12 月 31 日收盤 AAPL 337.33（-0.78%）、TSLA 389.99（+0.63%）、NVDA 134.85（-1.33%），標普 500 報 7265.61（-0.90%），A 股走強（滬深 300 報 3985.80、+0.89%）；現貨黃金 3576.89 美元/盎司（+1.01%）、白銀 42.25 美元/盎司（+2.75%）。美聯儲 12 月 9 日加息 25 個基點至 4.00%~4.25%、12 月 30 日會議紀要顯示通脹憂慮加深；歐洲央行 12 月 17 日加息 25 個基點至 2.75%；中國 12 月 LPR 連續第 19 個月持平。英偉達 2026 年跌 27.69%，分析師目標價均值仍比現價高 72%；五角大樓稱中國演練過台海衝突中排除美軍的方案。"
+      },
+      "date": "2027-01-02",
+      "author": "瑞哥观势",
+      "tags": {
+        "en": [
+          "Finance Briefing",
+          "Macroeconomics"
+        ],
+        "ja": [
+          "ファイナンス・ブリーフ",
+          "マクロ経済"
+        ],
+        "vi": [
+          "Tóm tắt tài chính",
+          "Kinh tế vĩ mô"
+        ],
+        "zh-Hans": [
+          "财经简报",
+          "宏观经济"
+        ],
+        "zh-Hant": [
+          "財經簡報",
+          "宏觀經濟"
+        ]
+      },
+      "categories": {
+        "en": [
+          "Finance Briefing"
+        ],
+        "ja": [
+          "ファイナンス・ブリーフ"
+        ],
+        "vi": [
+          "Tóm tắt tài chính"
+        ],
+        "zh-Hans": [
+          "财经简报"
+        ],
+        "zh-Hant": [
+          "財經簡報"
+        ]
+      },
+      "source": {
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2027-01-01-finance-daily",
       "title": {
         "en": "Daily Finance Brief | 2027-01-01",
