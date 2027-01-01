@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "slug": "character-3d-checklist",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "character-3d",
+        "Blender",
+        "3D modeling",
+        "illustration to 3D",
+        "AI tools",
+        "rigging"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "Một tranh nhân vật thành nhân vật 3D cử động được: qua 7 mục kiểm tra trước khi dựng mô hình",
+      "description": "Sau khi thật sự cài skill character-3d và render thử bằng Blender để kiểm chứng môi trường, đây là checklist 7 mục trước khi dựng mô hình: khóa ảnh mặt trước làm chuẩn, bổ sung ba góc nhìn, tỷ lệ trước chi tiết, so sánh từng bộ phận, kiểm tra xuyên mô hình, mô hình tĩnh đạt mới rigging."
+    },
+    {
+      "slug": "frontier-rsi-explainer",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "FrontierRSI",
+        "AI Leaderboards",
+        "Recursive Self-Improvement",
+        "AI Research",
+        "LLM Evaluation"
+      ],
+      "categories": [
+        "ai-analysis"
+      ],
+      "title": "AI tự cải thiện bản thân giỏi đến đâu? 24 bài toán FrontierRSI + checklist 5 mục đọc bảng xếp hạng",
+      "description": "Bảng xếp hạng thông thường kiểm tra AI có trả lời được câu hỏi hay không; FrontierRSI kiểm tra AI có tạo ra thế hệ AI tiếp theo tốt hơn hay không. Bài viết phân tích 24 bài toán nghiên cứu mở, quy tắc chấm điểm, kèm checklist 5 mục áp dụng được cho mọi bảng xếp hạng AI."
+    },
+    {
+      "slug": "openfilm-review",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "OpenFilm",
+        "AI Video Production",
+        "Code Animation",
+        "Open Source Tools"
+      ],
+      "categories": [
+        "ai-tools",
+        "web-dev"
+      ],
+      "title": "Đánh giá OpenFilm: Render đoạn mẫu 6 giây trong 28 giây, kèm checklist 7 mục trước khi bắt đầu",
+      "description": "OpenFilm không phải mô hình tạo video, mà là trình biên tập và định dạng dự án cho phép AI và con người cùng chỉnh sửa một dự án. Tôi đã kiểm tra phiên bản cố định 0.6.1 ở máy local, render đoạn mẫu 6 giây, kèm checklist 7 mục và mẫu dự án tối thiểu."
+    },
+    {
+      "slug": "snail-fengmian-skill-guide",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "snail-fengmian",
+        "Snail Fengmian",
+        "Cover Design",
+        "AI Skill",
+        "Concept Poster"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "Hướng Dẫn Tận Tình Cho Người Mới | Cài Một X Skill Miễn Phí: Bìa Ốc Sên 5 Chế Độ 154 Phong Cách",
+      "description": "Bìa Ốc Sên (snail-fengmian) là một Skill thiết kế bìa cho trợ lý AI: 5 chế độ lo cấu trúc, 154 phong cách lo diện mạo. Bài viết đưa ra checklist 5 bước dùng ngay, quy trình poster ý tưởng ở Chế độ 4 và cách tôi tùy biến tại máy của mình."
+    },
+    {
       "slug": "2026-12-31-ai-animation-content-factory",
       "date": "2026-12-31",
       "author": "瑞哥观势",

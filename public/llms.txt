@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2026-12-31T03:33:26.956Z
+Generated: 2027-01-01T04:14:49.402Z
 
 ## Site Overview
 
@@ -24,6 +24,30 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### One Character Illustration to a Movable 3D Character: Run This 7-Point Checklist Before Modeling
+URL: https://topdigg.com/blog/character-3d-checklist | Date: 2027-01-01 | Author: ERIC
+Tags: character-3d, Blender, 3D modeling, illustration to 3D, AI tools, rigging
+
+After actually installing the character-3d skill and verifying Blender with a real render, here is the 7-point pre-modeling checklist: lock the front reference, add three views, proportions before detail, per-part comparison, clipping checks, and no rigging until the static model passes.
+
+### How Good Is AI at Improving Itself? FrontierRSI's 24 Tasks + a 5-Point Leaderboard Checklist
+URL: https://topdigg.com/blog/frontier-rsi-explainer | Date: 2027-01-01 | Author: ERIC
+Tags: FrontierRSI, AI Leaderboards, Recursive Self-Improvement, AI Research, LLM Evaluation
+
+Ordinary leaderboards test whether AI can answer questions; FrontierRSI tests whether AI can build a better next-generation AI. Here is a breakdown of its 24 open-ended research tasks, its scoring rules, and a 5-point checklist you can apply to any AI leaderboard.
+
+### OpenFilm Hands-On: A 6-Second Clip Rendered in 28 Seconds, Plus a 7-Item Pre-Flight Checklist
+URL: https://topdigg.com/blog/openfilm-review | Date: 2027-01-01 | Author: ERIC
+Tags: OpenFilm, AI Video Production, Code Animation, Open Source Tools
+
+OpenFilm is not a video generation model but an editor and project format that lets AI and humans edit the same project. I tested pinned version 0.6.1 locally, rendered a 6-second clip, and compiled a 7-item checklist plus a minimal project template.
+
+### Beginner-Friendly Guide | Install an X Skill for Free: Snail Fengmian's 5 Modes and 154 Styles
+URL: https://topdigg.com/blog/snail-fengmian-skill-guide | Date: 2027-01-01 | Author: ERIC
+Tags: snail-fengmian, Snail Fengmian, Cover Design, AI Skill, Concept Poster
+
+Snail Fengmian (snail-fengmian) is a cover-design skill for AI assistants: 5 modes control structure, 154 styles control the look. This guide gives a copy-ready 5-step checklist, the Mode 4 concept-poster workflow, and my local adaptations.
 
 ### A 4-minute episode, two human approvals: the hard part of AI animation is not generation, it is keeping the film from drifting
 URL: https://topdigg.com/blog/2026-12-31-ai-animation-content-factory | Date: 2026-12-31 | Author: 瑞哥观势
@@ -61,31 +85,12 @@ Tags: AI Product Selling, AI Video, Agent Skill, alien-commerce, WeChat Channels
 
 A new product-selling format has emerged on WeChat Channels: an alien argues with an earthling, and somewhere in the middle of the argument, the product gets sold. This article turns the alien-commerce Skill shared by @EricBlock2100 into a zero-experience tutorial. It breaks down the six-part struct
 
-### Stop Competing on One-Prompt Generation: Why the Next Generation of AI Super Apps Wins with Super Input, Minimal Output
-URL: https://topdigg.com/blog/2026-12-22-super-input-minimal-output-ai-apps | Date: 2026-12-22 | Author: 瑞哥观势
-Tags: Super Input, AI Super Apps, AI Agent, Theory of Mind, Product Design, Indie Builders
-
-As frontier models drive pure Output toward deflation, the real moat for AI applications is shifting from Output to Input. Inspired by Yusen DAI (@yusen)'s Super Input thesis, this builder's breakdown unpacks Persistent Real-Time Intelligent Attention, Unknown Latent Demand, 3rd-person event trigger
-
-### Has JEPA Really Been Solved? What Bosses Should Really Look At Is Cost
-URL: https://topdigg.com/blog/2026-12-20-jepa-solved-or-not | Date: 2026-12-20 | Author: 瑞哥观势
-Tags: Embodied AI, World Models, JEPA, Robotics, AI Cost Reduction and Efficiency, Industry Observation
-
-Zhejiang University first-year PhD student Sun Junhan posted on X on December 13 claiming to have completely solved JEPA, and LeCun left an eye emoji, and the Chinese community mocked him for a week. This article checks the real data in two papers, INTACT (arXiv:2607.26056) and SADL (arXiv:2611.2159
-
-### Anthropic Turned Formal Verification Into a Daily Compiler Routine: A Deep Dive Into Rattle
-URL: https://topdigg.com/blog/2026-12-20-rattle-anthropic-verified-language | Date: 2026-12-20 | Author: 瑞哥观势
-Tags: Open Source Project, Formal Verification, Rust, AI Safety, Systems Programming, Cost Reduction and Efficiency Gains
-
-Anthropic open-sourced Rattle, which reached 20,858 stars in three days. It is not a language but three things: the Rattle dependently typed language, the AnTT proof assistant, and a formal model of the x86 instruction set. This article breaks down how requires/ensures contracts change the way you d
-
-### Writing Video in Rust: fframes Is 30x Faster than Remotion, but Speed Is Not the Real Moat
-URL: https://topdigg.com/blog/2026-12-18-fframes-rust-video-framework | Date: 2026-12-18 | Author: 瑞哥观势
-Tags: Open Source Project, Rust, AI Video, Video Generation, Remotion, Cost Reduction and Efficiency Gains
-
-fframes is a framework for rendering video with Rust code, with 7,286 GitHub stars and official measurements showing it is 17 to 30 times faster than Remotion. This article breaks down its SVG tree rendering pipeline, compile-time hash cache, native preview and AI review JSON channel, and also verif
-
 ## Daily Finance Brief (latest 5)
+
+### Daily Finance Brief | 2027-01-01
+URL: https://topdigg.com/finance-daily/2027-01-01-finance-daily | Date: 2027-01-01 | Author: 瑞哥观势
+
+EUR/USD fell to 1.0540 (-0.82%) and USD/JPY stood at 162.98 (+0.15%) while the offshore yuan held at 6.6690. US stocks closed the final session of 2026 down almost 1% across the board (S&P 500 at 7265.61, -0.90%) while Chinese equities rallied (CSI 300 at 3985.80, +0.89%). Spot gold rose 0.98% to 35
 
 ### Daily Finance Brief | 2026-12-31
 URL: https://topdigg.com/finance-daily/2026-12-31-finance-daily | Date: 2026-12-31 | Author: 瑞哥观势
@@ -106,11 +111,6 @@ US stocks were closed on December 25 for the Christmas holiday, so the numbers a
 URL: https://topdigg.com/finance-daily/2026-12-25-finance-daily | Date: 2026-12-25 | Author: 瑞哥观势
 
 US stocks closed higher on December 24, with the S&P 500 at 7,430.93 (+0.71%) and the Nasdaq Composite at 25,187.15 (+0.63%); Apple finished at $345.67 (+0.95%), Nvidia at $141.83 (+0.72%) and Tesla at $393.52 (-0.13%). A-shares saw a measured repair, with the STAR 50 Index at 1,263.06 (+1.35%) and 
-
-### Daily Finance Brief | 2026-12-24
-URL: https://topdigg.com/finance-daily/2026-12-24-finance-daily | Date: 2026-12-24 | Author: 瑞哥观势
-
-US stocks rebounded on December 23, with Nvidia up 4.36% to $140.81, Apple at $342.43 (+0.26%) and Tesla at $394.02 (+0.47%); A-share growth names kept correcting, with the ChiNext at 2227.33 (-2.52%) and the STAR 50 Index at 1246.21 (-2.67%). Trump ruled out immediate military action against Iran, 
 
 ## AI Product Analyses (latest 5)
 
@@ -202,4 +202,4 @@ Daily TikTok Shop US bestseller radar — today's bestsellers, why they went vir
 - TK 爆款雷达: https://topdigg.com/tk-radar
 
 ---
-End of llms.txt | 250 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 254 blog posts | 4 Twitter analyses | 7 AI products

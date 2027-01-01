@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "slug": "character-3d-checklist",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "character-3d",
+        "Blender",
+        "3D modeling",
+        "illustration to 3D",
+        "AI tools",
+        "rigging"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "1枚の立ち絵から動く3Dキャラクターへ：モデリング前に通す7項目チェックリスト",
+      "description": "character-3d スキルを実際にインストールし、Blender で本当にレンダリングして環境を検証したうえでまとめた、モデリング前7項目チェックリスト。正面基準の固定、三面図の補完、比率優先、パーツ別比較、めり込み確認、静止モデル合格後にリギング。"
+    },
+    {
+      "slug": "frontier-rsi-explainer",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "FrontierRSI",
+        "AI Leaderboards",
+        "Recursive Self-Improvement",
+        "AI Research",
+        "LLM Evaluation"
+      ],
+      "categories": [
+        "ai-analysis"
+      ],
+      "title": "AIは自分自身をどれだけ改善できるのか？FrontierRSI 24問＋ランキングの読み方5項目チェックリスト",
+      "description": "普通のランキングはAIが質問に答えられるかを測りますが、FrontierRSIはAIが次世代のAIをより良く作れるかを測ります。本記事では24問のオープンエンドな研究課題と採点ルールを解説し、あらゆるAIランキングに使える5項目チェックリストを紹介します。"
+    },
+    {
+      "slug": "openfilm-review",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "OpenFilm",
+        "AI Video Production",
+        "Code Animation",
+        "Open Source Tools"
+      ],
+      "categories": [
+        "ai-tools",
+        "web-dev"
+      ],
+      "title": "OpenFilm 実測：6秒サンプルを28秒でレンダリング、7項目の開始前チェックリスト付き",
+      "description": "OpenFilm は動画生成モデルではなく、AI と人間が同じプロジェクトを共同編集するためのエディタとプロジェクト形式です。バージョン 0.6.1 を固定してローカルで6秒サンプルをレンダリングし、7項目のチェックリストと最小プロジェクトの書き方をまとめました。"
+    },
+    {
+      "slug": "snail-fengmian-skill-guide",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "snail-fengmian",
+        "Snail Fengmian",
+        "Cover Design",
+        "AI Skill",
+        "Concept Poster"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "初心者向け完全ガイド｜0円でX Skillをインストール：カタツムリ表紙 5モード154スタイル一覧",
+      "description": "カタツムリ表紙（snail-fengmian）はAIアシスタント向けの表紙デザインSkillです。5つのモードが構造を、154のスタイルが見た目を担います。本稿では、そのまま使える5ステップ入門チェックリスト、モード4コンセプトポスターの手順、筆者のローカル適応を紹介します。"
+    },
+    {
       "slug": "2026-12-31-ai-animation-content-factory",
       "date": "2026-12-31",
       "author": "瑞哥观势",

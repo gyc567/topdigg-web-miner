@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "slug": "character-3d-checklist",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "character-3d",
+        "Blender",
+        "3D modeling",
+        "illustration to 3D",
+        "AI tools",
+        "rigging"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "One Character Illustration to a Movable 3D Character: Run This 7-Point Checklist Before Modeling",
+      "description": "After actually installing the character-3d skill and verifying Blender with a real render, here is the 7-point pre-modeling checklist: lock the front reference, add three views, proportions before detail, per-part comparison, clipping checks, and no rigging until the static model passes."
+    },
+    {
+      "slug": "frontier-rsi-explainer",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "FrontierRSI",
+        "AI Leaderboards",
+        "Recursive Self-Improvement",
+        "AI Research",
+        "LLM Evaluation"
+      ],
+      "categories": [
+        "ai-analysis"
+      ],
+      "title": "How Good Is AI at Improving Itself? FrontierRSI's 24 Tasks + a 5-Point Leaderboard Checklist",
+      "description": "Ordinary leaderboards test whether AI can answer questions; FrontierRSI tests whether AI can build a better next-generation AI. Here is a breakdown of its 24 open-ended research tasks, its scoring rules, and a 5-point checklist you can apply to any AI leaderboard."
+    },
+    {
+      "slug": "openfilm-review",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "OpenFilm",
+        "AI Video Production",
+        "Code Animation",
+        "Open Source Tools"
+      ],
+      "categories": [
+        "ai-tools",
+        "web-dev"
+      ],
+      "title": "OpenFilm Hands-On: A 6-Second Clip Rendered in 28 Seconds, Plus a 7-Item Pre-Flight Checklist",
+      "description": "OpenFilm is not a video generation model but an editor and project format that lets AI and humans edit the same project. I tested pinned version 0.6.1 locally, rendered a 6-second clip, and compiled a 7-item checklist plus a minimal project template."
+    },
+    {
+      "slug": "snail-fengmian-skill-guide",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "snail-fengmian",
+        "Snail Fengmian",
+        "Cover Design",
+        "AI Skill",
+        "Concept Poster"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "Beginner-Friendly Guide | Install an X Skill for Free: Snail Fengmian's 5 Modes and 154 Styles",
+      "description": "Snail Fengmian (snail-fengmian) is a cover-design skill for AI assistants: 5 modes control structure, 154 styles control the look. This guide gives a copy-ready 5-step checklist, the Mode 4 concept-poster workflow, and my local adaptations."
+    },
+    {
       "slug": "2026-12-31-ai-animation-content-factory",
       "date": "2026-12-31",
       "author": "瑞哥观势",

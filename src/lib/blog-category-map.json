@@ -338,6 +338,9 @@
   "Workflow Engine": [
    "ai-application"
   ],
+  "AI Research": [
+   "ai-analysis"
+  ],
   "Team Collaboration Tools": [
    "dev-efficiency"
   ],
@@ -358,9 +361,6 @@
   ],
   "Web Agents": [
    "ai-agent"
-  ],
-  "AI Research": [
-   "ai-analysis"
   ],
   "Artificial Intelligence Agents": [
    "ai-agent",
@@ -390,6 +390,9 @@
   "Model Compression": [
    "ai-application"
   ],
+  "Video Production": [
+   "web-dev"
+  ],
   "深度分析": [
    "deep-analysis"
   ],
@@ -398,6 +401,9 @@
   ],
   "AI前沿": [
    "ai-analysis"
+  ],
+  "Skill Tutorials": [
+   "developer-career"
   ],
   "Low-Code Platform": [
    "ai-tools",
@@ -420,9 +426,6 @@
   ],
   "Programmer Growth": [
    "developer-career"
-  ],
-  "Video Production": [
-   "web-dev"
   ],
   "Motion Design": [
    "web-dev"
@@ -745,6 +748,9 @@
   "ワークフローエンジン": [
    "ai-application"
   ],
+  "AI研究": [
+   "ai-analysis"
+  ],
   "チームコラボレーション": [
    "dev-efficiency"
   ],
@@ -762,9 +768,6 @@
   ],
   "Webエージェント": [
    "ai-agent"
-  ],
-  "AI研究": [
-   "ai-analysis"
   ],
   "人工知能エージェント": [
    "ai-agent",
@@ -794,8 +797,14 @@
   "モデル圧縮": [
    "ai-application"
   ],
+  "動画制作": [
+   "web-dev"
+  ],
   "深層解説": [
    "deep-analysis"
+  ],
+  "Skillチュートリアル": [
+   "developer-career"
   ],
   "低コードプラットフォーム": [
    "ai-tools",
@@ -1107,6 +1116,9 @@
   "Khung Agent": [
    "ai-agent"
   ],
+  "Nghiên cứu AI": [
+   "ai-analysis"
+  ],
   "Đánh Giá": [
    "review"
   ],
@@ -1147,8 +1159,14 @@
   "Nén Mô Hình": [
    "ai-application"
   ],
+  "Sản xuất video": [
+   "web-dev"
+  ],
   "Phân Tích Kỹ Thuật": [
    "deep-analysis"
+  ],
+  "Hướng Dẫn Skill": [
+   "developer-career"
   ],
   "Nền tảng Low-Code": [
    "ai-tools",
@@ -1593,6 +1611,12 @@
   "模型压缩": [
    "ai-application"
   ],
+  "视频制作": [
+   "web-dev"
+  ],
+  "Skill教程": [
+   "developer-career"
+  ],
   "低代码平台": [
    "ai-tools"
   ],
@@ -1614,9 +1638,6 @@
   ],
   "程序员成长": [
    "developer-career"
-  ],
-  "视频制作": [
-   "web-dev"
   ],
   "运动设计": [
    "web-dev"
@@ -1893,6 +1914,12 @@
   "模型壓縮": [
    "ai-application"
   ],
+  "影片製作": [
+   "web-dev"
+  ],
+  "Skill教學": [
+   "developer-career"
+  ],
   "低代碼平台": [
    "ai-tools"
   ],
@@ -2039,6 +2066,7 @@
   "Vercel Open Source": "open-source",
   "TypeScript": "ai-tools",
   "Workflow Engine": "ai-application",
+  "AI Research": "ai-analysis",
   "Team Collaboration Tools": "dev-efficiency",
   "Workflow": "ai-application",
   "Product Analysis": "deep-analysis",
@@ -2046,7 +2074,6 @@
   "AI Datasets": "ai-analysis",
   "Large Language Models": "ai-analysis",
   "Web Agents": "ai-agent",
-  "AI Research": "ai-analysis",
   "Reviews": "review",
   "Multimodal Learning": "ai-analysis",
   "LLM Evaluation": "ai-analysis",
@@ -2055,16 +2082,17 @@
   "Local AI": "ai-application",
   "Tool Calling": "ai-application",
   "Model Compression": "ai-application",
+  "Video Production": "web-dev",
   "深度分析": "deep-analysis",
   "技术突破": "tech-breakthrough",
   "AI前沿": "ai-analysis",
+  "Skill Tutorials": "developer-career",
   "Internal Tools": "ai-tools",
   "Rapid Development": "dev-efficiency",
   "Enterprise Digitalization": "dev-efficiency",
   "Architecture Design": "software-eng",
   "Testing Practice": "software-eng",
   "Programmer Growth": "developer-career",
-  "Video Production": "web-dev",
   "Motion Design": "web-dev",
   "Speech Synthesis": "ai-application",
   "Local-First": "software-eng",
@@ -2161,13 +2189,13 @@
   "Agentフレームワーク": "ai-agent",
   "Vercelオープンソース": "open-source",
   "ワークフローエンジン": "ai-application",
+  "AI研究": "ai-analysis",
   "チームコラボレーション": "dev-efficiency",
   "ワークフロー": "ai-application",
   "製品分析": "deep-analysis",
   "AIデータセット": "ai-analysis",
   "大規模言語モデル": "ai-analysis",
   "Webエージェント": "ai-agent",
-  "AI研究": "ai-analysis",
   "評価": "review",
   "マルチモーダル学習": "ai-analysis",
   "LLM評価": "ai-analysis",
@@ -2176,7 +2204,9 @@
   "ローカル AI": "ai-application",
   "ツール呼び出し": "ai-application",
   "モデル圧縮": "ai-application",
+  "動画制作": "web-dev",
   "深層解説": "deep-analysis",
+  "Skillチュートリアル": "developer-career",
   "企業デジタル化": "dev-efficiency",
   "アーキテクチャ設計": "software-eng",
   "テスト実践": "software-eng",
@@ -2263,6 +2293,7 @@
   "Framework AI": "ai-application",
   "Công Cụ Phát Triển": "ai-tools",
   "Khung Agent": "ai-agent",
+  "Nghiên cứu AI": "ai-analysis",
   "Đánh Giá": "review",
   "Công Cụ Cộng Tác Đội Nhóm": "dev-efficiency",
   "Phân Tích Sản Phẩm": "deep-analysis",
@@ -2275,7 +2306,9 @@
   "Mô Hình AI": "ai-application",
   "AI Cục Bộ": "ai-application",
   "Nén Mô Hình": "ai-application",
+  "Sản xuất video": "web-dev",
   "Phân Tích Kỹ Thuật": "deep-analysis",
+  "Hướng Dẫn Skill": "developer-career",
   "Phát triển nhanh": "dev-efficiency",
   "Số hóa doanh nghiệp": "dev-efficiency",
   "Thiết Kế Kiến Trúc": "software-eng",
@@ -2406,13 +2439,14 @@
   "本地 AI": "ai-application",
   "工具调用": "ai-application",
   "模型压缩": "ai-application",
+  "视频制作": "web-dev",
+  "Skill教程": "developer-career",
   "低代码平台": "ai-tools",
   "快速开发": "dev-efficiency",
   "企业数字化": "dev-efficiency",
   "架构设计": "software-eng",
   "测试实践": "software-eng",
   "程序员成长": "developer-career",
-  "视频制作": "web-dev",
   "运动设计": "web-dev",
   "语音合成": "ai-application",
   "评估框架": "review",
@@ -2494,6 +2528,8 @@
   "邊緣計算": "ai-application",
   "工具調用": "ai-application",
   "模型壓縮": "ai-application",
+  "影片製作": "web-dev",
+  "Skill教學": "developer-career",
   "低代碼平台": "ai-tools",
   "快速開發": "dev-efficiency",
   "企業數位化": "dev-efficiency",

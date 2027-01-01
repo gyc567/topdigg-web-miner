@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "slug": "character-3d-checklist",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "character-3d",
+        "Blender",
+        "3D modeling",
+        "illustration to 3D",
+        "AI tools",
+        "rigging"
+      ],
+      "categories": [
+        "ai-tools"
+      ],
+      "title": "一張立繪變可動3D角色：開模前先過7項檢查清單",
+      "description": "把 character-3d Skill 真裝進本機、Blender 真渲染驗證後整理的開模前7項檢查清單：鎖正面基準、補三視圖、先大形後細節、逐部件對比、查穿模、靜態過關再綁定。"
+    },
+    {
+      "slug": "frontier-rsi-explainer",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "FrontierRSI",
+        "AI Leaderboards",
+        "Recursive Self-Improvement",
+        "AI Research",
+        "LLM Evaluation"
+      ],
+      "categories": [
+        "ai-analysis"
+      ],
+      "title": "AI自己改自己有多強？FrontierRSI 24道題＋5項看榜清單",
+      "description": "普通排行榜考 AI 會不會答題，FrontierRSI 考 AI 能不能把下一代 AI 做得更好。本文拆解它的 24 道開放式研究題、計分規則，並附一張可套用到任何 AI 排行榜的 5 項看榜清單。"
+    },
+    {
+      "slug": "openfilm-review",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "OpenFilm",
+        "AI Video Production",
+        "Code Animation",
+        "Open Source Tools"
+      ],
+      "categories": [
+        "ai-tools",
+        "web-dev"
+      ],
+      "title": "OpenFilm 實測：6 秒樣片 28 秒渲染，附 7 項開工清單",
+      "description": "OpenFilm 不是影片生成模型，而是讓 AI 與人同改一份工程的編輯器與專案格式。本文實測釘版 0.6.1 本地渲染 6 秒樣片，並附 7 項開工檢查清單與最小工程寫法。"
+    },
+    {
+      "slug": "snail-fengmian-skill-guide",
+      "date": "2027-01-01",
+      "author": "ERIC",
+      "tags": [
+        "snail-fengmian",
+        "Snail Fengmian",
+        "Cover Design",
+        "AI Skill",
+        "Concept Poster"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "零基礎保姆級教學｜0元裝一個X Skill：蝸牛封面5模式154風格清單",
+      "description": "蝸牛封面（snail-fengmian）是一個給 AI 助手用的封面設計 Skill：5 種模式管結構、154 種風格管長相。本文給出 5 步上手清單、模式4概念海報流程與本地適配方法，照著抄就能用。"
+    },
+    {
       "slug": "2026-12-31-ai-animation-content-factory",
       "date": "2026-12-31",
       "author": "瑞哥观势",

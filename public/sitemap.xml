@@ -53,6 +53,26 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://topdigg.com/blog/character-3d-checklist</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/blog/frontier-rsi-explainer</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/blog/openfilm-review</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/blog/snail-fengmian-skill-guide</loc>
+    <lastmod>2027-01-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://topdigg.com/blog/2026-12-31-ai-animation-content-factory</loc>
     <lastmod>2026-12-31</lastmod>
     <priority>0.8</priority>
@@ -1319,6 +1339,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://topdigg.com/ai-daily/2027-01-01-ai-daily</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://topdigg.com/ai-daily/2026-12-31-ai-daily</loc>
     <priority>0.6</priority>
   </url>
@@ -1784,6 +1808,10 @@
   </url>
   <url>
     <loc>https://topdigg.com/ai-daily/2026-08-20-ai-daily</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://topdigg.com/finance-daily/2027-01-01-finance-daily</loc>
     <priority>0.6</priority>
   </url>
   <url>

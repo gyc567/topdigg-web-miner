@@ -4,11 +4,13 @@
 
 ## Active Plans
 
+
 - [修复生产部署使「推文打分器」下线生效](plans/fix-vercel-deploy-tweet-scorer.md)
 - [公众号「瑞哥观势」→「瑞哥观势」重塑品牌 + QR 图替换](plans/rebrand-biticaifu-to-ruige-2026.md)
 
 ## Completed Plans
 
+- [2027-01-01 四篇 X 长文同步博客（5 语言）](plans/x-longform-2027-01-01-blog.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [工作流商店首发](plans/workflow-store-first-ship.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [Clean leftover checkout test UI](plans/checkout-cleanup.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [Gate the whole Money Lab column](plans/money-lab-column-gate.md) — 已完成，计划文件已删除，仅靠 git commit log 留档

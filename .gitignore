@@ -62,3 +62,7 @@ vercel-env-production.txt
 *.bak
 *.bak-*
 *.orig
+
+# 浏览器验证/安装过程的杂项下载物（与站点内容无关）
+public/*.pkg
+public/cat-logo.png
