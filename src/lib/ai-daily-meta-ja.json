@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2027-01-02-ai-daily",
+      "date": "2027-01-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Grok 5のテスト開始、ニューヨークのAI法施行、AI支援攻撃が91倍：モデル競争・規制・リスクが同時に加速",
+      "description": "xAIがGrok 5のβ版テストを公開。Artificial Analysisの知能指数は60点、Terminal-Bench 4.1のタスク解決率は25%から68%へ上昇。同じモデルでもlowからmaxで1タスクあたりのコストが15倍も違う。OpenAIのデスクトップ版はプライバシー設定を無効にしてもローカルコードを平文でアップロードし、Anthropicは2年間にわたりSiftへClaudeのチャットと位置情報を送っていたと認めた。ニューヨーク州のRAISE法が施行され、重大なAI安全事件は72時間以内に報告義務。CrowdStrikeの報告ではAI支援の侵入が4ヶ月で91倍に増加。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2027-01-01-ai-daily",
       "date": "2027-01-01",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "AI 業界は静かな一日だった",
       "description": "北京時間 11 月 29 日 08:00 から 11 月 30 日 08:00 まで、AI 分野で単独のニュースになるような目立った出来事はなかった。今日の話題はすべて Hacker News に集まっており、Tim Bray の AI 倫理論、RSA-2048 解破の未確認情報、Claude と見つけた矮惑星の候補天体、そしてコンパイル時の検証手法がある。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-29-ai-daily",
-      "date": "2026-11-29",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "MiniMax が自社モデルの解析能力を評価：200 万行の Rust でバイナリ解析ソフトを再現",
-      "description": "MiniMax は自社で最も高性能なモデルの解析能力を内部評価し、複数のエージェントを自律的に組み合わせて閉源代码のソフトウェアをエンドツーエンドで再現し、難読化と仮想化の保護を回避できると報告した。セキュリティ研究者の Malspark は Hugging Face 上の悪意ある GGUF モデル 5 件と累計 2428 回のダウンロードを確認した。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

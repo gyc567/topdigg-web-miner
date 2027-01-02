@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2027-01-02-ai-daily",
+      "date": "2027-01-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Grok 5 Opens Beta, New York's AI Law Takes Effect, AI-Assisted Attacks Up 91x: Model Race, Regulation and Risk All Accelerating",
+      "description": "xAI opened the Grok 5 beta, with an Artificial Analysis Intelligence Index score of 60, a Terminal-Bench 4.1 task-solve rate rising from 25% to 68%, and a 15x spread in cost per task from low to max on the same model; OpenAI's desktop app still uploaded local code in plaintext with the privacy options turned off, and Anthropic admitted sending Claude chat and location data to Sift for two years; New York's RAISE Act took effect, requiring major AI safety incidents to be reported within 72 hours; CrowdStrike's report shows AI-assisted intrusions up 91x in four months.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2027-01-01-ai-daily",
       "date": "2027-01-01",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "A Quiet Day in AI: Nothing Major Happened",
       "description": "Between 08:00 on November 29 and 08:00 on November 30 Beijing time, nothing in AI rose to the level of a standalone story. Today's material comes entirely from Hacker News: Tim Bray on AI ethics, unproven claims of an RSA-2048 break, a dwarf planet candidate found with Claude, and a new approach to compile-time verification.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-29-ai-daily",
-      "date": "2026-11-29",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "MiniMax's Internal Report on Its Model's Reverse Engineering Ability: 2 Million Lines of Rust Cloning a Well-Known Binary Analysis Tool",
-      "description": "MiniMax published an internal evaluation of its most intelligent model's reverse engineering capability, claiming it can orchestrate multiple agents to replicate closed-source software end to end and bypass code obfuscation and virtualization protection. Security researcher Malspark found 5 malicious GGUF models on Hugging Face with 2,428 downloads.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

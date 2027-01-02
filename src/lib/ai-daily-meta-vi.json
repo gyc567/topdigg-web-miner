@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2027-01-02-ai-daily",
+      "date": "2027-01-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Grok 5 mở thử nghiệm, luật AI của New York có hiệu lực, tấn công có AI tăng 91 lần: cuộc đua mô hình, quản lý và rủi ro cùng tăng tốc",
+      "description": "xAI mở đăng ký beta cho Grok 5, Artificial Analysis chấm chỉ số trí tuệ 60 điểm, tỷ lệ giải quyết nhiệm vụ Terminal-Bench 4.1 tăng từ 25% lên 68%, chi phí mỗi nhiệm vụ của cùng một mô hình chênh 15 lần giữa mức low và max; bản desktop của OpenAI vẫn tải mã nguồn cục bộ lên dạng văn bản thuần ngay cả khi đã tắt tùy chọn quyền riêng tư, Anthropic thừa nhận đã gửi dữ liệu chat và vị trí của Claude cho Sift trong hai năm; luật RAISE của bang New York có hiệu lực, sự cố an toàn AI nghiêm trọng phải báo cáo trong 72 giờ; báo cáo CrowdStrike cho thấy các vụ xâm nhập có hỗ trợ AI tăng 91 lần trong 4 tháng.",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2027-01-01-ai-daily",
       "date": "2027-01-01",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "Ngày yên tĩnh, không có chuyện gì đáng kể",
       "description": "Trong khoảng 08:00 ngày 29/11 đến 08:00 ngày 30/11 theo giờ Bắc Kinh, lĩnh vực AI không có sự kiện nào đủ lớn để tách thành một mục riêng. Chuyện đáng chú ý hôm nay đến từ Hacker News: Tim Bray bàn về đạo đức AI, tin đồn bẻ khóa RSA-2048 chưa được kiểm chứng, tiểu hành tinh tiền nhiệm được tìm ra cùng Claude, và một cách kiểm chứng ngay lúc biên dịch.",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-29-ai-daily",
-      "date": "2026-11-29",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "MiniMax tự đánh giá năng lực phân tích ngược của mô hình nội bộ: 2 triệu dòng Rust mô phỏng phần mềm phân tích nhị phân nổi tiếng",
-      "description": "MiniMax công bố đánh giá nội bộ về khả năng phân tích ngược của mô hình thông minh nhất, cho biết mô hình có thể tự điều phối nhiều agent để tái tạo end-to-end phần mềm mã nguồn đóng và vượt qua cơ chế làm rối mã cùng bảo vệ ảo hóa. Chuyên gia bảo mật Malspark phát hiện 5 mô hình GGUF chứa mã độc trên Hugging Face với 2428 lượt tải.",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",

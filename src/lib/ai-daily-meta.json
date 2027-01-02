@@ -1,6 +1,47 @@
 {
   "reports": [
     {
+      "slug": "2027-01-02-ai-daily",
+      "title": {
+        "en": "Grok 5 Opens Beta, New York's AI Law Takes Effect, AI-Assisted Attacks Up 91x: Model Race, Regulation and Risk All Accelerating",
+        "ja": "Grok 5のテスト開始、ニューヨークのAI法施行、AI支援攻撃が91倍：モデル競争・規制・リスクが同時に加速",
+        "vi": "Grok 5 mở thử nghiệm, luật AI của New York có hiệu lực, tấn công có AI tăng 91 lần: cuộc đua mô hình, quản lý và rủi ro cùng tăng tốc",
+        "zh-Hans": "Grok 5 开测、纽约 AI 法生效、AI 辅助攻击 91 倍：模型战、监管和风险同时加速",
+        "zh-Hant": "Grok 5 開放測試、紐約 AI 法生效、AI 輔助攻擊 91 倍：模型戰、監管和風險同時加速"
+      },
+      "description": {
+        "en": "xAI opened the Grok 5 beta, with an Artificial Analysis Intelligence Index score of 60, a Terminal-Bench 4.1 task-solve rate rising from 25% to 68%, and a 15x spread in cost per task from low to max on the same model; OpenAI's desktop app still uploaded local code in plaintext with the privacy options turned off, and Anthropic admitted sending Claude chat and location data to Sift for two years; New York's RAISE Act took effect, requiring major AI safety incidents to be reported within 72 hours; CrowdStrike's report shows AI-assisted intrusions up 91x in four months.",
+        "ja": "xAIがGrok 5のβ版テストを公開。Artificial Analysisの知能指数は60点、Terminal-Bench 4.1のタスク解決率は25%から68%へ上昇。同じモデルでもlowからmaxで1タスクあたりのコストが15倍も違う。OpenAIのデスクトップ版はプライバシー設定を無効にしてもローカルコードを平文でアップロードし、Anthropicは2年間にわたりSiftへClaudeのチャットと位置情報を送っていたと認めた。ニューヨーク州のRAISE法が施行され、重大なAI安全事件は72時間以内に報告義務。CrowdStrikeの報告ではAI支援の侵入が4ヶ月で91倍に増加。",
+        "vi": "xAI mở đăng ký beta cho Grok 5, Artificial Analysis chấm chỉ số trí tuệ 60 điểm, tỷ lệ giải quyết nhiệm vụ Terminal-Bench 4.1 tăng từ 25% lên 68%, chi phí mỗi nhiệm vụ của cùng một mô hình chênh 15 lần giữa mức low và max; bản desktop của OpenAI vẫn tải mã nguồn cục bộ lên dạng văn bản thuần ngay cả khi đã tắt tùy chọn quyền riêng tư, Anthropic thừa nhận đã gửi dữ liệu chat và vị trí của Claude cho Sift trong hai năm; luật RAISE của bang New York có hiệu lực, sự cố an toàn AI nghiêm trọng phải báo cáo trong 72 giờ; báo cáo CrowdStrike cho thấy các vụ xâm nhập có hỗ trợ AI tăng 91 lần trong 4 tháng.",
+        "zh-Hans": "xAI 开放 Grok 5 beta 测试，Artificial Analysis 智力指数 60 分、Terminal-Bench 4.1 任务解决率从 25% 升到 68%，同一模型 low 到 max 单任务成本相差 15 倍；OpenAI 桌面端在关闭隐私选项后仍明文上传本地代码，Anthropic 承认两年内向 Sift 发送 Claude 聊天与位置数据；纽约州 RAISE 法生效，重大 AI 安全事件须 72 小时内上报；CrowdStrike 报告显示 AI 辅助入侵 4 个月增长 91 倍。",
+        "zh-Hant": "xAI 開放 Grok 5 beta 測試，Artificial Analysis 智力指數 60 分、Terminal-Bench 4.1 任務解決率從 25% 升到 68%，同一模型 low 到 max 單任務成本相差 15 倍；OpenAI 桌面端在關閉隱私選項後仍明文上傳本機程式碼，Anthropic 承認兩年內向 Sift 發送 Claude 聊天與位置資料；紐約州 RAISE 法生效，重大 AI 安全事件須 72 小時內上報；CrowdStrike 報告顯示 AI 輔助入侵 4 個月增長 91 倍。"
+      },
+      "date": "2027-01-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": {
+            "en": "瑞哥观势",
+            "ja": "瑞哥观势",
+            "vi": "瑞哥观势",
+            "zh-Hans": "瑞哥观势",
+            "zh-Hant": "瑞哥观势"
+          },
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      },
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer"
+    },
+    {
       "slug": "2027-01-01-ai-daily",
       "title": {
         "en": "Grok 5 Pushes the Frontier Lab Count to Four, While Model Code and Chat Records Are Carried Off at the Same Time",

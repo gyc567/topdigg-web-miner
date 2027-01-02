@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2027-01-01T06:10:44.080Z
+Generated: 2027-01-02T08:21:49.439Z
 
 ## Site Overview
 
@@ -24,6 +24,12 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### Grok 5 got smaller but stronger: the compute dividend is shifting from buying more GPUs to squeezing more out of the GPUs you already have
+URL: https://topdigg.com/blog/2027-01-01-grok5-looped-transformer | Date: 2027-01-01 | Author: ERIC
+Tags: Grok 5, xAI, looped transformer, compute efficiency, inference engine, reinforcement learning, AI infrastructure
+
+Grok 5 uses a 1.8 trillion parameter looped transformer, smaller than the previous 2.1 trillion generation, yet beats every public model on real engineering benchmarks. The real change is not the parameter count but the in-house C++ training stack and the pure CUDA/PTX inference engine: 5x more toke
 
 ### One Character Illustration to a Movable 3D Character: Run This 7-Point Checklist Before Modeling
 URL: https://topdigg.com/blog/character-3d-checklist | Date: 2027-01-01 | Author: ERIC
@@ -79,13 +85,12 @@ Tags: Bob, AI Agent, 3D Modeling, Open Source, Rattle, Blender, Embodied AI
 
 Bob is a 3D modeling and rendering engine built for AI agents: a single 1.16MB static binary, zero dependencies, millisecond modeling, and 3284 stars within 5 days of launch. The valuable part is not the speed — it is that Bob turns "is the geometry right" into a receipt an agent can read. Starting 
 
-### After Frontier Models (SOTA) Are Locked in the Labs, Only Two Kinds of Business Are Worth Buying Them
-URL: https://topdigg.com/blog/2026-12-23-sota-two-markets | Date: 2026-12-23 | Author: TopDigg
-Tags: Anthropic, OpenAI, SOTA, Superintelligence, Cybersecurity, Biopharma, AI Governance
-
-Anthropic locked two generations of frontier models (SOTA) inside the lab and postponed next-generation pretraining, while OpenAI suspended its largest-scale frontier reinforcement learning run. Frontier models (SOTA) are shifting from a tool into a strategic resource, and only two kinds of business
-
 ## Daily Finance Brief (latest 5)
+
+### Daily Finance Briefing | 2027-01-02
+URL: https://topdigg.com/finance-daily/2027-01-02-finance-daily | Date: 2027-01-02 | Author: 瑞哥观势
+
+EUR/USD slipped to 1.0541 (-0.81%), USD/JPY to 162.99 (+0.16%), and the offshore yuan stayed flat at 6.6670. US stocks closed 31 December with AAPL at $337.33 (-0.78%), TSLA at $389.99 (+0.63%) and NVDA at $134.85 (-1.33%), while the S&P 500 fell 0.90% to 7265.61 and Chinese equities strengthened, t
 
 ### Daily Finance Brief | 2027-01-01
 URL: https://topdigg.com/finance-daily/2027-01-01-finance-daily | Date: 2027-01-01 | Author: 瑞哥观势
@@ -106,11 +111,6 @@ The Dollar Index hit a new high since March 2025 at 106.78, and the three major 
 URL: https://topdigg.com/finance-daily/2026-12-26-finance-daily | Date: 2026-12-26 | Author: 瑞哥观势
 
 US stocks were closed on December 25 for the Christmas holiday, so the numbers are the December 24 close: the S&P 500 at 7,430.93 (+0.71%), the Nasdaq Composite at 25,187.15 (+0.63%) and the Dow Jones at 50,539.15 (+0.86%), with Apple at $345.67 (+0.95%), Nvidia at $141.83 (+0.72%) and Tesla at $393
-
-### Daily Finance Brief | 2026-12-25
-URL: https://topdigg.com/finance-daily/2026-12-25-finance-daily | Date: 2026-12-25 | Author: 瑞哥观势
-
-US stocks closed higher on December 24, with the S&P 500 at 7,430.93 (+0.71%) and the Nasdaq Composite at 25,187.15 (+0.63%); Apple finished at $345.67 (+0.95%), Nvidia at $141.83 (+0.72%) and Tesla at $393.52 (-0.13%). A-shares saw a measured repair, with the STAR 50 Index at 1,263.06 (+1.35%) and 
 
 ## AI Product Analyses (latest 5)
 
@@ -202,4 +202,4 @@ Daily TikTok Shop US bestseller radar — today's bestsellers, why they went vir
 - TK 爆款雷达: https://topdigg.com/tk-radar
 
 ---
-End of llms.txt | 255 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 256 blog posts | 4 Twitter analyses | 7 AI products

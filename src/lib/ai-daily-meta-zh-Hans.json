@@ -1,6 +1,29 @@
 {
   "reports": [
     {
+      "slug": "2027-01-02-ai-daily",
+      "date": "2027-01-02",
+      "author": "瑞哥观势",
+      "tags": [
+        "AI Daily"
+      ],
+      "categories": [
+        "AI Daily"
+      ],
+      "hn_count": 5,
+      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
+      "title": "Grok 5 开测、纽约 AI 法生效、AI 辅助攻击 91 倍：模型战、监管和风险同时加速",
+      "description": "xAI 开放 Grok 5 beta 测试，Artificial Analysis 智力指数 60 分、Terminal-Bench 4.1 任务解决率从 25% 升到 68%，同一模型 low 到 max 单任务成本相差 15 倍；OpenAI 桌面端在关闭隐私选项后仍明文上传本地代码，Anthropic 承认两年内向 Sift 发送 Claude 聊天与位置数据；纽约州 RAISE 法生效，重大 AI 安全事件须 72 小时内上报；CrowdStrike 报告显示 AI 辅助入侵 4 个月增长 91 倍。",
+      "source": {
+        "aggregator": "AI HOT",
+        "aggregator_url": "https://aihot.news",
+        "original": {
+          "name": "瑞哥观势",
+          "url": "https://mp.weixin.qq.com/s/xxxxx"
+        }
+      }
+    },
+    {
       "slug": "2027-01-01-ai-daily",
       "date": "2027-01-01",
       "author": "瑞哥观势",
@@ -658,29 +681,6 @@
       "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
       "title": "今日安静，无大事发生",
       "description": "北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00，AI 领域没有值得单独成条的重大事件。今天的看点全部来自 Hacker News 社区：Tim Bray 谈 AI 伦理、RSA-2048 破解传闻、Claude 参与发现矮行星候选体，以及编译期验证的新思路。",
-      "source": {
-        "aggregator": "AI HOT",
-        "aggregator_url": "https://aihot.news",
-        "original": {
-          "name": "瑞哥观势",
-          "url": "https://mp.weixin.qq.com/s/xxxxx"
-        }
-      }
-    },
-    {
-      "slug": "2026-11-29-ai-daily",
-      "date": "2026-11-29",
-      "author": "瑞哥观势",
-      "tags": [
-        "AI Daily"
-      ],
-      "categories": [
-        "AI Daily"
-      ],
-      "hn_count": 5,
-      "hn_keywords": "AI OR GPT OR LLM OR Claude OR OpenAI OR \"machine learning\" OR \"large language model\" OR AGI OR \"generative AI\" OR AI agent OR RAG OR diffusion OR transformer",
-      "title": "MiniMax 自测内部模型逆向能力：200 万行 Rust 复刻了知名二进制分析软件",
-      "description": "MiniMax 发布内部模型逆向能力评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。安全研究方 Malspark 扫描发现 Hugging Face 上 5 个含恶意 GGUF 模型，累计下载 2428 次。",
       "source": {
         "aggregator": "AI HOT",
         "aggregator_url": "https://aihot.news",
