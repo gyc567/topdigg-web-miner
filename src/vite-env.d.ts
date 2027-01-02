@@ -1,5 +1,8 @@
 /// <reference types="vite/client" />
 
+/** Build id — 由 vite.config.ts 在编译期内联（见 scripts/lib/build-id.mjs）。 */
+declare const __BUILD_ID__: string;
+
 declare module '*.md' {
   const content: string
   export default content

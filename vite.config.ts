@@ -3,6 +3,47 @@ import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { componentTagger } from "lovable-tagger";
 import { adsenseAdsTxtPlugin } from "./src/components/ads/adsTxtPlugin";
+import {
+  formatBuildId,
+  readGitSha,
+  writeBuildMeta,
+} from "./scripts/lib/build-id.mjs";
+
+// ---------------------------------------------------------------------------
+// Build id — 本次构建的唯一标识。
+//
+// 三处必须一致：注入前端的 __BUILD_ID__（错误上报的 release 字段）、
+// dist/build-meta.json（构建后脚本读它）、private-sourcemap/<buildId>/（私有 map 目录）。
+// 模块级缓存保证同一次 vite 进程里只有一个值。
+// ---------------------------------------------------------------------------
+let cachedBuildId: string | null = null;
+function getBuildId(): string {
+  if (!cachedBuildId) {
+    cachedBuildId = formatBuildId({ sha: readGitSha(__dirname) });
+  }
+  return cachedBuildId;
+}
+
+/**
+ * 把 build id 写进 dist/build-meta.json。
+ *
+ * 为什么放在 closeBundle：那时 dist 已写完，但 scripts/extract-private-sourcemap.mjs
+ * 还没跑（它是独立的 npm script），所以 build-meta.json 一定先于它存在。
+ */
+function buildMetaPlugin(buildId: string) {
+  return {
+    name: "topdigg:build-meta",
+    apply: "build" as const,
+    closeBundle() {
+      const { buildId: written } = writeBuildMeta({
+        root: __dirname,
+        distDir: path.resolve(__dirname, "dist"),
+        buildId,
+      });
+      console.log(`[build-meta] ${written}`);
+    },
+  };
+}
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
@@ -35,7 +76,12 @@ export default defineConfig(({ mode }) => {
     react(),
     mode === "development" && componentTagger(),
     adsenseAdsTxtPlugin(adsenseEnv.VITE_ADSENSE_CLIENT_ID ?? ""),
+    buildMetaPlugin(getBuildId()),
   ].filter(Boolean),
+  define: {
+    // 编译期内联，零请求；错误上报用它填 release 字段
+    __BUILD_ID__: JSON.stringify(getBuildId()),
+  },
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
@@ -49,8 +95,18 @@ export default defineConfig(({ mode }) => {
     target: 'esnext',
     // minify: 'esbuild' 比 terser 快 20x，压缩率接近，CI 构建时间大幅缩短
     minify: 'esbuild',
-    // sourcemap: false 避免生成 .map 文件，减少 30-40% 构建产物大小
-    sourcemap: false,
+    // sourcemap: 'hidden' — 生成 .map，但**不**在产物里写 sourceMappingURL 注释，
+    // 所以浏览器不会去加载它。
+    //
+    // 之前是 `false`（完全不生成），代价是生产 stack 只有压缩行号
+    // （at fn (assets/index-a1b2.js:120:33)），Agent 定位不到源码，
+    // 「错误上报给 Agent 修」的闭环断在最后一步。
+    //
+    // 现在：构建时生成 → scripts/extract-private-sourcemap.mjs 把 .map 抽到
+    // private-sourcemap/<buildId>/（不部署）→ dist 里没有 map，公开 CDN 上不暴露源码。
+    // 该脚本带泄漏审计，一旦有 map 残留或 sourceMappingURL 注释，构建直接失败。
+    // 口径见 docs/cold-start-optimization-plan.md §3.6。
+    sourcemap: 'hidden',
     // cssCodeSplit: true 按路由拆分 CSS，减少首屏 CSS 体积
     cssCodeSplit: true,
     // 关闭 manifest 生成（Vercel 不需要）

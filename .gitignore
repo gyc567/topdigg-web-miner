@@ -66,3 +66,7 @@ vercel-env-production.txt
 # 浏览器验证/安装过程的杂项下载物（与站点内容无关）
 public/*.pkg
 public/cat-logo.png
+
+# 私有 sourcemap —— 含完整源码映射，绝不能进版本库或随 dist 部署
+# （构建时由 scripts/extract-private-sourcemap.mjs 从 dist 抽出）
+private-sourcemap/
