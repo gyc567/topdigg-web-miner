@@ -10,6 +10,7 @@
 
 ## Completed Plans
 
+- [Ajian Motion 教程长文同步博客（5 语言）](plans/ajian-motion-tutorial-guide-blog.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [Meshy 教程长文同步博客（5 语言）](plans/meshy-tutorial-guide-blog.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [2027-01-01 四篇 X 长文同步博客（5 语言）](plans/x-longform-2027-01-01-blog.md) — 已完成，计划文件已删除，仅靠 git commit log 留档
 - [工作流商店首发](plans/workflow-store-first-ship.md) — 已完成，计划文件已删除，仅靠 git commit log 留档

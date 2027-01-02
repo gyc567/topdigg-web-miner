@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "ajian-motion-tutorial-guide",
+      "date": "2027-01-02",
+      "author": "ERIC",
+      "tags": [
+        "Ajian Motion",
+        "Character Animation",
+        "BVH",
+        "AI Skill",
+        "Procedural Animation"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "初心者向け完全ガイド｜人体モーション生成Skillを無料で入れる：プリセット200種+6ステップBVHチェックリスト",
+      "description": "モーションキャプチャも動画モデルも不要。Ajian Motionはコードコントローラで編集可能な人体スケルトンアニメーションを生成：プリセット200種、キーポーズ再構成、JSON/BVH書き出し。6ステップ手順とライセンス注意点。リポジトリ実読＋ローカル実測済み：階段下り379フレーム/6.30秒/51関節、JSONとBVH両方書き出し。"
+    },
+    {
       "slug": "2027-01-01-grok5-looped-transformer",
       "date": "2027-01-01",
       "author": "ERIC",

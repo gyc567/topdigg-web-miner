@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "ajian-motion-tutorial-guide",
+      "date": "2027-01-02",
+      "author": "ERIC",
+      "tags": [
+        "Ajian Motion",
+        "Character Animation",
+        "BVH",
+        "AI Skill",
+        "Procedural Animation"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "Beginner Tutorial: Install a Human Motion Generation Skill for Free — 200 Presets + a 6-Step BVH Checklist",
+      "description": "No motion capture, no video model: Ajian Motion generates editable human skeleton animation with code controllers — 200 presets, key-pose reconstruction, JSON/BVH export. A 6-step checklist, three workflows, and licensing pitfalls. Repo read first-hand and tested locally: stair descent, 379 frames / 6.30s / 51 joints, JSON + BVH exported."
+    },
+    {
       "slug": "2027-01-01-grok5-looped-transformer",
       "date": "2027-01-01",
       "author": "ERIC",

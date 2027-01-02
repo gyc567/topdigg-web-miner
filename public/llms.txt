@@ -1,7 +1,7 @@
 # TopDigg — AI-Crawler Index
 
 Source: https://topdigg.com
-Generated: 2027-01-02T08:21:49.439Z
+Generated: 2027-01-02T12:05:25.937Z
 
 ## Site Overview
 
@@ -24,6 +24,12 @@ We deliver in-depth Twitter analytics and trend tracking for content creators an
 | Aura Workbench | https://topdigg.com/aura-workbench | Desktop productivity workbench for Windows & macOS |
 
 ## Latest Blog Posts (10 most recent)
+
+### Beginner Tutorial: Install a Human Motion Generation Skill for Free — 200 Presets + a 6-Step BVH Checklist
+URL: https://topdigg.com/blog/ajian-motion-tutorial-guide | Date: 2027-01-02 | Author: ERIC
+Tags: Ajian Motion, Character Animation, BVH, AI Skill, Procedural Animation
+
+No motion capture, no video model: Ajian Motion generates editable human skeleton animation with code controllers — 200 presets, key-pose reconstruction, JSON/BVH export. A 6-step checklist, three workflows, and licensing pitfalls. Repo read first-hand and tested locally: stair descent, 379 frames /
 
 ### Grok 5 got smaller but stronger: the compute dividend is shifting from buying more GPUs to squeezing more out of the GPUs you already have
 URL: https://topdigg.com/blog/2027-01-01-grok5-looped-transformer | Date: 2027-01-01 | Author: ERIC
@@ -78,12 +84,6 @@ URL: https://topdigg.com/blog/2026-12-25-superheat-ai-water-heater | Date: 2026-
 Tags: Superheat, RTX 4090, AI Compute, Data Center Waste Heat, Liquid Cooling, Business Model, CES 2027
 
 Superheat I2C is a 50-gallon water heater with two RTX 4090 GPUs inside: it runs AI workloads and uses the heat to heat water, on a subscription of $799 per month, with the company saying compute revenue can offset up to $600 per month. What is really worth watching is not how clever GPUs heating wa
-
-### AI Eats the Execution Layer of 3D Modeling; What Is Left Is Validation
-URL: https://topdigg.com/blog/2026-12-23-bob-3d-agent-engine | Date: 2026-12-23 | Author: ERIC
-Tags: Bob, AI Agent, 3D Modeling, Open Source, Rattle, Blender, Embodied AI
-
-Bob is a 3D modeling and rendering engine built for AI agents: a single 1.16MB static binary, zero dependencies, millisecond modeling, and 3284 stars within 5 days of launch. The valuable part is not the speed — it is that Bob turns "is the geometry right" into a receipt an agent can read. Starting 
 
 ## Daily Finance Brief (latest 5)
 
@@ -202,4 +202,4 @@ Daily TikTok Shop US bestseller radar — today's bestsellers, why they went vir
 - TK 爆款雷达: https://topdigg.com/tk-radar
 
 ---
-End of llms.txt | 256 blog posts | 4 Twitter analyses | 7 AI products
+End of llms.txt | 257 blog posts | 4 Twitter analyses | 7 AI products

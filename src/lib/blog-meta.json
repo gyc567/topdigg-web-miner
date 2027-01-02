@@ -1,6 +1,36 @@
 {
   "posts": [
     {
+      "slug": "ajian-motion-tutorial-guide",
+      "title": {
+        "en": "Beginner Tutorial: Install a Human Motion Generation Skill for Free — 200 Presets + a 6-Step BVH Checklist",
+        "ja": "初心者向け完全ガイド｜人体モーション生成Skillを無料で入れる：プリセット200種+6ステップBVHチェックリスト",
+        "vi": "Hướng dẫn cho người mới: Cài miễn phí Skill tạo chuyển động cơ thể — 200 preset + checklist 6 bước xuất BVH",
+        "zh-Hans": "零基础保姆级教程｜0元安装一个人体动作生成Skill：200个预设动作+6步出BVH清单",
+        "zh-Hant": "零基礎保姆級教程｜0元安裝一個人體動作生成Skill：200個預設動作+6步出BVH清單"
+      },
+      "description": {
+        "en": "No motion capture, no video model: Ajian Motion generates editable human skeleton animation with code controllers — 200 presets, key-pose reconstruction, JSON/BVH export. A 6-step checklist, three workflows, and licensing pitfalls. Repo read first-hand and tested locally: stair descent, 379 frames / 6.30s / 51 joints, JSON + BVH exported.",
+        "ja": "モーションキャプチャも動画モデルも不要。Ajian Motionはコードコントローラで編集可能な人体スケルトンアニメーションを生成：プリセット200種、キーポーズ再構成、JSON/BVH書き出し。6ステップ手順とライセンス注意点。リポジトリ実読＋ローカル実測済み：階段下り379フレーム/6.30秒/51関節、JSONとBVH両方書き出し。",
+        "vi": "Không cần motion capture hay mô hình video: Ajian Motion tạo animation khung xương có thể chỉnh sửa bằng bộ điều khiển code — 200 preset, tái tạo từ key pose, xuất JSON/BVH. Checklist 6 bước và lưu ý giấy phép. Đã đọc repo và test local thật: xuống cầu thang 379 frame/6,30 giây/51 khớp, xuất cả JSON và BVH.",
+        "zh-Hans": "不用动捕、不用视频大模型，Ajian Motion 用代码控制器生成可编辑的人体骨骼动作：200个预设、关键姿势重建、导出JSON/BVH。本文给出6步上手清单、三种玩法与授权避坑。仓库实读并已本机真装真测：下楼梯379帧/6.30秒/51关节，JSON与BVH双导出。",
+        "zh-Hant": "不用動捕、不用影片大模型，Ajian Motion 用程式控制器生成可編輯的人體骨骼動作：200個預設、關鍵姿勢重建、匯出JSON/BVH。本文給出6步上手清單、三種玩法與授權避坑。倉庫實讀並已本機真裝真測：下樓梯379幀/6.30秒/51關節，JSON與BVH雙匯出。"
+      },
+      "date": "2027-01-02",
+      "author": "ERIC",
+      "tags": [
+        "Ajian Motion",
+        "Character Animation",
+        "BVH",
+        "AI Skill",
+        "Procedural Animation"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ]
+    },
+    {
       "slug": "2027-01-01-grok5-looped-transformer",
       "title": {
         "en": "Grok 5 got smaller but stronger: the compute dividend is shifting from buying more GPUs to squeezing more out of the GPUs you already have",

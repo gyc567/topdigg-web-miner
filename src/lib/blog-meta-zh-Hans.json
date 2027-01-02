@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "ajian-motion-tutorial-guide",
+      "date": "2027-01-02",
+      "author": "ERIC",
+      "tags": [
+        "Ajian Motion",
+        "Character Animation",
+        "BVH",
+        "AI Skill",
+        "Procedural Animation"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "零基础保姆级教程｜0元安装一个人体动作生成Skill：200个预设动作+6步出BVH清单",
+      "description": "不用动捕、不用视频大模型，Ajian Motion 用代码控制器生成可编辑的人体骨骼动作：200个预设、关键姿势重建、导出JSON/BVH。本文给出6步上手清单、三种玩法与授权避坑。仓库实读并已本机真装真测：下楼梯379帧/6.30秒/51关节，JSON与BVH双导出。"
+    },
+    {
       "slug": "2027-01-01-grok5-looped-transformer",
       "date": "2027-01-01",
       "author": "ERIC",

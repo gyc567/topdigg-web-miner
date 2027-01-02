@@ -1,6 +1,24 @@
 {
   "posts": [
     {
+      "slug": "ajian-motion-tutorial-guide",
+      "date": "2027-01-02",
+      "author": "ERIC",
+      "tags": [
+        "Ajian Motion",
+        "Character Animation",
+        "BVH",
+        "AI Skill",
+        "Procedural Animation"
+      ],
+      "categories": [
+        "ai-tools",
+        "developer-career"
+      ],
+      "title": "Hướng dẫn cho người mới: Cài miễn phí Skill tạo chuyển động cơ thể — 200 preset + checklist 6 bước xuất BVH",
+      "description": "Không cần motion capture hay mô hình video: Ajian Motion tạo animation khung xương có thể chỉnh sửa bằng bộ điều khiển code — 200 preset, tái tạo từ key pose, xuất JSON/BVH. Checklist 6 bước và lưu ý giấy phép. Đã đọc repo và test local thật: xuống cầu thang 379 frame/6,30 giây/51 khớp, xuất cả JSON và BVH."
+    },
+    {
       "slug": "2027-01-01-grok5-looped-transformer",
       "date": "2027-01-01",
       "author": "ERIC",
